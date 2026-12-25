@@ -1,6 +1,8 @@
 import {
   StrictMode,
   useEffect,
+  createContext,
+  useContext,
   useMemo,
   useState,
   useId,
@@ -31,6 +33,7 @@ import {
   CircleUserRound,
   Compass,
   Globe2,
+  Heart,
   Map,
   MapPin,
   Plus,
@@ -63,28 +66,50 @@ import { api, ApiError, auth, preparePhoto } from './api';
 import { localized, type Shop, type Checkin, type Atlas } from './types';
 import { hasAwards, hasBibHistory, hasMichelinHistory } from './awards';
 import './styles.css';
+const SessionContext = createContext<ReturnType<typeof auth.useSession> | null>(null);
+function SessionProvider({ children }: { children: ReactNode }) {
+  const session = auth.useSession();
+  return <SessionContext.Provider value={session}>{children}</SessionContext.Provider>;
+}
+function useSession() {
+  const session = useContext(SessionContext);
+  if (!session) throw new Error('SessionProvider is required');
+  return session;
+}
 const today = () => new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Tokyo' }).format(new Date());
 function useLang(): Lang {
   const first = useLocation().pathname.split('/')[1];
   return languages.includes(first as Lang) ? (first as Lang) : 'ja';
 }
+const refreshShops = () => window.dispatchEvent(new Event('atlas:changed'));
 function useData<T>(url: string) {
+  const { data: session } = useSession();
+  const resourceKey = `${url}|${session?.user.id || ''}`;
   const [state, setState] = useState<{ url: string; data?: T; error?: ApiError; loading: boolean }>(
-    { url, loading: true },
+    { url: resourceKey, loading: true },
   );
   const [revision, setRevision] = useState(0);
   useEffect(() => {
+    const reload = () => setRevision((r) => r + 1);
+    window.addEventListener('atlas:changed', reload);
+    return () => window.removeEventListener('atlas:changed', reload);
+  }, []);
+  useEffect(() => {
     const controller = new AbortController();
-    setState((prev) => ({ url, data: prev.url === url ? prev.data : undefined, loading: true }));
+    setState((prev) => ({
+      url: resourceKey,
+      data: prev.url === resourceKey ? prev.data : undefined,
+      loading: true,
+    }));
     api<T>(url, { signal: controller.signal })
-      .then((data) => setState({ url, data, loading: false }))
+      .then((data) => setState({ url: resourceKey, data, loading: false }))
       .catch((error) => {
-        if (!controller.signal.aborted) setState({ url, error, loading: false });
+        if (!controller.signal.aborted) setState({ url: resourceKey, error, loading: false });
       });
     return () => controller.abort();
-  }, [url, revision]);
+  }, [url, resourceKey, revision]);
   return {
-    ...(state.url === url ? state : { url, loading: true }),
+    ...(state.url === resourceKey ? state : { url, loading: true }),
     reload: () => setRevision((r) => r + 1),
   };
 }
@@ -136,32 +161,143 @@ function Rating({ shop }: { shop: Shop }) {
     <span className="rating">
       <Star size={13} />
       {shop.average_rating ? Number(shop.average_rating).toFixed(1) : '—'}
-      <span>{shop.checkin_count ? `(${shop.checkin_count})` : t(lang, 'noRatings')}</span>
+      <span>
+        {shop.rating_count
+          ? t(lang, 'ratingCount').replace('{count}', String(shop.rating_count))
+          : t(lang, 'noRatings')}
+      </span>
     </span>
   );
 }
 function ShopCard({ shop, index }: { shop: Shop; index?: number }) {
   const lang = useLang();
   return (
-    <Link className="shop-card" to={`/${lang}/shops/${shop.id}`}>
-      <div className={`bowl-tile soup-${shop.soup_type}`}>
-        <ShopPhoto shop={shop} small />
-        <span className="tile-number">{String((index || 0) + 1).padStart(2, '0')}</span>
-        <Badge shop={shop} />
-      </div>
-      <div className="card-body">
-        <div className="card-meta">
-          {areaName(lang, shop.area)}
-          <span>{soupName(lang, shop.soup_type)}</span>
+    <article className="shop-card" data-shop-id={shop.id}>
+      <Link className="shop-card-link" to={`/${lang}/shops/${shop.id}`}>
+        <div className={`bowl-tile soup-${shop.soup_type}`}>
+          <ShopPhoto shop={shop} small />
+          <span className="tile-number">{String((index || 0) + 1).padStart(2, '0')}</span>
+          <Badge shop={shop} />
         </div>
-        <h3 lang="ja">{shop.name_ja}</h3>
-        {lang !== 'ja' && <p className="translated-name">{localized(shop, 'name', lang)}</p>}
-        <div className="card-bottom">
-          <Rating shop={shop} />
-          <ArrowRight size={17} />
+        <div className="card-body">
+          <div className="card-meta">
+            {areaName(lang, shop.area)}
+            <span>{soupName(lang, shop.soup_type)}</span>
+          </div>
+          <h3 lang="ja">{shop.name_ja}</h3>
+          {lang !== 'ja' && <p className="translated-name">{localized(shop, 'name', lang)}</p>}
+          <div className="card-bottom">
+            <Rating shop={shop} />
+            <ArrowRight size={17} />
+          </div>
         </div>
-      </div>
-    </Link>
+      </Link>
+      <ShopActions shop={shop} />
+    </article>
+  );
+}
+function ShopActions({ shop, removable = false }: { shop: Shop; removable?: boolean }) {
+  const lang = useLang();
+  const navigate = useNavigate();
+  const { data: session, isPending } = useSession();
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState('');
+  const target = `/${lang}/shops/${shop.id}#checkin`;
+  const login = (next = target) => navigate(`/${lang}/login?next=${encodeURIComponent(next)}`);
+  async function toggleWant() {
+    if (!session) return login(`/${lang}/shops/${shop.id}`);
+    setBusy(true);
+    setError('');
+    try {
+      await api('/api/wants', {
+        method: shop.want ? 'DELETE' : 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ shop_id: shop.id }),
+      });
+      refreshShops();
+    } catch (err) {
+      if (err instanceof ApiError && err.status === 401) login();
+      else setError(errorText(lang, err instanceof ApiError ? err.code : 'SERVER_ERROR'));
+    } finally {
+      setBusy(false);
+    }
+  }
+  return (
+    <div className="shop-actions">
+      <button
+        className={`shop-action want-action ${session && shop.want ? 'selected' : ''}`}
+        type="button"
+        aria-pressed={Boolean(session && shop.want)}
+        disabled={busy || isPending}
+        onClick={toggleWant}
+      >
+        <Heart size={17} fill={session && shop.want ? 'currentColor' : 'none'} aria-hidden="true" />
+        {t(lang, removable && shop.want ? 'removeWant' : 'want')}
+      </button>
+      <button
+        className={`shop-action eaten-action ${session && shop.eaten ? 'selected' : ''}`}
+        type="button"
+        disabled={isPending}
+        onClick={() => {
+          if (!session) return login();
+          navigate(target);
+          requestAnimationFrame(() =>
+            document
+              .querySelector<HTMLInputElement>('#checkin input[name="rating"]:checked')
+              ?.focus(),
+          );
+        }}
+      >
+        {session && shop.eaten ? (
+          <Check size={17} aria-hidden="true" />
+        ) : (
+          <Soup size={17} aria-hidden="true" />
+        )}
+        {t(lang, session && shop.eaten ? 'alreadyEaten' : 'eaten')}
+        {session && Boolean(shop.eaten) && shop.my_rating != null && (
+          <span className="my-rating" aria-label={`${t(lang, 'myRating')}: ${shop.my_rating} / 5`}>
+            ★ {shop.my_rating}
+          </span>
+        )}
+      </button>
+      {error && (
+        <p className="error" role="alert">
+          {error}
+        </p>
+      )}
+    </div>
+  );
+}
+function WantList() {
+  const lang = useLang();
+  const result = useData<{ shops: Shop[] }>('/api/me/wants');
+  return (
+    <section className="want-list" aria-labelledby="want-list-title">
+      <h2 className="notes-heading" id="want-list-title">
+        {t(lang, 'wantList')}
+        <span>{result.data?.shops.length ?? 0}</span>
+      </h2>
+      {!result.data ? (
+        <Message loading={result.loading} error={result.error} retry={result.reload} />
+      ) : result.data.shops.length ? (
+        <div className="want-grid">
+          {result.data.shops.map((shop) => (
+            <article className="want-item panel" key={shop.id}>
+              <Link to={`/${lang}/shops/${shop.id}`}>
+                <h3>{localized(shop, 'name', lang)}</h3>
+              </Link>
+              <p>
+                {areaName(lang, shop.area)} · {soupName(lang, shop.soup_type)}
+              </p>
+              <Rating shop={shop} />
+              <ShopActions shop={shop} removable />
+            </article>
+          ))}
+        </div>
+      ) : (
+        <p className="empty-wants">{t(lang, 'emptyWants')}</p>
+      )}
+    </section>
   );
 }
 function ShopPhoto({ shop, small = false }: { shop: Shop; small?: boolean }) {
@@ -247,7 +383,7 @@ function Layout({ children }: { children: ReactNode }) {
   const lang = useLang();
   const location = useLocation();
   const navigate = useNavigate();
-  const { data: session } = auth.useSession();
+  const { data: session } = useSession();
   const [error, setError] = useState('');
   useEffect(() => {
     document.documentElement.lang = lang === 'zh-tw' ? 'zh-Hant' : lang === 'zh' ? 'zh-Hans' : lang;
@@ -617,7 +753,7 @@ function AwardPage({ kind }: { kind: 'michelin' | 'bib' }) {
 }
 function HomeAtlas() {
   const lang = useLang();
-  const { data: session, isPending } = auth.useSession();
+  const { data: session, isPending } = useSession();
   return (
     <section className="home-atlas panel" aria-labelledby="home-atlas-title">
       <div className="section-heading">
@@ -729,7 +865,7 @@ function ShareAtlas({ username }: { username: string }) {
 }
 function CheckinForm({ shop, onSaved }: { shop: Shop; onSaved: () => void }) {
   const lang = useLang();
-  const { data: session, isPending } = auth.useSession();
+  const { data: session, isPending } = useSession();
   const [rating, setRating] = useState(5);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
@@ -767,7 +903,7 @@ function CheckinForm({ shop, onSaved }: { shop: Shop; onSaved: () => void }) {
     }
   }
   return (
-    <section className="checkin-form panel">
+    <section className="checkin-form panel" id="checkin">
       <div className="panel-heading">
         <Plus size={20} />
         <h2>{t(lang, 'checkin')}</h2>
@@ -785,7 +921,8 @@ function CheckinForm({ shop, onSaved }: { shop: Shop; onSaved: () => void }) {
       ) : (
         <form onSubmit={submit}>
           <fieldset disabled={busy}>
-            <legend>{t(lang, 'rating')}</legend>
+            <legend>{t(lang, 'rating')} · 1–5</legend>
+            <p className="rating-hint">{t(lang, 'chooseRating')}</p>
             <div className="star-picker" role="radiogroup" aria-label={t(lang, 'rating')}>
               {[1, 2, 3, 4, 5].map((n) => (
                 <label key={n}>
@@ -797,7 +934,7 @@ function CheckinForm({ shop, onSaved }: { shop: Shop; onSaved: () => void }) {
                     onChange={() => setRating(n)}
                     aria-label={`${n} / 5`}
                   />
-                  <Star fill={n <= rating ? 'currentColor' : 'none'} size={27} />
+                  <Star fill={n <= rating ? 'currentColor' : 'none'} size={32} />
                 </label>
               ))}
               <span>{rating} / 5</span>
@@ -908,6 +1045,11 @@ function ShopPage() {
     setExtra([]);
     setOffset(result.data?.nextOffset ?? null);
   }, [result.data]);
+  useEffect(() => {
+    if (result.data && window.location.hash === '#checkin') {
+      document.getElementById('checkin')?.scrollIntoView({ block: 'start', behavior: 'instant' });
+    }
+  }, [Boolean(result.data), id]);
   if (!result.data)
     return <Message loading={result.loading} error={result.error} retry={result.reload} />;
   const { shop, checkins } = result.data;
@@ -936,6 +1078,7 @@ function ShopPage() {
             </section>
           )}
           <Rating shop={shop} />
+          <ShopActions shop={shop} />
         </div>
         <div className="detail-art">
           <ShopPhoto shop={shop} />
@@ -1019,7 +1162,7 @@ function ShopPage() {
           )}
         </div>
         <div>
-          <CheckinForm shop={shop} onSaved={result.reload} />
+          <CheckinForm key={shop.id} shop={shop} onSaved={refreshShops} />
           <DatasetNotice className="sample-note" />
         </div>
       </div>
@@ -1034,7 +1177,8 @@ function AuthPage() {
   const [busy, setBusy] = useState(false);
   const config = useData<{ google: boolean }>('/api/config');
   let next = new URLSearchParams(location.search).get('next') || `/${lang}/me`;
-  if (!new RegExp(`^/${lang}/(?:me|shops/[a-z0-9-]+)$`).test(next)) next = `/${lang}/me`;
+  if (!new RegExp(`^/${lang}/(?:me|shops/[a-z0-9-]+(?:#checkin)?)$`).test(next))
+    next = `/${lang}/me`;
   useEffect(() => setError(''), [register]);
   async function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -1161,7 +1305,7 @@ function AuthPage() {
 }
 function MyMapGate() {
   const lang = useLang();
-  const { data: session, isPending } = auth.useSession();
+  const { data: session, isPending } = useSession();
   if (isPending) return <Message loading />;
   if (!session) return <Navigate replace to={`/${lang}/login?next=/${lang}/me`} />;
   return <AtlasPage own />;
@@ -1221,6 +1365,7 @@ function AtlasPage({ own = false }: { own?: boolean }) {
           </span>
         )}
       </div>
+      {own && <WantList />}
       {data.shops.length ? (
         <>
           <h2 className="notes-heading">
@@ -1250,25 +1395,27 @@ function AtlasPage({ own = false }: { own?: boolean }) {
 function App() {
   return (
     <BrowserRouter>
-      <Layout>
-        <Routes>
-          <Route path="/" element={<Navigate to="/ja/" replace />} />
-          {languages.map((l) => (
-            <Route key={l} path={`/${l}`}>
-              <Route index element={<Home />} />
-              <Route path="michelin" element={<AwardPage kind="michelin" />} />
-              <Route path="bib" element={<AwardPage kind="bib" />} />
-              <Route path="shops/:id" element={<ShopPage />} />
-              <Route path="login" element={<AuthPage />} />
-              <Route path="register" element={<AuthPage />} />
-              <Route path="me" element={<MyMapGate />} />
-              <Route path="u/:username" element={<AtlasPage />} />
-            </Route>
-          ))}
-          <Route path="/u/:username" element={<AtlasPage />} />
-          <Route path="*" element={<Message error={new ApiError('NOT_FOUND', 404)} />} />
-        </Routes>
-      </Layout>
+      <SessionProvider>
+        <Layout>
+          <Routes>
+            <Route path="/" element={<Navigate to="/ja/" replace />} />
+            {languages.map((l) => (
+              <Route key={l} path={`/${l}`}>
+                <Route index element={<Home />} />
+                <Route path="michelin" element={<AwardPage kind="michelin" />} />
+                <Route path="bib" element={<AwardPage kind="bib" />} />
+                <Route path="shops/:id" element={<ShopPage />} />
+                <Route path="login" element={<AuthPage />} />
+                <Route path="register" element={<AuthPage />} />
+                <Route path="me" element={<MyMapGate />} />
+                <Route path="u/:username" element={<AtlasPage />} />
+              </Route>
+            ))}
+            <Route path="/u/:username" element={<AtlasPage />} />
+            <Route path="*" element={<Message error={new ApiError('NOT_FOUND', 404)} />} />
+          </Routes>
+        </Layout>
+      </SessionProvider>
     </BrowserRouter>
   );
 }

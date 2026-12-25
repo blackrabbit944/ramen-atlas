@@ -27,6 +27,10 @@ export interface Shop {
   michelin: 'none' | 'bib_gourmand' | 'star';
   average_rating: number | null;
   checkin_count: number;
+  rating_count: number;
+  want: boolean | number;
+  eaten: boolean | number;
+  my_rating: number | null;
 }
 export interface Checkin {
   id: string;

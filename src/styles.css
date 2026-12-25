@@ -2169,3 +2169,113 @@ input[type='date'] {
     height: 230px;
   }
 }
+
+/* Personal shop lists and explicit 1–5 star check-ins. */
+.shop-card-link {
+  display: block;
+}
+.shop-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+.shop-card > .shop-actions {
+  margin: 0;
+  padding: 0 16px 18px;
+}
+.shop-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1 1 auto;
+  gap: 6px;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid #647052;
+  border-radius: 5px;
+  background: #272e20;
+  color: var(--cream);
+  font-size: 13px;
+}
+.shop-action:hover,
+.shop-action.selected {
+  border-color: var(--gold);
+  color: var(--gold);
+  background: #36351e;
+}
+.shop-actions .error {
+  flex-basis: 100%;
+}
+.my-rating {
+  white-space: nowrap;
+  color: var(--gold);
+}
+.shop-hero .shop-actions {
+  max-width: 430px;
+}
+.want-list {
+  margin: 36px 0;
+}
+.want-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 18px;
+}
+.want-item {
+  padding: 22px;
+}
+.want-item h3 {
+  font-size: 18px;
+}
+.want-item > p,
+.empty-wants {
+  color: #bac0ab;
+  margin: 12px 0;
+}
+#checkin {
+  scroll-margin-top: 24px;
+}
+.checkin-form legend {
+  font-size: 18px;
+  font-weight: 700;
+}
+.rating-hint {
+  color: #bac0ab;
+  font-size: 13px;
+  margin: 0 0 12px;
+}
+.star-picker {
+  gap: 2px;
+  padding: 12px 0;
+  border-block: 1px solid var(--line);
+}
+.star-picker label {
+  min-width: 44px;
+  min-height: 48px;
+  padding: 6px;
+  align-items: center;
+  justify-content: center;
+}
+.star-picker > span {
+  white-space: nowrap;
+  margin-left: 6px;
+}
+.card-bottom > .rating > span {
+  display: inline;
+}
+@media (max-width: 360px) {
+  .star-picker label {
+    min-width: 40px;
+    padding: 4px;
+  }
+  .star-picker {
+    gap: 0;
+  }
+}
+
+@media (max-width: 850px) {
+  .detail-layout > div:last-child {
+    grid-row: 1;
+  }
+}

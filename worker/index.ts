@@ -24,16 +24,27 @@ class HttpError extends Error {
   }
 }
 const checkinPhoto = `(SELECT cp.photo_url FROM checkins cp WHERE cp.shop_id=s.id AND cp.photo_url IS NOT NULL ORDER BY cp.created_at DESC,cp.id DESC LIMIT 1) AS checkin_photo_url`;
-const shopSelect = `SELECT s.*, ${checkinPhoto}, ROUND(AVG(c.rating),1) AS average_rating, COUNT(c.id) AS checkin_count FROM shops s LEFT JOIN checkins c ON c.shop_id=s.id`;
-async function publicMap(env: Env, username: string) {
+// Each diner contributes their latest rating; repeat visits remain in the check-in history.
+const shopSelect = `SELECT s.*, ${checkinPhoto},
+  ROUND(AVG(c.rating),1) AS average_rating, COUNT(c.id) AS rating_count,
+  (SELECT COUNT(*) FROM checkins total WHERE total.shop_id=s.id) AS checkin_count,
+  EXISTS(SELECT 1 FROM wants w WHERE w.shop_id=s.id AND w.user_id=?) AS want,
+  EXISTS(SELECT 1 FROM checkins mine WHERE mine.shop_id=s.id AND mine.user_id=?) AS eaten,
+  (SELECT mine.rating FROM checkins mine WHERE mine.shop_id=s.id AND mine.user_id=? ORDER BY mine.created_at DESC,mine.id DESC LIMIT 1) AS my_rating
+  FROM shops s LEFT JOIN checkins c ON c.shop_id=s.id AND NOT EXISTS (
+    SELECT 1 FROM checkins newer WHERE newer.shop_id=c.shop_id AND newer.user_id=c.user_id
+    AND (newer.created_at>c.created_at OR (newer.created_at=c.created_at AND newer.id>c.id))
+  )`;
+const viewerBindings = (userId: string | null) => [userId, userId, userId];
+async function publicMap(env: Env, username: string, viewer: string | null = null) {
   const user = await env.DB.prepare('SELECT username FROM users WHERE username=? COLLATE NOCASE')
     .bind(username)
     .first();
   if (!user) throw new HttpError('NOT_FOUND', 404);
   const { results: shops } = await env.DB.prepare(
-    `SELECT s.*, ${checkinPhoto}, ROUND(AVG(c.rating),1) average_rating, COUNT(c.id) checkin_count, MAX(c.visited_at) last_visited FROM shops s JOIN checkins c ON c.shop_id=s.id JOIN users u ON c.user_id=u.id WHERE u.username=? COLLATE NOCASE GROUP BY s.id ORDER BY last_visited DESC`,
+    `${shopSelect} WHERE EXISTS (SELECT 1 FROM checkins visited JOIN users u ON visited.user_id=u.id WHERE visited.shop_id=s.id AND u.username=? COLLATE NOCASE) GROUP BY s.id ORDER BY (SELECT MAX(v.visited_at) FROM checkins v JOIN users u ON v.user_id=u.id WHERE v.shop_id=s.id AND u.username=? COLLATE NOCASE) DESC`,
   )
-    .bind(username)
+    .bind(...viewerBindings(viewer), username, username)
     .all();
   const total = await env.DB.prepare('SELECT COUNT(*) AS count FROM shops').first<{
     count: number;
@@ -74,9 +85,10 @@ async function handle(request: Request, env: Env): Promise<Response> {
       sample: env.DATASET_STAGE !== 'production',
       google: Boolean(env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET),
     });
-  if (path.startsWith('/api/') && !['GET', 'POST'].includes(request.method))
+  if (path.startsWith('/api/') && !['GET', 'POST', 'DELETE'].includes(request.method))
     throw new HttpError('METHOD_NOT_ALLOWED', 405);
   if (path === '/api/shops' && request.method === 'GET') {
+    const session = await createAuth(env).api.getSession({ headers: request.headers });
     const where: string[] = [];
     const values: string[] = [];
     for (const key of ['soup_type', 'area', 'michelin']) {
@@ -94,15 +106,16 @@ async function handle(request: Request, env: Env): Promise<Response> {
     const { results } = await env.DB.prepare(
       `${shopSelect} ${where.length ? `WHERE ${where.join(' AND ')}` : ''} GROUP BY s.id ORDER BY checkin_count DESC, average_rating DESC, s.name_ja`,
     )
-      .bind(...values)
+      .bind(...viewerBindings(session?.user.id ?? null), ...values)
       .all();
     const areas = await env.DB.prepare('SELECT DISTINCT area FROM shops ORDER BY area').all();
     return json({ shops: results, areas: areas.results.map((a) => a.area) });
   }
   const shopMatch = path.match(/^\/api\/shops\/([^/]+)$/);
   if (shopMatch && request.method === 'GET') {
+    const session = await createAuth(env).api.getSession({ headers: request.headers });
     const shop = await env.DB.prepare(`${shopSelect} WHERE s.id=? GROUP BY s.id`)
-      .bind(decodeURIComponent(shopMatch[1]))
+      .bind(...viewerBindings(session?.user.id ?? null), decodeURIComponent(shopMatch[1]))
       .first();
     if (!shop) throw new HttpError('NOT_FOUND', 404);
     const rawOffset = Number(url.searchParams.get('offset') || 0);
@@ -118,6 +131,44 @@ async function handle(request: Request, env: Env): Promise<Response> {
       nextOffset: results.length === 30 ? offset + 30 : null,
     });
   }
+  if (path === '/api/me/wants' && request.method === 'GET') {
+    const session = await createAuth(env).api.getSession({ headers: request.headers });
+    if (!session) throw new HttpError('UNAUTHORIZED', 401);
+    const { results } = await env.DB.prepare(
+      `${shopSelect} JOIN wants wanted ON wanted.shop_id=s.id AND wanted.user_id=? GROUP BY s.id ORDER BY wanted.created_at DESC,s.id`,
+    )
+      .bind(...viewerBindings(session.user.id), session.user.id)
+      .all();
+    return json({ shops: results });
+  }
+  if (path === '/api/wants' && ['POST', 'DELETE'].includes(request.method)) {
+    if (request.headers.get('Origin') !== new URL(env.BETTER_AUTH_URL).origin)
+      throw new HttpError('FORBIDDEN', 403);
+    const session = await createAuth(env).api.getSession({ headers: request.headers });
+    if (!session) throw new HttpError('UNAUTHORIZED', 401);
+    let data;
+    try {
+      data = JSON.parse(new TextDecoder().decode(await cappedBody(request, 4096)));
+    } catch {
+      throw new HttpError('INVALID_INPUT');
+    }
+    if (!data || typeof data.shop_id !== 'string' || !data.shop_id || data.shop_id.length > 200)
+      throw new HttpError('INVALID_INPUT');
+    if (!(await env.DB.prepare('SELECT id FROM shops WHERE id=?').bind(data.shop_id).first()))
+      throw new HttpError('NOT_FOUND', 404);
+    if (request.method === 'POST') {
+      await env.DB.prepare(
+        'INSERT INTO wants (user_id,shop_id,created_at) VALUES (?,?,?) ON CONFLICT(user_id,shop_id) DO NOTHING',
+      )
+        .bind(session.user.id, data.shop_id, new Date().toISOString())
+        .run();
+    } else {
+      await env.DB.prepare('DELETE FROM wants WHERE user_id=? AND shop_id=?')
+        .bind(session.user.id, data.shop_id)
+        .run();
+    }
+    return json({ shop_id: data.shop_id, want: request.method === 'POST' });
+  }
   if (path === '/api/me/checkins' && request.method === 'GET') {
     const session = await createAuth(env).api.getSession({ headers: request.headers });
     if (!session) throw new HttpError('UNAUTHORIZED', 401);
@@ -126,11 +177,14 @@ async function handle(request: Request, env: Env): Promise<Response> {
     )
       .bind(session.user.id)
       .all();
-    const map = await publicMap(env, session.user.username!);
+    const map = await publicMap(env, session.user.username!, session.user.id);
     return json({ ...map, checkins: results });
   }
   const userMatch = path.match(/^\/api\/users\/([a-zA-Z0-9_]{3,30})\/map$/);
-  if (userMatch && request.method === 'GET') return json(await publicMap(env, userMatch[1]));
+  if (userMatch && request.method === 'GET') {
+    const session = await createAuth(env).api.getSession({ headers: request.headers });
+    return json(await publicMap(env, userMatch[1], session?.user.id ?? null));
+  }
   if (path === '/api/checkins' && request.method === 'POST') {
     if (request.headers.get('Origin') !== new URL(env.BETTER_AUTH_URL).origin)
       throw new HttpError('FORBIDDEN', 403);
@@ -205,10 +259,10 @@ async function handle(request: Request, env: Env): Promise<Response> {
     const id = crypto.randomUUID();
     const photo_url = key ? `/photos/${key}` : null;
     try {
-      await env.DB.prepare(
-        'INSERT INTO checkins (id,user_id,shop_id,rating,comment,photo_url,visited_at,created_at) VALUES (?,?,?,?,?,?,?,?)',
-      )
-        .bind(
+      await env.DB.batch([
+        env.DB.prepare(
+          'INSERT INTO checkins (id,user_id,shop_id,rating,comment,photo_url,visited_at,created_at) VALUES (?,?,?,?,?,?,?,?)',
+        ).bind(
           id,
           session.user.id,
           shop_id,
@@ -217,8 +271,12 @@ async function handle(request: Request, env: Env): Promise<Response> {
           photo_url,
           visited_at,
           new Date().toISOString(),
-        )
-        .run();
+        ),
+        env.DB.prepare('DELETE FROM wants WHERE user_id=? AND shop_id=?').bind(
+          session.user.id,
+          shop_id,
+        ),
+      ]);
     } catch (err) {
       if (key) await env.PHOTOS.delete(key);
       throw err;

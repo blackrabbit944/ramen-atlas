@@ -274,3 +274,18 @@ The photo route accepts both existing check-in UUID keys and scoped `shops/` key
 
 Source licenses: [Unsplash](https://unsplash.com/license) and
 [Pexels](https://www.pexels.com/license/). Individual source URLs are in the manifest.
+
+### 想吃 / 吃过与用户评分
+
+新增 `0004_wants.sql`，部署前先执行 D1 迁移。`wants` 使用 `(user_id, shop_id)` 联合主键防止重复保存。
+
+- `POST /api/wants`、`DELETE /api/wants`：同源登录请求，JSON `{ "shop_id": "afuri-ebisu" }`。重复操作幂等，身份始终来自会话。
+- `GET /api/me/wants`：返回当前用户私有的 `{ shops }` 想吃清单。
+- 店铺列表、详情和地图的 shop 对象增加 `rating_count`、`want`、`eaten`、`my_rating`。匿名请求的个人状态为空；公开地图不暴露地图主人的想吃清单。
+- `average_rating` 和 `rating_count` 按每位用户最近提交的评分计算；`checkin_count` 保留全部到访次数。重复打卡保留感受、照片和日期历史。
+- 打卡成功与移除该用户对应想吃条目在同一个 D1 batch 事务内完成。打卡失败保留想吃状态。
+- 五语卡片、详情页提供想吃与吃过入口；我的地图可移除想吃或进入原有照片打卡流程。匿名用户跳登录，吃过入口登录后返回星级表单。
+
+`tests/wants.spec.ts` 覆盖增删幂等、鉴权、用户隔离、重复评分去重、五语登录入口、移动布局，以及想吃到照片打卡的完整流程。
+
+线上复验可显式设置 `ATLAS_TEST_URL=https://ramen.xiaofushi.com`，只运行 `tests/wants.spec.ts`；本地仍是默认目标。设置 `ATLAS_CLEANUP_FILE` 可将本次创建的测试用户名和照片地址记录为 JSONL，验收后应仅清理这些测试账号及其 R2 照片。
