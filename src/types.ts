@@ -53,6 +53,7 @@ export const localized = (shop: Shop, field: 'name' | 'intro' | 'awards', lang: 
   shop[`${field}_${lang.replace('-', '_')}` as keyof Shop] as string;
 
 export interface ShopDetail {
+  resources?: ShopResources | null;
   shop: Shop;
   avg: number | null;
   count: number;
@@ -60,4 +61,18 @@ export interface ShopDetail {
   my_review: Checkin | null;
   checkins: Checkin[];
   nextOffset: number | null;
+}
+export interface ShopVideo {
+  video_id: string;
+  title: string;
+}
+export interface ShopResources {
+  long_ja: string;
+  long_zh: string;
+  long_zh_tw: string;
+  long_ko: string;
+  long_en: string;
+  official_url: string;
+  michelin_url: string;
+  videos: ShopVideo[];
 }

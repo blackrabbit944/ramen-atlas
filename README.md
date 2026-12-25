@@ -299,3 +299,57 @@ Source licenses: [Unsplash](https://unsplash.com/license) and
 - `POST /api/checkins` 支持 `preserve_photo=true`，只从当前会话用户在该店的最近记录取照片；不接受客户端指定外部照片地址。
 - 详情显示大数字平均分、星星、评价人数、5→1 星人数/百分比分布和用户评价时间。卡片显示平均分与人数，零评价时显示五语「暂无评分」。
 - 本次不需要数据库迁移。`tests/wants.spec.ts` 覆盖分布去重、无常驻表单、取消不保存、改分预填及保留照片、五语弹层和移动布局。
+
+### 网上介绍与 YouTube 视频
+
+`0005_shop_resources.sql` 将长介绍、外链与视频放在独立表中，只由
+`GET /api/shops/:id` 返回 `resources`；列表/地图接口不会携带这些长内容。
+网上介绍在五种语言下提供官网、米其林、小红书搜索、Tabelog 搜索按钮。
+官网和米其林链接只在数据存在时显示；搜索参数使用日文店名编码。
+长介绍优先当前语言，缺译文时回退到已有语言并标注 HTML `lang`。
+
+视频仅保存 `video_id` 和 `title`。页面使用 `i.ytimg.com` 官方缩略图，点击后
+才创建 YouTube iframe；同一区块同时只播放一个视频，切换店铺时销毁播放器。
+提供直接打开 YouTube 的链接，方便处理作者关闭嵌入或地区限制。无结果不显示区块。
+播放器参数遵循 [YouTube 官方文档](https://developers.google.com/youtube/player_parameters)，
+保留来源标头，最小播放器高度为 200px，不下载或托管视频内容。
+
+```sh
+# macOS: 没有 yt-dlp 时先 brew install yt-dlp
+python3 scripts/collect-youtube.py
+# 可另开终端检查官方 oEmbed 元数据、恢复完整标题（断点保存，逐条限速）：
+python3 scripts/check-youtube-metadata.py
+# 默认输出 ~/ai-team-work/ramen-atlas-seed/youtube.json
+# 每店原子写入；已有记录跳过，错误下次重试；--retry-empty 重搜空结果。
+# 默认串行，每次间隔 2 秒，每 25 家额外暂停 10 秒；优先当期米其林、获奖店。
+# 两个进程完成后，应用审核后的排除/补充项和完整标题：
+node scripts/review-youtube.mjs ../ramen-atlas-seed/youtube.json
+node scripts/import-resources.mjs youtube ../ramen-atlas-seed/youtube.json --validate
+npx wrangler d1 migrations apply ramen-atlas --remote
+node scripts/import-resources.mjs youtube ../ramen-atlas-seed/youtube.json --remote
+# 油条 intros.json 就绪后：
+node scripts/import-resources.mjs intros ../ramen-atlas-seed/intros.json --remote
+npm run build
+npx wrangler deploy
+```
+
+`intros.json` 格式为 `{ "shop-id": { "long_ja": "…", "long_zh": "…",
+"long_zh_tw": "…", "long_ko": "…", "long_en": "…", "official_url": "https://…",
+"michelin_url": "https://guide.michelin.com/…" } }`。
+也接受 `long: { ja, zh, "zh-tw", ko, en }`，或纯中文 `long` 字符串。
+导入器校验生产 ID、URL 协议与视频 ID，先检查目标数据库 ID，导入后逐字段回读；
+两类数据分别 UPSERT，互不覆盖，保留已有评分和照片。`--local` 用于本地，
+`--validate` 只检查文件。`db/youtube-exclusions.json` 记录标题审核中排除的明显
+不相关、其他分店、玩具与泡面/在家复刻视频，后续续跑继续尊重排除结果。
+
+`tests/resources.spec.ts` 验证五语长介绍和外链、空结果、播放器按点击加载与切换、
+手机布局和详情 API。播放器交互测试替换外部 iframe，避免自动播放真实外部视频。
+线上只读验收：`ATLAS_TEST_URL=https://ramen.xiaofushi.com npx playwright test tests/resources.spec.ts`。
+
+2026-12-25 部署数据快照：304 家全部搜索，303 家保留 1–3 条相关视频
+（99.67%，共 811 条，810 个不同 video ID）；当期米其林 15/15、历史星级 4/4、
+有奖项记录的店铺 139/139 均有视频。所有保留视频已通过官方 oEmbed 元数据检查。
+`db/youtube.json` 为最终快照，`db/youtube-coverage.json` 记录覆盖率与审核范围。
+东中野「横浜家系ラーメン 龍」未确认到匹配视频，留空并隐藏视频区块。
+采集时 `ramen-atlas-seed/intros.json` 尚未就绪，长介绍与官网/米其林链接未导入；
+两种店名搜索链接已向全部店铺开放，后续可直接运行 intros 导入器补齐。

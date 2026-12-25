@@ -119,6 +119,14 @@ async function handle(request: Request, env: Env): Promise<Response> {
       .bind(...viewerBindings(session?.user.id ?? null), decodeURIComponent(shopMatch[1]))
       .first();
     if (!shop) throw new HttpError('NOT_FOUND', 404);
+    const resourceRow = await env.DB.prepare('SELECT * FROM shop_resources WHERE shop_id=?')
+      .bind(shop.id)
+      .first<{ youtube_json: string; [key: string]: unknown }>();
+    let resources = null;
+    if (resourceRow) {
+      const { youtube_json, shop_id: _shopId, ...referenceFields } = resourceRow;
+      resources = { ...referenceFields, videos: JSON.parse(youtube_json) };
+    }
     const rawOffset = Number(url.searchParams.get('offset') || 0);
     const offset = Number.isSafeInteger(rawOffset) && rawOffset >= 0 ? rawOffset : 0;
     const { results } = await env.DB.prepare(
@@ -142,6 +150,7 @@ async function handle(request: Request, env: Env): Promise<Response> {
       : null;
     return json({
       shop,
+      resources,
       avg: shop.average_rating,
       count: shop.rating_count,
       rating_distribution,

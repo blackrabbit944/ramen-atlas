@@ -1,0 +1,31 @@
+{
+  "checked_at": "2026-12-25T13:38:38.714255+00:00",
+  "shops": 304,
+  "covered_shops": 303,
+  "coverage_percent": 99.67,
+  "video_entries": 811,
+  "unique_videos": 810,
+  "current_michelin": {
+    "covered": 15,
+    "total": 15
+  },
+  "former_michelin_star": {
+    "covered": 4,
+    "total": 4
+  },
+  "award_history": {
+    "covered": 139,
+    "total": 139
+  },
+  "without_videos": [
+    {
+      "id": "yokohama-iekei-ramen-ryu",
+      "name": "横浜家系ラーメン 龍",
+      "station": "東中野",
+      "reason": "Searches returned other shops/locations; no matching video confirmed."
+    }
+  ],
+  "intros_imported": false,
+  "intros_status": "ramen-atlas-seed/intros.json was not available at deployment preparation",
+  "review_method": "yt-dlp ytsearch3 metadata; title and branch-location review; targeted follow-up searches; official YouTube oEmbed metadata check for every retained video. Videos were not downloaded or watched in full."
+}

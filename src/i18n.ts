@@ -8,6 +8,32 @@ export const languageNames: Record<Lang, string> = {
   en: 'English',
 };
 const rows = {
+  onlineIntroduction: ['ウェブでの紹介', '网上介绍', '網上介紹', '온라인 소개', 'Around the web'],
+  officialWebsite: ['公式サイト', '官网', '官網', '공식 사이트', 'Official website'],
+  michelinWebsite: ['ミシュランガイド', '米其林', '米其林', '미쉐린 가이드', 'Michelin Guide'],
+  xiaohongshuSearch: [
+    '小紅書で検索',
+    '小红书搜索',
+    '小紅書搜尋',
+    '샤오홍슈 검색',
+    'Search Xiaohongshu',
+  ],
+  tabelogSearch: [
+    '食べログで検索',
+    'Tabelog 搜索',
+    'Tabelog 搜尋',
+    '타베로그 검색',
+    'Search Tabelog',
+  ],
+  relatedVideos: ['関連動画', '相关视频', '相關影片', '관련 동영상', 'Related videos'],
+  playVideo: ['動画を再生', '播放视频', '播放影片', '동영상 재생', 'Play video'],
+  watchOnYoutube: [
+    'YouTube で見る',
+    '在 YouTube 观看',
+    '在 YouTube 觀看',
+    'YouTube에서 보기',
+    'Watch on YouTube',
+  ],
   stockPhoto: [
     'スープのイメージ写真',
     '汤底示意图',

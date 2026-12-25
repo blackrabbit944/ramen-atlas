@@ -65,6 +65,7 @@ import {
 import { api, ApiError, auth, preparePhoto } from './api';
 import { localized, type Shop, type Checkin, type Atlas, type ShopDetail } from './types';
 import { hasAwards, hasBibHistory, hasMichelinHistory } from './awards';
+import { OnlineIntroduction, RelatedVideos } from './ShopResources';
 import './styles.css';
 const SessionContext = createContext<ReturnType<typeof auth.useSession> | null>(null);
 function SessionProvider({ children }: { children: ReactNode }) {
@@ -1165,6 +1166,7 @@ function ShopPage() {
       </div>
       <div className="detail-layout">
         <div>
+          <OnlineIntroduction shop={shop} resources={result.data.resources} lang={lang} />
           <div className="shop-facts panel">
             <div>
               <TrainFront size={20} />
@@ -1250,6 +1252,7 @@ function ShopPage() {
         </div>
         <DatasetNotice className="sample-note" />
       </div>
+      <RelatedVideos key={shop.id} videos={result.data.resources?.videos} lang={lang} />
       {session && location.hash === '#checkin' && !result.loading && (
         <CheckinForm
           key={shop.id}
