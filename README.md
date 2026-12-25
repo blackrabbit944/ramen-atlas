@@ -214,3 +214,23 @@ https://你的域名/api/auth/callback/google
 - 本期不含邮件验证/找回密码的发信服务、后台编辑、打卡删除与审核、账号删除面板或社交功能。前两类发信能力需要后续邮件服务配置；账号与内容管理可作为下一期产品能力。规格中的注册/登录/打卡/地图/分享已完整实现。
 
 依赖接入参考：[Better Auth Drizzle](https://better-auth.com/docs/adapters/drizzle)、[用户名插件](https://better-auth.com/docs/plugins/username)、[Cloudflare 静态资源绑定](https://developers.cloudflare.com/workers/static-assets/binding/)。
+
+### Award history and top navigation
+
+The header links to `/:lang/michelin` and `/:lang/bib` in all five languages. Both links remain visible together at the top of mobile layouts. The Michelin collection includes former starred shops and historical Bib Gourmand recipients; the Bib collection includes every historical Bib recipient. Membership is derived from the five `awards_*` fields in `src/awards.ts`. The existing `michelin` field represents the current reviewed edition and controls the **2026 current Bib Gourmand** badge.
+
+`db/awards.json` is the supplied multilingual award-history dataset (139 shops). Both history collections currently contain 48 shops, including 15 current Bib Gourmand recipients; the counts match because all four former one-star shops also have Bib Gourmand history in this dataset.
+
+Apply migration `0002_shop_awards.sql` before importing. Load the full production shop dataset first: sample seed IDs are intentionally different. The importer validates all five translations, checks every shop ID against the target database, updates only award fields, and reads the values back to verify the import. It is safe to rerun and preserves check-ins and current-edition status.
+
+```sh
+node scripts/import-awards.mjs db/awards.json --validate
+npx wrangler d1 migrations apply ramen-atlas --remote
+node scripts/import-awards.mjs db/awards.json --remote
+npm run build
+npx wrangler deploy
+```
+
+Replace `--remote` with `--local` to use a local production-data database. The regular shop importer leaves award fields unchanged on subsequent imports.
+
+Current-edition reference: [MICHELIN Tokyo ramen Bib Gourmand list](https://guide.michelin.com/jp/en/tokyo-region/restaurants/bib-gourmand/ramen). Definition and name: [The MICHELIN Guide 101](https://guide.michelin.com/en/article/features/the-michelin-guide-101).

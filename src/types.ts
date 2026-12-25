@@ -11,6 +11,11 @@ export interface Shop {
   intro_zh_tw: string;
   intro_ko: string;
   intro_en: string;
+  awards_ja: string;
+  awards_zh: string;
+  awards_zh_tw: string;
+  awards_ko: string;
+  awards_en: string;
   lat: number;
   lng: number;
   area: string;
@@ -37,5 +42,5 @@ export interface Atlas {
   target: number;
   checkins?: Checkin[];
 }
-export const localized = (shop: Shop, field: 'name' | 'intro', lang: Lang) =>
+export const localized = (shop: Shop, field: 'name' | 'intro' | 'awards', lang: Lang) =>
   shop[`${field}_${lang.replace('-', '_')}` as keyof Shop] as string;

@@ -308,3 +308,68 @@ test('production data matches the reviewed Tokyo 2026 list', () => {
     }
   }
 });
+
+test('award collections: five locales, top navigation, history and current badges', async ({
+  page,
+}) => {
+  const awards = JSON.parse(readFileSync(new URL('../db/awards.json', import.meta.url), 'utf8'));
+  const production = JSON.parse(
+    readFileSync(new URL('../db/seed-300.json', import.meta.url), 'utf8'),
+  );
+  const shops = production.map((shop: { id: string }) => ({
+    ...shop,
+    ...awards[shop.id],
+    checkin_count: 0,
+    average_rating: null,
+  }));
+  await page.route('**/api/shops', (route) => route.fulfill({ json: { shops, areas: [] } }));
+  await page.route('**/api/shops/ginza-hachigou', (route) =>
+    route.fulfill({
+      json: {
+        shop: shops.find((shop: { id: string }) => shop.id === 'ginza-hachigou'),
+        checkins: [],
+        nextOffset: null,
+      },
+    }),
+  );
+  const locales = [
+    ['ja', 'ミシュランのラーメン店', 'ビブグルマンのラーメン店'],
+    ['zh', '米其林拉面店', '必比登拉面店'],
+    ['zh-tw', '米其林拉麵店', '必比登拉麵店'],
+    ['ko', '미쉐린 라멘집', '빕 구르망 라멘집'],
+    ['en', 'Michelin ramen shops', 'Bib Gourmand ramen shops'],
+  ];
+  for (const width of [320, 390, 1440]) {
+    await page.setViewportSize({ width, height: 900 });
+    for (const [lang, michelin, bib] of locales) {
+      await page.goto(`/${lang}/`);
+      const navigation = page.getByRole('navigation');
+      for (const title of [michelin, bib]) {
+        const tab = navigation.getByRole('link', { name: title, exact: true });
+        await expect(tab).toBeInViewport({ ratio: 1 });
+        const box = await tab.boundingBox();
+        expect(box!.y + box!.height).toBeLessThan(230);
+      }
+      await navigation.getByRole('link', { name: michelin, exact: true }).click();
+      await expect(page).toHaveURL(`/${lang}/michelin`);
+      await expect(page.getByRole('heading', { level: 1 })).toHaveText(michelin);
+      await expect(page.locator('.award-page .shop-card')).toHaveCount(48);
+      await expect(page.locator('.award-page .badge.bib_gourmand')).toHaveCount(15);
+      await expect(page.locator('.award-page-intro')).toContainText('2024');
+      await navigation.getByRole('link', { name: bib, exact: true }).click();
+      await expect(page).toHaveURL(`/${lang}/bib`);
+      await expect(page.getByRole('heading', { level: 1 })).toHaveText(bib);
+      await expect(page.locator('.award-page .shop-card')).toHaveCount(48);
+      await expect(page.locator('.award-page .badge.bib_gourmand')).toHaveCount(15);
+      await expect(page.locator('.award-page-intro')).toContainText('15');
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(
+        true,
+      );
+      await page.locator(`.award-page a[href="/${lang}/shops/ginza-hachigou"]`).click();
+      await expect(page.locator('.shop-awards p')).toHaveText(
+        awards['ginza-hachigou'][`awards_${lang.replace('-', '_')}`],
+      );
+      await expect(page.locator('.shop-awards > svg')).toBeVisible();
+    }
+  }
+});

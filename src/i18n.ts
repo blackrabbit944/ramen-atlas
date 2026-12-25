@@ -8,6 +8,50 @@ export const languageNames: Record<Lang, string> = {
   en: 'English',
 };
 const rows = {
+  michelinTab: [
+    'ミシュランのラーメン店',
+    '米其林拉面店',
+    '米其林拉麵店',
+    '미쉐린 라멘집',
+    'Michelin ramen shops',
+  ],
+  bibTab: [
+    'ビブグルマンのラーメン店',
+    '必比登拉面店',
+    '必比登拉麵店',
+    '빕 구르망 라멘집',
+    'Bib Gourmand ramen shops',
+  ],
+  awardsTitle: ['受賞歴', '获奖历史', '獲獎歷史', '수상 이력', 'Award history'],
+  awardsBadge: ['受賞歴あり', '曾获奖', '曾獲獎', '수상 경력', 'Award winner'],
+  currentBib: [
+    '2026年 現役ビブグルマン',
+    '2026 现役必比登',
+    '2026 現役必比登',
+    '2026 현역 빕 구르망',
+    '2026 current Bib Gourmand',
+  ],
+  historyCollection: [
+    '歴代の受賞店',
+    '历届获奖店铺',
+    '歷屆獲獎店舖',
+    '역대 수상 가게',
+    'Award winners through the years',
+  ],
+  michelinHistoryIntro: [
+    '東京のラーメンで一つ星を獲得したのは、蔦・鳴龍・金色不如帰・銀座 八五の4店。2024年版以降、東京のラーメンに星付き店はありません。ここでは、かつての一つ星店と歴代ビブグルマン店を、受賞歴に基づいて紹介します。',
+    '东京拉面史上曾有四家一星店：蔦、鳴龍、金色不如帰、銀座八五。自 2024 版起，东京拉面已无星级店。本页依据获奖历史，收录曾经的一星店与历届必比登店。',
+    '東京拉麵史上曾有四家一星店：蔦、鳴龍、金色不如帰、銀座八五。自 2024 版起，東京拉麵已無星級店。本頁依據獲獎歷史，收錄曾經的一星店與歷屆必比登店。',
+    '도쿄 라멘 역사에서 별 하나를 받은 가게는 츠타(蔦), 나키류(鳴龍), 콘지키 호토토기스(金色不如帰), 긴자 하치고(銀座 八五) 네 곳입니다. 2024년판부터 도쿄에는 별을 받은 라멘집이 없습니다. 수상 이력을 바탕으로 과거 1스타 가게와 역대 빕 구르망 가게를 소개합니다.',
+    'Four Tokyo ramen shops have held one Michelin star: Tsuta, Nakiryu, Konjiki Hototogisu and Ginza Hachigo. Tokyo ramen has had no starred shops since the 2024 edition. This collection brings together former one-star shops and past and present Bib Gourmand recipients, based on their award histories.',
+  ],
+  bibHistoryIntro: [
+    'ビブグルマンは、良質な料理を手頃な価格で楽しめる店に贈られるミシュランの評価。名前はミシュランマンのビバンダムに由来します。2024年版以降、東京のラーメンに星付き店はなく、ビブグルマンが現在の最高の評価です。2026年版の現役店は15軒。歴代受賞店も掲載し、現役店にはバッジを付けています。',
+    '必比登是米其林表彰「物有所值」美食的奖项，名字源于轮胎人 Bibendum。自 2024 版起，东京拉面已无星级店，必比登是米其林目前对东京拉面的最高认可。当前 2026 版有 15 家现役店；本页同时收录历届获奖店，并为现役店标注徽章。',
+    '必比登是米其林表彰「物有所值」美食的獎項，名字源於輪胎人 Bibendum。自 2024 版起，東京拉麵已無星級店，必比登是米其林目前對東京拉麵的最高認可。目前 2026 版有 15 家現役店；本頁同時收錄歷屆獲獎店，並為現役店標註徽章。',
+    '빕 구르망은 합리적인 가격에 훌륭한 음식을 제공하는 가게에 주는 미쉐린의 평가로, 이름은 미쉐린 타이어 캐릭터 비벤덤(Bibendum)에서 유래했습니다. 2024년판부터 도쿄 라멘에는 스타 가게가 없어, 빕 구르망이 현재 도쿄 라멘의 가장 높은 미쉐린 평가입니다. 2026년판 현역 가게는 15곳이며, 역대 수상 가게 중 현역에는 배지를 표시합니다.',
+    'Bib Gourmand is Michelin’s distinction for good food at good value, named after Bibendum, the Michelin Man. With no starred Tokyo ramen shops since the 2024 edition, Bib Gourmand is currently Michelin’s highest recognition for Tokyo ramen. The 2026 edition currently has 15 active recipients. This list includes past winners, with a badge identifying current recipients.',
+  ],
   verifyInfo: [
     '営業時間・場所・価格は来店前に公式情報をご確認ください。',
     '营业时间、位置及价格请在到访前向店铺核实。',

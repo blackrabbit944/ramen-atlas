@@ -38,6 +38,7 @@ import {
   Soup,
   Star,
   TrainFront,
+  Trophy,
   X,
 } from 'lucide-react';
 const LazyMap = lazy(() => import('./Map'));
@@ -60,6 +61,7 @@ import {
 } from './i18n';
 import { api, ApiError, auth, preparePhoto } from './api';
 import { localized, type Shop, type Checkin, type Atlas } from './types';
+import { hasAwards, hasBibHistory, hasMichelinHistory } from './awards';
 import './styles.css';
 const today = () => new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Tokyo' }).format(new Date());
 function useLang(): Lang {
@@ -119,9 +121,12 @@ function Message({
 }
 function Badge({ shop }: { shop: Shop }) {
   const lang = useLang();
-  return shop.michelin !== 'bib_gourmand' ? null : (
-    <span className={`badge ${shop.michelin}`}>
-      <Award size={13} /> {t(lang, 'bib')}
+  return !hasAwards(shop) && shop.michelin !== 'bib_gourmand' ? null : (
+    <span
+      className={`badge ${shop.michelin === 'bib_gourmand' ? 'bib_gourmand' : 'award-history-badge'}`}
+    >
+      <Trophy size={13} aria-hidden="true" />
+      {t(lang, shop.michelin === 'bib_gourmand' ? 'currentBib' : 'awardsBadge')}
     </span>
   );
 }
@@ -258,6 +263,23 @@ function Layout({ children }: { children: ReactNode }) {
             <Compass size={17} />
             <span>{t(lang, 'explore')}</span>
           </Link>
+          {(['michelin', 'bib'] as const).map((kind) => (
+            <Link
+              key={kind}
+              className={`award-tab ${location.pathname.replace(/\/$/, '').endsWith(`/${kind}`) ? 'active' : ''}`}
+              aria-current={
+                location.pathname.replace(/\/$/, '').endsWith(`/${kind}`) ? 'page' : undefined
+              }
+              to={`/${lang}/${kind}`}
+            >
+              {kind === 'michelin' ? (
+                <Trophy size={17} aria-hidden="true" />
+              ) : (
+                <Award size={17} aria-hidden="true" />
+              )}
+              <span>{t(lang, kind === 'michelin' ? 'michelinTab' : 'bibTab')}</span>
+            </Link>
+          ))}
           <Link className={location.pathname.endsWith('/me') ? 'active' : ''} to={`/${lang}/me`}>
             <Map size={17} />
             <span>{t(lang, 'myMap')}</span>
@@ -475,6 +497,7 @@ function Home() {
                     <h3 lang="ja">{s.name_ja}</h3>
                     {lang !== 'ja' && <p>{localized(s, 'name', lang)}</p>}
                     <Rating shop={s} />
+                    <Badge shop={s} />
                   </div>
                   <ChevronRight size={18} />
                 </Link>
@@ -531,6 +554,43 @@ function Home() {
       )}
       <HomeAtlas />
     </>
+  );
+}
+function AwardPage({ kind }: { kind: 'michelin' | 'bib' }) {
+  const lang = useLang();
+  const result = useData<{ shops: Shop[] }>('/api/shops');
+  const shops = (result.data?.shops || [])
+    .filter(kind === 'michelin' ? hasMichelinHistory : hasBibHistory)
+    .sort((a, b) => Number(b.michelin === 'bib_gourmand') - Number(a.michelin === 'bib_gourmand'));
+  return (
+    <div className="page award-page">
+      <section className="award-page-intro" aria-labelledby="award-page-title">
+        <div className="eyebrow">
+          <Trophy size={20} aria-hidden="true" />
+          {t(lang, 'historyCollection')}
+        </div>
+        <h1 id="award-page-title">{t(lang, kind === 'michelin' ? 'michelinTab' : 'bibTab')}</h1>
+        <p>{t(lang, kind === 'michelin' ? 'michelinHistoryIntro' : 'bibHistoryIntro')}</p>
+      </section>
+      {result.loading || result.error ? (
+        <Message loading={result.loading} error={result.error} retry={result.reload} />
+      ) : (
+        <>
+          <p className="award-count" role="status">
+            {shops.length} {t(lang, 'found')}
+          </p>
+          {shops.length ? (
+            <div className="card-grid">
+              {shops.map((shop, index) => (
+                <ShopCard key={shop.id} shop={shop} index={index} />
+              ))}
+            </div>
+          ) : (
+            <p className="state">{t(lang, 'noResults')}</p>
+          )}
+        </>
+      )}
+    </div>
   );
 }
 function HomeAtlas() {
@@ -844,6 +904,15 @@ function ShopPage() {
           {lang !== 'ja' && <p className="shop-translation">{localized(shop, 'name', lang)}</p>}
           <Badge shop={shop} />
           <p className="shop-intro">{localized(shop, 'intro', lang)}</p>
+          {hasAwards(shop) && (
+            <section className="shop-awards" aria-labelledby="shop-awards-title">
+              <Trophy size={24} aria-hidden="true" />
+              <div>
+                <h2 id="shop-awards-title">{t(lang, 'awardsTitle')}</h2>
+                <p>{localized(shop, 'awards', lang) || shop.awards_ja}</p>
+              </div>
+            </section>
+          )}
           <Rating shop={shop} />
         </div>
         <div className="detail-art">
@@ -1165,6 +1234,8 @@ function App() {
           {languages.map((l) => (
             <Route key={l} path={`/${l}`}>
               <Route index element={<Home />} />
+              <Route path="michelin" element={<AwardPage kind="michelin" />} />
+              <Route path="bib" element={<AwardPage kind="bib" />} />
               <Route path="shops/:id" element={<ShopPage />} />
               <Route path="login" element={<AuthPage />} />
               <Route path="register" element={<AuthPage />} />

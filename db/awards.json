@@ -1,0 +1,975 @@
+{
+  "ginza-hachigou": {
+    "awards_ja": "ミシュラン一つ星（2022-2023）· ビブグルマン（2020-2021, 2025-2026）· 食べログ ラーメン TOKYO 百名店（2019-2024）",
+    "awards_zh": "米其林一星（2022-2023）· 必比登推介（2020-2021, 2025-2026）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2019-2024）",
+    "awards_zh_tw": "米其林一星（2022-2023）· 必比登推介（2020-2021, 2025-2026）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2019-2024）",
+    "awards_ko": "미쉐린 1스타 (2022-2023) · 빕 구르망 (2020-2021, 2025-2026) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2019-2024)",
+    "awards_en": "Michelin One Star (2022–2023) · Bib Gourmand (2020–2021, 2025–2026) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2019–2024)"
+  },
+  "soba-house-konjiki-hototogisu": {
+    "awards_ja": "ミシュラン一つ星（2019-2023）· ビブグルマン（2015-2018）· 食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "米其林一星（2019-2023）· 必比登推介（2015-2018）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "米其林一星（2019-2023）· 必比登推介（2015-2018）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "미쉐린 1스타 (2019-2023) · 빕 구르망 (2015-2018) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Michelin One Star (2019–2023) · Bib Gourmand (2015–2018) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "nakiryu": {
+    "awards_ja": "ミシュラン一つ星（2017-2023）· ビブグルマン（2024-2026）· 食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "米其林一星（2017-2023）· 必比登推介（2024-2026）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "米其林一星（2017-2023）· 必比登推介（2024-2026）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "미쉐린 1스타 (2017-2023) · 빕 구르망 (2024-2026) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Michelin One Star (2017–2023) · Bib Gourmand (2024–2026) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "ramen-yamaguchi": {
+    "awards_ja": "ミシュラン ビブグルマン（2015-2020）· TRY新店大賞 総合1位（2013-2014）· 食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "米其林必比登推介（2015-2020）· TRY新店大賞 综合第1名（东京拉面年度新店大奖，2013-2014）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "米其林必比登推介（2015-2020）· TRY新店大賞 綜合第1名（東京拉麵年度新店大獎，2013-2014）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2015-2020) · TRY 신점 대상 종합 1위 (TRY新店大賞, 2013-2014) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Michelin Bib Gourmand (2015–2020) · TRY New Shop Award Grand Prize #1 (TRY新店大賞, 2013–2014) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "ramen-yamaguchi-ratshiki": {
+    "awards_ja": "ミシュラン ビブグルマン（2017-2020）· 食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "米其林必比登推介（2017-2020）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "米其林必比登推介（2017-2020）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2017-2020) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Michelin Bib Gourmand (2017–2020) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "menson-rage": {
+    "awards_ja": "ミシュラン ビブグルマン（2016-2023）· 食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "米其林必比登推介（2016-2023）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "米其林必比登推介（2016-2023）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2016-2023) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Michelin Bib Gourmand (2016–2023) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "chukasoba-shibata": {
+    "awards_ja": "ラーメンWalkerグランプリ 東京 総合1位（2017-2018）· 食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "ラーメンWalkerグランプリ 东京综合第1名（拉面Walker大奖，2017-2018）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "ラーメンWalkerグランプリ 東京綜合第1名（拉麵Walker大獎，2017-2018）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "라멘Walker 그랑프리 도쿄 종합 1위 (ラーメンWalkerグランプリ, 2017-2018) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Ramen Walker Grand Prix Tokyo #1 (ラーメンWalkerグランプリ, 2017–2018) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "motenashi-kuroki": {
+    "awards_ja": "ラーメンWalkerグランプリ 東京 総合1位（2015-2016）· 食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "ラーメンWalkerグランプリ 东京综合第1名（拉面Walker大奖，2015-2016）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "ラーメンWalkerグランプリ 東京綜合第1名（拉麵Walker大獎，2015-2016）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "라멘Walker 그랑프리 도쿄 종합 1위 (ラーメンWalkerグランプリ, 2015-2016) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Ramen Walker Grand Prix Tokyo #1 (ラーメンWalkerグランプリ, 2015–2016) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "homemade-ramen-muginae": {
+    "awards_ja": "ミシュラン ビブグルマン（2018-2026）· ラーメンWalkerグランプリ 東京 総合1位（2019-2020）· 食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "米其林必比登推介（2018-2026）· ラーメンWalkerグランプリ 东京综合第1名（拉面Walker大奖，2019-2020）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "米其林必比登推介（2018-2026）· ラーメンWalkerグランプリ 東京綜合第1名（拉麵Walker大獎，2019-2020）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2018-2026) · 라멘Walker 그랑프리 도쿄 종합 1위 (ラーメンWalkerグランプリ, 2019-2020) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Michelin Bib Gourmand (2018–2026) · Ramen Walker Grand Prix Tokyo #1 (ラーメンWalkerグランプリ, 2019–2020) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "shinjiko-shijimi-chukasoba-kohaku": {
+    "awards_ja": "ミシュラン ビブグルマン（2021-2026）· TRY新店大賞 総合1位（2019-2020）· 食べログ ラーメン TOKYO 百名店（2020-2024）",
+    "awards_zh": "米其林必比登推介（2021-2026）· TRY新店大賞 综合第1名（东京拉面年度新店大奖，2019-2020）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2020-2024）",
+    "awards_zh_tw": "米其林必比登推介（2021-2026）· TRY新店大賞 綜合第1名（東京拉麵年度新店大獎，2019-2020）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2020-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2021-2026) · TRY 신점 대상 종합 1위 (TRY新店大賞, 2019-2020) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2020-2024)",
+    "awards_en": "Michelin Bib Gourmand (2021–2026) · TRY New Shop Award Grand Prize #1 (TRY新店大賞, 2019–2020) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2020–2024)"
+  },
+  "iruca-tokyo-roppongi": {
+    "awards_ja": "ミシュラン ビブグルマン（2023-2026）· 食べログ ラーメン TOKYO 百名店（2023-2024）",
+    "awards_zh": "米其林必比登推介（2023-2026）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2023-2024）",
+    "awards_zh_tw": "米其林必比登推介（2023-2026）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2023-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2023-2026) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2023-2024)",
+    "awards_en": "Michelin Bib Gourmand (2023–2026) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2023–2024)"
+  },
+  "menya-shichisai": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "mugi-to-olive-ginza-honten": {
+    "awards_ja": "ミシュラン ビブグルマン（2015-2017）· 食べログ ラーメン TOKYO 百名店（2017-2020）",
+    "awards_zh": "米其林必比登推介（2015-2017）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2020）",
+    "awards_zh_tw": "米其林必比登推介（2015-2017）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2020）",
+    "awards_ko": "미쉐린 빕 구르망 (2015-2017) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2020)",
+    "awards_en": "Michelin Bib Gourmand (2015–2017) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2020)"
+  },
+  "ginza-kagari-honten": {
+    "awards_ja": "ミシュラン ビブグルマン（2016-2017）· 食べログ ラーメン TOKYO 百名店（2017-2018）",
+    "awards_zh": "米其林必比登推介（2016-2017）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2018）",
+    "awards_zh_tw": "米其林必比登推介（2016-2017）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2018）",
+    "awards_ko": "미쉐린 빕 구르망 (2016-2017) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2018)",
+    "awards_en": "Michelin Bib Gourmand (2016–2017) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2018)"
+  },
+  "jikaseimen-ito-ginza": {
+    "awards_ja": "ミシュラン ビブグルマン（2015-2017）· 食べログ ラーメン TOKYO 百名店（2017-2020）",
+    "awards_zh": "米其林必比登推介（2015-2017）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2020）",
+    "awards_zh_tw": "米其林必比登推介（2015-2017）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2020）",
+    "awards_ko": "미쉐린 빕 구르망 (2015-2017) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2020)",
+    "awards_en": "Michelin Bib Gourmand (2015–2017) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2020)"
+  },
+  "mendokoro-bigiya": {
+    "awards_ja": "ミシュラン ビブグルマン（2015-2019）· 食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "米其林必比登推介（2015-2019）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "米其林必比登推介（2015-2019）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2015-2019) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Michelin Bib Gourmand (2015–2019) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "menya-ishin": {
+    "awards_ja": "ミシュラン ビブグルマン（2015-2017）· 食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "米其林必比登推介（2015-2017）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "米其林必比登推介（2015-2017）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2015-2017) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Michelin Bib Gourmand (2015–2017) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "ramenya-toy-box": {
+    "awards_ja": "ミシュラン ビブグルマン（2015-2026）· TRYラーメン大賞 総合1位（2021-2023）· 食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "米其林必比登推介（2015-2026）· TRYラーメン大賞 综合第1名（东京拉面年度大奖，2021-2023）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "米其林必比登推介（2015-2026）· TRYラーメン大賞 綜合第1名（東京拉麵年度大獎，2021-2023）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2015-2026) · TRY 라멘 대상 종합 1위 (TRYラーメン大賞, 2021-2023) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Michelin Bib Gourmand (2015–2026) · TRY Ramen Award Grand Prize #1 (TRYラーメン大賞, 2021–2023) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "king-seimen": {
+    "awards_ja": "ミシュラン ビブグルマン（2021-2024）· 食べログ ラーメン TOKYO 百名店（2020-2024）",
+    "awards_zh": "米其林必比登推介（2021-2024）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2020-2024）",
+    "awards_zh_tw": "米其林必比登推介（2021-2024）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2020-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2021-2024) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2020-2024)",
+    "awards_en": "Michelin Bib Gourmand (2021–2024) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2020–2024)"
+  },
+  "chukasoba-nishino": {
+    "awards_ja": "ミシュラン ビブグルマン（2019-2024）· TRY新店大賞 総合1位（2018-2019）· 食べログ ラーメン TOKYO 百名店（2019-2024）",
+    "awards_zh": "米其林必比登推介（2019-2024）· TRY新店大賞 综合第1名（东京拉面年度新店大奖，2018-2019）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2019-2024）",
+    "awards_zh_tw": "米其林必比登推介（2019-2024）· TRY新店大賞 綜合第1名（東京拉麵年度新店大獎，2018-2019）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2019-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2019-2024) · TRY 신점 대상 종합 1위 (TRY新店大賞, 2018-2019) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2019-2024)",
+    "awards_en": "Michelin Bib Gourmand (2019–2024) · TRY New Shop Award Grand Prize #1 (TRY新店大賞, 2018–2019) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2019–2024)"
+  },
+  "tsukemen-kinryu": {
+    "awards_ja": "ミシュラン ビブグルマン（2022-2024）· 食べログ ラーメン TOKYO 百名店（2022-2024）",
+    "awards_zh": "米其林必比登推介（2022-2024）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2022-2024）",
+    "awards_zh_tw": "米其林必比登推介（2022-2024）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2022-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2022-2024) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2022-2024)",
+    "awards_en": "Michelin Bib Gourmand (2022–2024) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2022–2024)"
+  },
+  "ramen-koike": {
+    "awards_ja": "ミシュラン ビブグルマン（2016-2024）· 食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "米其林必比登推介（2016-2024）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "米其林必比登推介（2016-2024）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2016-2024) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Michelin Bib Gourmand (2016–2024) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "shinasoba-yakumo": {
+    "awards_ja": "ミシュラン ビブグルマン（2021-2026）· 食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "米其林必比登推介（2021-2026）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "米其林必比登推介（2021-2026）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2021-2026) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Michelin Bib Gourmand (2021–2026) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "kazuya": {
+    "awards_ja": "ミシュラン ビブグルマン（2015-2016）· 食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "米其林必比登推介（2015-2016）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "米其林必比登推介（2015-2016）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2015-2016) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Michelin Bib Gourmand (2015–2016) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "chukasoba-tagano": {
+    "awards_ja": "ミシュラン ビブグルマン（2015-2021）· 食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "米其林必比登推介（2015-2021）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "米其林必比登推介（2015-2021）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2015-2021) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Michelin Bib Gourmand (2015–2021) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "soranoiro-artisan-noodles": {
+    "awards_ja": "ミシュラン ビブグルマン（2015-2017）· 食べログ ラーメン TOKYO 百名店（2017-2019）",
+    "awards_zh": "米其林必比登推介（2015-2017）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2019）",
+    "awards_zh_tw": "米其林必比登推介（2015-2017）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2019）",
+    "awards_ko": "미쉐린 빕 구르망 (2015-2017) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2019)",
+    "awards_en": "Michelin Bib Gourmand (2015–2017) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2019)"
+  },
+  "mendokoro-honda-akihabara-honten": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2020-2024）· ラーメンWalkerグランプリ 東京 殿堂入り（2014）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2020-2024）· ラーメンWalkerグランプリ 东京殿堂入榜（拉面Walker大奖，2014）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2020-2024）· ラーメンWalkerグランプリ 東京殿堂入榜（拉麵Walker大獎，2014）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2020-2024) · 라멘Walker 그랑프리 도쿄 명예의 전당 (ラーメンWalkerグランプリ, 2014)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2020–2024) · Ramen Walker Grand Prix Tokyo Hall of Fame (ラーメンWalkerグランプリ, 2014)"
+  },
+  "ramen-sukoyaka": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2018-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2018-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2018-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2018-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2018–2024)"
+  },
+  "harukiya-ogikubo-honten": {
+    "awards_ja": "ミシュラン ビブグルマン（2015-2016）· 食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "米其林必比登推介（2015-2016）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "米其林必比登推介（2015-2016）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2015-2016) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Michelin Bib Gourmand (2015–2016) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "chukasoba-mitaka": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "aoshima-shokudo-akihabara": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "santora": {
+    "awards_ja": "TRYラーメン大賞 名店みそ部門1位（2021-2024）· 食べログ ラーメン TOKYO 百名店（2020-2024）",
+    "awards_zh": "TRYラーメン大賞 名店味噌部门第1名（东京拉面年度大奖，2021-2024）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2020-2024）",
+    "awards_zh_tw": "TRYラーメン大賞 名店味噌部門第1名（東京拉麵年度大獎，2021-2024）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2020-2024）",
+    "awards_ko": "TRY 라멘 대상 명점 미소 부문 1위 (TRYラーメン大賞, 2021-2024) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2020-2024)",
+    "awards_en": "TRY Ramen Award Best Miso #1 (TRYラーメン大賞, 2021–2024) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2020–2024)"
+  },
+  "ramen-oshima": {
+    "awards_ja": "TRYラーメン大賞 名店みそ部門1位（2016-2020）· 食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "TRYラーメン大賞 名店味噌部门第1名（东京拉面年度大奖，2016-2020）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "TRYラーメン大賞 名店味噌部門第1名（東京拉麵年度大獎，2016-2020）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "TRY 라멘 대상 명점 미소 부문 1위 (TRYラーメン大賞, 2016-2020) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "TRY Ramen Award Best Miso #1 (TRYラーメン大賞, 2016–2020) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "hakodate-shio-ramen-goryokaku": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "junteuchi-men-to-mirai": {
+    "awards_ja": "ミシュラン ビブグルマン（2019-2024）· 食べログ ラーメン TOKYO 百名店（2019-2024）",
+    "awards_zh": "米其林必比登推介（2019-2024）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2019-2024）",
+    "awards_zh_tw": "米其林必比登推介（2019-2024）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2019-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2019-2024) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2019-2024)",
+    "awards_en": "Michelin Bib Gourmand (2019–2024) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2019–2024)"
+  },
+  "junteuchi-daruma": {
+    "awards_ja": "ミシュラン ビブグルマン（2020-2024）· 食べログ ラーメン TOKYO 百名店（2019-2024）",
+    "awards_zh": "米其林必比登推介（2020-2024）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2019-2024）",
+    "awards_zh_tw": "米其林必比登推介（2020-2024）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2019-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2020-2024) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2019-2024)",
+    "awards_en": "Michelin Bib Gourmand (2020–2024) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2019–2024)"
+  },
+  "ramen-break-beats": {
+    "awards_ja": "ミシュラン ビブグルマン（2023-2026）· TRY新店大賞 総合1位（2022-2023）· 食べログ ラーメン TOKYO 百名店（2023-2024）",
+    "awards_zh": "米其林必比登推介（2023-2026）· TRY新店大賞 综合第1名（东京拉面年度新店大奖，2022-2023）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2023-2024）",
+    "awards_zh_tw": "米其林必比登推介（2023-2026）· TRY新店大賞 綜合第1名（東京拉麵年度新店大獎，2022-2023）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2023-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2023-2026) · TRY 신점 대상 종합 1위 (TRY新店大賞, 2022-2023) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2023-2024)",
+    "awards_en": "Michelin Bib Gourmand (2023–2026) · TRY New Shop Award Grand Prize #1 (TRY新店大賞, 2022–2023) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2023–2024)"
+  },
+  "haruchan-ramen": {
+    "awards_ja": "ミシュラン ビブグルマン（2023-2024）· 食べログ ラーメン TOKYO 百名店（2023-2024）",
+    "awards_zh": "米其林必比登推介（2023-2024）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2023-2024）",
+    "awards_zh_tw": "米其林必比登推介（2023-2024）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2023-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2023-2024) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2023-2024)",
+    "awards_en": "Michelin Bib Gourmand (2023–2024) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2023–2024)"
+  },
+  "japanese-ramen-gokan": {
+    "awards_ja": "ミシュラン ビブグルマン（2024-2026）· TRY新店大賞 総合1位（2023-2024）",
+    "awards_zh": "米其林必比登推介（2024-2026）· TRY新店大賞 综合第1名（东京拉面年度新店大奖，2023-2024）",
+    "awards_zh_tw": "米其林必比登推介（2024-2026）· TRY新店大賞 綜合第1名（東京拉麵年度新店大獎，2023-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2024-2026) · TRY 신점 대상 종합 1위 (TRY新店大賞, 2023-2024)",
+    "awards_en": "Michelin Bib Gourmand (2024–2026) · TRY New Shop Award Grand Prize #1 (TRY新店大賞, 2023–2024)"
+  },
+  "ramen-feel": {
+    "awards_ja": "TRY新店大賞 総合1位（2021-2022）· ラーメンWalkerグランプリ 東京 総合1位（2023-2024）· 食べログ ラーメン TOKYO 百名店（2021-2024）",
+    "awards_zh": "TRY新店大賞 综合第1名（东京拉面年度新店大奖，2021-2022）· ラーメンWalkerグランプリ 东京综合第1名（拉面Walker大奖，2023-2024）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2021-2024）",
+    "awards_zh_tw": "TRY新店大賞 綜合第1名（東京拉麵年度新店大獎，2021-2022）· ラーメンWalkerグランプリ 東京綜合第1名（拉麵Walker大獎，2023-2024）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2021-2024）",
+    "awards_ko": "TRY 신점 대상 종합 1위 (TRY新店大賞, 2021-2022) · 라멘Walker 그랑프리 도쿄 종합 1위 (ラーメンWalkerグランプリ, 2023-2024) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2021-2024)",
+    "awards_en": "TRY New Shop Award Grand Prize #1 (TRY新店大賞, 2021–2022) · Ramen Walker Grand Prix Tokyo #1 (ラーメンWalkerグランプリ, 2023–2024) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2021–2024)"
+  },
+  "ramen-matsui": {
+    "awards_ja": "ミシュラン ビブグルマン（2025-2026）· 食べログ ラーメン TOKYO 百名店（2024）",
+    "awards_zh": "米其林必比登推介（2025-2026）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2024）",
+    "awards_zh_tw": "米其林必比登推介（2025-2026）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2025-2026) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2024)",
+    "awards_en": "Michelin Bib Gourmand (2025–2026) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2024)"
+  },
+  "there-is-ramen": {
+    "awards_ja": "ミシュラン ビブグルマン（2024-2026）· 食べログ ラーメン TOKYO 百名店（2024）",
+    "awards_zh": "米其林必比登推介（2024-2026）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2024）",
+    "awards_zh_tw": "米其林必比登推介（2024-2026）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2024-2026) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2024)",
+    "awards_en": "Michelin Bib Gourmand (2024–2026) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2024)"
+  },
+  "e-chan-shokudo": {
+    "awards_ja": "ミシュラン ビブグルマン（2024）",
+    "awards_zh": "米其林必比登推介（2024）",
+    "awards_zh_tw": "米其林必比登推介（2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2024)",
+    "awards_en": "Michelin Bib Gourmand (2024)"
+  },
+  "ramen-kajiwara": {
+    "awards_ja": "ミシュラン ビブグルマン（2024）· 食べログ ラーメン TOKYO 百名店（2023-2024）",
+    "awards_zh": "米其林必比登推介（2024）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2023-2024）",
+    "awards_zh_tw": "米其林必比登推介（2024）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2023-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2024) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2023-2024)",
+    "awards_en": "Michelin Bib Gourmand (2024) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2023–2024)"
+  },
+  "menya-sign": {
+    "awards_ja": "ミシュラン ビブグルマン（2022-2024）",
+    "awards_zh": "米其林必比登推介（2022-2024）",
+    "awards_zh_tw": "米其林必比登推介（2022-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2022-2024)",
+    "awards_en": "Michelin Bib Gourmand (2022–2024)"
+  },
+  "chukasoba-waka-tokyo": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2020-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2020-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2020-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2020-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2020–2024)"
+  },
+  "mendokoro-haru": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "ramen-kai": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "chukasoba-katsumoto": {
+    "awards_ja": "ミシュラン ビブグルマン（2017-2020）· 食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "米其林必比登推介（2017-2020）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "米其林必比登推介（2017-2020）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2017-2020) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Michelin Bib Gourmand (2017–2020) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "kashiwagi": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2018-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2018-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2018-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2018-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2018–2024)"
+  },
+  "menya-kintoki": {
+    "awards_ja": "ミシュラン ビブグルマン（2016-2023）· 食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "米其林必比登推介（2016-2023）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "米其林必比登推介（2016-2023）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2016-2023) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Michelin Bib Gourmand (2016–2023) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "kanekitchen-noodle": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2018-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2018-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2018-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2018-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2018–2024)"
+  },
+  "ramen-gottsu": {
+    "awards_ja": "ミシュラン ビブグルマン（2016-2020）· 食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "米其林必比登推介（2016-2020）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "米其林必比登推介（2016-2020）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2016-2020) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Michelin Bib Gourmand (2016–2020) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "men-sakedokoro-burari": {
+    "awards_ja": "ミシュラン ビブグルマン（2015-2016）",
+    "awards_zh": "米其林必比登推介（2015-2016）",
+    "awards_zh_tw": "米其林必比登推介（2015-2016）",
+    "awards_ko": "미쉐린 빕 구르망 (2015-2016)",
+    "awards_en": "Michelin Bib Gourmand (2015–2016)"
+  },
+  "chukasoba-chigonoki": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "chukasoba-nishikawa": {
+    "awards_ja": "ミシュラン ビブグルマン（2020-2024）· 食べログ ラーメン TOKYO 百名店（2020-2024）",
+    "awards_zh": "米其林必比登推介（2020-2024）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2020-2024）",
+    "awards_zh_tw": "米其林必比登推介（2020-2024）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2020-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2020-2024) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2020-2024)",
+    "awards_en": "Michelin Bib Gourmand (2020–2024) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2020–2024)"
+  },
+  "due-italian-ichigaya-honten": {
+    "awards_ja": "ミシュラン ビブグルマン（2015-2017）",
+    "awards_zh": "米其林必比登推介（2015-2017）",
+    "awards_zh_tw": "米其林必比登推介（2015-2017）",
+    "awards_ko": "미쉐린 빕 구르망 (2015-2017)",
+    "awards_en": "Michelin Bib Gourmand (2015–2017)"
+  },
+  "ramen-tenjinshita-daiki": {
+    "awards_ja": "ミシュラン ビブグルマン（2015-2016）· 食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "米其林必比登推介（2015-2016）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "米其林必比登推介（2015-2016）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2015-2016) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Michelin Bib Gourmand (2015–2016) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "menya-sakamoto-01": {
+    "awards_ja": "ミシュラン ビブグルマン（2019-2020）",
+    "awards_zh": "米其林必比登推介（2019-2020）",
+    "awards_zh_tw": "米其林必比登推介（2019-2020）",
+    "awards_ko": "미쉐린 빕 구르망 (2019-2020)",
+    "awards_en": "Michelin Bib Gourmand (2019–2020)"
+  },
+  "ramenya-shima": {
+    "awards_ja": "TRY新店大賞 総合1位（2020-2021）· ラーメンWalkerグランプリ 東京 総合1位（2022-2023）· 食べログ ラーメン TOKYO 百名店（2021-2024）",
+    "awards_zh": "TRY新店大賞 综合第1名（东京拉面年度新店大奖，2020-2021）· ラーメンWalkerグランプリ 东京综合第1名（拉面Walker大奖，2022-2023）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2021-2024）",
+    "awards_zh_tw": "TRY新店大賞 綜合第1名（東京拉麵年度新店大獎，2020-2021）· ラーメンWalkerグランプリ 東京綜合第1名（拉麵Walker大獎，2022-2023）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2021-2024）",
+    "awards_ko": "TRY 신점 대상 종합 1위 (TRY新店大賞, 2020-2021) · 라멘Walker 그랑프리 도쿄 종합 1위 (ラーメンWalkerグランプリ, 2022-2023) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2021-2024)",
+    "awards_en": "TRY New Shop Award Grand Prize #1 (TRY新店大賞, 2020–2021) · Ramen Walker Grand Prix Tokyo #1 (ラーメンWalkerグランプリ, 2022–2023) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2021–2024)"
+  },
+  "japanese-soba-noodles-tsuta": {
+    "awards_ja": "ミシュラン一つ星（2016-2019）· ビブグルマン（2015）· 食べログ ラーメン TOKYO 百名店（2017-2019）",
+    "awards_zh": "米其林一星（2016-2019）· 必比登推介（2015）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2019）",
+    "awards_zh_tw": "米其林一星（2016-2019）· 必比登推介（2015）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2019）",
+    "awards_ko": "미쉐린 1스타 (2016-2019) · 빕 구르망 (2015) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2019)",
+    "awards_en": "Michelin One Star (2016–2019) · Bib Gourmand (2015) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2019)"
+  },
+  "madai-ramen-mengyo-honten": {
+    "awards_ja": "TRY新店大賞 総合1位（2016-2017）· 食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "TRY新店大賞 综合第1名（东京拉面年度新店大奖，2016-2017）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "TRY新店大賞 綜合第1名（東京拉麵年度新店大獎，2016-2017）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "TRY 신점 대상 종합 1위 (TRY新店大賞, 2016-2017) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "TRY New Shop Award Grand Prize #1 (TRY新店大賞, 2016–2017) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "ramen-mankeiken": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2019-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2019-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2019-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2019-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2019–2024)"
+  },
+  "chukasoba-hi-wa-mata-noboru": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2018-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2018-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2018-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2018-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2018–2024)"
+  },
+  "menya-sakurai": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "menya-sho-honten": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "ramen-nagi-shinjuku-golden-gai-honkan": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "jikaseimen-ito-akabane": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "eifukucho-taishoken": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "chukasoba-benten": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "ramen-manrai": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "menya-kisso": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "niboshi-tsukemen-miyamoto": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "chukasoba-izuru": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2018-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2018-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2018-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2018-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2018–2024)"
+  },
+  "kanda-katsumoto": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "niboshi-iwashi-ramen-en": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "minmin-ramen-honten": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "goemon": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "ichiban-ichiban": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "menya-itto": {
+    "awards_ja": "TRY新店大賞 総合1位（2010-2011）· ラーメンWalkerグランプリ 東京 殿堂入り（2013）· 食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "TRY新店大賞 综合第1名（东京拉面年度新店大奖，2010-2011）· ラーメンWalkerグランプリ 东京殿堂入榜（拉面Walker大奖，2013）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "TRY新店大賞 綜合第1名（東京拉麵年度新店大獎，2010-2011）· ラーメンWalkerグランプリ 東京殿堂入榜（拉麵Walker大獎，2013）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "TRY 신점 대상 종합 1위 (TRY新店大賞, 2010-2011) · 라멘Walker 그랑프리 도쿄 명예의 전당 (ラーメンWalkerグランプリ, 2013) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "TRY New Shop Award Grand Prize #1 (TRY新店大賞, 2010–2011) · Ramen Walker Grand Prix Tokyo Hall of Fame (ラーメンWalkerグランプリ, 2013) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "tsukemen-michi": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "fuunji-shinjuku-honten": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "rokurinsha-tokyo-ramen-street": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "tsukemen-enji-kichijoji-sohonten": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "jikasei-chukasoba-toshioka": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "ginza-oborozuki": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "menkoidokoro-isoji": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "menya-suzuharu": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2021-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2021-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2021-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2021-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2021–2024)"
+  },
+  "tsukemen-kazu-takenotsuka-honten": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2019-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2019-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2019-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2019-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2019–2024)"
+  },
+  "mendokoro-inosho-shakujiikoen-honten": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "tsukemen-gonokami-seisakusho": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "watanabe": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "karashibi-miso-ramen-kikanbo-kanda-honten": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "miso-mendokoro-hanamichian-nogata-honten": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "misokko-fukku": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2019-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2019-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2019-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2019-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2019–2024)"
+  },
+  "mendokoro-hanada-ikebukuro": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "sapporo-miso-ramen-asahi-chonaikai": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2021-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2021-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2021-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2021-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2021–2024)"
+  },
+  "sichuan-tantanmen-aun-yushima-honten": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "ramen-jiro-mita-honten": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "ramen-jiro-kanda-jimbocho": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "ramen-jiro-hibarigaoka-ekimae": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "ramen-jiro-kameido": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "ramen-jiro-sakuradai-ekimae": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "ramen-jiro-nishidai-ekimae": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "ramen-jiro-koiwa": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "ramen-jiro-hachioji-yaenkaido-2": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "senrigan": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "ramen-fujimaru-kamiya-honten": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "ramen-riku-kamimachi-honten": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "iekei-ramen-katsuraya": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "odoya-chokkei-iekei-tokyo": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2022-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2022-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2022-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2022-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2022–2024)"
+  },
+  "yokohama-iekei-ramen-kidoya": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2019-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2019-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2019-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2019-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2019–2024)"
+  },
+  "ramen-hiki": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2019-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2019-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2019-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2019-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2019–2024)"
+  },
+  "yokohama-iekei-ramen-miuraya": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2022-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2022-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2022-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2022-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2022–2024)"
+  },
+  "kanda-ramen-waizu": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "menya-taisei": {
+    "awards_ja": "TRY新店大賞 とんこつ部門1位（2023-2024）· 食べログ ラーメン TOKYO 百名店（2024）",
+    "awards_zh": "TRY新店大賞 豚骨部门第1名（东京拉面年度新店大奖，2023-2024）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2024）",
+    "awards_zh_tw": "TRY新店大賞 豚骨部門第1名（東京拉麵年度新店大獎，2023-2024）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2024）",
+    "awards_ko": "TRY 신점 대상 돈코츠 부문 1위 (TRY新店大賞, 2023-2024) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2024)",
+    "awards_en": "TRY New Shop Award Best Tonkotsu #1 (TRY新店大賞, 2023–2024) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2024)"
+  },
+  "hakata-nagahama-ramen-tanaka-shoten-honten": {
+    "awards_ja": "TRYラーメン大賞 名店とんこつ部門1位（2017-2020）· 食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "TRYラーメン大賞 名店豚骨部门第1名（东京拉面年度大奖，2017-2020）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "TRYラーメン大賞 名店豚骨部門第1名（東京拉麵年度大獎，2017-2020）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "TRY 라멘 대상 명점 돈코츠 부문 1위 (TRYラーメン大賞, 2017-2020) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "TRY Ramen Award Best Tonkotsu #1 (TRYラーメン大賞, 2017–2020) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "muteppo-tokyo-nakano": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "hakata-ramen-barikote-higashi-koenji-honten": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "mensoken-kurenai-fuchu-honten": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "gyukotsu-ramen-matador-honten": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "niboshisoba-ru": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "menya-warito": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "takesue-tokyo-premium": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "mensho": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "tokyo-miso-ramen-uzura": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "kiraku": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "chukasoba-suzuran": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "ozeki-chukasobaten": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "menya-hyottoko-kotsu-kaikan": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "sengyo-ramen-gonokami-suisan": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "fukumen-tomo": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "ichijoryu-ganko-sohonke-bunke-yotsuya-arakicho": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2023-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2023-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2023-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2023-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2023–2024)"
+  },
+  "chukasoba-aoba-nakano-honten": {
+    "awards_ja": "ミシュラン ビブグルマン（2015-2016）· 食べログ ラーメン TOKYO 百名店（2017-2024）",
+    "awards_zh": "米其林必比登推介（2015-2016）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2017-2024）",
+    "awards_zh_tw": "米其林必比登推介（2015-2016）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2017-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2015-2016) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2017-2024)",
+    "awards_en": "Michelin Bib Gourmand (2015–2016) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2017–2024)"
+  },
+  "ramen-ya-tombo": {
+    "awards_ja": "食べログ ラーメン TOKYO 百名店（2018-2024）",
+    "awards_zh": "Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2018-2024）",
+    "awards_zh_tw": "Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2018-2024）",
+    "awards_ko": "타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2018-2024)",
+    "awards_en": "Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2018–2024)"
+  },
+  "jiku": {
+    "awards_ja": "ミシュラン ビブグルマン（2024-2026）· 食べログ ラーメン TOKYO 百名店（2023-2024）",
+    "awards_zh": "米其林必比登推介（2024-2026）· Tabelog ラーメン TOKYO 百名店（东京拉面百名店，2023-2024）",
+    "awards_zh_tw": "米其林必比登推介（2024-2026）· Tabelog ラーメン TOKYO 百名店（東京拉麵百名店，2023-2024）",
+    "awards_ko": "미쉐린 빕 구르망 (2024-2026) · 타베로그 라멘 TOKYO 백명점 (ラーメン TOKYO 百名店, 2023-2024)",
+    "awards_en": "Michelin Bib Gourmand (2024–2026) · Tabelog Ramen TOKYO Hyakumeiten (ラーメン TOKYO 百名店, 2023–2024)"
+  },
+  "sasaki": {
+    "awards_ja": "ミシュラン ビブグルマン（2025-2026）",
+    "awards_zh": "米其林必比登推介（2025-2026）",
+    "awards_zh_tw": "米其林必比登推介（2025-2026）",
+    "awards_ko": "미쉐린 빕 구르망 (2025-2026)",
+    "awards_en": "Michelin Bib Gourmand (2025–2026)"
+  },
+  "asama": {
+    "awards_ja": "ミシュラン ビブグルマン（2026）",
+    "awards_zh": "米其林必比登推介（2026）",
+    "awards_zh_tw": "米其林必比登推介（2026）",
+    "awards_ko": "미쉐린 빕 구르망 (2026)",
+    "awards_en": "Michelin Bib Gourmand (2026)"
+  },
+  "haruchan": {
+    "awards_ja": "ミシュラン ビブグルマン（2025-2026）",
+    "awards_zh": "米其林必比登推介（2025-2026）",
+    "awards_zh_tw": "米其林必比登推介（2025-2026）",
+    "awards_ko": "미쉐린 빕 구르망 (2025-2026)",
+    "awards_en": "Michelin Bib Gourmand (2025–2026)"
+  }
+}
