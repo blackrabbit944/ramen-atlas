@@ -34,7 +34,10 @@ async function publicMap(env: Env, username: string) {
   )
     .bind(username)
     .all();
-  return { user, shops, visited: shops.length, target: 300 };
+  const total = await env.DB.prepare('SELECT COUNT(*) AS count FROM shops').first<{
+    count: number;
+  }>();
+  return { user, shops, visited: shops.length, target: total?.count ?? 0 };
 }
 async function cappedBody(request: Request, limit: number) {
   if (Number(request.headers.get('Content-Length')) > limit)
@@ -250,11 +253,11 @@ async function handle(request: Request, env: Env): Promise<Response> {
       en: '’s ramen map',
     };
     const descriptions: Record<string, string> = {
-      ja: `東京で${map.visited} / 300軒を訪問。次の一杯を見つけよう。`,
-      zh: `已探索东京 ${map.visited} / 300 家拉面店。寻找下一碗好面。`,
-      'zh-tw': `已探索東京 ${map.visited} / 300 家拉麵店。尋找下一碗好麵。`,
-      ko: `도쿄 라멘 ${map.visited} / 300곳 방문. 다음 한 그릇을 찾아보세요.`,
-      en: `${map.visited} / 300 Tokyo ramen shops explored. Find your next bowl.`,
+      ja: `東京で${map.visited} / ${map.target}軒を訪問。次の一杯を見つけよう。`,
+      zh: `已探索东京 ${map.visited} / ${map.target} 家拉面店。寻找下一碗好面。`,
+      'zh-tw': `已探索東京 ${map.visited} / ${map.target} 家拉麵店。尋找下一碗好麵。`,
+      ko: `도쿄 라멘 ${map.visited} / ${map.target}곳 방문. 다음 한 그릇을 찾아보세요.`,
+      en: `${map.visited} / ${map.target} Tokyo ramen shops explored. Find your next bowl.`,
     };
     const escape = (s: string) =>
       s.replace(

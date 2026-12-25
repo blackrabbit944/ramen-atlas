@@ -119,10 +119,9 @@ function Message({
 }
 function Badge({ shop }: { shop: Shop }) {
   const lang = useLang();
-  return shop.michelin === 'none' ? null : (
+  return shop.michelin !== 'bib_gourmand' ? null : (
     <span className={`badge ${shop.michelin}`}>
-      {shop.michelin === 'star' ? <Star size={13} /> : <Award size={13} />}{' '}
-      {t(lang, shop.michelin === 'star' ? 'michelin' : 'bib')}
+      <Award size={13} /> {t(lang, 'bib')}
     </span>
   );
 }
@@ -338,7 +337,6 @@ function Home() {
   const shops = list.data?.shops || [];
   const allShops = all.data?.shops || [];
   const awards = allShops.filter((s) => s.michelin === 'bib_gourmand');
-  const stars = allShops.filter((s) => s.michelin === 'star');
   return (
     <>
       <section className="hero">
@@ -353,6 +351,13 @@ function Home() {
             <em>{t(lang, 'hero2')}</em>
           </h1>
           <p>{t(lang, 'heroBody')}</p>
+          {all.data && (
+            <p className="hero-stats">
+              {t(lang, 'heroStats')
+                .replace('{bib}', String(awards.length))
+                .replace('{total}', String(allShops.length))}
+            </p>
+          )}
           <a className="button" href="#explore">
             {t(lang, 'start')}
             <ArrowDown size={17} />
@@ -376,8 +381,8 @@ function Home() {
           <span>{t(lang, 'curated')}</span>
         </div>
         <div>
-          <strong>300</strong>
-          <span>{t(lang, 'goal')}</span>
+          <strong>{awards.length || '—'}</strong>
+          <span>{t(lang, 'bib')}</span>
         </div>
         <div>
           <strong>5</strong>
@@ -427,14 +432,6 @@ function Home() {
               ))}
             </select>
           </label>
-          <button
-            className={`chip ${award === 'star' ? 'selected' : ''}`}
-            aria-pressed={award === 'star'}
-            onClick={() => setAward(award === 'star' ? '' : 'star')}
-          >
-            <Star size={15} />
-            {t(lang, 'michelin')}
-          </button>
           <button
             className={`chip ${award === 'bib_gourmand' ? 'selected' : ''}`}
             aria-pressed={award === 'bib_gourmand'}
@@ -494,10 +491,6 @@ function Home() {
             <i className="legend-dot bib" />
             {t(lang, 'bib')}
           </span>
-          <span>
-            <i className="legend-dot star" />
-            {t(lang, 'michelin')}
-          </span>
         </div>
       </section>
       {all.error ? (
@@ -529,29 +522,127 @@ function Home() {
               <Award size={28} />
             </div>
             <div className="card-grid">
-              {awards.slice(0, 4).map((s, i) => (
+              {awards.map((s, i) => (
                 <ShopCard key={s.id} shop={s} index={i} />
               ))}
             </div>
           </section>
-          <section className="star-section">
-            <Star size={27} />
-            <div>
-              <h2>{t(lang, 'michelin')}</h2>
-              {stars.length ? (
-                <div className="card-grid">
-                  {stars.map((s) => (
-                    <ShopCard key={s.id} shop={s} />
-                  ))}
-                </div>
-              ) : (
-                <p>{t(lang, 'starsEmpty')}</p>
-              )}
-            </div>
-          </section>
         </>
       )}
+      <HomeAtlas />
     </>
+  );
+}
+function HomeAtlas() {
+  const lang = useLang();
+  const { data: session, isPending } = auth.useSession();
+  return (
+    <section className="home-atlas panel" aria-labelledby="home-atlas-title">
+      <div className="section-heading">
+        <div>
+          <span className="section-kicker">04 / {t(lang, 'myMap')}</span>
+          <h2 id="home-atlas-title">{t(lang, 'myMap')}</h2>
+          <p>{t(lang, session ? 'atlasBody' : 'joinMapBody')}</p>
+        </div>
+        <Map size={28} />
+      </div>
+      {isPending ? (
+        <Message loading />
+      ) : session ? (
+        <HomeAtlasProgress key={session.user.id} />
+      ) : (
+        <div className="home-atlas-actions">
+          <Link className="button" to={`/${lang}/register`}>
+            {t(lang, 'joinMap')} <ArrowRight size={17} />
+          </Link>
+          <Link className="text-button" to={`/${lang}/login?next=/${lang}/me`}>
+            {t(lang, 'login')}
+          </Link>
+        </div>
+      )}
+    </section>
+  );
+}
+function HomeAtlasProgress() {
+  const lang = useLang();
+  const result = useData<Atlas>('/api/me/checkins');
+  if (!result.data)
+    return <Message loading={result.loading} error={result.error} retry={result.reload} />;
+  const data = result.data;
+  return (
+    <>
+      <div className="atlas-stats">
+        <div>
+          <strong>
+            {data.visited}
+            <span> / {data.target}</span>
+          </strong>
+          <p>{t(lang, 'visited')}</p>
+        </div>
+        <AtlasProgress visited={data.visited} target={data.target} />
+      </div>
+      <div className="home-atlas-actions">
+        <Link className="button" to={`/${lang}/me`}>
+          {t(lang, 'myMap')} <ArrowRight size={17} />
+        </Link>
+        <ShareAtlas username={data.user.username} />
+      </div>
+    </>
+  );
+}
+function AtlasProgress({ visited, target }: { visited: number; target: number }) {
+  const lang = useLang();
+  const percentage = target > 0 ? Math.min(100, (visited / target) * 100) : 0;
+  return (
+    <div className="progress-block">
+      <div
+        className="progress"
+        role="progressbar"
+        aria-label={t(lang, 'visited')}
+        aria-valuemin={0}
+        aria-valuemax={target}
+        aria-valuenow={Math.min(target, visited)}
+      >
+        <span style={{ width: `${percentage}%` }} />
+      </div>
+      <span>{percentage.toFixed(1)}%</span>
+    </div>
+  );
+}
+function ShareAtlas({ username }: { username: string }) {
+  const lang = useLang();
+  const [copied, setCopied] = useState(false);
+  const [fallback, setFallback] = useState(false);
+  const shareUrl = `${location.origin}/${lang}/u/${username}`;
+  useEffect(() => {
+    if (!copied) return;
+    const timer = setTimeout(() => setCopied(false), 3000);
+    return () => clearTimeout(timer);
+  }, [copied]);
+  return (
+    <div className="share-atlas">
+      <button
+        className="button secondary"
+        onClick={async () => {
+          try {
+            await navigator.clipboard.writeText(shareUrl);
+            setCopied(true);
+            setFallback(false);
+          } catch {
+            setFallback(true);
+          }
+        }}
+      >
+        {copied ? <Check size={17} /> : <Share2 size={17} />}
+        {t(lang, copied ? 'copied' : 'share')}
+      </button>
+      {fallback && (
+        <label className="share-fallback">
+          {t(lang, 'copyFallback')}
+          <input readOnly value={shareUrl} onFocus={(e) => e.currentTarget.select()} />
+        </label>
+      )}
+    </div>
   );
 }
 function CheckinForm({ shop, onSaved }: { shop: Shop; onSaved: () => void }) {
@@ -991,13 +1082,10 @@ function AtlasPage({ own = false }: { own?: boolean }) {
     own ? '/api/me/checkins' : `/api/users/${encodeURIComponent(username || '')}/map`,
   );
   const all = useData<{ shops: Shop[] }>('/api/shops');
-  const [copied, setCopied] = useState(false);
-  const [fallback, setFallback] = useState(false);
   const visited = useMemo(() => new Set(result.data?.shops.map((s) => s.id) || []), [result.data]);
   if (!result.data)
     return <Message loading={result.loading} error={result.error} retry={result.reload} />;
   const data = result.data;
-  const shareUrl = `${location.origin}/${lang}/u/${data.user.username}`;
   return (
     <div className="page atlas-page">
       <div className="atlas-heading">
@@ -1006,30 +1094,8 @@ function AtlasPage({ own = false }: { own?: boolean }) {
           <h1>{own ? t(lang, 'atlasTitle') : `@${data.user.username}`}</h1>
           <p>{t(lang, 'atlasBody')}</p>
         </div>
-        {own && (
-          <button
-            className="button secondary"
-            onClick={async () => {
-              try {
-                await navigator.clipboard.writeText(shareUrl);
-                setCopied(true);
-                setTimeout(() => setCopied(false), 3000);
-              } catch {
-                setFallback(true);
-              }
-            }}
-          >
-            {copied ? <Check size={17} /> : <Share2 size={17} />}{' '}
-            {t(lang, copied ? 'copied' : 'share')}
-          </button>
-        )}
+        {own && <ShareAtlas username={data.user.username} />}
       </div>
-      {fallback && (
-        <label className="share-fallback">
-          {t(lang, 'copyFallback')}
-          <input readOnly value={shareUrl} onFocus={(e) => e.currentTarget.select()} />
-        </label>
-      )}
       <div className="atlas-stats">
         <div>
           <strong>
@@ -1044,19 +1110,7 @@ function AtlasPage({ own = false }: { own?: boolean }) {
             <p>{t(lang, 'totalCheckins')}</p>
           </div>
         )}
-        <div className="progress-block">
-          <div
-            className="progress"
-            role="progressbar"
-            aria-label={t(lang, 'visited')}
-            aria-valuemin={0}
-            aria-valuemax={300}
-            aria-valuenow={Math.min(300, data.visited)}
-          >
-            <span style={{ width: `${Math.min(100, (data.visited / 300) * 100)}%` }} />
-          </div>
-          <span>{((data.visited / 300) * 100).toFixed(1)}%</span>
-        </div>
+        <AtlasProgress visited={data.visited} target={data.target} />
       </div>
       <RamenMap
         shops={own ? all.data?.shops || data.shops : data.shops}

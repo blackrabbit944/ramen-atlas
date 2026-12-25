@@ -1,0 +1,113 @@
+{
+  "edition": "MICHELIN Guide Tokyo 2026",
+  "reviewed_at": "2026-12-25",
+  "stars": 0,
+  "bib_gourmand": [
+    {
+      "id": "ginza-hachigou",
+      "seed_name": "銀座 八五",
+      "guide_url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/chukasoba-ginza-hachigo",
+      "match_note": "Matched shop identity, including abbreviated or alternate names.",
+      "reviewed_name": "中華そば 銀座 八五"
+    },
+    {
+      "id": "nakiryu",
+      "seed_name": "創作麺工房 鳴龍",
+      "guide_url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/sosakumenkobo-nakiryu",
+      "match_note": "Matched shop identity, including abbreviated or alternate names.",
+      "reviewed_name": "創作麺工房 鳴龍"
+    },
+    {
+      "id": "ramenya-toy-box",
+      "seed_name": "ラーメン屋 トイ・ボックス",
+      "guide_url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/ramenya-toy-box",
+      "match_note": "Matched shop identity, including abbreviated or alternate names.",
+      "reviewed_name": "ラーメン屋 トイ・ボックス"
+    },
+    {
+      "id": "homemade-ramen-muginae",
+      "seed_name": "Homemade Ramen 麦苗",
+      "guide_url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/homemade-ramen-muginae",
+      "match_note": "Matched shop identity, including abbreviated or alternate names.",
+      "reviewed_name": "自家製麺 麦苗"
+    },
+    {
+      "id": "japanese-ramen-gokan",
+      "seed_name": "Japanese Ramen 五感",
+      "guide_url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/japanese-ramen-gokan",
+      "match_note": "Matched shop identity, including abbreviated or alternate names.",
+      "reviewed_name": "Japanese Ramen 五感"
+    },
+    {
+      "id": "ramen-break-beats",
+      "seed_name": "Ramen Break Beats",
+      "guide_url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/ramen-break-beats",
+      "match_note": "Matched shop identity, including abbreviated or alternate names.",
+      "reviewed_name": "Ramen Break Beats"
+    },
+    {
+      "id": "ramen-matsui",
+      "seed_name": "RAMEN MATSUI",
+      "guide_url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/ramen-matsui",
+      "match_note": "Matched shop identity, including abbreviated or alternate names.",
+      "reviewed_name": "RAMEN MATSUI"
+    },
+    {
+      "id": "jiku",
+      "seed_name": "塩そば 時空",
+      "guide_url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/shiosoba-jiku",
+      "match_note": "Matched shop identity, including abbreviated or alternate names.",
+      "reviewed_name": "塩そば 時空"
+    },
+    {
+      "id": "shinjiko-shijimi-chukasoba-kohaku",
+      "seed_name": "宍道湖しじみ中華蕎麦 琥珀",
+      "guide_url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/shinjiko-shijimi-chukasoba-kohaku",
+      "match_note": "Matched shop identity, including abbreviated or alternate names.",
+      "reviewed_name": "宍道湖しじみ中華蕎麦 琥珀"
+    },
+    {
+      "id": "shinasoba-yakumo",
+      "seed_name": "支那そば 八雲",
+      "guide_url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/yakumo",
+      "match_note": "Matched shop identity, including abbreviated or alternate names.",
+      "reviewed_name": "八雲"
+    },
+    {
+      "id": "sasaki",
+      "seed_name": "佐々木製麺所",
+      "guide_url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/sasaki-seimenjo",
+      "match_note": "Matched shop identity, including abbreviated or alternate names.",
+      "reviewed_name": "佐々木製麺所"
+    },
+    {
+      "id": "iruca-tokyo-roppongi",
+      "seed_name": "入鹿TOKYO 六本木",
+      "guide_url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/iruca-tokyo",
+      "match_note": "Matched shop identity, including abbreviated or alternate names.",
+      "reviewed_name": "IRUCA TOKYO"
+    },
+    {
+      "id": "there-is-ramen",
+      "seed_name": "There is ramen",
+      "guide_url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/there-is-ramen",
+      "match_note": "Matched shop identity, including abbreviated or alternate names.",
+      "reviewed_name": "there is ramen"
+    },
+    {
+      "id": "asama",
+      "seed_name": "手打ち あさま",
+      "guide_url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/teuchi-asama",
+      "match_note": "Matched shop identity, including abbreviated or alternate names.",
+      "reviewed_name": "手打ち あさま"
+    },
+    {
+      "id": "haruchan",
+      "seed_name": "銀座はるちゃんラーメン",
+      "guide_url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/ginza-haru-chan-ramen",
+      "match_note": "Added separate Ginza shop; haruchan-ramen is the Shimbashi shop and remains none.",
+      "reviewed_name": "銀座はるちゃんラーメン"
+    }
+  ],
+  "note": "Only these 15 IDs are Bib Gourmand in seed-300.json. All other shops are none. Added shop coordinates checked against Michelin location links; prices are indicative bands."
+}

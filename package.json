@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "npm run build && wrangler dev --ip 127.0.0.1 --port 8787",
+    "dev": "npm run build && wrangler dev --ip 127.0.0.1 --port 8787 --infer-origin-from-routes=false",
     "build": "tsc --noEmit && vite build",
     "db:migrate": "wrangler d1 migrations apply ramen-atlas --local",
     "db:seed": "node scripts/import-shops.mjs db/seed.json --local",

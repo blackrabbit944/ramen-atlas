@@ -73,15 +73,13 @@ export default function RamenMap({
     const markers = shops.map((shop) => {
       const lit = visited?.has(shop.id);
       const button = document.createElement('button');
-      button.className = `map-pin ${shop.michelin} ${personal ? (lit ? 'lit' : 'unvisited') : ''}`;
+      button.className = `map-pin ${shop.michelin === 'bib_gourmand' ? 'bib_gourmand' : 'none'} ${personal ? (lit ? 'lit' : 'unvisited') : ''}`;
       button.title = shop.name_ja;
       button.setAttribute('aria-label', `${shop.name_ja}${lit ? ` · ${t(lang, 'lit')}` : ''}`);
       button.innerHTML =
-        shop.michelin === 'star'
-          ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3l-5.6 2.9 1.1-6.2L3 9.6l6.2-.9Z"/></svg>'
-          : shop.michelin === 'bib_gourmand'
-            ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="10" r="6"/><path d="m8 15-1 6 5-3 5 3-1-6M9 10l2 2 4-4"/></svg>'
-            : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 10h18c-1 7-5 10-9 10S4 17 3 10ZM8 6V3m4 3V2m4 4V3"/></svg>';
+        shop.michelin === 'bib_gourmand'
+          ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="10" r="6"/><path d="m8 15-1 6 5-3 5 3-1-6M9 10l2 2 4-4"/></svg>'
+          : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 10h18c-1 7-5 10-9 10S4 17 3 10ZM8 6V3m4 3V2m4 4V3"/></svg>';
       button.addEventListener('click', () => navigate(`/${lang}/shops/${shop.id}`));
       return new maplibregl.Marker({ element: button }).setLngLat([shop.lng, shop.lat]).addTo(map);
     });

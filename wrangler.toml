@@ -13,7 +13,7 @@ run_worker_first = true
 binding = "DB"
 database_name = "ramen-atlas"
 # Replace with the production D1 ID before deployment. Local D1 works with this placeholder.
-database_id = "00000000-0000-0000-0000-000000000000"
+database_id = "6cfe3bc4-0a67-43cd-a3fa-36e70f6a14c1"
 migrations_dir = "db/migrations"
 
 [[r2_buckets]]
@@ -22,7 +22,11 @@ binding = "PHOTOS"
 bucket_name = "ramen-atlas-photos"
 
 [vars]
-BETTER_AUTH_URL = "http://127.0.0.1:8787"
+BETTER_AUTH_URL = "https://ramen.xiaofushi.com"
 
 # Switch to production after importing the full reviewed dataset.
-DATASET_STAGE = "sample"
+DATASET_STAGE = "production"
+
+[[routes]]
+pattern = "ramen.xiaofushi.com"
+custom_domain = true

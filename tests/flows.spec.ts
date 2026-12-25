@@ -29,7 +29,9 @@ test('registration → explicit email login → R2 photo check-in → atlas → 
     page.getByText('A blank map, a city of possibilities. Find your first bowl.'),
   ).toBeVisible();
   await page.getByRole('button', { name: 'Log out', exact: true }).click();
-  await expect(page.getByRole('link', { name: 'Log in', exact: true })).toBeVisible();
+  await expect(
+    page.getByRole('banner').getByRole('link', { name: 'Log in', exact: true }),
+  ).toBeVisible();
   await page.goto('/en/login');
   await page.getByLabel('Email', { exact: true }).fill(`${username}@example.com`);
   await page.getByLabel('Password', { exact: true }).fill(password);
@@ -67,9 +69,11 @@ test('registration → explicit email login → R2 photo check-in → atlas → 
   await expect(page.getByRole('progressbar')).toHaveAttribute('aria-valuenow', '1');
   const mine = await (await page.request.get('/api/me/checkins')).json();
   expect(mine.visited).toBe(1);
+  expect(mine.target).toBe(20);
+  await expect(page.getByRole('progressbar')).toHaveAttribute('aria-valuemax', '20');
   expect(mine.checkins).toHaveLength(1);
   expect(mine.checkins[0].rating).toBe(4);
-  // A repeated visit increases check-ins, but never the distinct shops / 300 count.
+  // A repeated visit increases check-ins, but never the distinct shop count.
   const repeat = await page.request.post('/api/checkins', {
     headers: { Origin: origin },
     data: { shop_id: 'afuri-ebisu', rating: 5, comment: 'Second visit', visited_at: '2026-01-01' },
@@ -109,6 +113,17 @@ test('registration → explicit email login → R2 photo check-in → atlas → 
   expect(map.user).toEqual({ username });
   expect(JSON.stringify(map)).not.toContain('@example.com');
   expect(map).not.toHaveProperty('checkins');
+  expect(map.target).toBe(20);
+  await page.goto('/en/');
+  const homeAtlas = page.locator('.home-atlas');
+  await expect(homeAtlas.getByRole('progressbar')).toHaveAttribute('aria-valuenow', '1');
+  await expect(homeAtlas.getByRole('progressbar')).toHaveAttribute('aria-valuemax', '20');
+  await homeAtlas.getByRole('button', { name: 'Share my atlas', exact: true }).click();
+  await expect(homeAtlas.getByRole('button', { name: 'Link copied', exact: true })).toBeVisible();
+  expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(copiedUrl);
+  await page.getByRole('button', { name: 'Log out', exact: true }).click();
+  await expect(homeAtlas.getByRole('link', { name: 'Create my free atlas' })).toBeVisible();
+  await expect(homeAtlas.getByRole('progressbar')).toHaveCount(0);
   await anon.close();
 });
 
@@ -203,21 +218,54 @@ test('API authentication, validation, ownership, filters and unknown routes', as
   expect(own.visited).toBe(0);
 });
 
-test('five locales, filters, mobile layout and empty award section', async ({ page }) => {
+test('five locales, Bib Gourmand filters, mobile layout and registration entry', async ({
+  page,
+}) => {
   const cases = [
-    ['ja', '地図を探す'],
-    ['zh', '探索地图'],
-    ['zh-tw', '探索地圖'],
-    ['ko', '지도 탐색'],
-    ['en', 'Explore'],
+    [
+      'ja',
+      '地図を探す',
+      'ミシュラン ビブグルマン15軒 · 東京の厳選ラーメン20軒',
+      '無料でマイマップを作る',
+    ],
+    ['zh', '探索地图', '探索 15 家米其林必比登 · 20 家精选东京拉面店', '免费注册，点亮地图'],
+    ['zh-tw', '探索地圖', '探索 15 家米其林必比登 · 20 家精選東京拉麵店', '免費註冊，點亮地圖'],
+    [
+      'ko',
+      '지도 탐색',
+      '미쉐린 빕 구르망 15곳 · 엄선한 도쿄 라멘 가게 20곳',
+      '무료로 나의 지도 만들기',
+    ],
+    [
+      'en',
+      'Explore',
+      'Explore 15 Michelin Bib Gourmand spots · 20 curated Tokyo ramen shops',
+      'Create my free atlas',
+    ],
   ];
   await page.setViewportSize({ width: 390, height: 844 });
-  for (const [lang, nav] of cases) {
+  for (const [lang, nav, stats, register] of cases) {
     await page.goto(`/${lang}/`);
     await expect(
       page.getByRole('navigation').getByRole('link', { name: nav, exact: true }),
     ).toBeVisible();
     await expect(page.locator('.map-list-row')).toHaveCount(20);
+    await expect(page.locator('.hero-stats')).toHaveText(stats);
+    await expect(page.locator('.bib-section .shop-card')).toHaveCount(15);
+    await expect(page.locator('.home-atlas').getByRole('link', { name: register })).toHaveAttribute(
+      'href',
+      `/${lang}/register`,
+    );
+    await expect(page.locator('.map-pin.bib_gourmand')).toHaveCount(15);
+    await expect(page.locator('.map-pin.bib_gourmand').first()).toHaveCSS(
+      'background-color',
+      'rgb(255, 255, 255)',
+    );
+    await expect(page.locator('.map-pin.none').first()).toHaveCSS(
+      'background-color',
+      'rgb(232, 163, 61)',
+    );
+    await expect(page.locator('.map-pin.star, .star-section')).toHaveCount(0);
     expect(
       await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth),
     ).toBe(true);
@@ -227,11 +275,36 @@ test('five locales, filters, mobile layout and empty award section', async ({ pa
   await expect(page.locator('.map-list-row')).toContainText('一蘭 渋谷店');
   await page.getByRole('button', { name: 'Clear filters', exact: true }).click();
   await expect(page.locator('.map-list-row')).toHaveCount(20);
-  await page.getByRole('button', { name: 'Michelin stars', exact: true }).click();
+  await expect(page.getByRole('button', { name: 'Michelin stars', exact: true })).toHaveCount(0);
+  await page.getByRole('button', { name: 'Michelin Bib Gourmand', exact: true }).click();
+  await expect(page.locator('.map-list-row')).toHaveCount(15);
+  await expect(page.locator('.hero-stats')).toContainText('20 curated Tokyo ramen shops');
+  await page.getByLabel('Broth', { exact: true }).selectOption('tonkotsu');
   await expect(page.getByText('No shops match these filters.', { exact: true })).toBeVisible();
-  await expect(
-    page.getByText('No currently starred shops in this sample.', { exact: true }),
-  ).toBeVisible();
   await page.getByLabel('Language', { exact: true }).selectOption('zh-tw');
   await expect(page).toHaveURL('/zh-tw/');
+});
+
+test('production data matches the reviewed Tokyo 2026 list', () => {
+  const shops = JSON.parse(readFileSync(new URL('../db/seed-300.json', import.meta.url), 'utf8'));
+  const review = JSON.parse(
+    readFileSync(new URL('../db/michelin-2026.json', import.meta.url), 'utf8'),
+  );
+  expect(shops).toHaveLength(304);
+  expect(shops.filter((s: { michelin: string }) => s.michelin === 'star')).toHaveLength(0);
+  const bib = shops.filter((s: { michelin: string }) => s.michelin === 'bib_gourmand');
+  expect(bib).toHaveLength(15);
+  expect(bib.map((s: { id: string }) => s.id).sort()).toEqual(
+    review.bib_gourmand.map((s: { id: string }) => s.id).sort(),
+  );
+  expect(shops.find((s: { id: string }) => s.id === 'haruchan-ramen').michelin).toBe('none');
+  expect(shops.find((s: { id: string }) => s.id === 'haruchan').name_ja).toBe(
+    '銀座はるちゃんラーメン',
+  );
+  for (const shop of shops) {
+    for (const language of ['ja', 'zh', 'zh_tw', 'ko', 'en']) {
+      expect(shop[`name_${language}`].trim()).not.toBe('');
+      expect(shop[`intro_${language}`].trim()).not.toBe('');
+    }
+  }
 });
