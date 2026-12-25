@@ -80,6 +80,14 @@ test('registration → explicit email login → R2 photo check-in → atlas → 
   });
   expect(repeat.status()).toBe(201);
   expect((await (await page.request.get('/api/me/checkins')).json()).visited).toBe(1);
+  // A later text-only visit must not hide the previous user photo.
+  const detail = await (await page.request.get('/api/shops/afuri-ebisu')).json();
+  expect(detail.shop.checkin_photo_url).toBe(created.photo_url);
+  const listing = await (await page.request.get('/api/shops')).json();
+  expect(listing.shops.find((s: { id: string }) => s.id === 'afuri-ebisu').checkin_photo_url).toBe(
+    created.photo_url,
+  );
+  await expect(page.locator('.shop-card .shop-photo')).toHaveAttribute('src', created.photo_url);
   await page.context().grantPermissions(['clipboard-read', 'clipboard-write']);
   await page.getByRole('button', { name: 'Share my atlas', exact: true }).click();
   await expect(page.getByRole('button', { name: 'Link copied', exact: true })).toBeVisible();

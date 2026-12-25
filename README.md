@@ -234,3 +234,43 @@ npx wrangler deploy
 Replace `--remote` with `--local` to use a local production-data database. The regular shop importer leaves award fields unchanged on subsequent imports.
 
 Current-edition reference: [MICHELIN Tokyo ramen Bib Gourmand list](https://guide.michelin.com/jp/en/tokyo-region/restaurants/bib-gourmand/ramen). Definition and name: [The MICHELIN Guide 101](https://guide.michelin.com/en/article/features/the-michelin-guide-101).
+
+### Shop reference photos
+
+`db/photo-sources.json` records each stock photograph's source page, photographer,
+license URL, classification basis, download URL, dimensions, byte size and SHA-256.
+These are broth illustrations, **not photographs of the assigned shops**. Some
+categories use visual broth characteristics; they do not verify ingredients or
+allergens. The UI labels stock photos in all five languages. Check-in photos take
+priority on cards, detail pages and public atlases. Failed images fall back to the
+next source, then to the existing SVG.
+
+The initial reviewed set contains 44 distinct files: shoyu 6, miso 4, tonkotsu 6,
+shio 4, gyokai 4, tsukemen 2, tantan 4, vegan 6, other 8. Iekei and Jiro currently
+have no sufficiently verified sources in the reviewed Unsplash/Pexels set and
+retain SVGs; tsukemen still needs two more sources to reach four per category.
+These gaps are explicit in the manifest. No Google Maps or Tabelog images are used.
+Total object payload: 4,487,758 bytes (4.28 MiB); all images are JPEG, width 800,
+quality 80. Images live in R2, not Git.
+
+```sh
+# Download with curl and verify checksums; credentials are not needed here.
+node scripts/sync-shop-photos.mjs download /tmp/ramen-photo-library
+# Use configured Cloudflare credentials, never print them.
+node scripts/sync-shop-photos.mjs upload /tmp/ramen-photo-library
+npx wrangler d1 migrations apply ramen-atlas --remote
+node scripts/assign-shop-photos.mjs --remote
+npm run build
+npx wrangler deploy
+```
+
+For local development use `upload-local`, local migrations and `--local` assignment.
+Re-run assignment after importing or adding shops. Within each broth, shops are
+sorted by SHA-256 of `soup_type:id` and photos are distributed round robin in stable
+key order, giving deterministic, balanced usage (counts differ by at most one).
+Changing the shop cohort may rebalance stock defaults. Assignment never changes
+user check-ins. Missing categories are not substituted with unrelated broth images.
+The photo route accepts both existing check-in UUID keys and scoped `shops/` keys.
+
+Source licenses: [Unsplash](https://unsplash.com/license) and
+[Pexels](https://www.pexels.com/license/). Individual source URLs are in the manifest.

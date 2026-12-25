@@ -145,7 +145,7 @@ function ShopCard({ shop, index }: { shop: Shop; index?: number }) {
   return (
     <Link className="shop-card" to={`/${lang}/shops/${shop.id}`}>
       <div className={`bowl-tile soup-${shop.soup_type}`}>
-        <BowlArt small />
+        <ShopPhoto shop={shop} small />
         <span className="tile-number">{String((index || 0) + 1).padStart(2, '0')}</span>
         <Badge shop={shop} />
       </div>
@@ -162,6 +162,28 @@ function ShopCard({ shop, index }: { shop: Shop; index?: number }) {
         </div>
       </div>
     </Link>
+  );
+}
+function ShopPhoto({ shop, small = false }: { shop: Shop; small?: boolean }) {
+  const lang = useLang();
+  const [failed, setFailed] = useState<string[]>([]);
+  const src = [shop.checkin_photo_url, shop.photo_url].find(
+    (url): url is string => Boolean(url) && !failed.includes(url!),
+  );
+  if (!src) return <BowlArt small={small} />;
+  const isDefault = src !== shop.checkin_photo_url;
+  return (
+    <>
+      <img
+        className="shop-photo"
+        src={src}
+        alt={`${localized(shop, 'name', lang)} · ${t(lang, isDefault ? 'stockPhoto' : 'photoAlt')}`}
+        loading={small ? 'lazy' : 'eager'}
+        decoding="async"
+        onError={() => setFailed((urls) => [...urls, src])}
+      />
+      {isDefault && <span className="stock-photo-label">{t(lang, 'stockPhoto')}</span>}
+    </>
   );
 }
 function BowlArt({ small = false }: { small?: boolean }) {
@@ -916,7 +938,7 @@ function ShopPage() {
           <Rating shop={shop} />
         </div>
         <div className="detail-art">
-          <BowlArt />
+          <ShopPhoto shop={shop} />
         </div>
       </div>
       <div className="detail-layout">

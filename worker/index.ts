@@ -23,14 +23,15 @@ class HttpError extends Error {
     super(code);
   }
 }
-const shopSelect = `SELECT s.*, ROUND(AVG(c.rating),1) AS average_rating, COUNT(c.id) AS checkin_count FROM shops s LEFT JOIN checkins c ON c.shop_id=s.id`;
+const checkinPhoto = `(SELECT cp.photo_url FROM checkins cp WHERE cp.shop_id=s.id AND cp.photo_url IS NOT NULL ORDER BY cp.created_at DESC,cp.id DESC LIMIT 1) AS checkin_photo_url`;
+const shopSelect = `SELECT s.*, ${checkinPhoto}, ROUND(AVG(c.rating),1) AS average_rating, COUNT(c.id) AS checkin_count FROM shops s LEFT JOIN checkins c ON c.shop_id=s.id`;
 async function publicMap(env: Env, username: string) {
   const user = await env.DB.prepare('SELECT username FROM users WHERE username=? COLLATE NOCASE')
     .bind(username)
     .first();
   if (!user) throw new HttpError('NOT_FOUND', 404);
   const { results: shops } = await env.DB.prepare(
-    `SELECT s.*, ROUND(AVG(c.rating),1) average_rating, COUNT(c.id) checkin_count, MAX(c.visited_at) last_visited FROM shops s JOIN checkins c ON c.shop_id=s.id JOIN users u ON c.user_id=u.id WHERE u.username=? COLLATE NOCASE GROUP BY s.id ORDER BY last_visited DESC`,
+    `SELECT s.*, ${checkinPhoto}, ROUND(AVG(c.rating),1) average_rating, COUNT(c.id) checkin_count, MAX(c.visited_at) last_visited FROM shops s JOIN checkins c ON c.shop_id=s.id JOIN users u ON c.user_id=u.id WHERE u.username=? COLLATE NOCASE GROUP BY s.id ORDER BY last_visited DESC`,
   )
     .bind(username)
     .all();
@@ -226,7 +227,11 @@ async function handle(request: Request, env: Env): Promise<Response> {
   }
   if (path.startsWith('/api/')) throw new HttpError('NOT_FOUND', 404);
   if (path.startsWith('/photos/')) {
-    if (!/^\/photos\/[0-9a-f-]{36}\.(png|jpg|webp)$/.test(path))
+    if (
+      !/^\/photos\/(?:[0-9a-f-]{36}\.(?:png|jpg|webp)|shops\/[a-z]+\/[A-Za-z0-9_-]+\.jpg)$/.test(
+        path,
+      )
+    )
       throw new HttpError('NOT_FOUND', 404);
     const photo = await env.PHOTOS.get(path.slice(8));
     if (!photo) throw new HttpError('NOT_FOUND', 404);

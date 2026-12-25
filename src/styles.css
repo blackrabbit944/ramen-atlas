@@ -2133,3 +2133,39 @@ input[type='date'] {
     grid-row: 2;
   }
 }
+
+/* Reserve image space and keep the SVG fallback when a source cannot load. */
+.shop-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.detail-art {
+  position: relative;
+  height: 320px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+.stock-photo-label {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  padding: 3px 6px;
+  border-radius: 3px;
+  color: #fff;
+  background: #182018d9;
+  font-size: 10px;
+  line-height: 1.4;
+}
+.bowl-tile .tile-number {
+  color: #fff;
+  background: #182018c9;
+  padding: 2px 5px;
+  border-radius: 3px;
+}
+@media (max-width: 600px) {
+  .detail-art {
+    height: 230px;
+  }
+}

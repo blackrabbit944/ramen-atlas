@@ -8,6 +8,13 @@ export const languageNames: Record<Lang, string> = {
   en: 'English',
 };
 const rows = {
+  stockPhoto: [
+    'スープのイメージ写真',
+    '汤底示意图',
+    '湯底示意圖',
+    '국물 유형 예시 사진',
+    'Broth illustration photo',
+  ],
   michelinTab: [
     'ミシュランのラーメン店',
     '米其林拉面店',

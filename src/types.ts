@@ -21,6 +21,8 @@ export interface Shop {
   area: string;
   station: string;
   soup_type: string;
+  photo_url: string | null;
+  checkin_photo_url: string | null;
   price_band: number;
   michelin: 'none' | 'bib_gourmand' | 'star';
   average_rating: number | null;
