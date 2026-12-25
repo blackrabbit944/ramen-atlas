@@ -164,7 +164,8 @@ test('five-language buttons, anonymous login, mobile stars and want → photo ch
     await expect(page).toHaveURL(new RegExp(`/${lang}/login\\?next=`));
   }
   await page.goto('/en/');
-  const card = page.locator('.shop-card').first();
+  await page.locator('.map-tiers button').nth(2).click();
+  const card = page.locator('.map-list-item').first();
   await card.getByRole('button', { name: 'Want to eat', exact: true }).click();
   await expect(page).toHaveURL(/\/en\/login\?next=/);
   await page.goto('/en/register?next=%2Fen%2Fshops%2Fafuri-ebisu%23checkin');

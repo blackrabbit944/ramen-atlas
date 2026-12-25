@@ -19,7 +19,8 @@ test('registration → explicit email login → R2 photo check-in → atlas → 
   browser,
 }) => {
   const username = unique();
-  await page.goto('/en/register');
+  await page.goto('/ja/register?next=/ja/me');
+  await page.locator('.language-picker select').selectOption('en');
   await page.getByLabel('Username', { exact: true }).fill(username);
   await page.getByLabel('Email', { exact: true }).fill(`${username}@example.com`);
   await page.getByLabel('Password', { exact: true }).fill(password);
@@ -32,11 +33,13 @@ test('registration → explicit email login → R2 photo check-in → atlas → 
   await expect(
     page.getByRole('banner').getByRole('link', { name: 'Log in', exact: true }),
   ).toBeVisible();
-  await page.goto('/en/login');
+  await page.goto('/ja/login?next=/ja/shops/afuri-ebisu%23checkin');
+  await page.locator('.language-picker select').selectOption('en');
   await page.getByLabel('Email', { exact: true }).fill(`${username}@example.com`);
   await page.getByLabel('Password', { exact: true }).fill(password);
   await page.getByRole('button', { name: 'Log in', exact: true }).click();
-  await expect(page).toHaveURL(/\/en\/me$/);
+  await expect(page).toHaveURL(/\/en\/shops\/afuri-ebisu#checkin$/);
+  await expect(page.getByRole('dialog')).toBeVisible();
   await page.goto('/en/shops/afuri-ebisu');
   await expect(page.getByRole('heading', { name: 'AFURI 恵比寿', exact: true })).toBeVisible();
   await expect(page.getByRole('dialog')).toHaveCount(0);
@@ -259,9 +262,9 @@ test('five locales, Bib Gourmand filters, mobile layout and registration entry',
     await expect(
       page.getByRole('navigation').getByRole('link', { name: nav, exact: true }),
     ).toBeVisible();
+    await page.locator('.map-tiers button').nth(2).click();
     await expect(page.locator('.map-list-row')).toHaveCount(20);
     await expect(page.locator('.hero-stats')).toHaveText(stats);
-    await expect(page.locator('.bib-section .shop-card')).toHaveCount(15);
     await expect(page.locator('.home-atlas').getByRole('link', { name: register })).toHaveAttribute(
       'href',
       `/${lang}/register`,
@@ -286,7 +289,7 @@ test('five locales, Bib Gourmand filters, mobile layout and registration entry',
   await page.getByRole('button', { name: 'Clear filters', exact: true }).click();
   await expect(page.locator('.map-list-row')).toHaveCount(20);
   await expect(page.getByRole('button', { name: 'Michelin stars', exact: true })).toHaveCount(0);
-  await page.getByRole('button', { name: 'Michelin Bib Gourmand', exact: true }).click();
+  await page.locator('.map-tiers button').nth(1).click();
   await expect(page.locator('.map-list-row')).toHaveCount(15);
   await expect(page.locator('.hero-stats')).toContainText('20 curated Tokyo ramen shops');
   await page.getByLabel('Broth', { exact: true }).selectOption('tonkotsu');

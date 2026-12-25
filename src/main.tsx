@@ -24,7 +24,6 @@ import {
   useParams,
 } from 'react-router-dom';
 import {
-  ArrowDown,
   ArrowLeft,
   ArrowRight,
   Award,
@@ -47,7 +46,13 @@ import {
 const LazyMap = lazy(() => import('./Map'));
 function RamenMap(props: Parameters<typeof import('./Map').default>[0]) {
   return (
-    <Suspense fallback={<Message loading />}>
+    <Suspense
+      fallback={
+        <div className="map-shell map-loading">
+          <Message loading />
+        </div>
+      }
+    >
       <LazyMap {...props} />
     </Suspense>
   );
@@ -405,7 +410,9 @@ function Layout({ children }: { children: ReactNode }) {
     const parts = location.pathname.split('/');
     if (languages.includes(parts[1] as Lang)) parts[1] = next;
     else parts.splice(1, 0, next);
-    navigate(parts.join('/') + location.search + location.hash);
+    const search = new URLSearchParams(location.search);
+    if (search.has('next')) search.set('next', authDestination(search.get('next'), next as Lang));
+    navigate(parts.join('/') + (search.size ? `?${search}` : '') + location.hash);
   };
   return (
     <>
@@ -510,79 +517,52 @@ function Home() {
   const lang = useLang();
   const [soup, setSoup] = useState('');
   const [area, setArea] = useState('');
-  const [award, setAward] = useState('');
-  const query = new URLSearchParams();
-  if (soup) query.set('soup_type', soup);
-  if (area) query.set('area', area);
-  if (award) query.set('michelin', award);
-  const list = useData<{ shops: Shop[]; areas: string[] }>(`/api/shops?${query}`);
+  const [tier, setTier] = useState<'history' | 'bib' | 'all'>('history');
   const all = useData<{ shops: Shop[]; areas: string[] }>('/api/shops');
-  const shops = list.data?.shops || [];
   const allShops = all.data?.shops || [];
+  const history = allShops.filter(hasMichelinHistory);
   const awards = allShops.filter((s) => s.michelin === 'bib_gourmand');
+  const cohort = tier === 'history' ? history : tier === 'bib' ? awards : allShops;
+  const shops = cohort.filter((s) => (!soup || s.soup_type === soup) && (!area || s.area === area));
+  const pending = !all.data && all.loading;
   return (
     <>
-      <section className="hero">
-        <div className="hero-copy">
-          <div className="eyebrow">
-            <span />
-            {t(lang, 'eyebrow')}
-          </div>
-          <h1>
-            {t(lang, 'hero1')}
-            <br />
-            <em>{t(lang, 'hero2')}</em>
-          </h1>
-          <p>{t(lang, 'heroBody')}</p>
-          {all.data && (
-            <p className="hero-stats">
-              {t(lang, 'heroStats')
-                .replace('{bib}', String(awards.length))
-                .replace('{total}', String(allShops.length))}
-            </p>
-          )}
-          <a className="button" href="#explore">
-            {t(lang, 'start')}
-            <ArrowDown size={17} />
-          </a>
-          <span className="hero-note">{t(lang, 'free')}</span>
-        </div>
-        <div className="hero-art">
-          <span className="vertical-type">一杯、一会。</span>
-          <div className="orbit orbit-one" />
-          <div className="orbit orbit-two" />
-          <BowlArt />
-          <div className="art-caption">
-            <span>{t(lang, 'mapTitle')}</span>
-            <span>VOL. 01</span>
-          </div>
-        </div>
-      </section>
-      <div className="stats-strip">
-        <div>
-          <strong>{allShops.length || '—'}</strong>
-          <span>{t(lang, 'curated')}</span>
-        </div>
-        <div>
-          <strong>{awards.length || '—'}</strong>
-          <span>{t(lang, 'bib')}</span>
-        </div>
-        <div>
-          <strong>5</strong>
-          <span>{t(lang, 'languages')}</span>
-        </div>
-        <DatasetNotice />
-      </div>
-      <section id="explore" className="explore-section">
+      <section id="explore" className="explore-section home-explore" aria-labelledby="home-title">
         <div className="section-heading">
-          <div>
-            <span className="section-kicker">01 / {t(lang, 'explore')}</span>
-            <h2>{t(lang, 'mapTitle')}</h2>
-            <p>{t(lang, 'mapSub')}</p>
-          </div>
-          <span className="result-count">
-            {shops.length} {t(lang, 'found')}
+          <h1 id="home-title">{t(lang, 'mapTitle')}</h1>
+          <span className="result-count" role="status" aria-live="polite">
+            {pending ? (
+              <span className="count-skeleton" aria-label={t(lang, 'loading')} />
+            ) : all.error ? (
+              t(lang, 'error')
+            ) : (
+              `${shops.length} ${t(lang, 'found')}`
+            )}
           </span>
+        </div>
+        <div className="map-tiers" role="group" aria-label={t(lang, 'mapCollections')}>
+          {(
+            [
+              { value: 'history', label: 'historyFilter', icon: Trophy, count: history.length },
+              { value: 'bib', label: 'bibFilter', icon: Award, count: awards.length },
+              { value: 'all', label: 'allFilter', icon: Map, count: allShops.length },
+            ] as const
+          ).map(({ value, label, icon: Icon, count }) => (
+            <button
+              key={value}
+              className={`header-tab${tier === value ? ' active' : ''}`}
+              aria-pressed={tier === value}
+              onClick={() => setTier(value)}
+            >
+              <Icon size={17} aria-hidden="true" />
+              <span>{t(lang, label)}</span>
+              {pending ? (
+                <span className="count-skeleton" aria-label={t(lang, 'loading')} />
+              ) : (
+                all.data && <span className="tier-count">{count}</span>
+              )}
+            </button>
+          ))}
         </div>
         <div className="filters">
           <label>
@@ -615,21 +595,12 @@ function Home() {
               ))}
             </select>
           </label>
-          <button
-            className={`chip ${award === 'bib_gourmand' ? 'selected' : ''}`}
-            aria-pressed={award === 'bib_gourmand'}
-            onClick={() => setAward(award === 'bib_gourmand' ? '' : 'bib_gourmand')}
-          >
-            <Award size={15} />
-            {t(lang, 'bib')}
-          </button>
-          {(soup || area || award) && (
+          {(soup || area) && (
             <button
               className="text-button"
               onClick={() => {
                 setSoup('');
                 setArea('');
-                setAward('');
               }}
             >
               <X size={14} />
@@ -639,17 +610,32 @@ function Home() {
         </div>
         <div className="map-layout">
           <RamenMap shops={shops} lang={lang} />
-          <div className="map-list">
-            {list.loading || list.error ? (
-              <Message loading={list.loading} error={list.error} retry={list.reload} />
-            ) : !shops.length ? (
-              <div className="state">
-                <Soup size={32} />
-                <p>{t(lang, 'noResults')}</p>
-              </div>
-            ) : (
-              shops.map((s, i) => (
-                <Link className="map-list-row" to={`/${lang}/shops/${s.id}`} key={s.id}>
+          {pending && (
+            <div className="map-loading-overlay" role="status">
+              <Message loading />
+            </div>
+          )}
+        </div>
+        <p className="map-tier-note">
+          {t(
+            lang,
+            tier === 'history' ? 'historyFilterNote' : tier === 'bib' ? 'currentBib' : 'mapSub',
+          )}
+        </p>
+        <div className="map-list" aria-busy={pending}>
+          {all.error ? (
+            <Message error={all.error} retry={all.reload} />
+          ) : pending ? (
+            <Message loading />
+          ) : !shops.length ? (
+            <div className="state">
+              <Soup size={32} />
+              <p>{t(lang, 'noResults')}</p>
+            </div>
+          ) : (
+            shops.map((s, i) => (
+              <div className="map-list-item" key={s.id}>
+                <Link className="map-list-row" to={`/${lang}/shops/${s.id}`}>
                   <span className="row-number">{String(i + 1).padStart(2, '0')}</span>
                   <div>
                     <div className="row-meta">
@@ -662,57 +648,32 @@ function Home() {
                   </div>
                   <ChevronRight size={18} />
                 </Link>
-              ))
-            )}
-          </div>
-        </div>
-        <div className="map-legend">
-          <span>
-            <i className="legend-dot" />
-            {t(lang, 'curated')}
-          </span>
-          <span>
-            <i className="legend-dot bib" />
-            {t(lang, 'bib')}
-          </span>
+                <ShopActions shop={s} />
+              </div>
+            ))
+          )}
         </div>
       </section>
-      {all.error ? (
-        <Message error={all.error} retry={all.reload} />
-      ) : (
-        <>
-          <section className="collection">
-            <div className="section-heading">
-              <div>
-                <span className="section-kicker">02 / {t(lang, 'popular')}</span>
-                <h2>{t(lang, 'popular')}</h2>
-                <p>{t(lang, 'popularSub')}</p>
-              </div>
-              <Soup size={28} />
-            </div>
-            <div className="card-grid">
-              {allShops.slice(0, 4).map((s, i) => (
-                <ShopCard key={s.id} shop={s} index={i} />
-              ))}
-            </div>
-          </section>
-          <section className="collection bib-section">
-            <div className="section-heading">
-              <div>
-                <span className="section-kicker">03 / {t(lang, 'bib')}</span>
-                <h2>{t(lang, 'bib')}</h2>
-                <p>{t(lang, 'bibSub')}</p>
-              </div>
-              <Award size={28} />
-            </div>
-            <div className="card-grid">
-              {awards.map((s, i) => (
-                <ShopCard key={s.id} shop={s} index={i} />
-              ))}
-            </div>
-          </section>
-        </>
-      )}
+      <section className="home-intro">
+        <div>
+          <h2>
+            {t(lang, 'hero1')} <em>{t(lang, 'hero2')}</em>
+          </h2>
+          <p>{t(lang, 'heroBody')}</p>
+          {all.data && (
+            <p className="hero-stats">
+              {t(lang, 'heroStats')
+                .replace('{bib}', String(awards.length))
+                .replace('{total}', String(allShops.length))}
+            </p>
+          )}
+          <DatasetNotice />
+        </div>
+        <Link className="button" to={`/${lang}/register`}>
+          {t(lang, 'joinMap')}
+          <ArrowRight size={17} />
+        </Link>
+      </section>
       <HomeAtlas />
     </>
   );
@@ -1269,6 +1230,10 @@ function ShopPage() {
     </div>
   );
 }
+function authDestination(value: string | null, lang: Lang) {
+  const match = value?.match(/^\/(?:ja|zh|zh-tw|ko|en)\/(me|shops\/[a-z0-9-]+(?:#checkin)?)$/);
+  return `/${lang}/${match ? match[1] : 'me'}`;
+}
 function AuthPage() {
   const lang = useLang();
   const location = useLocation();
@@ -1276,9 +1241,7 @@ function AuthPage() {
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
   const config = useData<{ google: boolean }>('/api/config');
-  let next = new URLSearchParams(location.search).get('next') || `/${lang}/me`;
-  if (!new RegExp(`^/${lang}/(?:me|shops/[a-z0-9-]+(?:#checkin)?)$`).test(next))
-    next = `/${lang}/me`;
+  const next = authDestination(new URLSearchParams(location.search).get('next'), lang);
   useEffect(() => setError(''), [register]);
   async function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();

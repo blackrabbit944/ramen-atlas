@@ -2494,3 +2494,167 @@ input[type='date'] {
     gap: 5px;
   }
 }
+
+/* The map is the home page's first product surface. */
+.home-explore {
+  padding-top: 24px;
+}
+.home-explore .section-heading {
+  margin-bottom: 16px;
+}
+.home-explore h1 {
+  font-family: 'Noto Serif JP', Georgia, serif;
+  font-size: clamp(21px, 3vw, 30px);
+}
+.map-tiers {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.map-tiers .header-tab {
+  white-space: normal;
+  justify-content: center;
+}
+.map-tiers svg {
+  flex-shrink: 0;
+}
+.tier-count {
+  font-variant-numeric: tabular-nums;
+  opacity: 0.8;
+}
+.home-explore .map-layout {
+  display: block;
+  position: relative;
+}
+.home-explore .map,
+.home-explore .map-loading {
+  height: clamp(340px, 55svh, 580px);
+}
+.map-loading {
+  min-height: 340px;
+}
+.map-loading-overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: #221b1666;
+  pointer-events: none;
+}
+.map-tier-note {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.7;
+  margin: 10px 0 16px;
+}
+.home-explore .map-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  height: auto;
+  max-height: 420px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+.home-explore .map-list > .state {
+  grid-column: 1 / -1;
+}
+.home-explore .map-list-item {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.home-explore .map-list-row {
+  flex: 1;
+  border-bottom: 0;
+}
+.map-list-item .shop-actions {
+  margin: 0;
+  padding: 0 16px 16px;
+}
+.count-skeleton {
+  display: inline-block;
+  width: 2.5em;
+  height: 1em;
+  border-radius: 4px;
+  background: currentColor;
+  opacity: 0.2;
+  vertical-align: middle;
+}
+.home-intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 32px 0;
+  border-bottom: 1px solid var(--line);
+}
+.home-intro h2 {
+  font-family: 'Noto Serif JP', Georgia, serif;
+  font-size: 24px;
+}
+.home-intro em {
+  color: var(--gold);
+  font-style: normal;
+}
+.home-intro p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+  margin-top: 8px;
+}
+.home-intro .hero-stats {
+  color: var(--gold);
+}
+.home-intro .button {
+  flex-shrink: 0;
+}
+@media (max-width: 900px) {
+  .home-explore .map-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .home-intro {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+@media (max-width: 600px) {
+  .home-explore {
+    padding-top: 16px;
+  }
+  .home-explore .section-heading {
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .home-explore h1 {
+    font-size: 21px;
+  }
+  .map-tiers {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  .map-tiers .header-tab {
+    flex-wrap: wrap;
+    gap: 5px;
+    padding: 9px 5px;
+    font-size: 10px;
+    line-height: 1.5;
+    border-radius: 12px;
+  }
+  .map-tiers .header-tab > span:first-of-type {
+    flex: 1 1 65%;
+  }
+  .home-explore .map,
+  .home-explore .map-loading {
+    height: clamp(300px, 48svh, 440px);
+    min-height: 300px;
+  }
+  .home-explore .map-list {
+    grid-template-columns: minmax(0, 1fr);
+    max-height: 380px;
+  }
+}

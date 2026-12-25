@@ -8,6 +8,29 @@ export const languageNames: Record<Lang, string> = {
   en: 'English',
 };
 const rows = {
+  mapCollections: ['店舗のカテゴリー', '店铺分类', '店舖分類', '가게 분류', 'Shop collections'],
+  historyFilter: [
+    'ミシュラン（歴代）',
+    '米其林拉面店（历史）',
+    '米其林拉麵店（歷史）',
+    '미쉐린 라멘집 (역대)',
+    'Michelin ramen (historical)',
+  ],
+  bibFilter: [
+    'ビブグルマン',
+    '必比登拉面店',
+    '必比登拉麵店',
+    '빕 구르망 라멘집',
+    'Bib Gourmand ramen',
+  ],
+  allFilter: ['すべての店舗', '全部店铺', '全部店舖', '전체 가게', 'All shops'],
+  historyFilterNote: [
+    'かつての星付き店と歴代ビブグルマン店を掲載。現在の星付き評価を示すものではありません。',
+    '收录曾获星级与历届必比登的拉面店；历史荣誉不代表当前星级。',
+    '收錄曾獲星級與歷屆必比登的拉麵店；歷史榮譽不代表目前星級。',
+    '과거 스타 및 역대 빕 구르망 라멘집입니다. 과거 수상이 현재 스타 등급을 뜻하지는 않습니다.',
+    'Former starred shops and past and present Bib Gourmand recipients. Historical awards do not indicate current stars.',
+  ],
   onlineIntroduction: ['ウェブでの紹介', '网上介绍', '網上介紹', '온라인 소개', 'Around the web'],
   officialWebsite: ['公式サイト', '官网', '官網', '공식 사이트', 'Official website'],
   michelinWebsite: ['ミシュランガイド', '米其林', '米其林', '미쉐린 가이드', 'Michelin Guide'],
