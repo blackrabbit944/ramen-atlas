@@ -28,6 +28,7 @@ import {
   ArrowRight,
   Award,
   Camera,
+  CalendarDays,
   Check,
   ChevronRight,
   CircleUserRound,
@@ -69,7 +70,13 @@ import {
 } from './i18n';
 import { api, ApiError, auth, preparePhoto } from './api';
 import { localized, type Shop, type Checkin, type Atlas, type ShopDetail } from './types';
-import { hasAwards, hasBibHistory, hasMichelinHistory } from './awards';
+import {
+  hasAwards,
+  hasBibHistory,
+  hasMichelinHistory,
+  bibInYear,
+  michelinEditions,
+} from './awards';
 import { OnlineIntroduction, RelatedVideos } from './ShopResources';
 import './styles.css';
 const SessionContext = createContext<ReturnType<typeof auth.useSession> | null>(null);
@@ -150,6 +157,38 @@ function Message({
     </div>
   );
 }
+function HistoryStatus({ shop }: { shop: Shop }) {
+  const lang = useLang();
+  if (!shop.history_status) return null;
+  const key =
+    shop.history_status === 'closed'
+      ? 'historyClosed'
+      : shop.history_status === 'relocated'
+        ? 'historyRelocated'
+        : 'historyUncertain';
+  return <span className="badge history-status">{t(lang, key)}</span>;
+}
+function BibYearFilter({ value, onChange }: { value: string; onChange: (year: string) => void }) {
+  const lang = useLang();
+  return (
+    <label className="bib-year-filter">
+      <CalendarDays size={16} aria-hidden="true" />
+      <span>{t(lang, 'guideYear')}</span>
+      <select
+        aria-label={t(lang, 'guideYear')}
+        value={value}
+        onChange={(e) => onChange(e.target.value)}
+      >
+        <option value="">{t(lang, 'allGuideYears')}</option>
+        {michelinEditions.map((year) => (
+          <option key={year} value={year}>
+            {year}
+          </option>
+        ))}
+      </select>
+    </label>
+  );
+}
 function Badge({ shop }: { shop: Shop }) {
   const lang = useLang();
   return !hasAwards(shop) && shop.michelin !== 'bib_gourmand' ? null : (
@@ -193,6 +232,7 @@ function ShopCard({ shop, index }: { shop: Shop; index?: number }) {
           </div>
           <h3 lang="ja">{shop.name_ja}</h3>
           {lang !== 'ja' && <p className="translated-name">{localized(shop, 'name', lang)}</p>}
+          <HistoryStatus shop={shop} />
           <div className="card-bottom">
             <Rating shop={shop} />
             <ArrowRight size={17} />
@@ -518,11 +558,17 @@ function Home() {
   const [soup, setSoup] = useState('');
   const [area, setArea] = useState('');
   const [tier, setTier] = useState<'history' | 'bib' | 'all'>('history');
+  const [year, setYear] = useState('');
   const all = useData<{ shops: Shop[]; areas: string[] }>('/api/shops');
   const allShops = all.data?.shops || [];
   const history = allShops.filter(hasMichelinHistory);
-  const awards = allShops.filter((s) => s.michelin === 'bib_gourmand');
-  const cohort = tier === 'history' ? history : tier === 'bib' ? awards : allShops;
+  const awards = allShops.filter(hasBibHistory);
+  const cohort =
+    tier === 'history'
+      ? history
+      : tier === 'bib'
+        ? awards.filter((s) => bibInYear(s, year))
+        : allShops;
   const shops = cohort.filter((s) => (!soup || s.soup_type === soup) && (!area || s.area === area));
   const pending = !all.data && all.loading;
   return (
@@ -565,6 +611,7 @@ function Home() {
           ))}
         </div>
         <div className="filters">
+          {tier === 'bib' && <BibYearFilter value={year} onChange={setYear} />}
           <label>
             <Soup size={16} />
             <select
@@ -595,12 +642,13 @@ function Home() {
               ))}
             </select>
           </label>
-          {(soup || area) && (
+          {(soup || area || (tier === 'bib' && year)) && (
             <button
               className="text-button"
               onClick={() => {
                 setSoup('');
                 setArea('');
+                setYear('');
               }}
             >
               <X size={14} />
@@ -619,7 +667,7 @@ function Home() {
         <p className="map-tier-note">
           {t(
             lang,
-            tier === 'history' ? 'historyFilterNote' : tier === 'bib' ? 'currentBib' : 'mapSub',
+            tier === 'history' ? 'historyFilterNote' : tier === 'bib' ? 'bibFilterNote' : 'mapSub',
           )}
         </p>
         <div className="map-list" aria-busy={pending}>
@@ -645,6 +693,7 @@ function Home() {
                     {lang !== 'ja' && <p>{localized(s, 'name', lang)}</p>}
                     <Rating shop={s} />
                     <Badge shop={s} />
+                    <HistoryStatus shop={s} />
                   </div>
                   <ChevronRight size={18} />
                 </Link>
@@ -680,9 +729,10 @@ function Home() {
 }
 function AwardPage({ kind }: { kind: 'michelin' | 'bib' }) {
   const lang = useLang();
+  const [year, setYear] = useState('');
   const result = useData<{ shops: Shop[] }>('/api/shops');
   const shops = (result.data?.shops || [])
-    .filter(kind === 'michelin' ? hasMichelinHistory : hasBibHistory)
+    .filter(kind === 'michelin' ? hasMichelinHistory : (shop) => bibInYear(shop, year))
     .sort((a, b) => Number(b.michelin === 'bib_gourmand') - Number(a.michelin === 'bib_gourmand'));
   return (
     <div className="page award-page">
@@ -694,6 +744,11 @@ function AwardPage({ kind }: { kind: 'michelin' | 'bib' }) {
         <h1 id="award-page-title">{t(lang, kind === 'michelin' ? 'michelinTab' : 'bibTab')}</h1>
         <p>{t(lang, kind === 'michelin' ? 'michelinHistoryIntro' : 'bibHistoryIntro')}</p>
       </section>
+      {kind === 'bib' && (
+        <div className="filters">
+          <BibYearFilter value={year} onChange={setYear} />
+        </div>
+      )}
       {result.loading || result.error ? (
         <Message loading={result.loading} error={result.error} retry={result.reload} />
       ) : (
@@ -1108,6 +1163,7 @@ function ShopPage() {
           <h1 lang="ja">{shop.name_ja}</h1>
           {lang !== 'ja' && <p className="shop-translation">{localized(shop, 'name', lang)}</p>}
           <Badge shop={shop} />
+          <HistoryStatus shop={shop} />
           <p className="shop-intro">{localized(shop, 'intro', lang)}</p>
           {hasAwards(shop) && (
             <section className="shop-awards" aria-labelledby="shop-awards-title">

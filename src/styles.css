@@ -2658,3 +2658,61 @@ input[type='date'] {
     max-height: 380px;
   }
 }
+
+.filters .bib-year-filter {
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+.bib-year-filter > span {
+  font-size: 12px;
+  color: var(--muted);
+}
+.history-status {
+  margin: 4px;
+  white-space: normal;
+}
+
+@media (max-width: 600px) {
+  .map-tiers .header-tab {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 17px 1fr;
+    align-items: center;
+    justify-items: center;
+    padding: 8px 5px;
+    gap: 4px;
+  }
+  .map-tiers .header-tab > svg {
+    grid-column: 1;
+    grid-row: 1;
+    justify-self: end;
+  }
+  .map-tiers .header-tab > .tier-count,
+  .map-tiers .header-tab > .count-skeleton {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: start;
+  }
+  .map-tiers .header-tab > span:first-of-type {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+  .filters .bib-year-filter {
+    flex-wrap: nowrap;
+    flex: 1 1 calc(100% - 80px);
+    min-width: 0;
+    order: -2;
+  }
+  .filters:has(.bib-year-filter) .text-button {
+    order: -1;
+    flex: 0 0 65px;
+  }
+  .bib-year-filter > span {
+    display: none;
+  }
+  .filters .bib-year-filter select {
+    flex: 1;
+    min-width: 0;
+    max-width: none;
+  }
+}

@@ -31,12 +31,8 @@ test('map first: three synchronized collections in five languages on desktop and
     await page.route('**/api/shops', (r) =>
       r.fulfill({ json: { shops, areas: [...new Set(shops.map((s: any) => s.area))] } }),
     );
-  const history = shops.filter(
-    (s: any) =>
-      /ミシュラン|米其林|michelin|미쉐린/i.test([s.awards_ja, s.awards_en].join(' ')) &&
-      /星|\bstars?\b|bib\s+gourmand/i.test([s.awards_ja, s.awards_en].join(' ')),
-  );
-  expect(history).toHaveLength(48);
+  const history = shops.filter((s: any) => s.tier === 'star');
+  expect(history).toHaveLength(4);
   const ids = (rows: any[]) => rows.map((s) => s.name_ja).sort();
   for (const width of [320, 390, 1440]) {
     await page.setViewportSize({ width, height: 844 });
@@ -45,13 +41,13 @@ test('map first: three synchronized collections in five languages on desktop and
       const tabs = page.locator('.map-tiers button');
       await expect(tabs).toHaveCount(3);
       await expect(tabs.nth(0)).toHaveAttribute('aria-pressed', 'true');
-      await expect(page.locator('#explore .map-pin')).toHaveCount(48);
+      await expect(page.locator('#explore .map-pin')).toHaveCount(4);
       const map = await page.locator('#explore .map').boundingBox();
       expect(map!.y).toBeLessThan(380);
       expect(Math.min(844, map!.y + map!.height) - map!.y).toBeGreaterThan(280);
       for (const [i, cohort] of [
         [0, history],
-        [1, shops.filter((s: any) => s.michelin === 'bib_gourmand')],
+        [1, shops.filter((s: any) => s.michelin_years.bib_gourmand.length)],
         [2, shops],
       ] as const) {
         await tabs.nth(i).click();
@@ -81,7 +77,7 @@ test('map first: three synchronized collections in five languages on desktop and
       await expect(page.locator('.map-list-row')).toHaveCount(combined.length);
       await expect(page.locator('#explore .map-pin')).toHaveCount(combined.length);
       await page.locator('.filters .text-button').click();
-      await expect(page.locator('.map-list-row')).toHaveCount(48);
+      await expect(page.locator('.map-list-row')).toHaveCount(4);
       await page.screenshot({
         animations: 'disabled',
         path: `test-results/home-${lang}-${width}.png`,
@@ -106,7 +102,7 @@ test('slow first load shows skeleton counts and keeps map space', async ({ page 
   await expect(page.locator('.result-count')).not.toContainText('—');
   await expect(page.locator('.map-layout')).toBeVisible();
   release();
-  await expect(page.locator('.map-list-row')).toHaveCount(48);
+  await expect(page.locator('.map-list-row')).toHaveCount(4);
 });
 
 test('login and registration language switches preserve localized destination and rating intent', async ({

@@ -217,9 +217,9 @@ https://你的域名/api/auth/callback/google
 
 ### Award history and top navigation
 
-The header links to `/:lang/michelin` and `/:lang/bib` in all five languages. All four navigation links share the same rounded tab style, with a gold active state and consistent hover/focus states. On narrow screens, the navigation stays on one horizontally scrollable row; the current tab is brought into view automatically. The Michelin collection includes former starred shops and historical Bib Gourmand recipients; the Bib collection includes every historical Bib recipient. Membership is derived from the five `awards_*` fields in `src/awards.ts`. The existing `michelin` field represents the current reviewed edition and controls the **2026 current Bib Gourmand** badge.
+The header links to `/:lang/michelin` and `/:lang/bib` in all five languages. All four navigation links share the same rounded tab style, with a gold active state and consistent hover/focus states. On narrow screens, the navigation stays on one horizontally scrollable row; the current tab is brought into view automatically. The Michelin collection includes exactly the four former one-star shops; the Bib collection includes all historical Bib recipients. Membership comes from structured `tier` and `michelin_years` fields, with separate star and Bib edition years. The existing `michelin` field represents the current reviewed edition and controls the **2026 current Bib Gourmand** badge.
 
-`db/awards.json` is the supplied multilingual award-history dataset (139 shops). Both history collections currently contain 48 shops, including 15 current Bib Gourmand recipients; the counts match because all four former one-star shops also have Bib Gourmand history in this dataset.
+`db/awards.json` contains 164 multilingual award records (163 non-empty histories and one cleared legacy record). The structured historical collections contain 4 former one-star shops and 69 Bib Gourmand recipients. The four former one-star shops also have Bib years; the current reviewed Tokyo listing has 15 Bib recipients.
 
 Apply migration `0002_shop_awards.sql` before importing. Load the full production shop dataset first: sample seed IDs are intentionally different. The importer validates all five translations, checks every shop ID against the target database, updates only award fields, and reads the values back to verify the import. It is safe to rerun and preserves check-ins and current-edition status.
 
@@ -357,15 +357,77 @@ npx wrangler deploy
 
 ### 2026-12-25 首页地图优先改版
 
-首页在顶栏下直接显示地图与三档 SVG 筛选按钮，默认选择「米其林拉面店（历史）」。
-历史档沿用奖项页口径（曾获星级与历届必比登，共 48 家）；必比登档为当前已核验的
-2026 版 15 家；全部档为 304 家。按钮数字来自实际 API 数据，加载时显示骨架屏。
+首页在顶栏下直接显示地图与三档 SVG 筛选按钮，默认选择「米其林一星（历史）」4 家。
+必比登档为 2015–2026 历届去重并集 69 家；全部档补齐 23 家后为 327 家。
+按钮数字来自实际 API 数据，加载时显示骨架屏。
 地图 pin 与下方列表使用同一个客户端筛选结果，汤底、区域可叠加，清除筛选保留当前档。
 介绍与注册入口压缩到地图列表下方，顶栏 Tab 样式保持统一，五语文案齐全。
 
 登录及注册切换语言时同步改写安全的 `next` 目标，保留店铺与 `#checkin` 意图；
 邮箱登录、注册和 Google callback 使用当前语言路径。外部或无效目标回退到当前语言的我的地图。
 
-`tests/home.spec.ts` 覆盖五语、320/390/1440px 首屏地图、48/15/304 档位、逐店 pin/列表一致、
+`tests/home.spec.ts` 覆盖五语、320/390/1440px 首屏地图、4/69/327 档位、逐店 pin/列表一致、
 组合筛选、慢加载与语言切换。可用 `ATLAS_TEST_URL=https://ramen.xiaofushi.com`
 运行线上只读验收；`tests/flows.spec.ts` 另覆盖本地实际注册／登录后的语言与评分弹层跳转。
+
+### 历史米其林数据与年份筛选（2026-12-25）
+
+`db/michelin-history.json` 保存 2015–2026 各版逐家星级／必比登年份、最高荣誉、
+原种子缺失标记和来源。`db/michelin-additions.json` 保存 23 家补充店，五语言名称／介绍、
+坐标、区域、车站、汤底均完整；主种子 `db/seed-300.json` 因保留文件兼容性而未改名，现为 327 家。
+坐标来自逐店食べログ GeoCoordinates，闭店、迁出东京与营业状态未确认的历史位置会明确标示。
+原种子已有店的其他字段、用户、打卡、照片与资源不受历史导入影响。
+
+- `tier`: `star` / `bib_gourmand` / `none`，表示历史最高荣誉。
+- `michelin_years`: `{ "star": [2022, 2023], "bib_gourmand": [2020, 2021, 2024, 2025, 2026] }`。
+  D1 存 JSON 文本；列表、详情、个人地图与想吃 API 统一返回对象。
+- `michelin` 继续表示 2026-12-25 官网仍列出的当期状态。五稜郭已迁回函馆，故仍为 `none`，
+  但必须计入 2025、2026 年版历史必比登。2026 年版共 16 家，当前东京官网为 15 家。
+- 四家历史一星都曾获必比登；两档有交集。年份筛选只匹配该年的必比登资格，不混入一星年份。
+- 年份仅在必比登档显示，切档保留年份选择但不会限制一星／全部档；清除筛选恢复全部年份。
+  顶栏必比登集合页也支持相同年份筛选。
+
+| 年版 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 必比登家数 | 22 | 27 | 27 | 24 | 21 | 20 | 18 | 18 | 18 | 19 | 17 | 16 |
+
+本地完整数据环境与验收：
+
+```sh
+npm run setup:production
+npm run check
+```
+
+现有生产数据库升级（先应用迁移，再导入、部署）：
+
+```sh
+node scripts/import-michelin-history.mjs --validate
+npx wrangler d1 migrations apply ramen-atlas --remote
+node scripts/import-michelin-history.mjs --remote
+npm run build
+npx wrangler deploy
+ATLAS_TEST_URL=https://ramen.xiaofushi.com npx playwright test tests/home.spec.ts tests/michelin.spec.ts tests/resources.spec.ts
+```
+
+导入器先核验四家星级身份、每家年份、种子与缺失名单一致性，确认目标数据库存在基础店铺；
+采用 UPSERT／UPDATE 保留外键，逐字段回读验证。新安装的生产数据库须先导入主种子。
+`tests/michelin.spec.ts` 验证实际 API 的完整字段，以及五语、320/390/1440px 下全部 12 年的
+逐店 pin／列表一致性、档位隔离、年份与汤底组合、重置和状态提示。
+
+名单起点：[麺好い逐年名单](https://ikemen3.blog.jp/archives/1083040678.html)。
+交叉参考包括[2015 年名单](https://wpb.shueisha.co.jp/news/lifestyle/20150114-41897/)、
+[2016 年名单](https://www.takumen.com/magazines/michelintokyo-2016)、
+[2021 年名单](https://www.danshihack.com/2020/12/09/junp/ramen-michelin-2021.html)、
+[2024 年名单](https://www.xn--e-3e2b.com/tokyo/michelin2024_tokyo_ramen_b/)、
+[2026 年名单](https://www.xn--e-3e2b.com/tokyo/michelin2026_tokyo_ramen/)、
+[米其林 2026 新入选店公告](https://guide.michelin.com/jp/ja/article/michelin-guide-ceremony/michelin-guide-tokyo-2026-bib-gourmand)。
+
+本轮另清除 9 家旧文案中未获逐年名单支持的米其林／必比登表述，其他奖项保留；
+名单见 `legacy_michelin_claims_removed`。全部为空的五语言奖项记录表示显式撤回旧记录。
+
+本轮验收：隔离版本本地 17 项回归通过；旧奖项文案清理后另行验证持久化数据；
+生产环境 8 项只读验收全部通过（五语、三种宽度、12 年份）。真实 OSM 地图另行检查
+手机／桌面默认 4 个 pin、2016 年 27 个 pin 与列表一致。生产资源表仍为 304 条。
+部署账户为 dreamcog，Worker 版本 `a45ac317-ca17-4587-a65f-00ffe20a4fa5`。
+共享仓库在收尾时出现并行组件库改造，本轮使用隔离分支 `baozi/michelin-history-20261225`
+打包上线，未纳入该改造的依赖、主题或组件文件。

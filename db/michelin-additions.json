@@ -1,0 +1,692 @@
+[
+  {
+    "id": "seijo-seika",
+    "name_ja": "成城青果",
+    "name_zh": "成城青果",
+    "name_zh_tw": "成城青果",
+    "name_ko": "세이조 세이카",
+    "name_en": "Seijo Seika",
+    "lat": 35.671318,
+    "lng": 139.608947,
+    "area": "世田谷・狛江",
+    "station": "芦花公園",
+    "soup_type": "shio",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "成城青果はミシュランガイド東京の歴代ビブグルマン掲載店（2022, 2023, 2024年版）。 営業日や移転情報は来店前にご確認ください。",
+    "intro_zh": "成城青果曾入选《米其林指南东京》必比登（2022, 2023, 2024 年版）。 到访前请核实营业日与地址。",
+    "intro_zh_tw": "成城青果曾入選《米其林指南東京》必比登（2022, 2023, 2024 年版）。 到訪前請核實營業日與地址。",
+    "intro_ko": "세이조 세이카: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2022, 2023, 2024년판). 방문 전 영업일과 주소를 확인해 주세요.",
+    "intro_en": "Seijo Seika appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2022, 2023, 2024 editions. Check opening days and the address before visiting.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2022,
+        2023,
+        2024
+      ]
+    },
+    "history_status": ""
+  },
+  {
+    "id": "soshigaya-nanachome-shokudo",
+    "name_ja": "世田谷中華そば 祖師谷七丁目食堂",
+    "name_zh": "祖师谷七丁目食堂",
+    "name_zh_tw": "祖師谷七丁目食堂",
+    "name_ko": "소시가야 나나초메 쇼쿠도",
+    "name_en": "Soshigaya Nanachome Shokudo",
+    "lat": 35.644169,
+    "lng": 139.609408,
+    "area": "世田谷・狛江",
+    "station": "祖師ヶ谷大蔵",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "世田谷中華そば 祖師谷七丁目食堂はミシュランガイド東京の歴代ビブグルマン掲載店（2022, 2023, 2024年版）。 閉店した店舗の記録です。地図は旧店舗所在地を示します。",
+    "intro_zh": "祖师谷七丁目食堂曾入选《米其林指南东京》必比登（2022, 2023, 2024 年版）。 此店已闭店；地图保留原址用于历史记录。",
+    "intro_zh_tw": "祖師谷七丁目食堂曾入選《米其林指南東京》必比登（2022, 2023, 2024 年版）。 此店已閉店；地圖保留原址作歷史記錄。",
+    "intro_ko": "소시가야 나나초메 쇼쿠도: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2022, 2023, 2024년판). 폐점한 가게의 기록이며 지도는 옛 주소를 표시합니다.",
+    "intro_en": "Soshigaya Nanachome Shokudo appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2022, 2023, 2024 editions. This location has closed; the map preserves its former address.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2022,
+        2023,
+        2024
+      ]
+    },
+    "history_status": "closed"
+  },
+  {
+    "id": "ramen-nijubunnoichi",
+    "name_ja": "RAMEN にじゅうぶんのいち",
+    "name_zh": "拉面 二十分之一",
+    "name_zh_tw": "拉麵 二十分之一",
+    "name_ko": "라멘 니주분노이치",
+    "name_en": "Ramen Nijubunnoichi",
+    "lat": 35.744601,
+    "lng": 139.772938,
+    "area": "上野",
+    "station": "東尾久三丁目",
+    "soup_type": "shio",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "RAMEN にじゅうぶんのいちはミシュランガイド東京の歴代ビブグルマン掲載店（2018, 2019, 2020, 2021, 2022, 2023, 2024年版）。 営業日や移転情報は来店前にご確認ください。",
+    "intro_zh": "拉面 二十分之一曾入选《米其林指南东京》必比登（2018, 2019, 2020, 2021, 2022, 2023, 2024 年版）。 到访前请核实营业日与地址。",
+    "intro_zh_tw": "拉麵 二十分之一曾入選《米其林指南東京》必比登（2018, 2019, 2020, 2021, 2022, 2023, 2024 年版）。 到訪前請核實營業日與地址。",
+    "intro_ko": "라멘 니주분노이치: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2018, 2019, 2020, 2021, 2022, 2023, 2024년판). 방문 전 영업일과 주소를 확인해 주세요.",
+    "intro_en": "Ramen Nijubunnoichi appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2018, 2019, 2020, 2021, 2022, 2023, 2024 editions. Check opening days and the address before visiting.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    "history_status": ""
+  },
+  {
+    "id": "jinbocho-kurosu",
+    "name_ja": "神保町黒須",
+    "name_zh": "神保町 黑须",
+    "name_zh_tw": "神保町 黑須",
+    "name_ko": "진보초 쿠로스",
+    "name_en": "Jimbocho Kurosu",
+    "lat": 35.695511,
+    "lng": 139.754891,
+    "area": "神田",
+    "station": "神保町",
+    "soup_type": "shio",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "神保町黒須はミシュランガイド東京の歴代ビブグルマン掲載店（2021, 2022, 2023年版）。 閉店した店舗の記録です。地図は旧店舗所在地を示します。",
+    "intro_zh": "神保町 黑须曾入选《米其林指南东京》必比登（2021, 2022, 2023 年版）。 此店已闭店；地图保留原址用于历史记录。",
+    "intro_zh_tw": "神保町 黑須曾入選《米其林指南東京》必比登（2021, 2022, 2023 年版）。 此店已閉店；地圖保留原址作歷史記錄。",
+    "intro_ko": "진보초 쿠로스: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2021, 2022, 2023년판). 폐점한 가게의 기록이며 지도는 옛 주소를 표시합니다.",
+    "intro_en": "Jimbocho Kurosu appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2021, 2022, 2023 editions. This location has closed; the map preserves its former address.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2021,
+        2022,
+        2023
+      ]
+    },
+    "history_status": "closed"
+  },
+  {
+    "id": "kissui-hananoren",
+    "name_ja": "生粋 花のれん",
+    "name_zh": "生粹 花帘",
+    "name_zh_tw": "生粹 花簾",
+    "name_ko": "킷스이 하나노렌",
+    "name_en": "Kissui Hananoren",
+    "lat": 35.719605,
+    "lng": 139.734258,
+    "area": "本郷・水道橋",
+    "station": "茗荷谷",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "生粋 花のれんはミシュランガイド東京の歴代ビブグルマン掲載店（2021, 2022, 2023年版）。 営業日や移転情報は来店前にご確認ください。",
+    "intro_zh": "生粹 花帘曾入选《米其林指南东京》必比登（2021, 2022, 2023 年版）。 到访前请核实营业日与地址。",
+    "intro_zh_tw": "生粹 花簾曾入選《米其林指南東京》必比登（2021, 2022, 2023 年版）。 到訪前請核實營業日與地址。",
+    "intro_ko": "킷스이 하나노렌: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2021, 2022, 2023년판). 방문 전 영업일과 주소를 확인해 주세요.",
+    "intro_en": "Kissui Hananoren appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2021, 2022, 2023 editions. Check opening days and the address before visiting.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2021,
+        2022,
+        2023
+      ]
+    },
+    "history_status": ""
+  },
+  {
+    "id": "nonokura",
+    "name_ja": "手打ち式超多加水麺 ののくら",
+    "name_zh": "手打面 Nonokura",
+    "name_zh_tw": "手打麵 Nonokura",
+    "name_ko": "노노쿠라",
+    "name_en": "Nonokura",
+    "lat": 35.764074,
+    "lng": 139.847575,
+    "area": "北千住・亀有",
+    "station": "亀有",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "手打ち式超多加水麺 ののくらはミシュランガイド東京の歴代ビブグルマン掲載店（2019, 2020, 2021, 2022, 2023年版）。 閉店した店舗の記録です。地図は旧店舗所在地を示します。",
+    "intro_zh": "手打面 Nonokura曾入选《米其林指南东京》必比登（2019, 2020, 2021, 2022, 2023 年版）。 此店已闭店；地图保留原址用于历史记录。",
+    "intro_zh_tw": "手打麵 Nonokura曾入選《米其林指南東京》必比登（2019, 2020, 2021, 2022, 2023 年版）。 此店已閉店；地圖保留原址作歷史記錄。",
+    "intro_ko": "노노쿠라: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2019, 2020, 2021, 2022, 2023년판). 폐점한 가게의 기록이며 지도는 옛 주소를 표시합니다.",
+    "intro_en": "Nonokura appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2019, 2020, 2021, 2022, 2023 editions. This location has closed; the map preserves its former address.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    "history_status": "closed"
+  },
+  {
+    "id": "chukasoba-sawa",
+    "name_ja": "中華そば さわ",
+    "name_zh": "中华荞麦 泽",
+    "name_zh_tw": "中華蕎麥 澤",
+    "name_ko": "주카소바 사와",
+    "name_en": "Chukasoba Sawa",
+    "lat": 35.75635,
+    "lng": 139.695968,
+    "area": "板橋・成増",
+    "station": "中板橋",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "中華そば さわはミシュランガイド東京の歴代ビブグルマン掲載店（2023年版）。 閉店した店舗の記録です。地図は旧店舗所在地を示します。",
+    "intro_zh": "中华荞麦 泽曾入选《米其林指南东京》必比登（2023 年版）。 此店已闭店；地图保留原址用于历史记录。",
+    "intro_zh_tw": "中華蕎麥 澤曾入選《米其林指南東京》必比登（2023 年版）。 此店已閉店；地圖保留原址作歷史記錄。",
+    "intro_ko": "주카소바 사와: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2023년판). 폐점한 가게의 기록이며 지도는 옛 주소를 표시합니다.",
+    "intro_en": "Chukasoba Sawa appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2023 editions. This location has closed; the map preserves its former address.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2023
+      ]
+    },
+    "history_status": "closed"
+  },
+  {
+    "id": "neiroya",
+    "name_ja": "ねいろ屋",
+    "name_zh": "音色屋",
+    "name_zh_tw": "音色屋",
+    "name_ko": "네이로야",
+    "name_en": "Neiroya",
+    "lat": 35.707163,
+    "lng": 139.619786,
+    "area": "荻窪",
+    "station": "荻窪",
+    "soup_type": "shio",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "ねいろ屋はミシュランガイド東京の歴代ビブグルマン掲載店（2021, 2022年版）。 営業日や移転情報は来店前にご確認ください。",
+    "intro_zh": "音色屋曾入选《米其林指南东京》必比登（2021, 2022 年版）。 到访前请核实营业日与地址。",
+    "intro_zh_tw": "音色屋曾入選《米其林指南東京》必比登（2021, 2022 年版）。 到訪前請核實營業日與地址。",
+    "intro_ko": "네이로야: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2021, 2022년판). 방문 전 영업일과 주소를 확인해 주세요.",
+    "intro_en": "Neiroya appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2021, 2022 editions. Check opening days and the address before visiting.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2021,
+        2022
+      ]
+    },
+    "history_status": ""
+  },
+  {
+    "id": "chukasoba-mitsufuji",
+    "name_ja": "中華蕎麦 三藤",
+    "name_zh": "中华荞麦 三藤",
+    "name_zh_tw": "中華蕎麥 三藤",
+    "name_ko": "주카소바 미쓰후지",
+    "name_en": "Chukasoba Mitsufuji",
+    "lat": 35.610043,
+    "lng": 139.677528,
+    "area": "自由が丘・学芸大学",
+    "station": "緑が丘",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "中華蕎麦 三藤はミシュランガイド東京の歴代ビブグルマン掲載店（2015, 2016, 2017, 2018, 2019, 2020, 2021年版）。 営業日や移転情報は来店前にご確認ください。",
+    "intro_zh": "中华荞麦 三藤曾入选《米其林指南东京》必比登（2015, 2016, 2017, 2018, 2019, 2020, 2021 年版）。 到访前请核实营业日与地址。",
+    "intro_zh_tw": "中華蕎麥 三藤曾入選《米其林指南東京》必比登（2015, 2016, 2017, 2018, 2019, 2020, 2021 年版）。 到訪前請核實營業日與地址。",
+    "intro_ko": "주카소바 미쓰후지: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2015, 2016, 2017, 2018, 2019, 2020, 2021년판). 방문 전 영업일과 주소를 확인해 주세요.",
+    "intro_en": "Chukasoba Mitsufuji appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2015, 2016, 2017, 2018, 2019, 2020, 2021 editions. Check opening days and the address before visiting.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021
+      ]
+    },
+    "history_status": ""
+  },
+  {
+    "id": "nishiogito",
+    "name_ja": "西荻燈",
+    "name_zh": "西荻灯",
+    "name_zh_tw": "西荻燈",
+    "name_ko": "니시오기토",
+    "name_en": "Nishiogito",
+    "lat": 35.70357,
+    "lng": 139.601362,
+    "area": "西荻窪",
+    "station": "西荻窪",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "西荻燈はミシュランガイド東京の歴代ビブグルマン掲載店（2020年版）。 閉店した店舗の記録です。地図は旧店舗所在地を示します。",
+    "intro_zh": "西荻灯曾入选《米其林指南东京》必比登（2020 年版）。 此店已闭店；地图保留原址用于历史记录。",
+    "intro_zh_tw": "西荻燈曾入選《米其林指南東京》必比登（2020 年版）。 此店已閉店；地圖保留原址作歷史記錄。",
+    "intro_ko": "니시오기토: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2020년판). 폐점한 가게의 기록이며 지도는 옛 주소를 표시합니다.",
+    "intro_en": "Nishiogito appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2020 editions. This location has closed; the map preserves its former address.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2020
+      ]
+    },
+    "history_status": "closed"
+  },
+  {
+    "id": "ranchu",
+    "name_ja": "中華蕎麦 蘭鋳",
+    "name_zh": "中华荞麦 兰铸",
+    "name_zh_tw": "中華蕎麥 蘭鑄",
+    "name_ko": "주카소바 란추",
+    "name_en": "Chukasoba Ranchu",
+    "lat": 35.688581,
+    "lng": 139.655064,
+    "area": "荻窪",
+    "station": "方南町",
+    "soup_type": "gyokai",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "中華蕎麦 蘭鋳はミシュランガイド東京の歴代ビブグルマン掲載店（2019, 2020年版）。 営業状況は未確認。地図は資料に記載された所在地です。",
+    "intro_zh": "中华荞麦 兰铸曾入选《米其林指南东京》必比登（2019, 2020 年版）。 营业状态待确认；地图采用历史资料中的位置。",
+    "intro_zh_tw": "中華蕎麥 蘭鑄曾入選《米其林指南東京》必比登（2019, 2020 年版）。 營業狀態待確認；地圖採用歷史資料中的位置。",
+    "intro_ko": "주카소바 란추: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2019, 2020년판). 영업 여부는 미확인이며 지도는 기록에 남은 주소입니다.",
+    "intro_en": "Chukasoba Ranchu appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2019, 2020 editions. Operating status is unconfirmed; the map uses the documented address.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2019,
+        2020
+      ]
+    },
+    "history_status": "uncertain"
+  },
+  {
+    "id": "ramen-sugimoto",
+    "name_ja": "らぁ麺 すぎ本",
+    "name_zh": "拉面 杉本（东京旧址）",
+    "name_zh_tw": "拉麵 杉本（東京舊址）",
+    "name_ko": "라멘 스기모토 (도쿄 옛 점포)",
+    "name_en": "Ramen Sugimoto (former Tokyo shop)",
+    "lat": 35.7231,
+    "lng": 139.637661,
+    "area": "中野",
+    "station": "鷺ノ宮",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "らぁ麺 すぎ本はミシュランガイド東京の歴代ビブグルマン掲載店（2017, 2018, 2019, 2020年版）。 東京の旧店舗所在地を掲載。店舗は移転しています。",
+    "intro_zh": "拉面 杉本（东京旧址）曾入选《米其林指南东京》必比登（2017, 2018, 2019, 2020 年版）。 此店已迁址；地图记录东京旧店位置。",
+    "intro_zh_tw": "拉麵 杉本（東京舊址）曾入選《米其林指南東京》必比登（2017, 2018, 2019, 2020 年版）。 此店已遷址；地圖記錄東京舊店位置。",
+    "intro_ko": "라멘 스기모토 (도쿄 옛 점포): 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2017, 2018, 2019, 2020년판). 이전한 가게이며 지도는 도쿄의 옛 주소를 표시합니다.",
+    "intro_en": "Ramen Sugimoto (former Tokyo shop) appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2017, 2018, 2019, 2020 editions. The shop has relocated; the map shows its former Tokyo location.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2017,
+        2018,
+        2019,
+        2020
+      ]
+    },
+    "history_status": "relocated"
+  },
+  {
+    "id": "ramen-ichifuku",
+    "name_ja": "らぁめん 一福",
+    "name_zh": "拉面 一福",
+    "name_zh_tw": "拉麵 一福",
+    "name_ko": "라멘 이치후쿠",
+    "name_en": "Ramen Ichifuku",
+    "lat": 35.683025,
+    "lng": 139.680875,
+    "area": "渋谷",
+    "station": "初台",
+    "soup_type": "miso",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "らぁめん 一福はミシュランガイド東京の歴代ビブグルマン掲載店（2017, 2018, 2019, 2020年版）。 営業日や移転情報は来店前にご確認ください。",
+    "intro_zh": "拉面 一福曾入选《米其林指南东京》必比登（2017, 2018, 2019, 2020 年版）。 到访前请核实营业日与地址。",
+    "intro_zh_tw": "拉麵 一福曾入選《米其林指南東京》必比登（2017, 2018, 2019, 2020 年版）。 到訪前請核實營業日與地址。",
+    "intro_ko": "라멘 이치후쿠: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2017, 2018, 2019, 2020년판). 방문 전 영업일과 주소를 확인해 주세요.",
+    "intro_en": "Ramen Ichifuku appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2017, 2018, 2019, 2020 editions. Check opening days and the address before visiting.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2017,
+        2018,
+        2019,
+        2020
+      ]
+    },
+    "history_status": ""
+  },
+  {
+    "id": "men-mitsui",
+    "name_ja": "麺 みつヰ",
+    "name_zh": "面 三井",
+    "name_zh_tw": "麵 三井",
+    "name_ko": "멘 미쓰이",
+    "name_en": "Men Mitsui",
+    "lat": 35.709543,
+    "lng": 139.790331,
+    "area": "浅草・蔵前",
+    "station": "田原町",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "麺 みつヰはミシュランガイド東京の歴代ビブグルマン掲載店（2018, 2019年版）。 営業日や移転情報は来店前にご確認ください。",
+    "intro_zh": "面 三井曾入选《米其林指南东京》必比登（2018, 2019 年版）。 到访前请核实营业日与地址。",
+    "intro_zh_tw": "麵 三井曾入選《米其林指南東京》必比登（2018, 2019 年版）。 到訪前請核實營業日與地址。",
+    "intro_ko": "멘 미쓰이: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2018, 2019년판). 방문 전 영업일과 주소를 확인해 주세요.",
+    "intro_en": "Men Mitsui appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2018, 2019 editions. Check opening days and the address before visiting.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2018,
+        2019
+      ]
+    },
+    "history_status": ""
+  },
+  {
+    "id": "mendokoro-kinari",
+    "name_ja": "メンドコロ キナリ",
+    "name_zh": "面处 Kinari",
+    "name_zh_tw": "麵處 Kinari",
+    "name_ko": "멘도코로 키나리",
+    "name_en": "Mendokoro Kinari",
+    "lat": 35.705663,
+    "lng": 139.686173,
+    "area": "中野",
+    "station": "東中野",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "メンドコロ キナリはミシュランガイド東京の歴代ビブグルマン掲載店（2018, 2019年版）。 営業日や移転情報は来店前にご確認ください。",
+    "intro_zh": "面处 Kinari曾入选《米其林指南东京》必比登（2018, 2019 年版）。 到访前请核实营业日与地址。",
+    "intro_zh_tw": "麵處 Kinari曾入選《米其林指南東京》必比登（2018, 2019 年版）。 到訪前請核實營業日與地址。",
+    "intro_ko": "멘도코로 키나리: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2018, 2019년판). 방문 전 영업일과 주소를 확인해 주세요.",
+    "intro_en": "Mendokoro Kinari appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2018, 2019 editions. Check opening days and the address before visiting.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2018,
+        2019
+      ]
+    },
+    "history_status": ""
+  },
+  {
+    "id": "mendokoro-shinohara",
+    "name_ja": "麺処 篠はら",
+    "name_zh": "面处 筱原",
+    "name_zh_tw": "麵處 篠原",
+    "name_ko": "멘도코로 시노하라",
+    "name_en": "Mendokoro Shinohara",
+    "lat": 35.73303,
+    "lng": 139.702208,
+    "area": "池袋",
+    "station": "要町",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "麺処 篠はらはミシュランガイド東京の歴代ビブグルマン掲載店（2017, 2018年版）。 閉店した店舗の記録です。地図は旧店舗所在地を示します。",
+    "intro_zh": "面处 筱原曾入选《米其林指南东京》必比登（2017, 2018 年版）。 此店已闭店；地图保留原址用于历史记录。",
+    "intro_zh_tw": "麵處 篠原曾入選《米其林指南東京》必比登（2017, 2018 年版）。 此店已閉店；地圖保留原址作歷史記錄。",
+    "intro_ko": "멘도코로 시노하라: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2017, 2018년판). 폐점한 가게의 기록이며 지도는 옛 주소를 표시합니다.",
+    "intro_en": "Mendokoro Shinohara appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2017, 2018 editions. This location has closed; the map preserves its former address.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2017,
+        2018
+      ]
+    },
+    "history_status": "closed"
+  },
+  {
+    "id": "chukasoba-shinagawa",
+    "name_ja": "中華そば しながわ",
+    "name_zh": "中华荞麦 品川",
+    "name_zh_tw": "中華蕎麥 品川",
+    "name_ko": "주카소바 시나가와",
+    "name_en": "Chukasoba Shinagawa",
+    "lat": 35.73032,
+    "lng": 139.698829,
+    "area": "池袋",
+    "station": "要町",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "中華そば しながわはミシュランガイド東京の歴代ビブグルマン掲載店（2015, 2016, 2017, 2018年版）。 営業日や移転情報は来店前にご確認ください。",
+    "intro_zh": "中华荞麦 品川曾入选《米其林指南东京》必比登（2015, 2016, 2017, 2018 年版）。 到访前请核实营业日与地址。",
+    "intro_zh_tw": "中華蕎麥 品川曾入選《米其林指南東京》必比登（2015, 2016, 2017, 2018 年版）。 到訪前請核實營業日與地址。",
+    "intro_ko": "주카소바 시나가와: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2015, 2016, 2017, 2018년판). 방문 전 영업일과 주소를 확인해 주세요.",
+    "intro_en": "Chukasoba Shinagawa appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2015, 2016, 2017, 2018 editions. Check opening days and the address before visiting.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2015,
+        2016,
+        2017,
+        2018
+      ]
+    },
+    "history_status": ""
+  },
+  {
+    "id": "men-edoya",
+    "name_ja": "麺 えどや",
+    "name_zh": "面 江户屋",
+    "name_zh_tw": "麵 江戶屋",
+    "name_ko": "멘 에도야",
+    "name_en": "Men Edoya",
+    "lat": 35.731351,
+    "lng": 139.881169,
+    "area": "江東・江戸川",
+    "station": "小岩",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "麺 えどやはミシュランガイド東京の歴代ビブグルマン掲載店（2015, 2016, 2017年版）。 営業日や移転情報は来店前にご確認ください。",
+    "intro_zh": "面 江户屋曾入选《米其林指南东京》必比登（2015, 2016, 2017 年版）。 到访前请核实营业日与地址。",
+    "intro_zh_tw": "麵 江戶屋曾入選《米其林指南東京》必比登（2015, 2016, 2017 年版）。 到訪前請核實營業日與地址。",
+    "intro_ko": "멘 에도야: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2015, 2016, 2017년판). 방문 전 영업일과 주소를 확인해 주세요.",
+    "intro_en": "Men Edoya appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2015, 2016, 2017 editions. Check opening days and the address before visiting.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2015,
+        2016,
+        2017
+      ]
+    },
+    "history_status": ""
+  },
+  {
+    "id": "kojitsu",
+    "name_ja": "好日",
+    "name_zh": "好日",
+    "name_zh_tw": "好日",
+    "name_ko": "코지쓰",
+    "name_en": "Kojitsu",
+    "lat": 35.705339,
+    "lng": 139.684007,
+    "area": "中野",
+    "station": "東中野",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "好日はミシュランガイド東京の歴代ビブグルマン掲載店（2015, 2016, 2017年版）。 営業日や移転情報は来店前にご確認ください。",
+    "intro_zh": "好日曾入选《米其林指南东京》必比登（2015, 2016, 2017 年版）。 到访前请核实营业日与地址。",
+    "intro_zh_tw": "好日曾入選《米其林指南東京》必比登（2015, 2016, 2017 年版）。 到訪前請核實營業日與地址。",
+    "intro_ko": "코지쓰: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2015, 2016, 2017년판). 방문 전 영업일과 주소를 확인해 주세요.",
+    "intro_en": "Kojitsu appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2015, 2016, 2017 editions. Check opening days and the address before visiting.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2015,
+        2016,
+        2017
+      ]
+    },
+    "history_status": ""
+  },
+  {
+    "id": "bum-bun-blau-cafe",
+    "name_ja": "ブンブン ブラウ カフェ",
+    "name_zh": "BumBunBlauCafe",
+    "name_zh_tw": "BumBunBlauCafe",
+    "name_ko": "분분 블라우 카페",
+    "name_en": "BumBunBlauCafe",
+    "lat": 35.60597,
+    "lng": 139.70422,
+    "area": "品川・大森",
+    "station": "旗の台",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "ブンブン ブラウ カフェはミシュランガイド東京の歴代ビブグルマン掲載店（2015, 2016, 2017年版）。 閉店した店舗の記録です。地図は旧店舗所在地を示します。",
+    "intro_zh": "BumBunBlauCafe曾入选《米其林指南东京》必比登（2015, 2016, 2017 年版）。 此店已闭店；地图保留原址用于历史记录。",
+    "intro_zh_tw": "BumBunBlauCafe曾入選《米其林指南東京》必比登（2015, 2016, 2017 年版）。 此店已閉店；地圖保留原址作歷史記錄。",
+    "intro_ko": "분분 블라우 카페: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2015, 2016, 2017년판). 폐점한 가게의 기록이며 지도는 옛 주소를 표시합니다.",
+    "intro_en": "BumBunBlauCafe appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2015, 2016, 2017 editions. This location has closed; the map preserves its former address.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2015,
+        2016,
+        2017
+      ]
+    },
+    "history_status": "closed"
+  },
+  {
+    "id": "tsutanoha",
+    "name_ja": "蔦の葉",
+    "name_zh": "茑之叶",
+    "name_zh_tw": "蔦之葉",
+    "name_ko": "쓰타노하",
+    "name_en": "Tsutanoha",
+    "lat": 35.737385,
+    "lng": 139.733625,
+    "area": "大塚",
+    "station": "庚申塚",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "蔦の葉はミシュランガイド東京の歴代ビブグルマン掲載店（2016年版）。 営業状況は未確認。地図は資料に記載された所在地です。",
+    "intro_zh": "茑之叶曾入选《米其林指南东京》必比登（2016 年版）。 营业状态待确认；地图采用历史资料中的位置。",
+    "intro_zh_tw": "蔦之葉曾入選《米其林指南東京》必比登（2016 年版）。 營業狀態待確認；地圖採用歷史資料中的位置。",
+    "intro_ko": "쓰타노하: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2016년판). 영업 여부는 미확인이며 지도는 기록에 남은 주소입니다.",
+    "intro_en": "Tsutanoha appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2016 editions. Operating status is unconfirmed; the map uses the documented address.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2016
+      ]
+    },
+    "history_status": "uncertain"
+  },
+  {
+    "id": "harimazaka-morizumi",
+    "name_ja": "播磨坂 もりずみ",
+    "name_zh": "播磨坂 森住",
+    "name_zh_tw": "播磨坂 森住",
+    "name_ko": "하리마자카 모리즈미",
+    "name_en": "Harimazaka Morizumi",
+    "lat": 35.716981,
+    "lng": 139.744084,
+    "area": "本郷・水道橋",
+    "station": "茗荷谷",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "播磨坂 もりずみはミシュランガイド東京の歴代ビブグルマン掲載店（2015, 2016年版）。 営業状況は未確認。地図は資料に記載された所在地です。",
+    "intro_zh": "播磨坂 森住曾入选《米其林指南东京》必比登（2015, 2016 年版）。 营业状态待确认；地图采用历史资料中的位置。",
+    "intro_zh_tw": "播磨坂 森住曾入選《米其林指南東京》必比登（2015, 2016 年版）。 營業狀態待確認；地圖採用歷史資料中的位置。",
+    "intro_ko": "하리마자카 모리즈미: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2015, 2016년판). 영업 여부는 미확인이며 지도는 기록에 남은 주소입니다.",
+    "intro_en": "Harimazaka Morizumi appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2015, 2016 editions. Operating status is unconfirmed; the map uses the documented address.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2015,
+        2016
+      ]
+    },
+    "history_status": "uncertain"
+  },
+  {
+    "id": "chukasobaya-ito",
+    "name_ja": "中華そば屋 伊藤",
+    "name_zh": "中华荞麦屋 伊藤",
+    "name_zh_tw": "中華蕎麥屋 伊藤",
+    "name_ko": "주카소바야 이토",
+    "name_en": "Chukasobaya Ito",
+    "lat": 35.763241,
+    "lng": 139.745959,
+    "area": "王子・赤羽",
+    "station": "王子神谷",
+    "soup_type": "gyokai",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "中華そば屋 伊藤はミシュランガイド東京の歴代ビブグルマン掲載店（2015, 2016年版）。 営業日や移転情報は来店前にご確認ください。",
+    "intro_zh": "中华荞麦屋 伊藤曾入选《米其林指南东京》必比登（2015, 2016 年版）。 到访前请核实营业日与地址。",
+    "intro_zh_tw": "中華蕎麥屋 伊藤曾入選《米其林指南東京》必比登（2015, 2016 年版）。 到訪前請核實營業日與地址。",
+    "intro_ko": "주카소바야 이토: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2015, 2016년판). 방문 전 영업일과 주소를 확인해 주세요.",
+    "intro_en": "Chukasobaya Ito appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2015, 2016 editions. Check opening days and the address before visiting.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2015,
+        2016
+      ]
+    },
+    "history_status": ""
+  }
+]

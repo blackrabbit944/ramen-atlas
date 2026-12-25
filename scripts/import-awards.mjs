@@ -19,13 +19,11 @@ const knownIds = new Set(
 );
 for (const [id, row] of Object.entries(awards)) {
   if (!knownIds.has(id)) throw new Error(`Unknown production shop: ${id}`);
+  // An entirely empty five-language record explicitly clears a withdrawn award claim.
+  if (fields.some((field) => row?.[field] === '') && fields.some((field) => row?.[field] !== ''))
+    throw new Error(`Partially empty award record: ${id}`);
   for (const field of fields) {
-    if (
-      typeof row?.[field] !== 'string' ||
-      !row[field].trim() ||
-      row[field].length > 4000 ||
-      row[field].includes('\0')
-    )
+    if (typeof row?.[field] !== 'string' || row[field].length > 4000 || row[field].includes('\0'))
       throw new Error(`Invalid ${field}: ${id}`);
   }
 }

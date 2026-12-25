@@ -12,7 +12,8 @@
     "test": "playwright test",
     "check": "npm run build && npm test",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "setup:production": "node scripts/setup.mjs && npm run db:migrate && node scripts/import-shops.mjs db/seed-300.json --local && node scripts/import-michelin-history.mjs --local"
   },
   "dependencies": {
     "better-auth": "^1.7.32",

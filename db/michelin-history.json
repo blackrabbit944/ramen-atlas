@@ -1,0 +1,1588 @@
+{
+  "reviewed_at": "2026-12-25",
+  "edition_range": [
+    2015,
+    2026
+  ],
+  "note": "Guide edition years, not announcement years. Highest historical tier; Bib membership includes former starred shops only in their Bib years. Branches remain distinct. Historical locations may be closed or relocated.",
+  "shops": [
+    {
+      "id": "haruchan",
+      "name_ja": "銀座はるちゃんラーメン",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2026
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "ginza-hachigou",
+      "name_ja": "銀座 八五",
+      "michelin_years": {
+        "star": [
+          2022,
+          2023
+        ],
+        "bib_gourmand": [
+          2020,
+          2021,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "star",
+      "history_status": ""
+    },
+    {
+      "id": "asama",
+      "name_ja": "手打ち あさま",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2026
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "shinjiko-shijimi-chukasoba-kohaku",
+      "name_ja": "宍道湖しじみ中華蕎麦 琥珀",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "jiku",
+      "name_ja": "塩そば 時空",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2025,
+          2026
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "nakiryu",
+      "name_ja": "創作麺工房 鳴龍",
+      "michelin_years": {
+        "star": [
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023
+        ],
+        "bib_gourmand": [
+          2016,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "star",
+      "history_status": ""
+    },
+    {
+      "id": "hakodate-shio-ramen-goryokaku",
+      "name_ja": "函館塩ラーメン 五稜郭",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2025,
+          2026
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html",
+        "https://kaiten-heiten.com/ramen-goryokaku/"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": "relocated",
+      "status_note": "Ogikubo closed 2026-04-05; moved to Hakodate. Tokyo map retains old location. Current guide list has 15 active Tokyo shops; 2026 edition had 16."
+    },
+    {
+      "id": "shinasoba-yakumo",
+      "name_ja": "八雲",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "iruca-tokyo-roppongi",
+      "name_ja": "入鹿TOKYO",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "sasaki",
+      "name_ja": "佐々木製麺所",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "ramenya-toy-box",
+      "name_ja": "ラーメン屋 トイ・ボックス",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "there-is-ramen",
+      "name_ja": "there is ramen",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "ramen-break-beats",
+      "name_ja": "Ramen Break Beats",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "ramen-matsui",
+      "name_ja": "RAMEN MATSUI",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2025,
+          2026
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "japanese-ramen-gokan",
+      "name_ja": "Japanese Ramen 五感",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "homemade-ramen-muginae",
+      "name_ja": "Homemade Ramen 麦苗",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "chukasoba-kotetsu",
+      "name_ja": "中華そば こてつ",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "haruchan-ramen",
+      "name_ja": "はるちゃんラーメン",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "soba-house-konjiki-hototogisu",
+      "name_ja": "SOBAHOUSE 金色不如帰",
+      "michelin_years": {
+        "star": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2023
+        ],
+        "bib_gourmand": [
+          2015,
+          2016,
+          2017,
+          2018,
+          2024,
+          2025
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "star",
+      "history_status": ""
+    },
+    {
+      "id": "seijo-seika",
+      "name_ja": "成城青果",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2022,
+          2023,
+          2024
+        ]
+      },
+      "missing_from_seed": true,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html",
+        "https://tabelog.com/tokyo/A1318/A131809/13247939/"
+      ],
+      "tier": "bib_gourmand",
+      "location_source": "https://tabelog.com/tokyo/A1318/A131809/13247939/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "南烏山3-1-11 芦花パークヒル 1F",
+        "addressLocality": "世田谷区",
+        "addressRegion": "東京都",
+        "postalCode": "1570062",
+        "addressCountry": "JP"
+      },
+      "history_status": ""
+    },
+    {
+      "id": "chukasoba-nishino",
+      "name_ja": "中華蕎麦 にし乃",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "soshigaya-nanachome-shokudo",
+      "name_ja": "世田谷中華そば 祖師谷七丁目食堂",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2022,
+          2023,
+          2024
+        ]
+      },
+      "missing_from_seed": true,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html",
+        "https://tabelog.com/tokyo/A1318/A131814/13251905/",
+        "https://norman.jp/ramen/sosigayananachomesyokudo/"
+      ],
+      "tier": "bib_gourmand",
+      "location_source": "https://tabelog.com/tokyo/A1318/A131814/13251905/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "祖師谷1-9-14",
+        "addressLocality": "世田谷区",
+        "addressRegion": "東京都",
+        "postalCode": "1570072",
+        "addressCountry": "JP"
+      },
+      "history_status": "closed"
+    },
+    {
+      "id": "king-seimen",
+      "name_ja": "キング製麺",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2021,
+          2022,
+          2023,
+          2024
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "ramen-nijubunnoichi",
+      "name_ja": "RAMEN にじゅうぶんのいち",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024
+        ]
+      },
+      "missing_from_seed": true,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html",
+        "https://tabelog.com/tokyo/A1324/A132401/13147594/"
+      ],
+      "tier": "bib_gourmand",
+      "location_source": "https://tabelog.com/tokyo/A1324/A132401/13147594/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "東尾久2-19-10 西脇ビル 1F",
+        "addressLocality": "荒川区",
+        "addressRegion": "東京都",
+        "postalCode": "1160012",
+        "addressCountry": "JP"
+      },
+      "history_status": ""
+    },
+    {
+      "id": "menson-rage",
+      "name_ja": "麺尊 RAGE",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "jinbocho-kurosu",
+      "name_ja": "神保町黒須",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2021,
+          2022,
+          2023
+        ]
+      },
+      "missing_from_seed": true,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html",
+        "https://tabelog.com/tokyo/A1301/A130101/13201888/"
+      ],
+      "tier": "bib_gourmand",
+      "location_source": "https://tabelog.com/tokyo/A1301/A130101/13201888/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "神田神保町3-1-19",
+        "addressLocality": "千代田区",
+        "addressRegion": "東京都",
+        "postalCode": "1010051",
+        "addressCountry": "JP"
+      },
+      "history_status": "closed"
+    },
+    {
+      "id": "kissui-hananoren",
+      "name_ja": "生粋 花のれん",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2021,
+          2022,
+          2023
+        ]
+      },
+      "missing_from_seed": true,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html",
+        "https://tabelog.com/tokyo/A1323/A132302/13184374/"
+      ],
+      "tier": "bib_gourmand",
+      "location_source": "https://tabelog.com/tokyo/A1323/A132302/13184374/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "大塚3-5-4 茗荷谷ハイツ 1Ｆ",
+        "addressLocality": "文京区",
+        "addressRegion": "東京都",
+        "postalCode": "1120012",
+        "addressCountry": "JP"
+      },
+      "history_status": ""
+    },
+    {
+      "id": "nonokura",
+      "name_ja": "手打ち式超多加水麺 ののくら",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2023
+        ]
+      },
+      "missing_from_seed": true,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html",
+        "https://tabelog.com/tokyo/A1324/A132403/13215713/"
+      ],
+      "tier": "bib_gourmand",
+      "location_source": "https://tabelog.com/tokyo/A1324/A132403/13215713/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "亀有3-11-11 マーベラス大協ビル 1F",
+        "addressLocality": "葛飾区",
+        "addressRegion": "東京都",
+        "postalCode": "1250061",
+        "addressCountry": "JP"
+      },
+      "history_status": "closed"
+    },
+    {
+      "id": "chukasoba-sawa",
+      "name_ja": "中華そば さわ",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2023
+        ]
+      },
+      "missing_from_seed": true,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html",
+        "https://tabelog.com/tokyo/A1322/A132203/13229011/"
+      ],
+      "tier": "bib_gourmand",
+      "location_source": "https://tabelog.com/tokyo/A1322/A132203/13229011/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "中板橋25-14",
+        "addressLocality": "板橋区",
+        "addressRegion": "東京都",
+        "postalCode": "1730016",
+        "addressCountry": "JP"
+      },
+      "history_status": "closed"
+    },
+    {
+      "id": "menya-sign",
+      "name_ja": "麺屋 彩音",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2022
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "chukasoba-horikawa",
+      "name_ja": "中華そば 堀川",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2022
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "ramen-koike",
+      "name_ja": "らぁめん小池",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "neiroya",
+      "name_ja": "ねいろ屋",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2021,
+          2022
+        ]
+      },
+      "missing_from_seed": true,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html",
+        "https://tabelog.com/tokyo/A1319/A131906/13137420/"
+      ],
+      "tier": "bib_gourmand",
+      "location_source": "https://tabelog.com/tokyo/A1319/A131906/13137420/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "天沼3-6-24",
+        "addressLocality": "杉並区",
+        "addressRegion": "東京都",
+        "postalCode": "1670032",
+        "addressCountry": "JP"
+      },
+      "history_status": ""
+    },
+    {
+      "id": "junteuchi-men-to-mirai",
+      "name_ja": "純手打ち 麺と未来",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2020,
+          2021
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "chukasoba-mitsufuji",
+      "name_ja": "中華蕎麦 三藤",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021
+        ]
+      },
+      "missing_from_seed": true,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html",
+        "https://tabelog.com/tokyo/A1317/A131703/13168430/"
+      ],
+      "tier": "bib_gourmand",
+      "location_source": "https://tabelog.com/tokyo/A1317/A131703/13168430/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "緑が丘1-14-2",
+        "addressLocality": "目黒区",
+        "addressRegion": "東京都",
+        "postalCode": "1520034",
+        "addressCountry": "JP"
+      },
+      "history_status": ""
+    },
+    {
+      "id": "kanekitchen-noodle",
+      "name_ja": "カネキッチン ヌードル",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2019,
+          2020,
+          2021
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "mendokoro-bigiya",
+      "name_ja": "麺処 びぎ屋",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "nishiogito",
+      "name_ja": "西荻燈",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2020
+        ]
+      },
+      "missing_from_seed": true,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html",
+        "https://tabelog.com/tokyo/A1319/A131907/13226950/",
+        "https://kichinavi.net/nishiogitoh/"
+      ],
+      "tier": "bib_gourmand",
+      "location_source": "https://tabelog.com/tokyo/A1319/A131907/13226950/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "西荻南3-15-9 GSハイム B1F",
+        "addressLocality": "杉並区",
+        "addressRegion": "東京都",
+        "postalCode": "1670053",
+        "addressCountry": "JP"
+      },
+      "history_status": "closed"
+    },
+    {
+      "id": "ranchu",
+      "name_ja": "中華蕎麦 蘭鋳",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2019,
+          2020
+        ]
+      },
+      "missing_from_seed": true,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html",
+        "https://tabelog.com/tokyo/A1319/A131903/13113532/"
+      ],
+      "tier": "bib_gourmand",
+      "location_source": "https://tabelog.com/tokyo/A1319/A131903/13113532/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "堀ノ内2-13-13",
+        "addressLocality": "杉並区",
+        "addressRegion": "東京都",
+        "postalCode": "1660013",
+        "addressCountry": "JP"
+      },
+      "history_status": "uncertain"
+    },
+    {
+      "id": "ramen-yamaguchi",
+      "name_ja": "らぁ麺やまぐち",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "ramen-sugimoto",
+      "name_ja": "らぁ麺 すぎ本",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2017,
+          2018,
+          2019,
+          2020
+        ]
+      },
+      "missing_from_seed": true,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html",
+        "https://tabelog.com/tokyo/A1321/A132104/13163409/"
+      ],
+      "tier": "bib_gourmand",
+      "location_source": "https://tabelog.com/tokyo/A1321/A132104/13163409/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "鷺宮4-2-3",
+        "addressLocality": "中野区",
+        "addressRegion": "東京都",
+        "postalCode": "1650032",
+        "addressCountry": "JP"
+      },
+      "history_status": "relocated"
+    },
+    {
+      "id": "ramen-ichifuku",
+      "name_ja": "らぁめん 一福",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2017,
+          2018,
+          2019,
+          2020
+        ]
+      },
+      "missing_from_seed": true,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html",
+        "https://tabelog.com/tokyo/A1318/A131807/13004351/"
+      ],
+      "tier": "bib_gourmand",
+      "location_source": "https://tabelog.com/tokyo/A1318/A131807/13004351/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "本町2-17-14 小泉ビル 1F",
+        "addressLocality": "渋谷区",
+        "addressRegion": "東京都",
+        "postalCode": "1510071",
+        "addressCountry": "JP"
+      },
+      "history_status": ""
+    },
+    {
+      "id": "ramen-gottsu",
+      "name_ja": "RAMEN GOTTSU",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "japanese-soba-noodles-tsuta",
+      "name_ja": "Japanese Soba Noodles 蔦",
+      "michelin_years": {
+        "star": [
+          2016,
+          2017,
+          2018,
+          2019
+        ],
+        "bib_gourmand": [
+          2015
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "star",
+      "history_status": ""
+    },
+    {
+      "id": "menya-kintoki",
+      "name_ja": "麺や 金時",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2015,
+          2016,
+          2017,
+          2018,
+          2019
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "menya-ishin",
+      "name_ja": "麺や 維新",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2015,
+          2016,
+          2017,
+          2018,
+          2019
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "men-mitsui",
+      "name_ja": "麺 みつヰ",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2018,
+          2019
+        ]
+      },
+      "missing_from_seed": true,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html",
+        "https://tabelog.com/tokyo/A1311/A131102/13284327/"
+      ],
+      "tier": "bib_gourmand",
+      "location_source": "https://tabelog.com/tokyo/A1311/A131102/13284327/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "寿2-9-15",
+        "addressLocality": "台東区",
+        "addressRegion": "東京都",
+        "postalCode": "1110042",
+        "addressCountry": "JP"
+      },
+      "history_status": ""
+    },
+    {
+      "id": "mendokoro-kinari",
+      "name_ja": "メンドコロ キナリ",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2018,
+          2019
+        ]
+      },
+      "missing_from_seed": true,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html",
+        "https://tabelog.com/tokyo/A1319/A131901/13221001/"
+      ],
+      "tier": "bib_gourmand",
+      "location_source": "https://tabelog.com/tokyo/A1319/A131901/13221001/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "東中野1-51-4 大総ビル 1F",
+        "addressLocality": "中野区",
+        "addressRegion": "東京都",
+        "postalCode": "1640003",
+        "addressCountry": "JP"
+      },
+      "history_status": ""
+    },
+    {
+      "id": "ramen-yamaguchi-ratshiki",
+      "name_ja": "らぁ麺やまぐち辣式",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2017,
+          2018,
+          2019
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "mendokoro-shinohara",
+      "name_ja": "麺処 篠はら",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2017,
+          2018
+        ]
+      },
+      "missing_from_seed": true,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html",
+        "https://tabelog.com/tokyo/A1322/A132202/13188419/"
+      ],
+      "tier": "bib_gourmand",
+      "location_source": "https://tabelog.com/tokyo/A1322/A132202/13188419/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "池袋3-1-4",
+        "addressLocality": "豊島区",
+        "addressRegion": "東京都",
+        "postalCode": "1700014",
+        "addressCountry": "JP"
+      },
+      "history_status": "closed"
+    },
+    {
+      "id": "menya-shichisai",
+      "name_ja": "麺や 七彩",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2017,
+          2018
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "menya-sakamoto-01",
+      "name_ja": "麵屋坂本01",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2018
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "motenashi-kuroki",
+      "name_ja": "饗 くろ㐂",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2017,
+          2018
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "chukasoba-tagano",
+      "name_ja": "中華そば 多賀野",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2015,
+          2016,
+          2017,
+          2018
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "chukasoba-shinagawa",
+      "name_ja": "中華そば しながわ",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2015,
+          2016,
+          2017,
+          2018
+        ]
+      },
+      "missing_from_seed": true,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html",
+        "https://tabelog.com/tokyo/A1322/A132202/13157559/"
+      ],
+      "tier": "bib_gourmand",
+      "location_source": "https://tabelog.com/tokyo/A1322/A132202/13157559/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "西池袋4-19-14",
+        "addressLocality": "豊島区",
+        "addressRegion": "東京都",
+        "postalCode": "1710021",
+        "addressCountry": "JP"
+      },
+      "history_status": ""
+    },
+    {
+      "id": "due-italian-ichigaya-honten",
+      "name_ja": "黄金の塩らぁ麺 ドゥエイタリアン",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2015,
+          2016,
+          2017
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "men-edoya",
+      "name_ja": "麺 えどや",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2015,
+          2016,
+          2017
+        ]
+      },
+      "missing_from_seed": true,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html",
+        "https://tabelog.com/tokyo/A1312/A131204/13045131/"
+      ],
+      "tier": "bib_gourmand",
+      "location_source": "https://tabelog.com/tokyo/A1312/A131204/13045131/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "南小岩6-30-6",
+        "addressLocality": "江戸川区",
+        "addressRegion": "東京都",
+        "postalCode": "1330056",
+        "addressCountry": "JP"
+      },
+      "history_status": ""
+    },
+    {
+      "id": "ginza-kagari-honten",
+      "name_ja": "銀座 篝",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2016,
+          2017
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "kojitsu",
+      "name_ja": "好日",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2015,
+          2016,
+          2017
+        ]
+      },
+      "missing_from_seed": true,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html",
+        "https://tabelog.com/tokyo/A1319/A131901/13001033/"
+      ],
+      "tier": "bib_gourmand",
+      "location_source": "https://tabelog.com/tokyo/A1319/A131901/13001033/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "東中野1-53-7 ＭＫハウス 1Ｆ",
+        "addressLocality": "中野区",
+        "addressRegion": "東京都",
+        "postalCode": "1640003",
+        "addressCountry": "JP"
+      },
+      "history_status": ""
+    },
+    {
+      "id": "miso-mendokoro-hanamichian-nogata-honten",
+      "name_ja": "味噌麺処 花道",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2016,
+          2017
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "chukasoba-aoba-nakano-honten",
+      "name_ja": "中華そば 青葉",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2015,
+          2016,
+          2017
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "bum-bun-blau-cafe",
+      "name_ja": "ブンブン ブラウ カフェ",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2015,
+          2016,
+          2017
+        ]
+      },
+      "missing_from_seed": true,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html",
+        "https://tabelog.com/tokyo/A1317/A131712/13260397/"
+      ],
+      "tier": "bib_gourmand",
+      "location_source": "https://tabelog.com/tokyo/A1317/A131712/13260397/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "旗の台2-7-3",
+        "addressLocality": "品川区",
+        "addressRegion": "東京都",
+        "postalCode": "1420064",
+        "addressCountry": "JP"
+      },
+      "history_status": "closed"
+    },
+    {
+      "id": "mugi-to-olive-ginza-honten",
+      "name_ja": "むぎとオリーブ 銀座店",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2015,
+          2016,
+          2017
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "soranoiro-artisan-noodles",
+      "name_ja": "SORANOIRO",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2015,
+          2016,
+          2017
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "men-sakedokoro-burari",
+      "name_ja": "麺酒処ぶらり",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2015,
+          2016
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "tsutanoha",
+      "name_ja": "蔦の葉",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2016
+        ]
+      },
+      "missing_from_seed": true,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html",
+        "https://tabelog.com/tokyo/A1322/A132201/13169477/"
+      ],
+      "tier": "bib_gourmand",
+      "location_source": "https://tabelog.com/tokyo/A1322/A132201/13169477/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "巣鴨4-24-6 富士ビル 1F",
+        "addressLocality": "豊島区",
+        "addressRegion": "東京都",
+        "postalCode": "1700002",
+        "addressCountry": "JP"
+      },
+      "history_status": "uncertain"
+    },
+    {
+      "id": "jikaseimen-ito-ginza",
+      "name_ja": "自家製麺 伊藤 銀座店",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2015,
+          2016
+        ]
+      },
+      "missing_from_seed": false,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html"
+      ],
+      "tier": "bib_gourmand",
+      "history_status": ""
+    },
+    {
+      "id": "harimazaka-morizumi",
+      "name_ja": "播磨坂 もりずみ",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2015,
+          2016
+        ]
+      },
+      "missing_from_seed": true,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html",
+        "https://tabelog.com/tokyo/A1323/A132302/13161529/"
+      ],
+      "tier": "bib_gourmand",
+      "location_source": "https://tabelog.com/tokyo/A1323/A132302/13161529/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "小石川4-15-13 HARIMAZAKAビル 1F",
+        "addressLocality": "文京区",
+        "addressRegion": "東京都",
+        "postalCode": "1120002",
+        "addressCountry": "JP"
+      },
+      "history_status": "uncertain"
+    },
+    {
+      "id": "chukasobaya-ito",
+      "name_ja": "中華そば屋 伊藤",
+      "michelin_years": {
+        "star": [],
+        "bib_gourmand": [
+          2015,
+          2016
+        ]
+      },
+      "missing_from_seed": true,
+      "sources": [
+        "https://ikemen3.blog.jp/archives/1083040678.html",
+        "https://tabelog.com/tokyo/A1323/A132304/13008779/"
+      ],
+      "tier": "bib_gourmand",
+      "location_source": "https://tabelog.com/tokyo/A1323/A132304/13008779/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "豊島4-5-3",
+        "addressLocality": "北区",
+        "addressRegion": "東京都",
+        "postalCode": "1140003",
+        "addressCountry": "JP"
+      },
+      "history_status": ""
+    }
+  ],
+  "counts": {
+    "star": 4,
+    "bib_union": 69,
+    "original_seed": 304,
+    "added": 23,
+    "total": 327,
+    "bib_by_year": {
+      "2015": 22,
+      "2016": 27,
+      "2017": 27,
+      "2018": 24,
+      "2019": 21,
+      "2020": 20,
+      "2021": 18,
+      "2022": 18,
+      "2023": 18,
+      "2024": 19,
+      "2025": 17,
+      "2026": 16
+    }
+  },
+  "cross_checks": [
+    "https://wpb.shueisha.co.jp/news/lifestyle/20150114-41897/",
+    "https://www.takumen.com/magazines/michelintokyo-2016",
+    "https://www.danshihack.com/2020/12/09/junp/ramen-michelin-2021.html",
+    "https://www.xn--e-3e2b.com/tokyo/michelin2024_tokyo_ramen_b/",
+    "https://guide.michelin.com/jp/ja/article/michelin-guide-ceremony/michelin-guide-tokyo-2026-bib-gourmand",
+    "https://www.xn--e-3e2b.com/tokyo/michelin2026_tokyo_ramen/"
+  ],
+  "legacy_michelin_claims_removed": [
+    "tsukemen-kinryu",
+    "kazuya",
+    "harukiya-ogikubo-honten",
+    "junteuchi-daruma",
+    "e-chan-shokudo",
+    "ramen-kajiwara",
+    "chukasoba-katsumoto",
+    "chukasoba-nishikawa",
+    "ramen-tenjinshita-daiki"
+  ]
+}

@@ -25,6 +25,9 @@ export interface Shop {
   checkin_photo_url: string | null;
   price_band: number;
   michelin: 'none' | 'bib_gourmand' | 'star';
+  tier: 'none' | 'bib_gourmand' | 'star';
+  michelin_years: { star: number[]; bib_gourmand: number[] };
+  history_status: '' | 'closed' | 'relocated' | 'uncertain';
   average_rating: number | null;
   checkin_count: number;
   rating_count: number;

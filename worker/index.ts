@@ -37,6 +37,10 @@ const shopSelect = `SELECT s.*, ${checkinPhoto},
   (SELECT mine.rating FROM checkins mine WHERE mine.shop_id=s.id AND mine.user_id=? ORDER BY mine.created_at DESC,mine.id DESC LIMIT 1) AS my_rating
   FROM shops s LEFT JOIN checkins c ON c.shop_id=s.id AND ${latestRating}`;
 const viewerBindings = (userId: string | null) => [userId, userId, userId];
+const serializeShop = (shop: Record<string, unknown>) => ({
+  ...shop,
+  michelin_years: JSON.parse(String(shop.michelin_years || '{"star":[],"bib_gourmand":[]}')),
+});
 async function publicMap(env: Env, username: string, viewer: string | null = null) {
   const user = await env.DB.prepare('SELECT username FROM users WHERE username=? COLLATE NOCASE')
     .bind(username)
@@ -50,7 +54,12 @@ async function publicMap(env: Env, username: string, viewer: string | null = nul
   const total = await env.DB.prepare('SELECT COUNT(*) AS count FROM shops').first<{
     count: number;
   }>();
-  return { user, shops, visited: shops.length, target: total?.count ?? 0 };
+  return {
+    user,
+    shops: shops.map(serializeShop),
+    visited: shops.length,
+    target: total?.count ?? 0,
+  };
 }
 async function cappedBody(request: Request, limit: number) {
   if (Number(request.headers.get('Content-Length')) > limit)
@@ -110,7 +119,7 @@ async function handle(request: Request, env: Env): Promise<Response> {
       .bind(...viewerBindings(session?.user.id ?? null), ...values)
       .all();
     const areas = await env.DB.prepare('SELECT DISTINCT area FROM shops ORDER BY area').all();
-    return json({ shops: results, areas: areas.results.map((a) => a.area) });
+    return json({ shops: results.map(serializeShop), areas: areas.results.map((a) => a.area) });
   }
   const shopMatch = path.match(/^\/api\/shops\/([^/]+)$/);
   if (shopMatch && request.method === 'GET') {
@@ -149,7 +158,7 @@ async function handle(request: Request, env: Env): Promise<Response> {
           .first()
       : null;
     return json({
-      shop,
+      shop: serializeShop(shop),
       resources,
       avg: shop.average_rating,
       count: shop.rating_count,
@@ -167,7 +176,7 @@ async function handle(request: Request, env: Env): Promise<Response> {
     )
       .bind(...viewerBindings(session.user.id), session.user.id)
       .all();
-    return json({ shops: results });
+    return json({ shops: results.map(serializeShop) });
   }
   if (path === '/api/wants' && ['POST', 'DELETE'].includes(request.method)) {
     if (request.headers.get('Origin') !== new URL(env.BETTER_AUTH_URL).origin)

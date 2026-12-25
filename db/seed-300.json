@@ -17,7 +17,22 @@
     "intro_zh_tw": "法餐出身主廚打造的名店，不加醬汁僅靠鴨肉與生火腿熬出金黃澄澈高湯。",
     "intro_ko": "프렌치 셰프가 타레 없이 오리와 생햄으로 뽑아낸 황금빛 콘소메 중화소바의 정점.",
     "intro_en": "A French-trained chef crafts a tare-free golden consommé ramen layered with duck, cured ham, and kombu umami.",
-    "id": "ginza-hachigou"
+    "id": "ginza-hachigou",
+    "tier": "star",
+    "michelin_years": {
+      "star": [
+        2022,
+        2023
+      ],
+      "bib_gourmand": [
+        2020,
+        2021,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "SOBAHOUSE 金色不如帰",
@@ -37,7 +52,26 @@
     "intro_zh_tw": "蛤蜊與真鯛清湯交織松露和牛肝菌幽香，風味層次宛如法式料理的鹽味拉麵。",
     "intro_ko": "백합조개와 참돔 육수에 트러플·포르치니 향이 겹겹이 어우러지는 시오소바.",
     "intro_en": "Shio ramen layering clam and sea bream dashi with aromatic black truffle and porcini mushroom oils.",
-    "id": "soba-house-konjiki-hototogisu"
+    "id": "soba-house-konjiki-hototogisu",
+    "tier": "star",
+    "michelin_years": {
+      "star": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "bib_gourmand": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2024,
+        2025
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "創作麺工房 鳴龍",
@@ -57,7 +91,26 @@
     "intro_zh_tw": "滑順芝麻醬與香氣四溢的自製辣油融入清鮮高湯，酸辣平衡令人難忘的傳奇擔擔麵。",
     "intro_ko": "고소한 참깨 페이스트와 수제 라유가 깊은 육수에 스며드는 탄탄멘 명가.",
     "intro_en": "Famed for tantanmen blending silky roasted sesame, fragrant house chili oil, and delicate chicken-oyster dashi.",
-    "id": "nakiryu"
+    "id": "nakiryu",
+    "tier": "star",
+    "michelin_years": {
+      "star": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "bib_gourmand": [
+        2016,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "らぁ麺 やまぐち",
@@ -77,7 +130,20 @@
     "intro_zh_tw": "人氣名店，以會津與比內地雞濃縮鮮甜雞清湯，搭配生醬油香氣清冽俐落。",
     "intro_ko": "아이즈·히나이 토종닭의 진한 감칠맛과 깔끔한 생간장이 빛나는 단레이 닭라멘의 정석.",
     "intro_en": "A perennial icon serving crystal-clear shoyu ramen brimming with Aizu and Hinai heritage chicken umami.",
-    "id": "ramen-yamaguchi"
+    "id": "ramen-yamaguchi",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "らぁ麺 やまぐち 辣式",
@@ -97,7 +163,17 @@
     "intro_zh_tw": "山口拉麵二號店，以花椒麻香奔放的麻婆乾拌麵與辣式鹽味拉麵廣受歡迎。",
     "intro_ko": "알싸한 산초의 마라 풍미가 폭발하는 마파 마제소바와 랏시키 시오소바의 명점.",
     "intro_en": "Yamaguchi's sister shop thrills with numbing Sichuan-spiced mapo mazesoba and fiery chili-kissed shio ramen.",
-    "id": "ramen-yamaguchi-ratshiki"
+    "id": "ramen-yamaguchi-ratshiki",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2017,
+        2018,
+        2019
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺尊 RAGE",
@@ -117,7 +193,22 @@
     "intro_zh_tw": "西荻窪名店，豪邁使用東京軍雞熬出俐落醬油湯頭，鮮香深邃。",
     "intro_ko": "도쿄 샤모 토종닭의 진한 감칠맛에 날카로운 간장 향을 더한 니시오기쿠보 대표 명점.",
     "intro_en": "A street-cool Nishi-Ogikubo standout famed for razor-sharp shoyu ramen brewed from Tokyo Shamo gamecock.",
-    "id": "menson-rage"
+    "id": "menson-rage",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "中華そば しば田",
@@ -137,7 +228,13 @@
     "intro_zh_tw": "從仙川遷至狛江再進化的名店，鴨骨湯頭溫潤甘醇，生醬油香氣格外迷人。",
     "intro_ko": "센가와에서 코마에로 이전한 명점으로, 오리 육수의 깊은 풍미와 향긋한 생간장이 압권.",
     "intro_en": "Relocated from Sengawa to Komae, this legend pairs deeply savory duck broth with fragrant raw soy sauce.",
-    "id": "chukasoba-shibata"
+    "id": "chukasoba-shibata",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "饗 くろ㐂",
@@ -157,7 +254,16 @@
     "intro_zh_tw": "日料出身主廚以多種海鹽襯托地雞清湯，搭配麥香濃郁的手揉自製麵，層次細膩高雅。",
     "intro_ko": "일식 출신 셰프가 빚어낸 깊은 토종닭 시오 육수와 쫄깃한 수제 테모미면의 완벽한 조화.",
     "intro_en": "A kaiseki-trained master pairs nuanced heirloom-chicken shio broth with springy hand-massaged noodles and seasonal artistry.",
-    "id": "motenashi-kuroki"
+    "id": "motenashi-kuroki",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2017,
+        2018
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "Homemade Ramen 麦苗",
@@ -177,7 +283,23 @@
     "intro_zh_tw": "大森海岸大排長龍的名店，山形地雞與本枯柴魚無添加高湯清雅醇厚，麵條滑順。",
     "intro_ko": "야마가타 토종닭과 혼카레부시 무첨가 육수에 부드러운 자가제면이 어우러진 오모리의 명가.",
     "intro_en": "Queue-worthy Omori favorite serving MSG-free Yamagata chicken and bonito shoyu ramen with silky house noodles.",
-    "id": "homemade-ramen-muginae"
+    "id": "homemade-ramen-muginae",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "宍道湖しじみ中華蕎麦 琥珀",
@@ -197,7 +319,20 @@
     "intro_zh_tw": "豪邁使用島根宍道湖大和蜆熬出澄澈琥珀鹽味湯頭，入口盡是濃醇貝鮮的名店。",
     "intro_ko": "시마네 신지코산 야마토 재첩을 듬뿍 우려내 맑고 진한 조개 감칠맛이 퍼지는 시오라멘.",
     "intro_en": "Celebrated for an amber-clear shio broth overflowing with pure umami extracted from Lake Shinji freshwater clams.",
-    "id": "shinjiko-shijimi-chukasoba-kohaku"
+    "id": "shinjiko-shijimi-chukasoba-kohaku",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "入鹿TOKYO 六本木",
@@ -217,7 +352,18 @@
     "intro_zh_tw": "分鍋熬煮雞、豬、蝦、貝四重奏高湯，點綴牛肝菌醬油香氣，華麗迷人的六本木名店。",
     "intro_ko": "닭·돼지·새우·조개 4종 육수를 조합한 콰르텟 스프와 포르치니 간장이 어우러진 롯폰기 명점.",
     "intro_en": "Roppongi sensation uniting four separately simmered chicken, pork, shrimp, and clam broths with aromatic porcini.",
-    "id": "iruca-tokyo-roppongi"
+    "id": "iruca-tokyo-roppongi",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺や 七彩",
@@ -237,7 +383,16 @@
     "intro_zh_tw": "點餐後才現場揉粉切麵的喜多方風醬油拉麵，現打麵條Q彈飽含麥香。",
     "intro_ko": "주문 즉시 반죽해 손으로 치대 뽑는 생면의 쫄깃함이 압도적인 기타카타풍 간장 라멘.",
     "intro_en": "Watch chefs knead, cut, and hand-massage fresh Kitakata-style noodles to order for every bowl of savory shoyu ramen.",
-    "id": "menya-shichisai"
+    "id": "menya-shichisai",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2017,
+        2018
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "むぎとオリーブ 銀座本店",
@@ -257,7 +412,17 @@
     "intro_zh_tw": "銀座人氣名店，雞骨、煮干與蛤蜊三重湯頭鮮醇爽口，淋上特製橄欖油別具巧思。",
     "intro_ko": "닭·멸치·백합조개 트리플 육수에 올리브 오일을 더해 풍미를 변주하는 세련된 긴자 라멘.",
     "intro_en": "Chic Ginza shop famous for its chicken-niboshi-clam Triple Soba finished with fragrant emerald olive oil.",
-    "id": "mugi-to-olive-ginza-honten"
+    "id": "mugi-to-olive-ginza-honten",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2015,
+        2016,
+        2017
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "銀座 篝 本店",
@@ -277,7 +442,16 @@
     "intro_zh_tw": "如法式濃湯般絲滑濃郁的雞白湯拉麵先驅，搭配繽紛時令蔬菜，隱身銀座巷弄的排隊名店。",
     "intro_ko": "포타주처럼 진하고 크리미한 토리파이탄 육수에 제철 채소를 얹은 긴자 명가.",
     "intro_en": "Ginza's pioneering hotspot ladling velvety potage-like chicken paitan broth topped with vibrant seasonal vegetables.",
-    "id": "ginza-kagari-honten"
+    "id": "ginza-kagari-honten",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2016,
+        2017
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "自家製麺 伊藤 銀座店",
@@ -297,7 +471,16 @@
     "intro_zh_tw": "風格極簡硬派的煮干名店，濃縮九十九里小魚乾鮮濃湯汁，搭配脆彈俐落的自製細麵。",
     "intro_ko": "구주쿠리산 멸치의 진한 감칠맛을 응축한 육수와 톡톡 끊기는 극세 자가제면의 미학.",
     "intro_en": "Minimalist niboshi master pairing intensely concentrated Kujukuri sardine broth with ultra-crisp house-made noodles.",
-    "id": "jikaseimen-ito-ginza"
+    "id": "jikaseimen-ito-ginza",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2015,
+        2016
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺処 びぎ屋",
@@ -317,7 +500,20 @@
     "intro_zh_tw": "學藝大學站旁歷久不衰的人氣名店，雞骨魚介清湯綻放雅致柚香，溫潤順口令人回味。",
     "intro_ko": "은은한 유자 향이 감도는 닭·어패류 청탕 간장 라멘으로 오래 사랑받는 가쿠게이다이가쿠 명점.",
     "intro_en": "A beloved Gakugei-daigaku staple serving refined chicken-and-seafood shoyu ramen lifted by bright yuzu aroma.",
-    "id": "mendokoro-bigiya"
+    "id": "mendokoro-bigiya",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺や 維新",
@@ -337,7 +533,19 @@
     "intro_zh_tw": "目黑站名店，比內地雞清湯襯托生醬油的俐落鮮香，人氣生薑醬油拉麵同樣出色。",
     "intro_ko": "히나이 토종닭의 깊은 맛과 깔끔한 생간장이 돋보이는 메구로의 쇼유라멘 명가.",
     "intro_en": "Meguro gem showcasing crystalline Hinai chicken shoyu ramen alongside a fragrant ginger-soy specialty.",
-    "id": "menya-ishin"
+    "id": "menya-ishin",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ラーメン屋 トイ・ボックス",
@@ -357,7 +565,26 @@
     "intro_zh_tw": "三之輪名店，僅以嚴選地雞與水熬煮純粹雞湯，表層浮著金黃醇香雞油，鮮美非凡。",
     "intro_ko": "오직 닭과 물만으로 우려낸 순수 닭 육수에 향긋한 닭기름을 띄운 미노와의 명점.",
     "intro_en": "Minowa's benchmark simmers solely heirloom chicken and water, finished with golden, intensely fragrant chicken oil.",
-    "id": "ramenya-toy-box"
+    "id": "ramenya-toy-box",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "キング製麺",
@@ -377,7 +604,18 @@
     "intro_zh_tw": "小池系人氣名店，自製中粗麵Q彈滑順，與清澈白高湯及清香微麻的山椒湯頭絕配。",
     "intro_ko": "쫄깃한 자가제 중굵은 면과 맑은 시로다시, 상쾌한 산초 풍미가 돋보이는 오지의 인기 명점.",
     "intro_en": "From the Koike group, this Oji shop pairs bouncy house-made noodles with clear shirodashi and zesty sansho.",
-    "id": "king-seimen"
+    "id": "king-seimen",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "中華蕎麦 にし乃",
@@ -397,7 +635,20 @@
     "intro_zh_tw": "本鄉三丁目人氣名店，煮干昆布白高湯清雅甘醇，飽滿彈牙的鮮肉與鮮蝦雲吞更是必點。",
     "intro_ko": "멸치와 다시마의 맑은 시로다시 육수에 탱글한 고기·새우 완탕이 일품인 혼고 명가.",
     "intro_en": "Hongo-sanchome favorite serving crystal-clear niboshi-kombu shirodashi ramen crowned with plump pork and shrimp wontons.",
-    "id": "chukasoba-nishino"
+    "id": "chukasoba-nishino",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "つけめん 金龍",
@@ -417,7 +668,13 @@
     "intro_zh_tw": "西乃姊妹名店，自製麵條浸泡在滑潤柴魚昆布水中，蘸上清雅淡麗沾汁令人回味無窮。",
     "intro_ko": "가쓰오 다시마 육수에 담긴 자가제면을 담백한 츠케지루에 찍어 먹는 니시노 계열의 명품 츠케멘.",
     "intro_en": "Nishino's tsukemen specialist serves glossy house noodles bathed in bonito-kombu water with delicate dipping broth.",
-    "id": "tsukemen-kinryu"
+    "id": "tsukemen-kinryu",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "らぁめん 小池",
@@ -437,7 +694,21 @@
     "intro_zh_tw": "上北澤常駐名店，純淨優雅的煮干湯頭毫無雜味，搭配粉嫩低溫舒肥叉燒格外迷人。",
     "intro_ko": "잡내 없이 깔끔한 멸치 육수와 촉촉한 저온 조리 레어 차슈로 빛나는 가미키타자와 명점.",
     "intro_en": "A longtime standard-bearer uniting remarkably clean, elegant niboshi broth with velvety sous-vide rare pork chashu.",
-    "id": "ramen-koike"
+    "id": "ramen-koike",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "支那そば 八雲",
@@ -457,7 +728,23 @@
     "intro_zh_tw": "池尻大橋雲吞麵巔峰之作，可選白高湯或黑高湯，皮薄滑順的鮮肉與鮮蝦雲吞令人讚嘆。",
     "intro_ko": "시로다시·쿠로다시 국물과 탱글한 고기·새우 완탕으로 정평 난 탄탄테이 계보의 최고봉.",
     "intro_en": "The pinnacle of Tantantei-style ramen, famed for refined white or dark dashi and plump pork-and-shrimp wontons.",
-    "id": "shinasoba-yakumo"
+    "id": "shinasoba-yakumo",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "かづ屋",
@@ -477,7 +764,13 @@
     "intro_zh_tw": "目黑老字號名店，動物與魚介調和的經典醬油湯頭配自家製麵，烤叉燒與手包雲吞皆絕佳。",
     "intro_ko": "깊이 있는 옛 정통 시나소바 국물에 자가제면과 구운 차슈, 완탕이 어우러진 메구로의 노포.",
     "intro_en": "A venerable Meguro institution celebrated for classic shinasoba, springy house noodles, roasted pork, and handmade wontons.",
-    "id": "kazuya"
+    "id": "kazuya",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "中華そば 多賀野",
@@ -497,7 +790,18 @@
     "intro_zh_tw": "荏原中延傳奇人氣名店，魚介與動物高湯完美平衡的中華拉麵，與粟國鹽味拉麵皆膾炙人口。",
     "intro_ko": "어패류와 육류 육수의 완벽한 균형을 이룬 중화소바와 아구니 시오소바로 유명한 에바라나카노부 명가.",
     "intro_en": "An Ebara-Nakanobu legend prized for harmoniously balanced seafood-and-meat shoyu ramen and Okinawan Aguni salt bowls.",
-    "id": "chukasoba-tagano"
+    "id": "chukasoba-tagano",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2015,
+        2016,
+        2017,
+        2018
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ソラノイロ ARTISAN NOODLES",
@@ -517,7 +821,17 @@
     "intro_zh_tw": "開創東京蔬食拉麵風潮的名店，從麵條、湯頭到配料皆蘊含蔬菜鮮甜，繽紛又無負擔。",
     "intro_ko": "면과 육수, 고명까지 모두 채소로 완성한 화려한 베지소바로 혁신을 일으킨 명점.",
     "intro_en": "A trailblazing Kojimachi pioneer crafting vibrant Veggie Soba with vegetables infused into noodles, broth, and toppings.",
-    "id": "soranoiro-artisan-noodles"
+    "id": "soranoiro-artisan-noodles",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2015,
+        2016,
+        2017
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺処 ほん田 秋葉原本店",
@@ -537,7 +851,13 @@
     "intro_zh_tw": "名匠本田裕樹坐鎮秋葉原的總本山，豬骨、地雞與魚介交織深邃清湯醬油，叉燒與自製麵皆頂級。",
     "intro_ko": "명장 혼다 유키가 선보이는 돼지·닭·어패류의 다층적 청탕 간장 육수와 자가제면의 정점.",
     "intro_en": "Master Yuki Honda's Akihabara flagship pairs multi-layered pork, chicken, and seafood shoyu broth with sublime house-made noodles.",
-    "id": "mendokoro-honda-akihabara-honten"
+    "id": "mendokoro-honda-akihabara-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "塩生姜らー麺専門店 MANNISH 淡路町本店",
@@ -557,7 +877,13 @@
     "intro_zh_tw": "神田人氣鹽味生薑拉麵專門店，俐落雞骨鹽味湯頭揉合清爽辛香薑味，暖胃爽口極具魅力。",
     "intro_ko": "깔끔한 닭 시오 육수에 상쾌한 생강의 알싸함을 더한 간다 지역의 인기 시오쇼가 전문점.",
     "intro_en": "A bustling Kanda specialist brightening crisp chicken shio broth with a vibrant, warming kick of fresh ginger.",
-    "id": "shio-shoga-ramen-mannish-awajicho-honten"
+    "id": "shio-shoga-ramen-mannish-awajicho-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ラーメン 健やか",
@@ -577,7 +903,13 @@
     "intro_zh_tw": "三鷹超人氣排隊名店，雞肉與貝類熬出純淨無添加湯頭，搭配俐落低加水自製麵更是出色。",
     "intro_ko": "닭과 조개의 은은한 감칠맛이 퍼지는 무첨가 육수와 찰진 저가수 자가제면이 빛나는 미타카 명점.",
     "intro_en": "Mitaka's acclaimed crowd-pleaser marries delicate MSG-free chicken-and-shellfish shoyu broth with snappy, house-milled low-hydration noodles.",
-    "id": "ramen-sukoyaka"
+    "id": "ramen-sukoyaka",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "春木屋 荻窪本店",
@@ -597,7 +929,13 @@
     "intro_zh_tw": "創立於1949年的荻窪拉麵傳奇，表層豬油封住滾燙煮干醬油湯頭，搭手揉捲麵滋味歷久彌新。",
     "intro_ko": "1949년 창업한 오기쿠보 라멘의 상징으로, 라드 막이 온기를 지키는 멸치 간장 중화소바.",
     "intro_en": "Founded in 1949, Ogikubo's iconic ramen landmark seals boiling-hot niboshi shoyu broth beneath a rich layer of lard.",
-    "id": "harukiya-ogikubo-honten"
+    "id": "harukiya-ogikubo-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "中華そば みたか",
@@ -617,7 +955,13 @@
     "intro_zh_tw": "承襲傳奇名店江口衣缽的三鷹老字號，質樸溫潤的古早味醬油湯搭配自製粗麵，平價又迷人。",
     "intro_ko": "전설적인 에구치의 계보를 이어 소박한 간장 육수와 굵은 자가제면으로 사랑받는 미타카 노포.",
     "intro_en": "Carrying on the legendary Eguchi lineage, this beloved basement shop serves honest, nostalgic shoyu ramen with thick house noodles.",
-    "id": "chukasoba-mitaka"
+    "id": "chukasoba-mitaka",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "青島食堂 秋葉原店",
@@ -637,7 +981,13 @@
     "intro_zh_tw": "將新潟長岡生薑醬油拉麵發揚光大的超人氣排隊店，醇厚醬油湯薑香四溢，配薄切叉燒極過癮。",
     "intro_ko": "니가타 나가오카 생강 간장 라멘을 도쿄에 알린 아키하바라 대표 줄 서는 맛집.",
     "intro_en": "Perpetually queued Akihabara institution that popularized Niigata's deeply savory, ginger-perfumed Nagaoka shoyu ramen in Tokyo.",
-    "id": "aoshima-shokudo-akihabara"
+    "id": "aoshima-shokudo-akihabara",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "三ん寅",
@@ -657,7 +1007,13 @@
     "intro_zh_tw": "師承札幌名店堇的名店，大火爆炒濃郁味噌佐熱騰騰豬油與薑末，正宗札幌風味十足。",
     "intro_ko": "삿포로 스미레 출신 셰프가 볶아낸 뜨거운 라드와 생강 향이 살아있는 정통 삿포로 미소라멘.",
     "intro_en": "Helmed by a Sapporo Sumire alumnus, this powerhouse serves wok-seared, lard-sealed miso ramen crowned with ginger.",
-    "id": "santora"
+    "id": "santora",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ラーメン 大島",
@@ -677,7 +1033,13 @@
     "intro_zh_tw": "獲札幌名店堇官方認可並入選TRY味噌殿堂，濃烈厚實的爆炒味噌湯頭搭Q彈捲麵霸氣十足。",
     "intro_ko": "삿포로 스미레 공인 분점으로 TRY 미소 부문 명예의 전당에 오른 깊고 묵직한 미소라멘.",
     "intro_en": "An officially sanctioned Sapporo Sumire offshoot and TRY Hall of Famer delivering bold, deeply caramelized miso ramen.",
-    "id": "ramen-oshima"
+    "id": "ramen-oshima",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "函館塩ラーメン 五稜郭",
@@ -697,7 +1059,16 @@
     "intro_zh_tw": "荻窪名店，以北海道昆布與干貝柱熬出澄澈金亮湯頭，展現純粹鮮甜的正統函館鹽味。",
     "intro_ko": "홋카이도산 다시마와 가리비 관자의 맑은 감칠맛이 돋보이는 오기쿠보의 정통 하코다테 시오라멘.",
     "intro_en": "Ogikubo standout crafting crystalline Hakodate shio ramen infused with Hokkaido kombu and sweet dried scallops.",
-    "id": "hakodate-shio-ramen-goryokaku"
+    "id": "hakodate-shio-ramen-goryokaku",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2025,
+        2026
+      ]
+    },
+    "history_status": "relocated"
   },
   {
     "name_ja": "純手打ち 麺と未来",
@@ -717,7 +1088,16 @@
     "intro_zh_tw": "下北澤名店，以「糯姬」小麥純手打製成極粗Q彈麵條，在清澈鹽味高湯中口感驚艷。",
     "intro_ko": "모치히메 밀로 빚은 극태 쫄깃 수타면과 맑은 시오 육수가 환상적인 시모키타자와 명점.",
     "intro_en": "Shimokitazawa star pairing pillowy, ultra-thick hand-cut Mochihime wheat noodles with pristine clear shio broth.",
-    "id": "junteuchi-men-to-mirai"
+    "id": "junteuchi-men-to-mirai",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2020,
+        2021
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "純手打ち だるま",
@@ -737,7 +1117,13 @@
     "intro_zh_tw": "麵與未來二號名店，獨一無二的極粗手打麵吸飽芳醇醬油湯汁，搭配手包雲吞極為滿足。",
     "intro_ko": "멘토 미라이의 2호점으로, 쫀득한 극태 수타면에 깊은 간장 육수와 완탕이 어우러진 명점.",
     "intro_en": "Men to Mirai's sibling matches signature cloud-soft thick hand-cut noodles with fragrant shoyu broth and wontons.",
-    "id": "junteuchi-daruma"
+    "id": "junteuchi-daruma",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "Ramen Break Beats",
@@ -757,7 +1143,17 @@
     "intro_zh_tw": "祐天寺人氣爆棚的新星，以天草大王地雞熬出濃醇醬油湯頭，融合法餐巧思擺盤精緻。",
     "intro_ko": "아마쿠사 다이오 토종닭의 진한 감칠맛과 세련된 플레이팅으로 유텐지를 사로잡은 화제의 명점.",
     "intro_en": "Yutenji's buzzed-about hit serves artfully plated Amakusa Daio heritage chicken shoyu ramen with culinary flair.",
-    "id": "ramen-break-beats"
+    "id": "ramen-break-beats",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2024,
+        2025,
+        2026
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "はるちゃんラーメン",
@@ -777,7 +1173,17 @@
     "intro_zh_tw": "新橋站前大樓人氣「醬系」代表名店，滿碗溫潤鹽味中華湯頭搭現切嫩叉燒，樸實卻令人上癮。",
     "intro_ko": "신바시 역 앞 빌딩의 짱계 대표 주자로, 갓 썬 차슈와 부드러운 시오 국물이 일품인 명점.",
     "intro_en": "Flagship of Tokyo's Chan-kei revival in Shimbashi, ladling brimful, gentle shio broth loaded with freshly sliced pork chashu.",
-    "id": "haruchan-ramen"
+    "id": "haruchan-ramen",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2023,
+        2024,
+        2025
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "Japanese Ramen 五感",
@@ -797,7 +1203,17 @@
     "intro_zh_tw": "東池袋人氣極高的名店，炭火吊烤叉燒燻香迷人，地雞與貝類醬油高湯令五感驚艷。",
     "intro_ko": "숯불에 매달아 구운 차슈의 훈향과 토종닭·조개 육수가 어우러진 히가시이케부쿠로 명점.",
     "intro_en": "Higashi-Ikebukuro sensation pairing smoky charcoal-hung roasted chashu with opulent heritage chicken and clam shoyu broth.",
-    "id": "japanese-ramen-gokan"
+    "id": "japanese-ramen-gokan",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2024,
+        2025,
+        2026
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "Ramen FeeL",
@@ -817,7 +1233,13 @@
     "intro_zh_tw": "傳奇名店飯田商店首位官方認可弟子主理，值得專程造訪青梅品嚐的極致地雞醬油與柔滑麵條。",
     "intro_ko": "전설의 이이다 쇼텐 첫 공인 제자가 오메의 자연 속에서 선보이는 최정상급 토종닭 쇼유라멘.",
     "intro_en": "Iida Shoten's first officially recognized disciple crafts transcendental heritage-chicken shoyu ramen amidst the lush hills of Ome.",
-    "id": "ramen-feel"
+    "id": "ramen-feel",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "RAMEN MATSUI",
@@ -837,7 +1259,16 @@
     "intro_zh_tw": "師承柴田的四谷三丁目新星，以純米酒提點出高雅芬芳，醬油與鹽味拉麵皆極致細膩。",
     "intro_ko": "시바타 출신 셰프가 준마이슈의 은은한 향을 더해 완성한 품격 있는 쇼유·시오소바 신성.",
     "intro_en": "From a Shibata alumnus, this serene Yotsuya-Sanchome gem elevates delicate shoyu and shio broths with junmai sake.",
-    "id": "ramen-matsui"
+    "id": "ramen-matsui",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2025,
+        2026
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "There is ramen",
@@ -857,7 +1288,17 @@
     "intro_zh_tw": "荻窪話題新銳，以當代手法昇華昭和懷舊中華麵，煮干鮮香撲鼻搭配軟嫩叉燒令人著迷。",
     "intro_ko": "풍부한 멸치 향과 쇼와 시대의 향수를 현대적으로 승화시킨 오기쿠보의 실력파.",
     "intro_en": "An Ogikubo standout reimagining nostalgic Showa-era ramen with vibrant, fragrant niboshi broth and tender pork.",
-    "id": "there-is-ramen"
+    "id": "there-is-ramen",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2024,
+        2025,
+        2026
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "えーちゃん食堂",
@@ -877,7 +1318,13 @@
     "intro_zh_tw": "從早餐時段便大排長龍的不動前名店，柴魚與動物高湯鮮醇豪邁，自製麵口感極佳。",
     "intro_ko": "아침 라멘부터 줄이 끊이지 않는 후도마에의 명점으로, 가쓰오와 육류 감칠맛이 넘치는 중화소바.",
     "intro_en": "Drawing dawn queues in Fudomae, this lively eatery pours punchy bonito-and-pork shoyu ramen from early morning.",
-    "id": "e-chan-shokudo"
+    "id": "e-chan-shokudo",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "らーめん 梶原",
@@ -897,7 +1344,13 @@
     "intro_zh_tw": "千歲烏山口碑名店，Q彈自製中粗麵與清醇平衡的雞肉魚介醬油湯頭相得益彰，耐人尋味。",
     "intro_ko": "쫄깃한 자가제 중굵은 면과 닭·어패류 육수의 균형이 탁월한 치토세카라스야마의 명점.",
     "intro_en": "A polished Chitose-Karasuyama shop uniting springy house-made medium-thick noodles with balanced chicken-seafood shoyu broth.",
-    "id": "ramen-kajiwara"
+    "id": "ramen-kajiwara",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺屋 彩音",
@@ -917,7 +1370,15 @@
     "intro_zh_tw": "五反田氛圍雅致的名店，主打醇厚清香的雞肉醬油拉麵，還能體驗精緻日本酒餐酒搭配。",
     "intro_ko": "엄선된 사케 페어링과 함께 세련된 토종닭 쇼유라멘을 즐길 수 있는 고탄다의 명가.",
     "intro_en": "Refined Gotanda noodle bar pairing fragrant, richly layered chicken shoyu ramen with curated Japanese sake.",
-    "id": "menya-sign"
+    "id": "menya-sign",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2022
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "中華そば 和渦 TOKYO",
@@ -937,7 +1398,13 @@
     "intro_zh_tw": "北品川名店，鮮嫩甘甜的岩手岩中豬叉燒與Q彈自製麵浸潤無添加醬油高湯，醇厚純粹。",
     "intro_ko": "이와추 돼지 차슈와 쫄깃한 자가제면, 무첨가 간장 육수가 조화로운 기타시나가와의 명점.",
     "intro_en": "Kita-Shinagawa gem matching juicy Iwate Iwanaka pork chashu and chewy house noodles with MSG-free shoyu broth.",
-    "id": "chukasoba-waka-tokyo"
+    "id": "chukasoba-waka-tokyo",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺処 晴",
@@ -957,7 +1424,13 @@
     "intro_zh_tw": "入谷人氣鼎盛的煮干拉麵聖地，澄澈鮮濃的小魚乾湯頭帶著俐落微苦回甘，搭脆彈細麵令人上癮。",
     "intro_ko": "맑은 감칠맛과 개운한 쌉싸름함이 절묘하게 어우러진 이리야의 전설적인 니보시 라멘 성지.",
     "intro_en": "Iriya's cult niboshi mecca balances crystalline dried-sardine umami with a crisp, addictive touch of savory bitterness.",
-    "id": "mendokoro-haru"
+    "id": "mendokoro-haru",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "らーめん 改",
@@ -977,7 +1450,13 @@
     "intro_zh_tw": "藏前名店，蛤蜊與煮干熬出芳醇清澈的貝鹽湯頭，完美掛附在Q彈手揉自製粗麵上。",
     "intro_ko": "바지락과 멸치의 풍미가 진한 맑은 조개 시오 육수에 수제 손반죽 굵은 면이 어우러진 구라마에 명점.",
     "intro_en": "Kuramae favorite pairing a deeply aromatic Manila clam and niboshi shio broth with chewy hand-massaged thick noodles.",
-    "id": "ramen-kai"
+    "id": "ramen-kai",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "中華そば 勝本",
@@ -997,7 +1476,13 @@
     "intro_zh_tw": "名店銀座八五的起點，煮干與雞骨交織出澄澈俐落的醬油清湯，完美搭配淺草開化樓特選麵條。",
     "intro_ko": "긴자 하치고의 뿌리가 된 스이도바시 명점으로, 멸치·닭 청탕과 아사쿠사 카이카로 면이 조화롭다.",
     "intro_en": "The Suidobashi origin of Ginza Hachigou's chef, pairing crisp niboshi-chicken shoyu broth with renowned Asakusa Kaikaro noodles.",
-    "id": "chukasoba-katsumoto"
+    "id": "chukasoba-katsumoto",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "かしわぎ",
@@ -1017,7 +1502,13 @@
     "intro_zh_tw": "東中野名店，清澈豬清湯疊加蛤蜊與海鮮鮮甜，鹽味拉麵純淨順口。",
     "intro_ko": "맑은 돼지 육수에 바지락과 해산물 감칠맛을 더한 시오 라멘으로 유명한 히가시나카노 명점.",
     "intro_en": "This Higashi-Nakano gem layers clam and seafood umami over crystal-clear pork broth for delicate shio ramen.",
-    "id": "kashiwagi"
+    "id": "kashiwagi",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺や 金時",
@@ -1037,7 +1528,19 @@
     "intro_zh_tw": "江古田人氣名店，以黃金雞湯鹽味拉麵與花椒飄香的無湯擔擔麵雙招牌聞名。",
     "intro_ko": "황금빛 닭 시오 라멘과 화자오 향 가득한 비빔 탄탄멘으로 유명한 에코다 단골집.",
     "intro_en": "An Ekoda mainstay prized equally for its golden chicken shio ramen and Sichuan-peppercorn brothless tantanmen.",
-    "id": "menya-kintoki"
+    "id": "menya-kintoki",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "カネキッチン ヌードル",
@@ -1057,7 +1560,17 @@
     "intro_zh_tw": "東長崎名店，以丹波黑雞與薩摩赤雞細火熬出醇厚甘美的醬油拉麵。",
     "intro_ko": "탄바 흑계와 사쓰마 적계의 진한 감칠맛을 살린 쇼유 라멘이 돋보이는 히가시나가사키 라멘 전문점.",
     "intro_en": "A Higashi-Nagasaki standout crafting deeply savory shoyu ramen from prized Tanba Kurodori and Satsuma Akadori chickens.",
-    "id": "kanekitchen-noodle"
+    "id": "kanekitchen-noodle",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2019,
+        2020,
+        2021
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "RAMEN GOTTSU",
@@ -1077,7 +1590,20 @@
     "intro_zh_tw": "練馬人氣名店，細膩醇厚的魚介豚骨湯搭上香氣迷人的燻製叉燒令人回味。",
     "intro_ko": "깔끔한 해산물 돈코츠 육수에 은은한 훈제 차슈를 얹어낸 네리마의 단골 명점.",
     "intro_en": "A Nerima regular pairing refined seafood-pork broth with aromatic house-smoked chashu.",
-    "id": "ramen-gottsu"
+    "id": "ramen-gottsu",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺・酒処 ぶらり",
@@ -1097,7 +1623,16 @@
     "intro_zh_tw": "日暮里老牌名店，以絲滑典雅的雞白湯拉麵與清爽雞湯麵深受喜愛。",
     "intro_ko": "부드럽고 고급스러운 토리파이탄과 깔끔한 토리소바로 꾸준히 사랑받는 닛포리 노포.",
     "intro_en": "A longstanding Nippori favorite acclaimed for both its velvety, refined tori paitan and clear chicken soba.",
-    "id": "men-sakedokoro-burari"
+    "id": "men-sakedokoro-burari",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2015,
+        2016
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "中華そば こてつ",
@@ -1117,7 +1652,20 @@
     "intro_zh_tw": "下北澤名店，無添加雞湯與小魚乾柔和交融，呈現溫潤耐吃的中華拉麵。",
     "intro_ko": "니보시와 닭 육수가 은은하게 어우러진 무첨가 추카소바로 사랑받는 시모키타자와 명점.",
     "intro_en": "A Shimokitazawa favorite serving gentle, MSG-free chukasoba fragrant with dried sardines and chicken.",
-    "id": "chukasoba-kotetsu"
+    "id": "chukasoba-kotetsu",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "中華そば 児ノ木",
@@ -1137,7 +1685,13 @@
     "intro_zh_tw": "落合名店，以純粹鮮美的純煮干拉麵與醇厚豬背脂煮干麵征服饕客。",
     "intro_ko": "깔끔한 순수 니보시 소바와 고소한 등지방 니보시로 명성이 높은 오치아이 라멘 전문점.",
     "intro_en": "An Ochiai destination renowned for both pure, clean niboshi soba and rich backfat-topped bowls.",
-    "id": "chukasoba-chigonoki"
+    "id": "chukasoba-chigonoki",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "中華そば 西川",
@@ -1157,7 +1711,13 @@
     "intro_zh_tw": "千歲船橋名店，嚴選伊吹小魚乾熬出濃郁卻毫無苦澀的煮干中華拉麵。",
     "intro_ko": "이부키 멸치로 진하면서도 잡미 없이 우려낸 니보시 추카소바가 일품인 치토세후나바시 명점.",
     "intro_en": "A Chitose-Funabashi shop brewing intensely flavorful yet remarkably clean niboshi ramen from Ibuki iriko.",
-    "id": "chukasoba-nishikawa"
+    "id": "chukasoba-nishikawa",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ど・みそ 京橋本店",
@@ -1177,7 +1737,13 @@
     "intro_zh_tw": "調和五種紅味噌與豬背脂，搭配淺草開化樓極粗麵條的東京派味噌拉麵代表。",
     "intro_ko": "다섯 가지 붉은 미소와 등지방, 아사쿠사 카이카로의 굵은 면이 어우러진 도쿄 스타일 미소 라멘의 대표주자.",
     "intro_en": "A Tokyo-style miso icon blending five red misos with rich backfat and thick, chewy Asakusa Kaikaro noodles.",
-    "id": "do-miso-kyobashi-honten"
+    "id": "do-miso-kyobashi-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "Due Italian 市ヶ谷本店",
@@ -1197,7 +1763,17 @@
     "intro_zh_tw": "義式主廚跨界打造，將濃郁起司融入清雅黃金鹽味湯頭的創意名店。",
     "intro_ko": "이탈리안 셰프가 고안한 진한 프로마주 치즈가 녹아드는 황금 시오 라멘으로 유명한 명점.",
     "intro_en": "Created by an Italian chef, this standout melts creamy fromage into golden chicken shio ramen.",
-    "id": "due-italian-ichigaya-honten"
+    "id": "due-italian-ichigaya-honten",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2015,
+        2016,
+        2017
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "らーめん 天神下 大喜",
@@ -1217,7 +1793,13 @@
     "intro_zh_tw": "奠定東京淡麗鹽味拉麵格局的老字號，雞鮮清冽的招牌雞湯麵堪稱必吃經典。",
     "intro_ko": "도쿄 단레이 시오 라멘의 기틀을 다진 노포로, 깔끔한 닭 감칠맛의 토리소바가 필수 메뉴.",
     "intro_en": "A pioneer of Tokyo's clear shio ramen scene, celebrated for its crisp, deeply aromatic signature torisoba.",
-    "id": "ramen-tenjinshita-daiki"
+    "id": "ramen-tenjinshita-daiki",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺屋 悠",
@@ -1237,7 +1819,13 @@
     "intro_zh_tw": "師承名店和屋，大久保名店的澄澈支那拉麵與飽滿鮮肉餛飩麵深受推崇。",
     "intro_ko": "명점 카즈야 출신 셰프가 선보이는 맑은 시나소바와 육즙 가득한 고기 완탕멘이 유명한 오쿠보 라멘집.",
     "intro_en": "Helmed by a Kazuya alumnus, this Okubo shop excels at clear shinasoba topped with plump pork wontons.",
-    "id": "menya-haruka"
+    "id": "menya-haruka",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "中華そば 堀川",
@@ -1257,7 +1845,15 @@
     "intro_zh_tw": "自由之丘實力名店，雞湯與魚介交織的深邃醬油湯頭配滑順自家製直麵相得益彰。",
     "intro_ko": "닭과 해산물의 깊은 쇼유 육수에 매끄러운 자가제 스트레이트 면이 어우러지는 지유가오카의 실력파 라멘집.",
     "intro_en": "A refined Jiyugaoka ramen shop marrying layered chicken-and-seafood shoyu broth with silky house-made straight noodles.",
-    "id": "chukasoba-horikawa"
+    "id": "chukasoba-horikawa",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2022
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺屋 坂本01",
@@ -1277,7 +1873,15 @@
     "intro_zh_tw": "王子神谷名店，清香山椒油畫龍點睛，俐落爽口的醬油中華拉麵獨具魅力。",
     "intro_ko": "산초 오일이 산뜻하게 풍기는 깔끔한 추카소바로 화제를 모은 오지카미야의 라멘 전문점.",
     "intro_en": "An Oji-Kamiya standout famed for crisp, wallet-friendly chukasoba lifted by fragrant sansho-pepper oil.",
-    "id": "menya-sakamoto-01"
+    "id": "menya-sakamoto-01",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2018
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "Homemade Ramen 青麦",
@@ -1297,7 +1901,13 @@
     "intro_zh_tw": "大森名店麥苗打造的姊妹店，以自家製麵搭配無添加清澈醬油與鹽味拉麵收穫高口碑。",
     "intro_ko": "오모리 명가 무기나에가 선보이는 자매점으로, 자가제면과 무첨가 맑은 간장·소금 라멘으로 호평.",
     "intro_en": "Omori sister shop to Muginae showcasing house-made noodles in crystal-clear, MSG-free shoyu and shio broths.",
-    "id": "homemade-ramen-aomugi"
+    "id": "homemade-ramen-aomugi",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "らぁ麺や 嶋",
@@ -1317,7 +1927,13 @@
     "intro_zh_tw": "師承支那拉麵屋的預約制神店，白醬油與醬油湯頭搭配極品餛飩堪稱一絕。",
     "intro_ko": "시나소바야 출신 셰프가 빚어내는 예약 필수 초명점으로, 백간장·간장 완탕멘이 압권이다.",
     "intro_en": "A reservation-only sanctuary by a Shinasobaya disciple, serving sublime shoyu and white-shoyu wonton ramen.",
-    "id": "ramenya-shima"
+    "id": "ramenya-shima",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "Japanese Soba Noodles 蔦",
@@ -1337,7 +1953,20 @@
     "intro_zh_tw": "代代木上原的創意拉麵店，招牌醬油拉麵散發馥郁松露香氣。",
     "intro_ko": "트러플 향이 풍부한 쇼유 소바를 선보이는 요요기우에하라의 창의적인 라멘 가게.",
     "intro_en": "Creative ramen in Yoyogi-Uehara, known for aromatic, truffle-accented shoyu soba.",
-    "id": "japanese-soba-noodles-tsuta"
+    "id": "japanese-soba-noodles-tsuta",
+    "tier": "star",
+    "michelin_years": {
+      "star": [
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "bib_gourmand": [
+        2015
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "らぁ麺 はやし田 新宿本店",
@@ -1357,7 +1986,13 @@
     "intro_zh_tw": "新宿超人氣名店，以鴨肉與大山土雞全雞熬出黃金醬油湯頭，配全麥細麵香氣四溢。",
     "intro_ko": "오리와 다이센 토종닭을 통째로 우린 황금빛 쇼유 육수와 통밀 면이 어우러지는 신주쿠 대표 인기점.",
     "intro_en": "A Shinjuku crowd favorite pairing golden shoyu broth simmered from whole duck and Daisen chicken with whole-wheat noodles.",
-    "id": "ramen-hayashida-shinjuku-honten"
+    "id": "ramen-hayashida-shinjuku-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "らーめん 鴨to葱 上野御徒町本店",
@@ -1377,7 +2012,13 @@
     "intro_zh_tw": "僅以鴨肉、蔥與水熬出清甜鴨湯，還能任選兩款當季鮮蔥的上野排隊名店。",
     "intro_ko": "오리, 파, 물만으로 우린 맑은 오리 육수에 제철 파 두 가지를 골라 얹는 우에노 대행렬 명점.",
     "intro_en": "An ever-busy Okachimachi hit brewing pure broth from only duck, scallions, and water, finished with two chosen seasonal negi.",
-    "id": "ramen-kamo-to-negi-ueno-okachimachi-honten"
+    "id": "ramen-kamo-to-negi-ueno-okachimachi-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "真鯛らーめん 麺魚 本店",
@@ -1397,7 +2038,13 @@
     "intro_zh_tw": "錦糸町鮮魚拉麵名店，愛媛宇和島真鯛熬出濃郁甘鮮魚湯，配燻製叉燒絕妙無比。",
     "intro_ko": "우와지마산 참돔 뼈로 진하게 우려낸 참돔 육수와 훈제 차슈가 절묘하게 어우러지는 긴시초 명점.",
     "intro_en": "A Kinshicho standout distilling Uwajima red sea bream bones into luscious fish broth topped with smoky chashu.",
-    "id": "madai-ramen-mengyo-honten"
+    "id": "madai-ramen-mengyo-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "らぁめん 満鶏軒",
@@ -1417,7 +2064,13 @@
     "intro_zh_tw": "麵魚旗下鴨湯專門店，僅以鴨與水熬出百分百純鴨高湯，粉嫩鴨叉燒鮮香滿溢。",
     "intro_ko": "멘교 그룹의 오리 라멘 전문점으로, 오리와 물만으로 우린 100% 오리 육수와 오리 차슈가 일품.",
     "intro_en": "From the Mengyo team, this Kinshicho gem serves pure 100% duck-and-water broth crowned with tender duck chashu.",
-    "id": "ramen-mankeiken"
+    "id": "ramen-mankeiken",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "中華そば 陽はまたのぼる",
@@ -1437,7 +2090,13 @@
     "intro_zh_tw": "綾瀨人氣煮干名店，將嚴選小魚乾鮮味萃取至極致，濃厚與淡麗兩款皆驚豔。",
     "intro_ko": "엄선한 니보시의 감칠맛을 극대화한 농후·단레이 두 가지 니보시 소바로 명성 높은 아야세 명점.",
     "intro_en": "An Ayase niboshi powerhouse showcasing meticulously extracted dried-sardine depth in both rich and clear bowls.",
-    "id": "chukasoba-hi-wa-mata-noboru"
+    "id": "chukasoba-hi-wa-mata-noboru",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺屋 さくら井",
@@ -1457,7 +2116,13 @@
     "intro_zh_tw": "三鷹數一數二的排隊名店，大山雞與貝類魚介交融的醬油、鹽味與煮干拉麵皆精湛。",
     "intro_ko": "다이센 닭과 조개·해산물이 조화로운 쇼유·시오·니보시 라멘으로 미타카 최고의 줄을 세우는 실력점.",
     "intro_en": "Mitaka's premier queue-worthy shop, crafting poised shoyu, shio, and niboshi bowls from Daisen chicken and shellfish.",
-    "id": "menya-sakurai"
+    "id": "menya-sakurai",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺屋 翔 本店",
@@ -1477,7 +2142,13 @@
     "intro_zh_tw": "西新宿鹽味拉麵代表名店，調和法國海鹽等四種天然鹽，烘托香彩雞湯鮮醇層次。",
     "intro_ko": "프랑스산 등 네 가지 소금을 블렌딩한 타레와 닭 육수의 감칠맛이 뛰어난 니시신주쿠 대표 시오 명점.",
     "intro_en": "A Nishi-Shinjuku shio benchmark pairing fragrant chicken broth with a four-salt tare including French sea salt.",
-    "id": "menya-sho-honten"
+    "id": "menya-sho-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "すごい煮干ラーメン凪 新宿ゴールデン街店本館",
@@ -1497,7 +2168,13 @@
     "intro_zh_tw": "每碗豪用逾六十克二十多種小魚乾熬出超濃湯頭，搭配寬滑一反麵的黃金街名店。",
     "intro_ko": "한 그릇에 20여 종 60g 넘는 멸치를 우린 초농후 니보시 육수와 넓은 잇탄멘이 강렬한 골든가이 명점.",
     "intro_en": "A tiny Golden Gai cult spot packing 60g of 20+ dried sardines per bowl alongside silky wide ittan-men ribbons.",
-    "id": "ramen-nagi-shinjuku-golden-gai-honkan"
+    "id": "ramen-nagi-shinjuku-golden-gai-honkan",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "AFURI 恵比寿",
@@ -1517,7 +2194,13 @@
     "intro_zh_tw": "以阿夫利山天然水熬出全雞與魚介黃金高湯，清香迷人的柚子鹽拉麵享譽海內外。",
     "intro_ko": "아후리산 천연수로 우린 황금빛 닭·해산물 육수에 상큼한 유자 향을 더한 유즈 시오 라멘의 대명사.",
     "intro_en": "Famous for fragrant yuzu shio ramen built on golden chicken-and-seafood broth brewed with Mount Afuri spring water.",
-    "id": "afuri-ebisu"
+    "id": "afuri-ebisu",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "塩そば専門店 桑ばら",
@@ -1537,7 +2220,13 @@
     "intro_zh_tw": "東池袋鹽味拉麵專門店，俐落鮮明的鹽味鋒芒與濃醇雞湯交織，令人一吃上癮。",
     "intro_ko": "칼칼하게 각이 선 강한 염도와 진한 닭 감칠맛이 중독적인 히가시이케부쿠로의 시오 라멘 전문 명점.",
     "intro_en": "A Higashi-Ikebukuro shio specialist revered for its bold, sharp-edged salinity balanced by deeply savory chicken broth.",
-    "id": "shiosoba-senmonten-kuwabara"
+    "id": "shiosoba-senmonten-kuwabara",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "自家製麺 伊藤 赤羽店",
@@ -1557,7 +2246,13 @@
     "intro_zh_tw": "煮干拉麵界傳奇名店，澄澈卻鮮烈飽滿的小魚乾湯頭搭上脆爽低加水自家製麵。",
     "intro_ko": "니보시 라멘계의 전설로, 맑고도 강렬한 멸치 육수와 톡톡 끊기는 자가제 저가수면이 왕도다.",
     "intro_en": "A niboshi ramen legend pairing intensely aromatic clear sardine broth with crisp, snappy house-made low-hydration noodles.",
-    "id": "jikaseimen-ito-akabane"
+    "id": "jikaseimen-ito-akabane",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "永福町大勝軒",
@@ -1577,7 +2272,13 @@
     "intro_zh_tw": "創立於1955年的杉並老字號，滾燙豬油鎖香的煮干醬油湯與雙球麵超大碗最經典。",
     "intro_ko": "1955년 창업한 스기나미 노포로, 뜨거운 라드를 덮은 니보시 쇼유 국물과 면 두 덩이의 대접이 상징적.",
     "intro_en": "Since 1955, this Suginami institution has served steaming lard-sealed niboshi shoyu soup with double-portion noodles in huge bowls.",
-    "id": "eifukucho-taishoken"
+    "id": "eifukucho-taishoken",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "中華そば べんてん",
@@ -1597,7 +2298,13 @@
     "intro_zh_tw": "從高田馬場時期紅到成增的傳奇名店，滑亮自家製中粗麵配豚骨魚介湯麵與沾麵俱佳。",
     "intro_ko": "다카다노바바 시절부터 사랑받은 전설의 명점으로, 윤기 도는 자가제 중태면과 동물·어패류 육수가 일품.",
     "intro_en": "A cult classic reborn in Narimasu, beloved for glossy house-made noodles and robust meat-and-seafood ramen and tsukemen.",
-    "id": "chukasoba-benten"
+    "id": "chukasoba-benten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "らーめん ほりうち 新宿本店",
@@ -1617,7 +2324,13 @@
     "intro_zh_tw": "師承名店滿來，以厚實霸氣的巨量叉燒拉麵與綿密納豆沾麵聞名新宿西口。",
     "intro_ko": "만라이 출신 노포로, 묵직한 두툼한 차슈 라멘과 부드러운 낫토 자루 라멘이 신주쿠 명물이다.",
     "intro_en": "Founded by a Manrai veteran, this Shinjuku classic shines with slab-thick chashu ramen and frothy natto zaru dipping noodles.",
-    "id": "ramen-horiuchi-shinjuku-honten"
+    "id": "ramen-horiuchi-shinjuku-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "らぁめん 満来",
@@ -1637,7 +2350,13 @@
     "intro_zh_tw": "創立於1961年的新宿老字號，清澈醬油湯搭滑順自家製寬扁麵與豪邁厚切叉燒。",
     "intro_ko": "1961년 창업한 신주쿠 노포로, 맑은 쇼유 육수에 자가제 납작면과 두툼한 극후 차슈가 트레이드마크.",
     "intro_en": "A Shinjuku institution since 1961, pairing crystal-clear shoyu broth with house-made flat noodles and towering slabs of tender chashu.",
-    "id": "ramen-manrai"
+    "id": "ramen-manrai",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "中華そば ムタヒロ 1号店",
@@ -1657,7 +2376,13 @@
     "intro_zh_tw": "國分寺人氣拉麵品牌原點，招牌煮干拉麵將手揉粗麵、鮮香魚乾與豬背脂完美融合。",
     "intro_ko": "고쿠분지 인기 브랜드의 원점으로, 니보시 향 가득한 와하하 소바와 손반죽 굵은 면·등지방의 조화가 탁월.",
     "intro_en": "The flagship of Kokubunji's lively Mutahiro brand, serving punchy Wahaha niboshi ramen with hand-massaged thick noodles and backfat.",
-    "id": "chukasoba-mutahiro-1st-shop"
+    "id": "chukasoba-mutahiro-1st-shop",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "らぁ麺 鳳仙花",
@@ -1677,7 +2402,13 @@
     "intro_zh_tw": "林田旗下金目鯛拉麵專門店，以金目鯛魚骨熬出清雅甘甜的鮮魚湯頭深受喜愛。",
     "intro_ko": "하야시다 계열의 금눈돔 라멘 전문점으로, 금눈돔 뼈로 우린 고급스럽고 은은한 생선 육수가 인기다.",
     "intro_en": "From the Hayashida group, this Shinjuku specialist simmers golden-eye snapper bones into sweet, delicate fresh-fish ramen.",
-    "id": "ramen-hosenka"
+    "id": "ramen-hosenka",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺屋 吉左右",
@@ -1697,7 +2428,13 @@
     "intro_zh_tw": "夫妻齊心經營的木場傳奇排隊店，醇厚溫潤的豚骨魚介拉麵與沾麵口碑極高。",
     "intro_ko": "부부가 함께 운영하는 기바의 전설적인 줄 서는 맛집으로, 부드럽고 진한 돈코츠 해산물 라멘·츠케멘이 일품.",
     "intro_en": "Run by a dedicated husband-and-wife duo in Kiba, this legendary shop crafts velvety, richly balanced tonkotsu-gyokai ramen and tsukemen.",
-    "id": "menya-kisso"
+    "id": "menya-kisso",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "煮干しつけ麺 宮元",
@@ -1717,7 +2454,13 @@
     "intro_zh_tw": "師承名店麵屋一燈，以極濃煮干湯頭與勁道自家製極粗麵稱霸蒲田排隊榜。",
     "intro_ko": "멘야 잇토 출신 셰프가 선보이는 극강 농후 니보시 국물과 굵은 자가제면으로 가마타를 대표하는 맛집.",
     "intro_en": "Led by a Menya Itto alumnus, this Kamata powerhouse pairs ultra-dense niboshi dipping broth with brawny house-made noodles.",
-    "id": "niboshi-tsukemen-miyamoto"
+    "id": "niboshi-tsukemen-miyamoto",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "志奈そば 田なか",
@@ -1737,7 +2480,13 @@
     "intro_zh_tw": "義式背景主廚巧用九十九里小魚乾，打造清雅細緻的竹莢魚煮干鹽味與醬油拉麵。",
     "intro_ko": "이탈리안 출신 셰프가 구주쿠리산 멸치로 완성한 세련된 아지니보 시오·쇼유 소바가 매력적인 실력점.",
     "intro_en": "An Italian-trained chef transforms Kujukuri dried sardines and horse mackerel into sleek, refined shio and shoyu bowls.",
-    "id": "shinasoba-tanaka"
+    "id": "shinasoba-tanaka",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "中華そば専門 田中そば店 秋葉原店",
@@ -1757,7 +2506,13 @@
     "intro_zh_tw": "汲取喜多方拉麵靈感，清澈豚骨鹽味湯頭配彈滑寬捲麵，秋葉原高人氣排隊名店。",
     "intro_ko": "기타카타 라멘에서 영감을 얻은 맑은 돼지뼈 시오 국물과 납작 곱슬면이 중독적인 아키하바라 인기점.",
     "intro_en": "Inspired by Kitakata ramen, this Akihabara favorite pairs clear, savory pork-salt broth with bouncy flat curly noodles.",
-    "id": "tanaka-soba-ten-akihabara"
+    "id": "tanaka-soba-ten-akihabara",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "えっちゃんラーメン。",
@@ -1777,7 +2532,13 @@
     "intro_zh_tw": "新宿「醬系」拉麵代表，滿溢碗緣的滾燙豬清湯醬油與現切叉燒令人食指大動。",
     "intro_ko": "신주쿠 짱계 라멘의 대표주자로, 그릇 가득 채운 맑은 돼지 쇼유 국물과 갓 썬 차슈가 일품이다.",
     "intro_en": "A Shinjuku Chan-kei standard-bearer serving brimming bowls of clear pork-shoyu broth generously layered with freshly sliced chashu.",
-    "id": "ecchan-ramen"
+    "id": "ecchan-ramen",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ちえちゃんラーメン",
@@ -1797,7 +2558,13 @@
     "intro_zh_tw": "神田「醬系」拉麵熱潮推手，滑溜多加水寬扁麵浸潤鮮香豬清湯，懷舊又過癮。",
     "intro_ko": "간다 짱계 라멘 열풍의 주역으로, 매끄러운 다가수 납작면과 감칠맛 넘치는 돼지 맑은 국물이 일품.",
     "intro_en": "The spark behind Kanda's Chan-kei boom, marrying slippery high-hydration flat noodles with richly savory clear pork broth.",
-    "id": "chiechan-ramen"
+    "id": "chiechan-ramen",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "なぎちゃんラーメン 歌舞伎町店",
@@ -1817,7 +2584,13 @@
     "intro_zh_tw": "歌舞伎町24小時營業的「醬系」名店，熱湯現切叉燒搭配免費白飯隨時撫慰胃口。",
     "intro_ko": "가부키초에서 24시간 즐길 수 있는 짱계 라멘집으로, 갓 썬 차슈와 무료 밥 서비스가 매력적이다.",
     "intro_en": "A reliable 24-hour Kabukicho Chan-kei stop pairing brimming pork-shoyu bowls and freshly sliced chashu with complimentary rice.",
-    "id": "nagichan-ramen-kabukicho"
+    "id": "nagichan-ramen-kabukicho",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "せたが屋 駒沢本店",
@@ -1837,7 +2610,13 @@
     "intro_zh_tw": "拉麵名匠前島司的原點，四萬十川海苔與潤目鰯小魚乾譜寫魚介醬油拉麵經典。",
     "intro_ko": "명장 마에지마 츠카사의 원점으로, 시만토강 파래와 멸치 향이 살아 있는 해산물 쇼유 라멘의 금자탑.",
     "intro_en": "Chef Tsukasa Maejima's foundational shop, a landmark of seafood shoyu ramen fragrant with Shimanto seaweed and dried sardines.",
-    "id": "setagaya-komazawa-honten"
+    "id": "setagaya-komazawa-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ひるがお 駒沢本店",
@@ -1857,7 +2636,13 @@
     "intro_zh_tw": "世田谷屋午間限定的鹽味專門品牌，越南天然海鹽與干貝鮮美交織出澄澈湯頭。",
     "intro_ko": "세타가야가 낮에만 운영하는 시오 라멘 브랜드로, 베트남 천연 소금과 관자의 깊은 감칠맛이 맑게 퍼진다.",
     "intro_en": "Setagaya's daytime shio alter ego, crafting crystalline salt ramen enriched with Vietnamese sea salt and dried scallop umami.",
-    "id": "hirugao-komazawa-honten"
+    "id": "hirugao-komazawa-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "中華そば いづる",
@@ -1877,7 +2662,13 @@
     "intro_zh_tw": "大門與濱松町排隊必吃的極濃煮干名店，水泥色濃厚小魚乾湯頭與和え玉拌麵令人上癮。",
     "intro_ko": "다이몬·하마마츠초의 줄 서는 극농 니보시 명가로, 진한 시멘트빛 멸치 육수와 아에다마가 압권.",
     "intro_en": "Daimon cult niboshi shop famed for intensely concentrated gray dried-sardine broth and seasoned noodle refills.",
-    "id": "chukasoba-izuru"
+    "id": "chukasoba-izuru",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "神田 勝本",
@@ -1897,7 +2688,13 @@
     "intro_zh_tw": "神保町人氣名店，澄澈醬油拉麵與能一次品嚐雙麵條的清湯沾麵皆令人驚豔。",
     "intro_ko": "맑은 청탕 쇼유 소바와 두 가지 면을 즐기는 특제 청탕 츠케소바가 일품인 진보초 대표 명점.",
     "intro_en": "A Jimbocho standout acclaimed for crisp clear shoyu ramen and signature clear-broth tsukemen served with two distinct noodles.",
-    "id": "kanda-katsumoto"
+    "id": "kanda-katsumoto",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "煮干鰮らーめん 圓",
@@ -1917,7 +2714,13 @@
     "intro_zh_tw": "八王子煮干拉麵聖地，澄澈無雜味的沙丁魚乾高湯配麥香濃郁的自家製麵。",
     "intro_ko": "하치오지를 대표하는 니보시 라멘의 성지로, 맑고 깊은 멸치 육수와 향긋한 자가제면이 뛰어나다.",
     "intro_en": "Hachioji's pilgrimage site for niboshi lovers, pairing crystal-clear yet deeply savory sardine broth with fragrant house-made noodles.",
-    "id": "niboshi-iwashi-ramen-en"
+    "id": "niboshi-iwashi-ramen-en",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "みんみんラーメン 本店",
@@ -1937,7 +2740,13 @@
     "intro_zh_tw": "西八王子老字號名店，鋪滿清甜生洋蔥丁的醬油拉麵堪稱八王子拉麵代表作。",
     "intro_ko": "다진 생양파를 수북이 올린 지역 명물 '하치오지 라멘'을 상징하는 니시하치오지의 노포 명점.",
     "intro_en": "A Nishi-Hachioji landmark epitomizing local Hachioji ramen with dark shoyu broth buried under crisp mounds of diced raw onion.",
-    "id": "minmin-ramen-honten"
+    "id": "minmin-ramen-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "吾衛門",
@@ -1957,7 +2766,13 @@
     "intro_zh_tw": "西八王子人氣名店，豬油飄香的醬油湯頭與爽脆生洋蔥丁相得益彰，道地耐吃。",
     "intro_ko": "고소한 라드가 감도는 쇼유 국물에 아삭한 다진 양파가 어우러지는 니시하치오지의 인기 라멘집.",
     "intro_en": "A beloved Nishi-Hachioji local spot serving lard-kissed shoyu ramen brightened by crunchy, sweet diced raw onions.",
-    "id": "goemon"
+    "id": "goemon",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "一番いちばん",
@@ -1977,7 +2792,13 @@
     "intro_zh_tw": "師承白河拉麵名門虎食堂，以手打波浪麵與燻香迷人叉燒聞名的町田頂尖名店。",
     "intro_ko": "시라카와 라멘 '토라 쇼쿠도' 출신으로, 수타 곱슬면과 훈제 차슈가 빛나는 마치다의 초명점.",
     "intro_en": "Trained at Shirakawa legend Tora Shokudo, this prized Machida shop pairs hand-cut wavy noodles with aromatic smoked chashu.",
-    "id": "ichiban-ichiban"
+    "id": "ichiban-ichiban",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "町田汁場 しおらーめん進化 町田駅前店",
@@ -1997,7 +2818,13 @@
     "intro_zh_tw": "享譽全日本的町田鹽味拉麵名店，以山水土雞高湯與五種天然海鹽交織極致鮮韻。",
     "intro_ko": "산스이 토종닭의 맑은 감칠맛과 다섯 가지 천연 소금이 어우러진 극상의 시오 라멘으로 유명한 마치다 명점.",
     "intro_en": "Machida's nationally acclaimed shio specialist, weaving five natural salts with pure Sansui heritage-chicken broth into an unforgettable bowl.",
-    "id": "machida-jiruba-shio-ramen-shinka-machida-ekimae"
+    "id": "machida-jiruba-shio-ramen-shinka-machida-ekimae",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺屋 一燈",
@@ -2017,7 +2844,13 @@
     "intro_zh_tw": "東京沾麵界王者，濃郁雞白湯魚介沾汁搭配自家製極粗麵與柚香雞肉丸，風味絕佳。",
     "intro_ko": "도쿄 츠케멘의 절대 강자. 진한 닭·어패류 육수에 자가제 극태면과 유자향 닭완자가 어우러진다.",
     "intro_en": "Tokyo's reigning tsukemen titan, pairing velvety chicken-seafood dipping broth with chewy homemade noodles and yuzu chicken meatballs.",
-    "id": "menya-itto"
+    "id": "menya-itto",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "つけ麺 道",
@@ -2037,7 +2870,13 @@
     "intro_zh_tw": "龜有傳奇排隊名店，綿密濃郁的豚骨魚介沾汁配每日更換的特製佐料，層次極其驚豔。",
     "intro_ko": "가메아리의 전설적 줄 서는 맛집. 크리미한 돈코츠 어패류 츠케멘에 매일 바뀌는 약미가 별미다.",
     "intro_en": "Kameari's legendary queue-worthy shop serving ultra-creamy pork-seafood tsukemen accented with rotating daily condiments.",
-    "id": "tsukemen-michi"
+    "id": "tsukemen-michi",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "風雲児 新宿本店",
@@ -2057,7 +2896,13 @@
     "intro_zh_tw": "新宿超人氣排隊名店，濃厚雞白湯與魚介雙湯頭堆滿招牌魚粉，鮮香醇厚令人難忘。",
     "intro_ko": "진한 닭백탕과 어패류 더블 육수 위 수북한 어분이 인상적인 신주쿠 대표 츠케멘 맛집.",
     "intro_en": "Bustling Shinjuku icon famed for rich chicken-seafood double broth crowned with a signature mound of savory fish powder.",
-    "id": "fuunji-shinjuku-honten"
+    "id": "fuunji-shinjuku-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "六厘舎 東京ラーメンストリート店",
@@ -2077,7 +2922,13 @@
     "intro_zh_tw": "掀起超濃豚骨魚介與極粗麵風潮的代表名店，從東京車站限定早餐沾麵起便大排長龍。",
     "intro_ko": "초농후 돈코츠 어패류와 극태면 붐을 이끈 상징적 명점으로 아침 츠케멘부터 줄이 끊이지 않는다.",
     "intro_en": "Pioneering Tokyo Station institution that sparked Japan's ultra-rich pork-seafood tsukemen boom, drawing crowds from breakfast onward.",
-    "id": "rokurinsha-tokyo-ramen-street"
+    "id": "rokurinsha-tokyo-ramen-street",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "東池袋 大勝軒 本店",
@@ -2097,7 +2948,13 @@
     "intro_zh_tw": "拉麵之神山岸一雄首創沾麵的發源聖地，酸甜鹹香的醬油沾汁與份量十足的自家製麵最經典。",
     "intro_ko": "라멘의 신 야마기시 가즈오가 '모리소바'를 탄생시킨 츠케멘 발상지. 새콤달콤한 간장 육수가 정석.",
     "intro_en": "Birthplace of modern tsukemen founded by 'God of Ramen' Kazuo Yamagishi, famous for sweet-tangy Morisoba and generous noodles.",
-    "id": "higashi-ikebukuro-taishoken-honten"
+    "id": "higashi-ikebukuro-taishoken-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "つけ麺屋 やすべえ 渋谷店",
@@ -2117,7 +2974,13 @@
     "intro_zh_tw": "甜酸微辣平衡出眾的經典沾麵，小中大碗同價實惠，還可自由加洋蔥碎與柴魚粉調味。",
     "intro_ko": "단맛·신맛·매운맛이 조화로운 정통 츠케멘. 보통부터 곱빼기까지 동일 가격으로 사랑받는 단골 맛집.",
     "intro_en": "Beloved Shibuya staple offering balanced sweet-tangy-spicy dipping broth with regular, medium, and large noodles at one price.",
-    "id": "tsukemen-ya-yasubee-shibuya"
+    "id": "tsukemen-ya-yasubee-shibuya",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "めん徳 二代目 つじ田 飯田橋店",
@@ -2137,7 +3000,13 @@
     "intro_zh_tw": "確立了「原味、擠醋橘、撒京都黑七味」三段吃法的濃厚豚骨魚介沾麵名店，尾韻清爽。",
     "intro_ko": "스다치와 교토 흑시치미로 3단계 맛 변화를 즐기는 진한 돈코츠 어패류 츠케멘의 명가.",
     "intro_en": "Master of rich pork-seafood tsukemen famed for its three-stage tasting ritual with fresh sudachi citrus and Kyoto kuro-shichimi.",
-    "id": "mentoku-nidaime-tsujita-iidabashi"
+    "id": "mentoku-nidaime-tsujita-iidabashi",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "つけ麺 えん寺 吉祥寺総本店",
@@ -2157,7 +3026,13 @@
     "intro_zh_tw": "蔬菜濃湯融合豚骨魚介的元祖沾麵店，麥香濃郁的極粗胚芽麵掛汁力驚人。",
     "intro_ko": "채소 퓨레와 돈코츠 어패류를 배합한 베지포타 츠케멘 원조. 고소한 극태 배아면의 풍미가 압권이다.",
     "intro_en": "Originator of 'vege-pota' vegetable-purée pork-seafood dipping broth, best paired with deeply aromatic extra-thick wheat-germ noodles.",
-    "id": "tsukemen-enji-kichijoji-sohonten"
+    "id": "tsukemen-enji-kichijoji-sohonten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "自家製中華そば としおか",
@@ -2177,7 +3052,13 @@
     "intro_zh_tw": "名店辯天大弟子坐鎮早稻田，彈牙自家製麵配上濃郁動物魚介鹽味或醬油沾汁，座無虛席。",
     "intro_ko": "전설의 명점 벤텐 수제자의 와세다 줄 서는 맛집. 탱글한 자가제면과 진한 어패류 소금 츠케멘이 일품.",
     "intro_en": "Waseda cult favorite by Benten's top disciple, pairing springy house-made noodles with rich animal-seafood shio or shoyu dipping broth.",
-    "id": "jikasei-chukasoba-toshioka"
+    "id": "jikasei-chukasoba-toshioka",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺屋 武蔵 鷹虎",
@@ -2197,7 +3078,13 @@
     "intro_zh_tw": "高田馬場人氣濃郁魚介雞豚骨沾麵，免費加麵誠意十足，厚切炙烤角煮叉燒入口即化。",
     "intro_ko": "다카다노바바 대표 진한 어패류 츠케멘. 면 무료 증량과 두툼하게 구워낸 삼겹 가쿠니가 시그니처다.",
     "intro_en": "Takadanobaba powerhouse serving hearty chicken-pork-seafood tsukemen with free noodle upgrades and thick charred braised pork belly.",
-    "id": "menya-musashi-takatora"
+    "id": "menya-musashi-takatora",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺屋 武蔵 二天",
@@ -2217,7 +3104,13 @@
     "intro_zh_tw": "池袋獨具個性的沾麵名店，現炸酥脆豬肉與雞肉天婦羅豪邁蓋麵，沾濃厚魚介湯汁超滿足。",
     "intro_ko": "갓 튀긴 바삭한 돼지고기·닭고기 튀김을 얹어내는 이케부쿠로 개성파 진한 어패류 츠케멘 맛집.",
     "intro_en": "Distinctive Ikebukuro branch crowning rich seafood-pork tsukemen with freshly fried, crisp pork and chicken tempura.",
-    "id": "menya-musashi-niten"
+    "id": "menya-musashi-niten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "銀座 朧月",
@@ -2237,7 +3130,13 @@
     "intro_zh_tw": "隱身銀座小巷的超人氣排隊名店，濃稠醇厚卻不膩的魚介豚骨沾麵與精緻中華拉麵皆出色。",
     "intro_ko": "긴자 뒷골목에 긴 줄이 서는 명점. 걸쭉하고 진한 어패류 돈코츠 츠케멘과 깔끔한 추카소바가 일품.",
     "intro_en": "Hidden in a Ginza backstreet, drawing constant queues for luxuriously thick tonkotsu-gyokai tsukemen and refined chukasoba.",
-    "id": "ginza-oborozuki"
+    "id": "ginza-oborozuki",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "中華そば つけ麺 玉 東京駅店",
@@ -2257,7 +3156,13 @@
     "intro_zh_tw": "東京拉麵街人氣實力店，現刨極薄本枯節柴魚花香氣撲鼻，與濃厚魚介豚骨沾汁絕配。",
     "intro_ko": "매장에서 갓 깎은 본가레부시 가쓰오부시 향이 퍼지는 진한 어패류 츠케멘의 도쿄역 인기 실력파.",
     "intro_en": "Tokyo Ramen Street standout elevating rich pork-seafood tsukemen with aromatic, freshly shaved honkarebushi bonito flakes.",
-    "id": "chukasoba-tsukemen-gyoku-tokyo-station"
+    "id": "chukasoba-tsukemen-gyoku-tokyo-station",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺恋処 いそじ",
@@ -2277,7 +3182,13 @@
     "intro_zh_tw": "代代木首屈一指的沾麵名店，動物與魚介濃湯黃金配比，點綴清新柚子皮與滑彈自家製麵。",
     "intro_ko": "동물성 육수와 어패류가 완벽히 조화된 진한 국물에 유자 향이 감도는 요요기 대표 츠케멘 명점.",
     "intro_en": "Beloved Yoyogi specialist harmonizing velvety meat-and-seafood dipping broth with bright yuzu zest and silky house-made noodles.",
-    "id": "menkoidokoro-isoji"
+    "id": "menkoidokoro-isoji",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺屋 鈴春",
@@ -2297,7 +3208,13 @@
     "intro_zh_tw": "出身名店麵處本田的本鄉大排隊名店，澄澈醬油與鹽味沾麵可搭配多款沾汁，層次細膩。",
     "intro_ko": "멘도코로 혼다 출신 셰프의 혼고 인기 맛집. 맑고 깊은 간장·소금 츠케멘과 청탕 라멘이 돋보인다.",
     "intro_en": "Hongo-sanchome queue magnet by a Menya Honda alumnus, acclaimed for crystal-clear shoyu and shio tsukemen with nuanced depth.",
-    "id": "menya-suzuharu"
+    "id": "menya-suzuharu",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "つけ麺 和 竹ノ塚本店",
@@ -2317,7 +3234,13 @@
     "intro_zh_tw": "師承沾麵道的實力強店，極濃豚骨魚介沾汁搭配招牌蒜蓉醬油提味，香濃過癮停不下口。",
     "intro_ko": "츠케멘 미치 출신의 실력파 명점. 극농후 돈코츠 어패류 국물에 마늘간장 맛 변화가 중독적이다.",
     "intro_en": "Acclaimed Tsukemen Michi protégé serving intensely thick pork-seafood tsukemen elevated midway with punchy house garlic soy sauce.",
-    "id": "tsukemen-kazu-takenotsuka-honten"
+    "id": "tsukemen-kazu-takenotsuka-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺処 井の庄 石神井公園本店",
@@ -2337,7 +3260,13 @@
     "intro_zh_tw": "人氣名作「辛辛魚沾麵」發源店，魚粉與辣椒粉堆滿濃厚豚骨魚介湯，鮮辣上癮超帶勁。",
     "intro_ko": "어분과 고춧가루를 듬뿍 얹은 명물 '카라카라우오 츠케멘'의 원조. 진한 매콤함이 중독적인 네리마 맛집.",
     "intro_en": "Creator of the cult-hit 'Karakarauo' tsukemen, piling fiery chili and savory fish powder onto rich pork-seafood broth.",
-    "id": "mendokoro-inosho-shakujiikoen-honten"
+    "id": "mendokoro-inosho-shakujiikoen-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "つけ麺 五ノ神製作所",
@@ -2357,7 +3286,13 @@
     "intro_zh_tw": "濃縮甜蝦與龍蝦精華的超濃郁「鮮蝦沾麵」名滿新宿，搭配番茄羅勒醬的創意版同樣驚豔。",
     "intro_ko": "단새우와 랍스터 감칠맛을 응축한 초농후 '새우 츠케멘'으로 매일 줄이 길게 늘어서는 신주쿠 명점.",
     "intro_en": "Always-packed Shinjuku destination brewing intensely concentrated sweet-shrimp and lobster tsukemen, plus a beloved shrimp-tomato twist.",
-    "id": "tsukemen-gonokami-seisakusho"
+    "id": "tsukemen-gonokami-seisakusho",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "舎鈴 大崎店",
@@ -2377,7 +3312,13 @@
     "intro_zh_tw": "六厘舍旗下姊妹品牌，主打百吃不膩、高性價比的經典魚介豚骨沾麵。",
     "intro_ko": "로쿠린샤 계열이 선보이는 매일 먹어도 질리지 않는 균형 잡힌 어개 돈코츠 츠케멘 명가.",
     "intro_en": "Rokurinsha's sister brand in Osaki serving balanced, everyday seafood-pork tsukemen at approachable prices.",
-    "id": "sharin-osaki"
+    "id": "sharin-osaki",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺屋 武蔵 虎嘯",
@@ -2397,7 +3338,13 @@
     "intro_zh_tw": "六本木人氣麵屋武藏品牌，主打厚切軟嫩控肉叉燒與濃厚魚介豚骨沾麵。",
     "intro_ko": "롯폰기에서 두툼한 돼지고기 각니와 진한 어개 돈코츠 츠케멘을 즐기는 멘야 무사시 인기 지점.",
     "intro_en": "Roppongi Menya Musashi branch famous for thick braised pork belly and rich seafood-pork tsukemen.",
-    "id": "menya-musashi-kosho"
+    "id": "menya-musashi-kosho",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺や 庄の",
@@ -2417,7 +3364,13 @@
     "intro_zh_tw": "市谷創意拉麵名店，精選日本國產小麥現製麥香麵條，濃厚魚介豚骨沾麵與季節限定皆驚豔。",
     "intro_ko": "국산 밀 자가제면과 진한 어패류 돈코츠 츠케멘, 개성 넘치는 계절 한정 메뉴로 유명한 이치가야 명점.",
     "intro_en": "Celebrated Ichigaya pioneer pairing fragrant domestic-wheat house noodles with rich seafood-pork tsukemen and inventive seasonal specials.",
-    "id": "menya-shono"
+    "id": "menya-shono",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "渡なべ",
@@ -2437,7 +3390,13 @@
     "intro_zh_tw": "拉麵王渡邊樹庵坐鎮的總店，招牌極粗筍乾口感脆嫩，配經典濃厚魚介豚骨湯頭堪稱典範。",
     "intro_ko": "라멘왕 와타나베 주안의 본점. 압도적 크기의 극태 멘마와 정통 진한 어패류 돈코츠 국물이 돋보인다.",
     "intro_en": "Flagship of ramen maestro Juan Watanabe, serving benchmark rich tonkotsu-gyokai ramen crowned with iconic giant bamboo shoots.",
-    "id": "watanabe"
+    "id": "watanabe",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "三田製麺所 三田本店",
@@ -2457,7 +3416,13 @@
     "intro_zh_tw": "將濃厚豚骨魚介湯汁與彈牙極粗麵推廣至全日本的沾麵專門店創始本店，醇厚耐吃。",
     "intro_ko": "진한 돈코츠 어패류 국물과 쫄깃한 극태면을 전국에 알린 츠케멘 전문점의 발상지 본점.",
     "intro_en": "Original Mita flagship of the chain that popularized hearty extra-thick noodles and rich tonkotsu-gyokai dipping broth nationwide.",
-    "id": "mita-seimenjo-mita-honten"
+    "id": "mita-seimenjo-mita-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺や 麦ゑ紋",
@@ -2477,7 +3442,13 @@
     "intro_zh_tw": "林田集團潛心專研小麥風味的力作，粗細混合麥香麵浸於滑潤昆布水中，沾醬油汁格外鮮美。",
     "intro_ko": "하야시다 그룹이 밀의 풍미에 집중한 브랜드. 통밀 블렌드 면으로 즐기는 다시마수 츠케멘이 일품이다.",
     "intro_en": "Wheat-focused offshoot of the Hayashida group, acclaimed for silky kombu-water tsukemen with coarsely milled blended-grain noodles.",
-    "id": "menya-mugiwemon"
+    "id": "menya-mugiwemon",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "カラシビ味噌らー麺 鬼金棒 神田本店",
@@ -2497,7 +3468,13 @@
     "intro_zh_tw": "可自由客製辣度與花椒麻度的神田排隊神店，濃厚香辛味噌湯頭配大塊軟嫩角煮叉燒超級過癮。",
     "intro_ko": "고추의 매운맛과 산초의 얼얼함을 취향대로 고르는 중독적인 진한 미소 라멘과 두툼한 고기가 압권.",
     "intro_en": "Addictive Kanda cult icon letting you customize chili heat and Sichuan peppercorn numbness over thick miso broth and tender pork.",
-    "id": "karashibi-miso-ramen-kikanbo-kanda-honten"
+    "id": "karashibi-miso-ramen-kikanbo-kanda-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "味噌麺処 花道庵 野方本店",
@@ -2517,7 +3494,16 @@
     "intro_zh_tw": "東京味噌拉麵巔峰之作，超濃白味噌豚骨湯頭包裹鍋氣炒豆芽與三河屋粗麵，醇厚震撼。",
     "intro_ko": "도쿄 미소 라멘의 정점. 진한 백미소 돈코츠 국물에 불향 볶은 숙주와 굵은 면이 완벽하게 어우러진다.",
     "intro_en": "Pinnacle of Tokyo miso ramen, uniting velvety white-miso pork broth, wok-seared bean sprouts, and sturdy Mikawaya thick noodles.",
-    "id": "miso-mendokoro-hanamichian-nogata-honten"
+    "id": "miso-mendokoro-hanamichian-nogata-honten",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2016,
+        2017
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "味噌っ子 ふっく",
@@ -2537,7 +3523,13 @@
     "intro_zh_tw": "出身花道庵的荻窪人氣名店，奶香般綿密的白味噌濃湯配上猛火爆炒豆芽，香濃順口。",
     "intro_ko": "하나미치안 출신의 오기쿠보 줄 서는 맛집. 크리미하고 깊은 백미소 국물과 고소한 볶음 숙주가 일품.",
     "intro_en": "Queued-out Ogikubo gem from a Hanamichian alumnus, famed for creamy white-miso broth and smoky wok-fried bean sprouts.",
-    "id": "misokko-fukku"
+    "id": "misokko-fukku",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "蒙古タンメン中本 上板橋本店",
@@ -2557,7 +3549,13 @@
     "intro_zh_tw": "「日本第一香辣拉麵」總本山，在鮮甜蔬菜味噌湯麵上淋上特製激辣麻婆豆腐，越吃越上癮。",
     "intro_ko": "'맛있게 매운 라멘 일본 1위'의 총본산. 미소 탄멘 위 화끈한 마파두부를 얹은 모코 탄멘이 대표 메뉴.",
     "intro_en": "Headquarters of Japan's iconic spicy-umami ramen chain, topping savory vegetable miso tanmen with fiery house mapo tofu.",
-    "id": "mouko-tanmen-nakamoto-kami-itabashi-honten"
+    "id": "mouko-tanmen-nakamoto-kami-itabashi-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "蒙古タンメン中本 新宿店",
@@ -2577,7 +3575,13 @@
     "intro_zh_tw": "嗜辣食客雲集的新宿熱門分店，除招牌蒙古湯麵外，超辣北極拉麵與新宿限定口味也極具人氣。",
     "intro_ko": "매운맛 마니아들이 찾는 신주쿠 명물 지점. 극강의 매운맛 홋쿄쿠 라멘과 지점 한정 메뉴가 풍성하다.",
     "intro_en": "Devoted Shinjuku outpost bustling with spice lovers tackling blistering Hokkyoku ramen and rotating store-exclusive specials.",
-    "id": "mouko-tanmen-nakamoto-shinjuku"
+    "id": "mouko-tanmen-nakamoto-shinjuku",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺処 花田 池袋店",
@@ -2597,7 +3601,13 @@
     "intro_zh_tw": "池袋超人氣味噌排隊長店，濃稠醇厚的動物系味噌湯配免費加量的爆炒蔬菜與蒜末，豪爽過癮。",
     "intro_ko": "걸쭉하고 진한 동물성 미소 국물에 볶은 채소와 마늘 무료 토핑이 매력적인 이케부쿠로 인기 맛집.",
     "intro_en": "Always-busy Ikebukuro favorite serving thick, creamy pork-chicken miso ramen with free wok-seared vegetable and garlic upgrades.",
-    "id": "mendokoro-hanada-ikebukuro"
+    "id": "mendokoro-hanada-ikebukuro",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "札幌味噌ラーメン あさひ町内会",
@@ -2617,7 +3627,13 @@
     "intro_zh_tw": "出身札幌名店Sumire的板橋人氣店，豬油封熱的正宗濃厚味噌拉麵與「20年前的戀味噌」香濃滾燙。",
     "intro_ko": "삿포로 스미레 출신 정통파. 라드 막으로 끝까지 뜨거운 진한 미소와 '20년 전의 코이미소'가 명물이다.",
     "intro_en": "Authentic Sapporo Sumire lineage shop serving piping-hot, lard-sealed miso ramen alongside its nostalgic '20-Year-Old Koi Miso.'",
-    "id": "sapporo-miso-ramen-asahi-chonaikai"
+    "id": "sapporo-miso-ramen-asahi-chonaikai",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "北海道らーめん ひむろ 上野店",
@@ -2637,7 +3653,13 @@
     "intro_zh_tw": "上野深夜依然熱鬧的人氣拉麵店，白味噌豚骨湯頭濃郁順滑，招牌微辣鄂羅春拉麵格外開胃。",
     "intro_ko": "백미소와 돈코츠를 배합한 삿포로 미소와 매콤한 오로촌 라멘으로 심야까지 붐비는 우에노 인기 맛집.",
     "intro_en": "Lively Ueno mainstay open late, dishing out rich Hokkaido white-miso tonkotsu and spicy Sapporo Miso Orochon ramen.",
-    "id": "hokkaido-ramen-himuro-ueno"
+    "id": "hokkaido-ramen-himuro-ueno",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "味噌らーめん 萬馬軒 新宿南口店",
@@ -2657,7 +3679,13 @@
     "intro_zh_tw": "新宿南口人氣味噌名店，大火爆炒爽脆蔬菜與濃郁赤味噌湯頭香氣四溢。",
     "intro_ko": "웍에서 강불로 볶아낸 아삭한 채소와 깊은 맛의 적미소 국물이 자랑인 신주쿠 남쪽 출구 명가.",
     "intro_en": "Shinjuku South Exit miso favorite pairing wok-charred crunchy vegetables with deeply savory red miso broth.",
-    "id": "miso-ramen-manbaken-shinjuku-south-exit"
+    "id": "miso-ramen-manbaken-shinjuku-south-exit",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "味噌屋 八郎商店 新宿店",
@@ -2677,7 +3705,13 @@
     "intro_zh_tw": "Nantsuttei旗下味噌專門店，焦香特製黑麻油搭配濃厚豚骨味噌湯頭令人上癮。",
     "intro_ko": "난츳테이 계열의 미소 라멘 전문점으로, 고소한 흑마유와 진한 돈코츠 미소 국물이 일품.",
     "intro_en": "Nantsuttei's Shinjuku miso specialist pairing rich pork-miso broth with fragrant roasted black garlic oil.",
-    "id": "misoya-hachiro-shoten-shinjuku"
+    "id": "misoya-hachiro-shoten-shinjuku",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "四川担担麺 阿吽 湯島本店",
@@ -2697,7 +3731,13 @@
     "intro_zh_tw": "東京擔擔麵界巨頭，自製辣油與現磨青花椒提供六級麻度辣度可選，乾拌擔擔麵尤為驚豔。",
     "intro_ko": "자가제 고추기름과 갓 간 청산초의 얼얼함을 6단계로 고르는 도쿄 탄탄멘의 거장. 비빔면도 일품.",
     "intro_en": "Titan of Tokyo tantanmen letting you pick six levels of house-made chili oil and freshly ground green Sichuan peppercorn.",
-    "id": "sichuan-tantanmen-aun-yushima-honten"
+    "id": "sichuan-tantanmen-aun-yushima-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "雲林坊 秋葉原店",
@@ -2717,7 +3757,13 @@
     "intro_zh_tw": "中華名店神田雲林打造的擔擔麵與麻婆豆腐專門店，濃郁芝麻香與川式麻辣完美融合。",
     "intro_ko": "중식 명점 '간다 운린'이 선보이는 정통 국물·비빔 탄탄멘과 마파두부 전문점. 향긋한 화자오가 돋보인다.",
     "intro_en": "Casual specialist by acclaimed Kanda Yunlin serving aromatic soupy and brothless Sichuan tantanmen alongside bold mapo tofu.",
-    "id": "yunlinbo-akihabara"
+    "id": "yunlinbo-akihabara",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "支那麺 はしご 本店",
@@ -2737,7 +3783,13 @@
     "intro_zh_tw": "銀座歷久彌新的排骨擔擔麵老字號，現炸酥香排骨泡入帶柚子清香的微辣清湯，配免費白飯絕配。",
     "intro_ko": "긴자에서 오랜 사랑을 받아온 파이코 탄탄멘 노포. 유자 향 감도는 깔끔한 국물과 바삭한 돈육 튀김이 별미.",
     "intro_en": "Beloved Ginza institution renowned for crispy pork-rib Paiko Dandanmen in a light, aromatic sesame-chili broth kissed with yuzu.",
-    "id": "shinamen-hashigo-honten"
+    "id": "shinamen-hashigo-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "担々麺 ほおずき",
@@ -2757,7 +3809,13 @@
     "intro_zh_tw": "中野代表性擔擔麵名店，濃郁芝麻醬融入蝦米鮮味，湯頭醇厚鮮香，酥脆排骨擔擔麵最受歡迎。",
     "intro_ko": "진한 참깨 소스와 건새우의 깊은 감칠맛이 어우러지는 나카노 대표 탄탄멘·파이코 탄탄멘 명점.",
     "intro_en": "Nakano standout blending deeply roasted sesame paste with dried-shrimp umami in rich tantanmen and crispy pork-rib bowls.",
-    "id": "tantanmen-hozuki"
+    "id": "tantanmen-hozuki",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "成都正宗担々麺 つじ田",
@@ -2777,7 +3835,13 @@
     "intro_zh_tw": "沾麵名店辻田打造的道地擔擔麵專門店，提供成都式與正宗式兩種花椒香麻風味。",
     "intro_ko": "츠지타가 선보이는 탄탄멘 전문점으로, 청두식과 정통식 두 가지 화자오 마라 풍미를 즐길 수 있다.",
     "intro_en": "Tsujita's dedicated Sichuan tantanmen shop in Kanda offering aromatic Chengdu and sesame-rich styles.",
-    "id": "seito-shoso-tantanmen-tsujita"
+    "id": "seito-shoso-tantanmen-tsujita",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "蒼龍唐玉堂 六本木店",
@@ -2797,7 +3861,13 @@
     "intro_zh_tw": "六本木人氣深夜麵館，主打霸氣無敵擔擔麵與黑芝麻、紅山椒等多款正宗川味擔擔麵。",
     "intro_ko": "무적 탄탄멘부터 흑임자·적산초까지 다채로운 사천식 탄탄멘을 심야까지 즐기는 롯폰기 명물 맛집.",
     "intro_en": "Late-night Roppongi fixture offering an expansive lineup of bold Sichuan tantanmen, from Muteki to black-sesame and red-sansho bowls.",
-    "id": "soryu-togyokudo-roppongi"
+    "id": "soryu-togyokudo-roppongi",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "キング軒 東京店",
@@ -2817,7 +3887,13 @@
     "intro_zh_tw": "廣島式乾拌擔擔麵名店，細麵拌勻三十下充分裹醬，再撒現磨花椒粉，爽麻鮮香欲罷不能。",
     "intro_ko": "히로시마식 비빔 탄탄멘 명점. 30번 비벼 먹는 얇은 면과 갓 뿌리는 산초의 상쾌한 얼얼함이 중독적이다.",
     "intro_en": "Acclaimed Hiroshima-style brothless tantanmen shop; stir the thin noodles 30 times and finish with fragrant tableside sansho.",
-    "id": "kingken-tokyo"
+    "id": "kingken-tokyo",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "中国ラーメン 揚州商人 目黒本店",
@@ -2837,7 +3913,13 @@
     "intro_zh_tw": "目黑人氣中華麵總店，招牌酸辣湯麵與濃厚擔擔麵口碑極佳，並可自選刀切麵、揚州麵或細柳麵。",
     "intro_ko": "산라탄멘과 진한 탄탄멘이 명물인 중화라멘 본점. 도삭면·양주면 등 취향대로 면 종류를 고를 수 있다.",
     "intro_en": "Popular Chinese noodle flagship famed for hot-and-sour soup noodles and rich tantanmen with your choice of three noodle cuts.",
-    "id": "chugoku-ramen-yoshu-shonin-meguro-honten"
+    "id": "chugoku-ramen-yoshu-shonin-meguro-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "T'sたんたん 東京駅京葉ストリート店",
@@ -2857,7 +3939,13 @@
     "intro_zh_tw": "位於東京車站內的純素擔擔麵代表名店，零動物性食材卻熬出驚人濃郁芝麻香，風味絲毫不輸葷湯。",
     "intro_ko": "동물성 재료 없이도 진한 참깨의 깊은 맛을 구현한 도쿄역 내 대표 100% 비건 탄탄멘 전문점.",
     "intro_en": "Flagship 100% vegan tantanmen inside Tokyo Station, achieving astonishing creamy sesame richness without any animal ingredients.",
-    "id": "t-s-tantan-tokyo-station-keiyo-street"
+    "id": "t-s-tantan-tokyo-station-keiyo-street",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "T'sたんたん 池袋店",
@@ -2877,7 +3965,13 @@
     "intro_zh_tw": "池袋站內便捷純素拉麵館，全植物基打造金芝麻擔擔麵、醬油與清爽柚子鹽味拉麵，輕盈美味。",
     "intro_ko": "이케부쿠로역 안에서 편하게 즐기는 100% 식물성 라멘 맛집. 참깨 탄탄멘과 유자 소금 라멘이 인기다.",
     "intro_en": "Convenient Ikebukuro Station stop serving 100% plant-based golden sesame tantanmen, savory shoyu, and bright yuzu-shio ramen.",
-    "id": "t-s-tantan-ikebukuro"
+    "id": "t-s-tantan-ikebukuro",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "T'sたんたん エキュート上野店",
@@ -2897,7 +3991,13 @@
     "intro_zh_tw": "深受全球旅人喜愛的上野站內純素拉麵專門店，香濃芝麻擔擔麵與大豆肉燥口感紮實滿口留香。",
     "intro_ko": "우에노역 안에 자리해 외국인 여행객에게도 인기 높은 100% 비건 라멘 전문점. 진한 탄탄멘이 간판이다.",
     "intro_en": "Bustling Ueno Station concourse favorite offering 100% vegan sesame tantanmen and soy-meat bowls beloved by international travelers.",
-    "id": "t-s-tantan-ecute-ueno"
+    "id": "t-s-tantan-ecute-ueno",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "T'sレストラン",
@@ -2917,7 +4017,13 @@
     "intro_zh_tw": "T's擔擔品牌的發源地，自由之丘人氣純素餐廳，除招牌純素擔擔麵外還有豐富創意蔬食料理。",
     "intro_ko": "티즈 탄탄의 출발점인 지유가오카 비건 레스토랑. 간판 비건 탄탄멘과 다채로운 채식 요리를 즐길 수 있다.",
     "intro_en": "The Jiyugaoka vegan restaurant where T's TanTan began, serving its iconic plant-based tantanmen alongside creative seasonal dishes.",
-    "id": "t-s-restaurant"
+    "id": "t-s-restaurant",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "Vegan Bistro Jangara",
@@ -2937,7 +4043,13 @@
     "intro_zh_tw": "九州Jangara打造的100%植物基原宿專門店，純素版濃厚豚骨風拉麵口感逼真驚豔。",
     "intro_ko": "규슈 잔가라가 선보이는 100% 식물성 전문점. 놀라울 만큼 진한 비건 돈코츠풍 라멘이 하라주쿠에서 화제다.",
     "intro_en": "Harajuku 100% plant-based bistro by Kyushu Jangara, astonishing diners with a richly creamy vegan tonkotsu-style ramen.",
-    "id": "vegan-bistro-jangara"
+    "id": "vegan-bistro-jangara",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "Vegan Ramen UZU Tokyo",
@@ -2957,7 +4069,13 @@
     "intro_zh_tw": "京都人氣純素拉麵進駐豐洲teamLab藝術空間，羅臼昆布與香菇慢萃湯底鮮味深邃迷人。",
     "intro_ko": "팀랩 플래닛에 자리한 교토발 비건 라멘. 라우시 다시마와 표고버섯의 깊은 감칠맛을 예술 공간에서 즐긴다.",
     "intro_en": "Kyoto-born vegan ramen at teamLab Planets, crafting deeply umami Rausu kelp and shiitake broth inside an art-filled space.",
-    "id": "vegan-ramen-uzu-tokyo"
+    "id": "vegan-ramen-uzu-tokyo",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ソラノイロ NIPPON",
@@ -2977,7 +4095,13 @@
     "intro_zh_tw": "東京拉麵街革新派名店，以甜椒製麵與甘甜蔬菜濃湯打造的繽紛純素蔬食拉麵享譽海內外。",
     "intro_ko": "도쿄 라멘 스트리트 인기 명점. 파프리카를 반죽한 면과 채소 육수의 비건 베지소바가 대표 메뉴다.",
     "intro_en": "Tokyo Ramen Street innovator famed for its colorful Vegan Veggie Soba pairing paprika-infused noodles with sweet vegetable broth.",
-    "id": "soranoiro-nippon"
+    "id": "soranoiro-nippon",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "新宿御苑らーめん 桜花",
@@ -2997,7 +4121,13 @@
     "intro_zh_tw": "同時提供清真與純素料理的新宿御苑人氣名店，精緻搭配小菜與烤飯糰的特製純素御膳備受讚譽。",
     "intro_ko": "할랄과 비건 모두 대응해 세계 여행객이 찾는 신주쿠 교엔 명점. 정갈한 특제 비건 정식이 호평이다.",
     "intro_en": "Welcoming Shinjuku-Gyoemmae favorite offering Halal and vegan bowls, celebrated for its thoughtfully presented special vegan ramen set.",
-    "id": "shinjuku-gyoen-ramen-ouka"
+    "id": "shinjuku-gyoen-ramen-ouka",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ラーメン二郎 三田本店",
@@ -3017,7 +4147,13 @@
     "intro_zh_tw": "所有二郎迷朝聖的總本山，微乳化豚骨醬油湯頭配上極粗軟麵、山堆蔬菜與神級厚切叉燒。",
     "intro_ko": "모든 지로리안의 성지이자 총본산. 미유화 돈코츠 쇼유 국물과 극태 데로면, 산더미 숙주, 두툼한 차슈가 압권.",
     "intro_en": "The hallowed pilgrimage HQ of Ramen Jiro, serving lightly emulsified pork-soy broth, soft thick noodles, towering sprouts, and legendary pork.",
-    "id": "ramen-jiro-mita-honten"
+    "id": "ramen-jiro-mita-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ラーメン二郎 目黒店",
@@ -3037,7 +4173,13 @@
     "intro_zh_tw": "僅次於三田本店的元老級直系名店，以驚人高CP值與俐落鮮明的非乳化醬油湯頭常年大排長龍。",
     "intro_ko": "미타 본점 다음가는 원로 직계점. 놀라운 가성비와 깔끔한 비유화 간장 국물로 늘 긴 줄이 이어진다.",
     "intro_en": "The second-oldest direct Jiro branch, drawing constant lines for its unbeatable value and sharp, punchy non-emulsified pork-soy broth.",
-    "id": "ramen-jiro-meguro"
+    "id": "ramen-jiro-meguro",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ラーメン二郎 神田神保町店",
@@ -3057,7 +4199,13 @@
     "intro_zh_tw": "直系中完成度頂尖且麵量豪邁的神保町超人氣排隊店，芳醇醬油湯頭與極上厚切叉燒堪稱一絕。",
     "intro_ko": "직계 최정상급 완성도와 압도적 면량을 자랑하는 진보초 맛집. 깊은 간장 국물과 두툼한 차슈가 일품.",
     "intro_en": "A perpetually packed Jimbocho juggernaut prized for massive noodle portions, richly aromatic soy broth, and remarkably tender thick-cut pork.",
-    "id": "ramen-jiro-kanda-jimbocho"
+    "id": "ramen-jiro-kanda-jimbocho",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ラーメン二郎 ひばりヶ丘駅前店",
@@ -3077,7 +4225,13 @@
     "intro_zh_tw": "被譽為直系最高峰的綿密乳化湯頭與堆疊優美的蔬菜山，吸引全日本拉麵迷專程前來朝聖。",
     "intro_ko": "직계 최고봉으로 꼽히는 크리미한 유화 수프와 정갈하게 쌓아 올린 숙주 산을 맛보려 전국에서 발길이 모인다.",
     "intro_en": "Hailed by many as the pinnacle of direct Jiro, drawing pilgrims nationwide for its velvety emulsified broth and neatly sculpted veggie mound.",
-    "id": "ramen-jiro-hibarigaoka-ekimae"
+    "id": "ramen-jiro-hibarigaoka-ekimae",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ラーメン二郎 歌舞伎町店",
@@ -3097,7 +4251,13 @@
     "intro_zh_tw": "新宿歌舞伎町營業至深夜的直系二郎，湯頭相對清爽順口，對初次挑戰二郎的新手十分友善。",
     "intro_ko": "신주쿠 가부키초에서 심야까지 영업하는 직계점으로, 비교적 가볍고 깔끔한 국물 덕분에 지로 입문자에게도 부담 없다.",
     "intro_en": "A late-night Kabukicho staple offering a lighter, more approachable pork-soy bowl that makes an ideal introduction to Ramen Jiro.",
-    "id": "ramen-jiro-kabukicho"
+    "id": "ramen-jiro-kabukicho",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ラーメン二郎 新宿小滝橋通り店",
@@ -3117,7 +4277,13 @@
     "intro_zh_tw": "可自由指定麵條硬度與豬背脂塊的新宿老牌直系店，酸香濃郁的沾麵同樣深受常客喜愛。",
     "intro_ko": "면 익힘과 비계 덩어리까지 세밀하게 주문할 수 있는 신주쿠 노포 직계점으로, 새콤달콤한 츠케멘 메뉴도 인기다.",
     "intro_en": "A veteran West Shinjuku Jiro letting diners customize noodle firmness and fat style, also beloved for its tangy, hearty tsukemen.",
-    "id": "ramen-jiro-shinjuku-otakibashi-dori"
+    "id": "ramen-jiro-shinjuku-otakibashi-dori",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ラーメン二郎 池袋東口店",
@@ -3137,7 +4303,13 @@
     "intro_zh_tw": "位於南池袋、交通便利的直系人氣店，濃醇乳化湯頭搭配份量十足的厚切叉燒令人大呼過癮。",
     "intro_ko": "미나미이케부쿠로의 뛰어난 접근성을 갖춘 직계 인기점으로, 진한 유화 수프와 푸짐한 돼지고기 토핑이 매력적이다.",
     "intro_en": "An easily accessible Minami-Ikebukuro Jiro serving a deeply rich emulsified pork broth crowned with generous, hefty slices of chashu.",
-    "id": "ramen-jiro-ikebukuro-higashiguchi"
+    "id": "ramen-jiro-ikebukuro-higashiguchi",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ラーメン二郎 亀戸店",
@@ -3157,7 +4329,13 @@
     "intro_zh_tw": "俐落鮮明的非乳化湯頭配一夾即散的軟嫩叉燒，黑胡椒飄香的乾拌無湯版更是人氣招牌。",
     "intro_ko": "깔끔한 비유화 국물과 부드러운 돼지고기가 일품이며, 흑후추가 톡 쏘는 국물 없는 비빔면도 명물이다.",
     "intro_en": "A shitamachi direct Jiro celebrated for crisp non-emulsified broth, melt-apart pork, and a wildly popular peppery soupless mazemen option.",
-    "id": "ramen-jiro-kameido"
+    "id": "ramen-jiro-kameido",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ラーメン二郎 荻窪店",
@@ -3177,7 +4355,13 @@
     "intro_zh_tw": "中央線沿線口碑極佳的直系名店，濃縮豬骨精華的超濃厚乳化湯頭與柔嫩神級叉燒表現出色。",
     "intro_ko": "주오선 연선에서 호평받는 직계 맛집. 돼지 감칠맛이 응축된 진한 유화 국물과 부드러운 차슈가 일품.",
     "intro_en": "A top-rated Chuo Line direct Jiro prized for its intensely creamy, deeply emulsified pork broth and wonderfully tender chashu.",
-    "id": "ramen-jiro-ogikubo"
+    "id": "ramen-jiro-ogikubo",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ラーメン二郎 品川店",
@@ -3197,7 +4381,13 @@
     "intro_zh_tw": "佇立於舊東海道沿線的老字號直系二郎，隱約帶著小魚乾香氣的俐落非乳化湯頭深得老饕喜愛。",
     "intro_ko": "옛 도카이도 거리에 자리한 노포 직계 지로로, 은은한 멸치 향이 감도는 깔끔한 비유화 간장 수프가 매력적이다.",
     "intro_en": "A classic direct Jiro along the historic Old Tokaido road, serving sharp non-emulsified pork-soy broth with a subtle dried-sardine aroma.",
-    "id": "ramen-jiro-shinagawa"
+    "id": "ramen-jiro-shinagawa",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ラーメン二郎 桜台駅前店",
@@ -3217,7 +4407,13 @@
     "intro_zh_tw": "西武池袋線高架下的直系人氣店，濃稠醇滑的乳化湯頭搭配極厚軟嫩叉燒，飽足感十足。",
     "intro_ko": "사쿠라다이역 고가 아래 직계 인기점. 걸쭉한 유화 수프와 두툼하고 부드러운 돼지고기로 명성이 높다.",
     "intro_en": "Tucked beneath the Seibu Ikebukuro tracks, this beloved direct Jiro wins fans with thick emulsified broth and fall-apart pork chunks.",
-    "id": "ramen-jiro-sakuradai-ekimae"
+    "id": "ramen-jiro-sakuradai-ekimae",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ラーメン二郎 西台駅前店",
@@ -3237,7 +4433,13 @@
     "intro_zh_tw": "以親切細緻服務備受喜愛的板橋直系名店，柔滑極粗麵條吸飽深邃微乳化湯汁，溫潤耐吃。",
     "intro_ko": "친절한 접객으로 팬층이 두터운 이타바시의 직계 명점으로, 부드러운 극태면과 깊은 풍미의 미유화 수프가 조화롭다.",
     "intro_en": "An Itabashi favorite admired for warm hospitality, silky-soft thick noodles, and a deeply layered, gently emulsified pork-soy broth.",
-    "id": "ramen-jiro-nishidai-ekimae"
+    "id": "ramen-jiro-nishidai-ekimae",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ラーメン二郎 仙川店",
@@ -3257,7 +4459,13 @@
     "intro_zh_tw": "京王線沿線獨樹一幟的直系名店，微帶薑香的漆黑非乳化醬油湯頭配紮實嚼勁粗麵令人上癮。",
     "intro_ko": "생강 향이 은은하게 스민 진한 흑간장 비유화 수프와 거칠고 탄력 있는 와시와시 면발이 중독적인 게이오선 직계점.",
     "intro_en": "A distinctive Keio Line direct Jiro pairing dark, ginger-kissed non-emulsified soy broth with fiercely chewy, textured noodles.",
-    "id": "ramen-jiro-sengawa"
+    "id": "ramen-jiro-sengawa",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ラーメン二郎 小岩店",
@@ -3277,7 +4485,13 @@
     "intro_zh_tw": "主打午間營業的江戶川區直系名店，醬油俐落鹹香與背脂甘甜完美平衡的非乳化湯頭百吃不膩。",
     "intro_ko": "낮 영업 위주의 에도가와구 직계 명점. 깔끔한 간장과 돼지기름의 감칠맛이 절묘한 비유화 국물이 일품.",
     "intro_en": "A daytime-only Edogawa standout celebrated for its impeccably balanced non-emulsified broth where sharp soy meets sweet pork fat.",
-    "id": "ramen-jiro-koiwa"
+    "id": "ramen-jiro-koiwa",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ラーメン二郎 八王子野猿街道店2",
@@ -3297,7 +4511,13 @@
     "intro_zh_tw": "以驚人份量與超濃重乳化湯頭稱霸多摩地區的直系名店，迷你二郎與限定沾麵同樣熱賣。",
     "intro_ko": "압도적인 양과 묵직한 도유화 국물로 열광적인 지지를 받는 다마의 명점으로, 프티 지로와 한정 츠케멘도 다양하다.",
     "intro_en": "A Tama-area powerhouse famed for colossal portions, ultra-creamy emulsified broth, smaller Petit Jiro bowls, and inventive seasonal tsukemen.",
-    "id": "ramen-jiro-hachioji-yaenkaido-2"
+    "id": "ramen-jiro-hachioji-yaenkaido-2",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ラーメン二郎 立川店",
@@ -3317,7 +4537,13 @@
     "intro_zh_tw": "眾望所歸強勢復活的立川直系二郎，溫潤醇厚的豚骨湯底搭配順口極粗麵條，在地人氣極高。",
     "intro_ko": "기다림 끝에 부활한 다치카와의 직계 지로로, 부드럽고 감칠맛 도는 돼지 육수와 먹기 좋은 굵은 면이 인기다.",
     "intro_en": "Tachikawa's triumphantly revived direct Jiro, drawing loyal locals with mellow, savory pork broth and smooth, approachable thick noodles.",
-    "id": "ramen-jiro-tachikawa"
+    "id": "ramen-jiro-tachikawa",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ラーメン二郎 府中店",
@@ -3337,7 +4563,13 @@
     "intro_zh_tw": "以直逼烏龍麵粗度的超極粗麵聞名府中的直系店，溫潤甘醇的非乳化湯頭將麵香襯托得恰到好處。",
     "intro_ko": "우동 못지않은 초극태면이 트레이드마크인 후추 직계점으로, 은근하고 부드러운 비유화 국물이 면의 매력을 살려준다.",
     "intro_en": "Famous for its udon-thick signature noodles, this Fuchu direct Jiro pairs massive chew with a gentle, clean-flavored non-emulsified broth.",
-    "id": "ramen-jiro-fuchu"
+    "id": "ramen-jiro-fuchu",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ラーメン二郎 千住大橋駅前店",
@@ -3357,7 +4589,13 @@
     "intro_zh_tw": "厚實液體豬油與濃烈醬底衝擊感十足的直系名店，吸飽醬汁的軟糯寬麵條令人一吃上癮。",
     "intro_ko": "두터운 액체 기름층과 짭짤한 간장 타레가 강렬한 직계 명점으로, 양념이 깊게 밴 부드러운 데로면이 중독성 넘친다.",
     "intro_en": "An addictive direct Jiro defined by a shimmering layer of liquid pork fat, bold soy tare, and sauce-soaked soft noodles.",
-    "id": "ramen-jiro-senju-ohashi-ekimae"
+    "id": "ramen-jiro-senju-ohashi-ekimae",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "千里眼",
@@ -3377,7 +4615,13 @@
     "intro_zh_tw": "稱霸二郎系頂點的排隊名店，招牌「辛揚」香辣天婦羅酥與夏季限定中華冷麵年年引爆熱潮。",
     "intro_ko": "지로 인스파이어계의 정점에 선 줄서기 맛집으로, 명물 매콤한 '카라아게' 토핑과 여름 한정 히야시추카가 대인기.",
     "intro_en": "Tokyo's premier Jiro-inspired icon, famed for crunchy spiced kara-age tempura bits and a cult-favorite summer chilled ramen.",
-    "id": "senrigan"
+    "id": "senrigan",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ラーメン富士丸 神谷本店",
@@ -3397,7 +4641,13 @@
     "intro_zh_tw": "富士丸系總本山，將粗獷捲曲極粗麵蘸入另附的甘香碎肉豬油碟大口享用，成癮度無可匹敵。",
     "intro_ko": "후지마루계의 총본산. 별도 제공되는 '부타카스 아부라'에 거친 극태면을 찍어 먹는 중독성이 압도적이다.",
     "intro_en": "The original Fujimaru flagship, famed for rugged, wavy noodles dipped into a separate dish of sweet, pork-flecked seasoned backfat.",
-    "id": "ramen-fujimaru-kamiya-honten"
+    "id": "ramen-fujimaru-kamiya-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "らーめん 陸 上町本店",
@@ -3417,7 +4667,13 @@
     "intro_zh_tw": "世田谷引以為傲的二郎系名店，溫潤滑順的乳化豚骨湯頭配焦香炙燒叉燒，回訪熟客絡繹不絕。",
     "intro_ko": "세타가야가 자랑하는 지로 인스파이어 명점으로, 부드러운 유화 돈코츠 국물과 불향 가득한 구운 차슈로 단골이 많다.",
     "intro_en": "Setagaya's acclaimed Jiro-inspired gem, winning loyal regulars with creamy, mellow emulsified pork broth and smoky seared chashu.",
-    "id": "ramen-riku-kamimachi-honten"
+    "id": "ramen-riku-kamimachi-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ラーメン 豚山 渋谷店",
@@ -3437,7 +4693,13 @@
     "intro_zh_tw": "點餐加料說明清楚易懂的人氣二郎系連鎖店，濃厚豚骨醬油湯頭配軟嫩厚切叉燒，新手也能輕鬆駕馭。",
     "intro_ko": "친절한 주문표로 초보자도 안심하는 지로계 인기 체인. 진한 국물과 두툼하고 부드러운 차슈가 조화롭다.",
     "intro_en": "A beginner-friendly Jiro-style chain with clear topping charts, serving hearty pork-soy broth and impressively tender thick pork slices.",
-    "id": "ramen-butayama-shibuya"
+    "id": "ramen-butayama-shibuya",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ラーメン 蓮爾 新町一丁目店",
@@ -3457,7 +4719,13 @@
     "intro_zh_tw": "以「麵條宛如凶器」聞名的超極粗硬彈麵條震撼十足，搭檔甘鹹濃厚湯底，擁有一票狂熱鐵粉。",
     "intro_ko": "'면이 흉기'라 불릴 만큼 강렬한 초극태 보키보키 면발과 진한 국물로 열광적인 마니아층을 거느린 전설의 지로계.",
     "intro_en": "A cult Jiro-style legend famous for ultra-thick, fiercely al dente noodles dubbed 'weapons' paired with a bold, savory-sweet pork broth.",
-    "id": "ramen-hasumi-shinmachi-1-chome"
+    "id": "ramen-hasumi-shinmachi-1-chome",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "雷 東京本丸店",
@@ -3477,7 +4745,13 @@
     "intro_zh_tw": "松戶名店「富田」打造的二郎系豪邁拉麵，在東京車站Gransta內就能大啖濃厚豚骨醬油與極粗麵。",
     "intro_ko": "명점 '토미타'가 선보이는 지로계 라멘. 도쿄역 그란스타 안에서 진한 돈코츠 쇼유와 극태면을 즐긴다.",
     "intro_en": "Chuka Soba Tomita's bold Jiro-style spin inside Tokyo Station Gransta, delivering rich emulsified pork-soy broth and chunky housemade noodles.",
-    "id": "kaminari-tokyo-honmaru"
+    "id": "kaminari-tokyo-honmaru",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "らーめん 大 堀切店",
@@ -3497,7 +4771,13 @@
     "intro_zh_tw": "二郎衍生系先驅「拉麵大」的起點本店，高聳入雲的蔬菜高塔與極粗捲麵是招牌風景。",
     "intro_ko": "지로 인스파이어의 선구자 '라멘 다이'의 원점으로, 하늘 높이 솟은 숙주 타워와 탱글한 극태 꼬불면이 명물이다.",
     "intro_en": "The birthplace of pioneering Jiro-inspired brand Ramen Dai, celebrated for towering skyscrapers of bean sprouts and bouncy thick wavy noodles.",
-    "id": "ramen-dai-horikiri"
+    "id": "ramen-dai-horikiri",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "横浜家系ラーメン 武蔵家 中野本店",
@@ -3517,7 +4797,13 @@
     "intro_zh_tw": "新中野武藏家譜系的中野本店，濃厚豚骨醬油搭配免費白飯與脆醃黃瓜，深受學生族群狂熱愛戴。",
     "intro_ko": "신나카노 무사시야 계보의 나카노 본점. 진한 돈코츠 쇼유에 무료 밥과 오이 절임 조합이 학생들에게 인기.",
     "intro_en": "A bustling Nakano favorite in the Shin-Nakano Musashiya lineage, pairing rich pork-soy broth with free rice and crunchy cucumber pickles.",
-    "id": "yokohama-iekei-ramen-musashiya-nakano-honten"
+    "id": "yokohama-iekei-ramen-musashiya-nakano-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "横浜家系らーめん 武蔵家 新中野本店",
@@ -3537,7 +4823,13 @@
     "intro_zh_tw": "在東京家系界開枝散葉的新中野武藏家總本山，將豚骨精髓徹底熬出的濃醇醬油湯頭厚實迷人。",
     "intro_ko": "도쿄 이에케이 신에 거대한 계보를 세운 신나카노 무사시야의 총본산으로, 묵직하고 깊은 풍미의 돈코츠 쇼유가 일품.",
     "intro_en": "The patriarch of Tokyo's sprawling Shin-Nakano Musashiya Iekei empire, simmering a deeply savory, full-bodied tonkotsu-shoyu broth.",
-    "id": "yokohama-iekei-ramen-musashiya-shin-nakano-honten"
+    "id": "yokohama-iekei-ramen-musashiya-shin-nakano-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "横浜家系らーめん 武道家 本店",
@@ -3557,7 +4849,13 @@
     "intro_zh_tw": "響徹熱血吆喝聲的超濃厚家系總本山，濃稠厚重的極濃豚骨醬油湯頭讓早稻田大學生徹底著迷。",
     "intro_ko": "우렁찬 '세이!' 구호와 걸쭉한 초농후 돈코츠 쇼유 국물로 와세다대 학생들을 사로잡은 최강 농후 이에케이 총본산.",
     "intro_en": "Famous for its booming 'Seii!' welcome and ultra-thick, bone-rich tonkotsu-shoyu, this Waseda flagship reigns over heavy-style Iekei.",
-    "id": "yokohama-iekei-ramen-budoka-honten"
+    "id": "yokohama-iekei-ramen-budoka-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "二代目 武道家",
@@ -3577,7 +4875,13 @@
     "intro_zh_tw": "中野站旁連日排隊的超濃厚家系名店，厚實豚骨湯頭配九條蔥、浸湯海苔與白飯堪稱絕配。",
     "intro_ko": "나카노역 인근에서 연일 줄을 서는 초농후 이에케이로, 묵직한 국물에 구조 파와 김, 흰쌀밥의 궁합이 압도적이다.",
     "intro_en": "A perpetually lined-up Nakano powerhouse serving fiercely dense pork-soy broth made for pairing with Kujo scallions, nori, and rice.",
-    "id": "nidaime-budoka"
+    "id": "nidaime-budoka",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "家系ラーメン 桂家",
@@ -3597,7 +4901,13 @@
     "intro_zh_tw": "方南町引以為傲的實力派家系名店，俐落醬油底韻與厚重豚骨鮮味的黃金平衡堪稱東京頂尖。",
     "intro_ko": "호난초의 명물 이에케이로, 칼칼한 간장 타레와 묵직한 돈코츠 감칠맛의 균형이 도쿄 최정상급으로 꼽힌다.",
     "intro_en": "Honancho's revered Iekei standout, achieving one of Tokyo's finest balances between incisive soy tare and deeply structured pork bone.",
-    "id": "iekei-ramen-katsuraya"
+    "id": "iekei-ramen-katsuraya",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "横浜らーめん 侍 渋谷店",
@@ -3617,7 +4927,13 @@
     "intro_zh_tw": "長年穩居澀谷道玄坂人氣寶座的家系名店，圓潤綿密的濃厚豚骨醬油湯頭收服各年齡層味蕾。",
     "intro_ko": "시부야 도겐자카 일대에서 오랜 세월 부동의 인기를 누리는 명점으로, 부드럽고 크리미한 진한 돈코츠 쇼유가 매력.",
     "intro_en": "A longtime Shibuya fixture near Dogenzaka, beloved for its velvety, richly emulsified yet smoothly balanced Yokohama Iekei broth.",
-    "id": "yokohama-ramen-samurai-shibuya"
+    "id": "yokohama-ramen-samurai-shibuya",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "横濱家系ラーメン 町田家 新宿南口店",
@@ -3637,7 +4953,13 @@
     "intro_zh_tw": "承襲高砂家血脈的新宿經典名店，酒井製麵招牌粗麵搭配王道平衡豚骨醬油湯頭，韻味雋永。",
     "intro_ko": "타카사고야 계보를 잇는 신주쿠의 정통 명점으로, 사카이 제면의 굵은 면과 클래식한 균형미의 돈코츠 쇼유가 일품.",
     "intro_en": "Carrying the classic Takasagoya lineage in Shinjuku, pairing authentic Sakai Seimen noodles with a timeless, well-balanced pork-soy broth.",
-    "id": "yokohama-iekei-ramen-machidaya-shinjuku-south-exit"
+    "id": "yokohama-iekei-ramen-machidaya-shinjuku-south-exit",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "横浜家系ラーメン 谷瀬家",
@@ -3657,7 +4979,13 @@
     "intro_zh_tw": "出身新中野武藏家的新橋超人氣店，濃醇有勁的家系豚骨醬油湯頭讓無數上班族天天甘願排隊。",
     "intro_ko": "신나카노 무사시야 출신 점주의 신바시 인기점. 깊고 진한 이에케이를 찾는 직장인 줄이 끊이지 않는다.",
     "intro_en": "Run by a Shin-Nakano Musashiya alumnus, this Shinbashi hit draws constant crowds of salarymen for its robust, deeply savory Iekei.",
-    "id": "yokohama-iekei-ramen-taniseya"
+    "id": "yokohama-iekei-ramen-taniseya",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "王道家直系 IEKEI TOKYO",
@@ -3677,7 +5005,13 @@
     "intro_zh_tw": "柏市巨擘王道家首家東京直系店，醬香凌厲的濃厚湯頭配煙燻叉燒與自家製麵，氣勢非凡。",
     "intro_ko": "가시와의 거두 오도야가 세운 도쿄 첫 직계점으로, 강렬한 간장 풍미의 진한 국물과 훈제 차슈가 압도적이다.",
     "intro_en": "Kashiwa titan Odoya's first direct Tokyo branch, delivering punchy soy-forward tonkotsu broth, house noodles, and smoky roasted pork.",
-    "id": "odoya-chokkei-iekei-tokyo"
+    "id": "odoya-chokkei-iekei-tokyo",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "横浜家系ラーメン 輝道家",
@@ -3697,7 +5031,13 @@
     "intro_zh_tw": "武道家創辦人菊池氏領軍的野方超濃厚家系，王道家粗麵搭配煙燻燒豚與霸氣濃湯堪稱極品。",
     "intro_ko": "부도카 창업자 기쿠치 씨가 이끄는 노가타의 초농후 이에케이로, 오도야 제면의 면발과 향긋한 훈제 차슈가 극상이다.",
     "intro_en": "Helmed by Budoka's founder in Nogata, combining ultra-intense pork-soy broth with Odoya noodles and fragrant smoked chashu.",
-    "id": "yokohama-iekei-ramen-kidoya"
+    "id": "yokohama-iekei-ramen-kidoya",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "らーめん 飛粋",
@@ -3717,7 +5057,13 @@
     "intro_zh_tw": "穩居東京家系口碑之冠的蒲田超人氣店，高雅綿滑的極上豚骨醬油湯頭配煙燻腿肉叉燒令人讚嘆。",
     "intro_ko": "도쿄 이에케이 최상위 평점을 자랑하는 가마타의 초인기 맛집으로, 고급스럽고 크리미한 국물과 훈제 뒷다리살이 일품.",
     "intro_en": "Kamata's top-rated Iekei sensation, elevating the genre with remarkably refined, velvety pork-soy broth and delicate smoked pork thigh.",
-    "id": "ramen-hiki"
+    "id": "ramen-hiki",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "横浜家系ラーメン らすた 代々木店",
@@ -3737,7 +5083,13 @@
     "intro_zh_tw": "以染谷製麵金黃雞蛋麵獨樹一幟的個性派家系，鋪滿海苔與蔥花的招牌「Rasta麵」風靡代代木。",
     "intro_ko": "소메야 제면의 노란 달걀면이 돋보이는 개성파 이에케이. 김이 듬뿍 올라간 '라스타멘'이 인기다.",
     "intro_en": "A quirky Yoyogi Iekei favorite pairing rich tonkotsu-shoyu with bright yellow Someya egg noodles in its signature nori-laden Rasta-men.",
-    "id": "yokohama-iekei-ramen-rasta-yoyogi"
+    "id": "yokohama-iekei-ramen-rasta-yoyogi",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "横浜家系ラーメン 皇綱家 池袋店",
@@ -3757,7 +5109,13 @@
     "intro_zh_tw": "輝道家系出身的池袋西口人氣排隊店，濃厚豚骨交織銳利醬油底韻與煙燻叉燒，張力十足。",
     "intro_ko": "키도야 출신의 이케부쿠로 서구 줄서기 맛집. 진한 돈코츠와 날카로운 간장 타레, 훈제 차슈가 빛난다.",
     "intro_en": "A Kidoya-trained Ikebukuro West Exit star delivering bold, punchy soy kaeshi, thick pork broth, and aromatic smoked pork.",
-    "id": "yokohama-iekei-ramen-kizunaya-ikebukuro"
+    "id": "yokohama-iekei-ramen-kizunaya-ikebukuro",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "横浜家系ラーメン 吉祥寺 武蔵家",
@@ -3777,7 +5135,13 @@
     "intro_zh_tw": "承襲六角家血脈的吉祥寺老字號，招牌高麗菜拌叉燒配溫潤豚骨醬油湯頭，長年深受在地人喜愛。",
     "intro_ko": "롯카쿠야 계보의 기치조지 노포. 명물 양배추 차슈 무침 '캬베차'와 부드러운 돈코츠 쇼유가 사랑받는다.",
     "intro_en": "A Kichijoji institution of the Rokkakuya lineage, famous for its mellow tonkotsu-shoyu and crunchy seasoned cabbage-and-chashu 'kyabecha'.",
-    "id": "yokohama-iekei-ramen-kichijoji-musashiya"
+    "id": "yokohama-iekei-ramen-kichijoji-musashiya",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "横浜家系ラーメン 洞くつ家",
@@ -3797,7 +5161,13 @@
     "intro_zh_tw": "名門六角家姊妹店，清晨6點即飄香開賣，是在吉祥寺享用經典「晨間家系拉麵」的必訪名店。",
     "intro_ko": "명문 롯카쿠야의 자매점으로, 아침 6시부터 문을 열어 기치조지에서 든든한 '아침 이에케이'를 즐길 수 있는 터줏대감.",
     "intro_en": "A Rokkakuya sister shop opening at 6 a.m., making it Kichijoji's beloved go-to for classic morning Yokohama Iekei ramen.",
-    "id": "yokohama-iekei-ramen-dokutsuya"
+    "id": "yokohama-iekei-ramen-dokutsuya",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "横浜家系ラーメン まこと家",
@@ -3817,7 +5187,13 @@
     "intro_zh_tw": "創立於1996年的東京家系傳奇老店，清晨便飄散芳醇豚骨香氣，長年守護青物橫丁的經典滋味。",
     "intro_ko": "1996년 창업한 도쿄 이에케이의 전설적 노포. 이른 아침부터 구수한 돈코츠 향이 아오모노요코초에 퍼진다.",
     "intro_en": "A Tokyo Iekei legend founded in 1996, filling Aomono-Yokocho with rich, aromatic pork-bone steam from early morning onward.",
-    "id": "yokohama-iekei-ramen-makotoya"
+    "id": "yokohama-iekei-ramen-makotoya",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "横浜家系ラーメン 三浦家",
@@ -3837,7 +5213,13 @@
     "intro_zh_tw": "武藏家前總大將三浦氏於金町創立的超排隊名店，極致濃厚豚骨醬油與煙燻叉燒令拉麵迷為之瘋狂。",
     "intro_ko": "무사시야 총대장 출신이 가나마치에 연 초인기 맛집. 압도적 초농후 국물과 훈제 차슈가 열광적 지지.",
     "intro_en": "Opened by Musashiya's legendary former head in Kanamachi, drawing huge lines for ultra-rich tonkotsu-shoyu and smoky chashu.",
-    "id": "yokohama-iekei-ramen-miuraya"
+    "id": "yokohama-iekei-ramen-miuraya",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "横浜家系ラーメン 大輝家",
@@ -3857,7 +5239,13 @@
     "intro_zh_tw": "發跡於京急蒲田的超人氣濃厚家系實力店，免費秘製「裏河童」醃黃瓜搭白飯吃到飽，誠意滿分。",
     "intro_ko": "게이큐 가마타발 인기 농후 이에케이. 무료 '우라캇파' 절임과 밥 무한 리필로 만족도가 남다르다.",
     "intro_en": "A booming Keikyu-Kamata Iekei powerhouse pairing rich pork-soy ramen with free spiced cucumber pickles and endless rice refills.",
-    "id": "yokohama-iekei-ramen-daikiya"
+    "id": "yokohama-iekei-ramen-daikiya",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "横浜家系ラーメン 龍",
@@ -3877,7 +5265,13 @@
     "intro_zh_tw": "承襲新中野武藏家譜系的東中野家系名店，雞油飄香的平衡豚骨醬油湯頭配海苔加量與白飯絕佳。",
     "intro_ko": "신나카노 무사시야 계보의 히가시나카노 이에케이로, 닭기름 향 도는 균형 잡힌 국물에 김 추가와 밥 조합이 최고다.",
     "intro_en": "A Shin-Nakano Musashiya-lineage spot in Higashi-Nakano serving fragrant chicken-oil Iekei broth made for extra nori and rice.",
-    "id": "yokohama-iekei-ramen-ryu"
+    "id": "yokohama-iekei-ramen-ryu",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "横浜家系ラーメン 渡来武 総本店",
@@ -3897,7 +5291,13 @@
     "intro_zh_tw": "武藏家出身店主在自由之丘打造的排隊名店，濃厚豚骨醬油鮮味飽滿卻尾韻清爽，百吃不膩。",
     "intro_ko": "무사시야 출신 점주가 지유가오카에서 긴 줄을 세우는 명점으로, 진한 감칠맛과 깔끔한 뒷맛이 공존하는 국물이 일품.",
     "intro_en": "A Jiyugaoka crowd-puller from a Musashiya alumnus, balancing rich, full-bodied tonkotsu-shoyu with a remarkably clean finish.",
-    "id": "yokohama-iekei-ramen-toraibu-sohonten"
+    "id": "yokohama-iekei-ramen-toraibu-sohonten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "家系ラーメン せい家 原宿店",
@@ -3917,7 +5317,13 @@
     "intro_zh_tw": "以驚人親民價格與超高CP值陪伴原宿年輕人多年的東京家系名店，湯頭順口還能自由挑選粗細麵。",
     "intro_ko": "압도적 가성비로 하라주쿠 젊은이들에게 사랑받는 도쿄 이에케이 체인. 부담 없이 즐기는 진한 한 그릇.",
     "intro_en": "A longtime Harajuku budget icon celebrated for wallet-friendly prices, approachable pork-soy broth, and your choice of thick or thin noodles.",
-    "id": "iekei-ramen-seiya-harajuku"
+    "id": "iekei-ramen-seiya-harajuku",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "横浜家系ラーメン 五丁目ハウス",
@@ -3937,7 +5343,13 @@
     "intro_zh_tw": "隱身於中野五丁目的實力派家系名店，俐落醬油與圓潤豚骨的精妙調和，深獲拉麵老饕激賞。",
     "intro_ko": "나카노 5초메에 숨은 알짜 실력파 이에케이로, 깔끔한 간장과 부드러운 돈코츠의 절묘한 조화가 미식가들을 감탄시킨다.",
     "intro_en": "A tucked-away Nakano gem prized by insiders for its deft harmony of crisp, snappy soy sauce and mellow pork-bone richness.",
-    "id": "yokohama-iekei-ramen-gochome-house"
+    "id": "yokohama-iekei-ramen-gochome-house",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "横浜家系ラーメン 武将家",
@@ -3957,7 +5369,13 @@
     "intro_zh_tw": "緊鄰秋葉原站的武藏家系人氣名店，從一大早就能大啖濃厚豚骨醬油拉麵搭配免費白飯，誠意十足。",
     "intro_ko": "무사시야 출신의 아키하바라역 초역세권 이에케이. 아침부터 진한 돈코츠 쇼유와 무료 밥을 든든히 즐긴다.",
     "intro_en": "Steps from Akihabara Station, this Musashiya-lineage favorite serves rich tonkotsu-shoyu and complimentary rice starting early in the morning.",
-    "id": "yokohama-iekei-ramen-bushoya"
+    "id": "yokohama-iekei-ramen-bushoya",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "神田ラーメン わいず",
@@ -3977,7 +5395,13 @@
     "intro_zh_tw": "稱霸神田一帶的獨創進化派家系名店，濃郁醇鮮的豚骨醬油湯頭搭配特製煙燻叉燒，香氣逼人。",
     "intro_ko": "간다 일대 최고 인기를 자랑하는 독자 진화형 이에케이로, 진하고 감칠맛 나는 국물과 특제 훈제 차슈가 압권이다.",
     "intro_en": "Kanda's top-drawing evolved Iekei, marrying an intensely savory, deeply umami pork-soy broth with signature house-smoked chashu.",
-    "id": "kanda-ramen-waizu"
+    "id": "kanda-ramen-waizu",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺家 たいせい",
@@ -3997,7 +5421,13 @@
     "intro_zh_tw": "主打「以雞鮮與醬油決勝的家系」而引爆排隊的新世代超話題店，芳醇雞油與俐落醬香格外鮮明。",
     "intro_ko": "'닭과 간장으로 승부하는 이에케이'로 긴 줄을 세우는 신세대 화제작. 진한 닭기름과 선명한 간장이 탁월.",
     "intro_en": "A massively popular new-wave Iekei in Nakano-Sakaue championing chicken-and-soy brilliance with fragrant chicken oil and crisp tare.",
-    "id": "menya-taisei"
+    "id": "menya-taisei",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "博多長浜らーめん 田中商店 本店",
@@ -4017,7 +5447,13 @@
     "intro_zh_tw": "足立區的博多豚骨聖地，將豬頭至豬蹄慢火熬煮三天，成就東京頂級濃醇長濱豚骨湯。",
     "intro_ko": "돼지 머리부터 발끝까지 사흘간 푹 고아낸 진한 국물로 도쿄 최고라 불리는 아다치구 하카타 돈코츠 성지.",
     "intro_en": "Adachi's legendary Hakata Nagahama pilgrimage spot, simmering every part of the pig for three days into deeply rich tonkotsu.",
-    "id": "hakata-nagahama-ramen-tanaka-shoten-honten"
+    "id": "hakata-nagahama-ramen-tanaka-shoten-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "九州じゃんがら 秋葉原本店",
@@ -4037,7 +5473,13 @@
     "intro_zh_tw": "創立於1984年的秋葉原地標，溫潤豚骨與濃厚湯頭佐角煮、明太子的「全部入り」最受歡迎。",
     "intro_ko": "1984년 창업한 아키하바라의 상징, 부드러운 장가라와 진한 본샨에 토핑을 다 올린 젠부이리가 대표 메뉴.",
     "intro_en": "An Akihabara icon since 1984, famed for mellow Jangara and rich Bonshan broths piled high with braised pork and mentaiko.",
-    "id": "kyushu-jangara-akihabara-honten"
+    "id": "kyushu-jangara-akihabara-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "九州じゃんがら 原宿店",
@@ -4057,7 +5499,13 @@
     "intro_zh_tw": "原宿站前深受喜愛的九州豚骨名店，匯聚軟嫩角煮、明太子與溏心蛋的豪華全配拉麵是必點招牌。",
     "intro_ko": "하라주쿠역 앞에서 오래 사랑받아온 규슈 돈코츠 명가, 부드러운 가쿠니·명란·맛달걀 젠부이리가 인기.",
     "intro_en": "A longtime Harajuku favorite serving comforting Kyushu tonkotsu loaded with melt-in-your-mouth braised pork, mentaiko, and seasoned egg.",
-    "id": "kyushu-jangara-harajuku"
+    "id": "kyushu-jangara-harajuku",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "一風堂 恵比寿店",
@@ -4077,7 +5525,13 @@
     "intro_zh_tw": "將博多豚骨推向世界的一風堂關東一號店，除了經典白丸元味與赤丸新味，亦供應惠比壽限定拉麵。",
     "intro_ko": "하카타 돈코츠를 세계에 알린 잇푸도 간토 1호점으로, 시로마루·아카마루와 에비스 한정 메뉴를 선보인다.",
     "intro_en": "Ippudo's very first Kanto branch, pairing silky Shiromaru and garlic-oil Akamaru tonkotsu with exclusive Ebisu specials.",
-    "id": "ippudo-ebisu"
+    "id": "ippudo-ebisu",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "一蘭 渋谷店",
@@ -4097,7 +5551,13 @@
     "intro_zh_tw": "以味集中隔間與紅色秘傳辣醬聞名全球，可依喜好客製麵條硬度與湯頭濃淡的天然豚骨拉麵名店。",
     "intro_ko": "독서실 형태의 미집중 카운터와 매콤한 비법 소스로 취향껏 맞춤 주문하는 깔끔한 천연 돈코츠 라멘.",
     "intro_en": "World-famous for solo flavor-concentration booths and spicy red secret sauce over customizable, clean-tasting natural tonkotsu ramen.",
-    "id": "ichiran-shibuya"
+    "id": "ichiran-shibuya",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "無鉄砲 東京中野店",
@@ -4117,7 +5577,13 @@
     "intro_zh_tw": "只以海量豬骨與清水在大羽釜中猛火熬煮，濃稠到湯匙幾乎能直立的超濃厚純豚骨拉麵。",
     "intro_ko": "오직 돼지뼈와 물만으로 대형 가마솥에서 푹 끓여 숟가락이 설 만큼 걸쭉한 초고농도 순수 돈코츠 라멘.",
     "intro_en": "Boiled from massive pork bones and pure water in iron cauldrons, producing spoon-standing, ultra-thick tonkotsu bliss.",
-    "id": "muteppo-tokyo-nakano"
+    "id": "muteppo-tokyo-nakano",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "桂花ラーメン 新宿末広店",
@@ -4137,7 +5603,13 @@
     "intro_zh_tw": "將熊本拉麵深植東京的老字號，焦香黑麻油豚骨湯頭配大塊角煮與清脆生高麗菜的太肉麵最經典。",
     "intro_ko": "도쿄에 구마모토 라멘을 정착시킨 노포, 구수한 마유 돈코츠 국물에 동파육과 생양배추를 올린 타로멘이 명물.",
     "intro_en": "The pioneer that brought Kumamoto ramen to Tokyo, famed for roasted garlic ma-yu tonkotsu topped with braised pork and crisp raw cabbage.",
-    "id": "keika-ramen-shinjuku-suehiro"
+    "id": "keika-ramen-shinjuku-suehiro",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "博多ラーメン しばらく 日本橋店",
@@ -4157,7 +5629,13 @@
     "intro_zh_tw": "源自1953年福岡西新的博多老字號，在日本橋重現爽口卻醇厚的經典豚骨拉麵。",
     "intro_ko": "1953년 후쿠오카 니시진에서 창업한 노포의 담백하고 깊은 하카타 돈코츠를 니혼바시에서 맛본다.",
     "intro_en": "Tokyo outpost of a 1953 Fukuoka Nishijin classic serving clean, deeply savory Hakata tonkotsu in Nihonbashi.",
-    "id": "hakata-ramen-shibaraku-nihonbashi"
+    "id": "hakata-ramen-shibaraku-nihonbashi",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "博多天神 新宿東口駅前店",
@@ -4177,7 +5655,13 @@
     "intro_zh_tw": "上菜神速、價格親民還免費附贈一球加麵，日夜撫慰新宿食客的高CP值庶民博多豚骨代表。",
     "intro_ko": "빠른 제공과 착한 가격, 사리 1회 무료 혜택으로 신주쿠의 배고픔을 달래주는 서민 하카타 돈코츠 명소.",
     "intro_en": "A beloved Shinjuku budget staple serving lightning-fast, wallet-friendly Hakata tonkotsu with one complimentary kaedama noodle refill.",
-    "id": "hakata-tenjin-shinjuku-east-exit"
+    "id": "hakata-tenjin-shinjuku-east-exit",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "博多風龍 秋葉原総本店",
@@ -4197,7 +5681,13 @@
     "intro_zh_tw": "以免費續麵兩球的高CP值稱霸秋葉原，溫順不腥的豚骨湯頭配辛子高菜與紅薑超滿足。",
     "intro_ko": "사리 2번 무료라는 압도적 가성비를 자랑하는 아키하바라 단골집으로, 잡내 없이 부드러운 돈코츠 국물이 매력.",
     "intro_en": "An Akihabara value champion offering mild, approachable tonkotsu ramen with generous table condiments and two free noodle refills.",
-    "id": "hakata-furyu-akihabara-sohonten"
+    "id": "hakata-furyu-akihabara-sohonten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "博多ラーメン でぶちゃん 高田馬場本店",
@@ -4217,7 +5707,13 @@
     "intro_zh_tw": "高田馬場話題十足的新派博多豚骨名店，先配地道下酒菜小酌，最後來碗醇厚回湯拉麵最過癮。",
     "intro_ko": "본토 방식의 깊은 요비모도시 돈코츠 육수와 하카타 안주로 술자리 마무리까지 완벽한 다카다노바바 화제의 맛집.",
     "intro_en": "Takadanobaba's buzzing neo-Hakata sensation pairing authentic aged yobimodoshi tonkotsu with lively Fukuoka-style izakaya small plates.",
-    "id": "hakata-ramen-debuchan-takadanobaba-honten"
+    "id": "hakata-ramen-debuchan-takadanobaba-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "博多ラーメン ばりこて 東高円寺本店",
@@ -4237,7 +5733,13 @@
     "intro_zh_tw": "備受拉麵老饕推崇的東高圓寺名店，鮮醇俐落無腥味的長濱豚骨湯頭搭配爽脆極細麵令人著迷。",
     "intro_ko": "잡내 없이 돼지뼈의 감칠맛과 깔끔함을 살린 정통 하카타 나가하마 육수와 탱글한 극세면이 미식가를 사로잡는다.",
     "intro_en": "A connoisseur's Higashi-Koenji haunt dishing out clean, punchy Hakata Nagahama tonkotsu paired with crisp, snappy extra-thin noodles.",
-    "id": "hakata-ramen-barikote-higashi-koenji-honten"
+    "id": "hakata-ramen-barikote-higashi-koenji-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "博多長浜らーめん ぼたん 大塚本店",
@@ -4257,7 +5759,13 @@
     "intro_zh_tw": "承襲田中商店血脈的大塚硬派長濱豚骨老店，狂野濃郁的豬骨香氣與厚實旨味直擊味蕾。",
     "intro_ko": "다나카 쇼텐의 계보를 잇는 오츠카의 정통 나가하마 노포로, 강렬한 돼지뼈 향과 폭발적인 감칠맛이 일품.",
     "intro_en": "An uncompromising Otsuka stalwart tied to Tanaka Shoten's lineage, delivering funky, intensely savory Nagahama tonkotsu straight to the soul.",
-    "id": "hakata-nagahama-ramen-botan-otsuka-honten"
+    "id": "hakata-nagahama-ramen-botan-otsuka-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "熊本らーめん ひごもんず 西荻窪本店",
@@ -4277,7 +5785,13 @@
     "intro_zh_tw": "西荻窪深受在地人喜愛的熊本拉麵名店，自製黑麻油搭溫潤豚骨湯與軟嫩控肉。",
     "intro_ko": "직접 만든 흑마유가 감도는 부드러운 구마모토 돈코츠와 야들야들한 각니로 사랑받는 니시오기쿠보 명가.",
     "intro_en": "Beloved Nishi-Ogikubo Kumamoto ramen shop known for creamy pork broth, house black garlic oil, and tender kakuni.",
-    "id": "kumamoto-ramen-higomonz-nishi-ogikubo"
+    "id": "kumamoto-ramen-higomonz-nishi-ogikubo",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺匠 竹虎 六本木店",
@@ -4297,7 +5811,13 @@
     "intro_zh_tw": "六本木營業至深夜的人氣拉麵名店，設有包廂，濃厚豚骨與裏竹虎拉麵是宵夜首選。",
     "intro_ko": "프라이빗 룸을 갖추고 심야까지 붐비는 롯폰기 명소로, 진한 돈코츠와 우라타케토라 라멘이 별미.",
     "intro_en": "Late-night Roppongi staple with private booths, famed for rich tonkotsu and signature Ura-Taketora ramen.",
-    "id": "mensho-taketora-roppongi"
+    "id": "mensho-taketora-roppongi",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ホープ軒 千駄ヶ谷本店",
@@ -4317,7 +5837,13 @@
     "intro_zh_tw": "國立競技場前24小時不打烊的背脂東京豚骨元祖，濃郁背脂湯頭搭配免費無限續加蔥花堪稱一絕。",
     "intro_ko": "국립경기장 앞에서 24시간 영업하는 세아부라 도쿄 돈코츠 원조로, 무료 대파를 듬뿍 올려 먹는 맛이 일품.",
     "intro_en": "The 24-hour birthplace of Tokyo back-fat tonkotsu near the National Stadium, best enjoyed piled high with free chopped scallions.",
-    "id": "hope-ken-sendagaya-honten"
+    "id": "hope-ken-sendagaya-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "らーめん弁慶 浅草本店",
@@ -4337,7 +5863,13 @@
     "intro_zh_tw": "承襲Hope軒血脈的淺草背脂豚骨醬油名店，如雪花般灑滿碗面的甘甜背脂配清脆豆芽菜魄力十足。",
     "intro_ko": "호프켄의 맥을 잇는 아사쿠사의 세아부라 돈코츠 소유 명가로, 눈처럼 쌓인 달큰한 등지방과 아삭한 숙주가 압권.",
     "intro_en": "An Asakusa Hope-ken descendant famous for snowy blankets of sweet pork back fat over savory tonkotsu-shoyu and crisp bean sprouts.",
-    "id": "ramen-benkei-asakusa-honten"
+    "id": "ramen-benkei-asakusa-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "こってりらーめん なりたけ 池袋店",
@@ -4357,7 +5889,13 @@
     "intro_zh_tw": "出自弁慶門下的超濃厚背脂人氣店，可自由調整背脂份量的重口醬油與味噌拉麵鹹香過癮、極具魔性。",
     "intro_ko": "벤케이 출신 초고농도 세아부라 맛집으로, 듬뿍 올린 등지방과 짭조름한 간장·미소 국물의 중독성이 강렬하다.",
     "intro_en": "A Benkei alumnus beloved for customizable heaps of rich pork back fat balanced by punchy, salty shoyu and miso broths.",
-    "id": "kotteri-ramen-naritake-ikebukuro"
+    "id": "kotteri-ramen-naritake-ikebukuro",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "環七土佐っ子ラーメン",
@@ -4377,7 +5915,13 @@
     "intro_zh_tw": "傳承80年代環七拉麵戰爭傳奇「土佐子」的滋味，將碗底醬油與甘甜背脂豚骨拌勻享用最對味。",
     "intro_ko": "80년대 칸나나 라멘 전쟁의 전설 '토삿코'를 계승해 바닥 간장 소스와 달큰한 세아부라 육수를 섞어 먹는다.",
     "intro_en": "Keeping the legendary 1980s Kannana Ramen War alive with sweet back-fat tonkotsu stirred up from a savory shoyu base.",
-    "id": "kannana-tosakko-ramen"
+    "id": "kannana-tosakko-ramen",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "野方ホープ 野方本店",
@@ -4397,7 +5941,13 @@
     "intro_zh_tw": "1988年創業的環七拉麵熱潮象徵，融合豚骨、雞骨與蔬菜的背脂東京豚骨總本店。",
     "intro_ko": "1988년 창업한 칸나나 라멘 붐의 상징으로, 돼지·닭·채소를 우린 등지방 도쿄 돈코츠 본점.",
     "intro_en": "1988 Kannana legend serving balanced Tokyo back-fat tonkotsu simmered with pork, chicken, and vegetables.",
-    "id": "nogata-hope-nogata-honten"
+    "id": "nogata-hope-nogata-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "博多らーめん 濃麻呂 二子玉川店",
@@ -4417,7 +5967,13 @@
     "intro_zh_tw": "源自福岡的道地博多豚骨，湯頭濃厚滑順無腥味，搭極細麵在二子玉川口碑極佳。",
     "intro_ko": "후쿠오카 본고장의 진하고 부드러운 잡내 없는 돈코츠와 극세면으로 후타코타마가와에서 호평받는 집.",
     "intro_en": "Authentic Fukuoka-born Hakata tonkotsu in Futako-Tamagawa with creamy, clean pork broth and ultra-thin noodles.",
-    "id": "hakata-ramen-kokumaro-futako-tamagawa"
+    "id": "hakata-ramen-kokumaro-futako-tamagawa",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "博多らーめん 由丸 品川港南店",
@@ -4437,7 +5993,13 @@
     "intro_zh_tw": "在東京重現博多屋台滋味的資深名店，無腥味且溫潤綿滑的優雅豚骨湯頭，搭配極細麵順口耐吃。",
     "intro_ko": "하카타 포장마차의 맛을 도쿄에 전하는 노포로, 잡내 없이 부드럽고 담백하게 끓여낸 크리미한 돈코츠가 강점.",
     "intro_en": "A longtime Tokyo purveyor of Hakata yatai comfort, serving refined, creamy, low-odor pork-bone broth with classic thin noodles.",
-    "id": "hakata-ramen-yoshimaru-shinagawa-konan"
+    "id": "hakata-ramen-yoshimaru-shinagawa-konan",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "九十九ラーメン 恵比寿本店",
@@ -4457,7 +6019,13 @@
     "intro_zh_tw": "元祖起司拉麵排隊名店，在濃郁味噌豚骨上鋪滿如山般的現刨北海道高達起司，融化後香濃無比。",
     "intro_ko": "갓 간 홋카이도산 고다 치즈를 산처럼 쌓아 올린 '원조 치즈 라멘' 맛집, 진한 미소 돈코츠와 환상 궁합.",
     "intro_en": "Ebisu's queue-worthy cheese ramen pioneer, piling freshly grated Hokkaido Gouda into a melting mountain over rich miso-tonkotsu.",
-    "id": "tsukumo-ramen-ebisu-honten"
+    "id": "tsukumo-ramen-ebisu-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "東京豚骨拉麺 ばんから 池袋本店",
@@ -4477,7 +6045,13 @@
     "intro_zh_tw": "發跡於池袋的東京豚骨總本店，甘醇背脂豚骨醬油搭配一夾即化的軟嫩角煮，飽足又過癮。",
     "intro_ko": "달큰한 세아부라 돈코츠 소유 국물에 입에서 녹는 두툼한 가쿠니가 어우러진 이케부쿠로 발 도쿄 돈코츠 총본점.",
     "intro_en": "The bustling Ikebukuro flagship of Tokyo tonkotsu, pairing sweet back-fat shoyu broth with impossibly tender braised pork belly.",
-    "id": "tokyo-tonkotsu-ramen-bankara-ikebukuro-honten"
+    "id": "tokyo-tonkotsu-ramen-bankara-ikebukuro-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺創研 紅 府中本店",
@@ -4497,7 +6071,13 @@
     "intro_zh_tw": "府中排隊人氣名店，七種寬度交錯的自製亂切麵口感驚豔，吸附香辣濃郁豚骨味噌與滿滿豬五花。",
     "intro_ko": "굵기가 다른 7종 수제 난기리 면의 다채로운 식감과 진하고 매콤한 돈코츠 미소 국물이 압도적인 후추 명가.",
     "intro_en": "Fuchu's standout spicy miso destination, matching seven-width irregular house-made noodles with fiery pork-bone miso and mounds of sliced pork.",
-    "id": "mensoken-kurenai-fuchu-honten"
+    "id": "mensoken-kurenai-fuchu-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "珍々亭",
@@ -4517,7 +6097,13 @@
     "intro_zh_tw": "創立於1958年的油拌麵發源聖地，粗麵裹上醬油醬汁與豬油，淋上米醋與辣油即為元祖滋味。",
     "intro_ko": "1958년 창업한 아부라소바 발상지로, 간장 양념과 라드에 비빈 굵은 면에 식초와 라유를 둘러 먹는 원조의 맛.",
     "intro_en": "The 1958 birthplace of Tokyo abura soba, tossing springy thick noodles in savory soy-lard sauce finished with vinegar and chili oil.",
-    "id": "chinchintei"
+    "id": "chinchintei",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "油そば ぶぶか 吉祥寺北口店",
@@ -4537,7 +6123,13 @@
     "intro_zh_tw": "引領油拌麵風潮的吉祥寺老店，醇厚濃郁的「黑丸」油拌麵口感彈牙，擠上美乃滋變化風味絕配。",
     "intro_ko": "아부라소바 열풍을 이끈 키치조지 노포로, 깊고 진한 '쿠로마루' 소스와 쫄깃한 면발에 마요네즈 조합이 일품.",
     "intro_en": "The Kichijoji classic that sparked the abura soba boom, renowned for its bold Kuromaru soy-garlic sauce and creamy mayo drizzle.",
-    "id": "abura-soba-bubuka-kichijoji-north-exit"
+    "id": "abura-soba-bubuka-kichijoji-north-exit",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "東京油組総本店 銀座組",
@@ -4557,7 +6149,13 @@
     "intro_zh_tw": "高人氣油拌麵專門店銀座分店，中份至雙倍份量均一價，彈牙特製麵拌秘傳醬汁與免費洋蔥丁超涮嘴。",
     "intro_ko": "보통부터 곱빼기까지 동일 가격으로 즐기는 아부라소바 명가, 쫄깃한 특제 면과 비법 소스, 무료 다진 양파가 일품.",
     "intro_en": "A wildly popular abura soba counter offering regular-to-double portions at one price, paired with chewy noodles and free diced onions.",
-    "id": "tokyo-aburagumi-sohonten-ginza"
+    "id": "tokyo-aburagumi-sohonten-ginza",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "油そば 春日亭 池袋本店",
@@ -4577,7 +6175,13 @@
     "intro_zh_tw": "以慢熬兩天的濃郁雞豚醬汁成就招牌「鳥豚油拌麵」，濃厚膠質緊附粗麵，餐後加高湯收尾超滿足。",
     "intro_ko": "닭뼈와 돼지뼈를 이틀간 졸인 진한 소스의 '토리부타 아부라소바'가 인기며, 마무리 와리스프까지 깊이가 살아 있다.",
     "intro_en": "An Ikebukuro youth favorite famed for ultra-rich Toributa abura soba glazed in two-day reduced chicken-pork reduction.",
-    "id": "abura-soba-kasugatei-ikebukuro-honten"
+    "id": "abura-soba-kasugatei-ikebukuro-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺屋 はなび 新宿店",
@@ -4597,7 +6201,13 @@
     "intro_zh_tw": "名古屋元祖「台灣拌麵」的東京分店，香辣肉燥、生蛋黃與魚粉拌入全麥粗麵，最後加份追飯最完美。",
     "intro_ko": "나고야 원조 '타이완 마제소바' 도쿄 지점으로, 매콤한 민치와 노른자, 어분을 비빈 뒤 무료 오이메시로 마무리한다.",
     "intro_en": "The Tokyo outpost of Nagoya's Taiwan mazesoba originator, mixing spicy minced pork, egg yolk, and fish powder before the essential rice finish.",
-    "id": "menya-hanabi-shinjuku"
+    "id": "menya-hanabi-shinjuku",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺屋 こころ 大岡山本店",
@@ -4617,7 +6227,13 @@
     "intro_zh_tw": "師承麵屋花火的台灣拌麵總本店，特製全麥極粗麵刻意揉出澱粉黏性，緊緊包覆香辣肉燥與魚粉。",
     "intro_ko": "멘야 하나비 직계 타이완 마제소바 본점으로, 찰진 전립분 극태면에 진한 민치와 마늘 향이 찰떡같이 감긴다.",
     "intro_en": "The flagship of Menya Hanabi's prized disciple, bruising chewy whole-wheat noodles so rich spicy pork and garlic cling tightly.",
-    "id": "menya-kokoro-ookayama-honten"
+    "id": "menya-kokoro-ookayama-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "牛骨らぁ麺 マタドール 本店",
@@ -4637,7 +6253,13 @@
     "intro_zh_tw": "北千住獨領風騷的牛骨拉麵名店，牛骨融合蔬果與魚介熬出甘甜湯頭，覆蓋碗面的大片烤牛肉極奢華。",
     "intro_ko": "소뼈에 향미 채소와 해산물을 더한 깊은 육수에 그릇을 덮는 큼직한 로스트비프가 압권인 기타센주 명가.",
     "intro_en": "Kita-Senju's premier beef-bone specialist, topping aromatic gyukotsu-seafood broth with an indulgent, bowl-spanning slice of roast beef.",
-    "id": "gyukotsu-ramen-matador-honten"
+    "id": "gyukotsu-ramen-matador-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "太陽のトマト麺 錦糸町本店",
@@ -4657,7 +6279,13 @@
     "intro_zh_tw": "健康系番茄拉麵發源本店，義大利完熟番茄融合雞白湯與濃郁起司，餐後加白飯變身義式燉飯超迷人。",
     "intro_ko": "완숙 이탈리아 토마토와 닭백탕을 결합한 토마토 라멘 발상지로, 치즈 토핑과 마무리 리조또 밥이 인기.",
     "intro_en": "The original home of tomato ramen, marrying ripe Italian tomatoes with chicken paitan, melted cheese, and a risotto-style rice finale.",
-    "id": "taiyo-no-tomato-men-kinshicho-honten"
+    "id": "taiyo-no-tomato-men-kinshicho-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "銀座 篝 大手町店",
@@ -4677,7 +6305,13 @@
     "intro_zh_tw": "在大手町細品銀座名店絲滑濃郁的雞白湯SOBA，佐繽紛季節時蔬與馥郁松露，宛如法式濃湯般優雅。",
     "intro_ko": "긴자 명가의 부드러운 포타주풍 토리파이탄 SOBA를 제철 채소와 트러플 향으로 즐기는 오테마치 인기 지점.",
     "intro_en": "Bringing Ginza Kagari's velvety potage-like chicken paitan to Otemachi, elegantly crowned with seasonal vegetables and optional fragrant truffle.",
-    "id": "ginza-kagari-otemachi"
+    "id": "ginza-kagari-otemachi",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "鶏白湯麺 蔭山 高田馬場店",
@@ -4697,7 +6331,13 @@
     "intro_zh_tw": "自由之丘魚翅中華名廚監製的濃醇雞白湯鹽味拉麵，擠鮮檸檬提味再將附贈小碗飯拌湯堪稱絕配。",
     "intro_ko": "지유가오카 샥스핀 중식 명가의 진한 토리파이탄 시오소바, 생레몬으로 산뜻하게 맛본 뒤 밥을 말아 먹는 게 정석.",
     "intro_en": "Crafted by a Jiyugaoka Chinese chef, this collagen-rich chicken paitan shines with fresh lemon and a complimentary mini rice bowl.",
-    "id": "tori-paitan-men-kageyama-takadanobaba"
+    "id": "tori-paitan-men-kageyama-takadanobaba",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "濃厚鶏そば 麺屋 武一 新橋本店",
@@ -4717,7 +6357,13 @@
     "intro_zh_tw": "燒鳥職人與拉麵職人聯手打造的新橋人氣名店，濃厚雞白湯配軟嫩雞叉燒與鮮美雞肉丸令人驚豔。",
     "intro_ko": "야키토리 장인과 라멘 장인의 합작으로 탄생한 신바시 명가로, 진한 닭백탕에 닭 완자와 닭 차슈가 환상적.",
     "intro_en": "A Shinbashi collaboration between yakitori and ramen masters, pairing creamy chicken paitan with juicy chicken tsukune and tender chashu.",
-    "id": "noko-tori-soba-menya-takeichi-shinbashi-honten"
+    "id": "noko-tori-soba-menya-takeichi-shinbashi-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "鶏ポタラーメン THANK お茶の水店",
@@ -4737,7 +6383,13 @@
     "intro_zh_tw": "嚴選雞肉與九種蔬菜無化學調味熬成的獨創「雞濃湯」，提供三種濃度任選，口感溫潤甘甜不膩口。",
     "intro_ko": "닭과 9가지 채소를 무첨가로 끓여낸 독창적인 '닭 포타주' 육수가 시그니처로, 3단계 농도를 선택할 수 있다.",
     "intro_en": "Serving MSG-free chicken-and-nine-vegetable potage ramen in three selectable thickness levels, from silky light to spoon-coatingly rich.",
-    "id": "tori-pota-ramen-thank-ochanomizu"
+    "id": "tori-pota-ramen-thank-ochanomizu",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺屋 臥龍",
@@ -4757,7 +6409,13 @@
     "intro_zh_tw": "三軒茶屋極具代表性的地雞白湯名店，將大山雞旨味濃縮至極致的無添加湯頭與麥香自製麵完美契合。",
     "intro_ko": "산겐자야를 대표하는 토종닭 백탕 실력파, 다이센 닭의 감칠맛을 응축한 무첨가 육수와 자가제면의 조화가 탁월.",
     "intro_en": "A Sangenjaya chicken-paitan gem extracting pure umami from Daisen free-range chicken to pair with fragrant house-made noodles.",
-    "id": "menya-garyu"
+    "id": "menya-garyu",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "らーめん 太陽",
@@ -4777,7 +6435,13 @@
     "intro_zh_tw": "在高圓寺深受在地人愛戴的昭和懷舊老店，溫潤淡雅的小魚乾醬油湯頭與滑順麵條吃出滿滿溫暖。",
     "intro_ko": "코엔지에서 오랜 세월 사랑받아온 쇼와 감성 니보시 소유 노포, 은은한 멸치 향과 부드러운 면발이 따뜻하다.",
     "intro_en": "A nostalgic Showa-era Koenji institution cherished for gentle, aromatic niboshi-shoyu broth and honest, soul-warming simplicity.",
-    "id": "ramen-taiyo"
+    "id": "ramen-taiyo",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺屋 宗 高田馬場本店",
@@ -4797,7 +6461,13 @@
     "intro_zh_tw": "屢獲拉麵大賽肯定的鹽味名門，以喜馬拉雅岩鹽與煙燻鹽交織澄澈鮮甜湯頭，佐炙燒叉燒香氣逼人。",
     "intro_ko": "수상 경력의 시오 라멘 명가, 히말라야 암염과 훈제 소금을 블렌딩한 맑은 육수에 직화 차슈가 풍미를 더한다.",
     "intro_en": "An award-winning shio specialist blending Himalayan rock and smoked salts into crystal-clear broth crowned with flame-seared chashu.",
-    "id": "menya-sou-takadanobaba-honten"
+    "id": "menya-sou-takadanobaba-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "煮干そば 流。",
@@ -4817,7 +6487,13 @@
     "intro_zh_tw": "十條代表性煮干拉麵名店，自家製麵搭配純淨濃郁的魚乾高湯與油煮干拌麵備受推崇。",
     "intro_ko": "주조를 대표하는 자가제면 순수 니보시 명가로, 깊고 깔끔한 멸치 육수와 아부라 니보시가 일품.",
     "intro_en": "Jujo niboshi standout pairing house-made noodles with pure, aromatic dried-sardine broth and abura niboshi.",
-    "id": "niboshisoba-ru"
+    "id": "niboshisoba-ru",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "鶏そば そると",
@@ -4837,7 +6513,13 @@
     "intro_zh_tw": "下北澤備受女性歡迎的人氣雞鹽名店，澄澈雞湯搭佐香甜炸番茄與繽紛季節時蔬，清爽鮮美無負擔。",
     "intro_ko": "시모키타자와에서 여성들에게도 인기인 닭 소금 라멘집, 맑은 닭 육수에 튀긴 토마토와 제철 채소가 산뜻하다.",
     "intro_en": "A bright Shimokitazawa favorite serving crystal-clear chicken shio ramen garnished with sweet fried tomato and colorful seasonal vegetables.",
-    "id": "tori-soba-soruto"
+    "id": "tori-soba-soruto",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "らーめん 茂木",
@@ -4857,7 +6539,13 @@
     "intro_zh_tw": "隱身三軒茶屋的職人名店，清雅澄淨的魚介醬油湯頭搭配手打感捲麵與滑嫩鮮美招牌雲吞令人回味。",
     "intro_ko": "산겐자야의 숨은 명가로, 깔끔하고 품격 있는 어패류 간장 육수와 수타풍 꼬불면, 부드러운 완탕이 일품.",
     "intro_en": "A discreet Sangenjaya gem celebrated for refined seafood-shoyu broth, rustic hand-cut-style curly noodles, and silky handmade wontons.",
-    "id": "ramen-mogi"
+    "id": "ramen-mogi",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺屋 和利道",
@@ -4877,7 +6565,13 @@
     "intro_zh_tw": "出自TETSU門下的池尻大橋沾麵名店，濃厚豚骨魚介沾汁緊附極粗麵，投入滾燙烤石讓湯頭持續沸騰。",
     "intro_ko": "츠케멘 테츠 출신의 실력파 명가로, 진한 돈코츠 어패류 츠케지루에 달군 돌을 넣어 마지막까지 뜨겁게 즐긴다.",
     "intro_en": "An Ikejiri-Ohashi tsukemen standout by a TETSU alumnus, pairing thick pork-seafood dipping broth with piping-hot reheating stones.",
-    "id": "menya-warito"
+    "id": "menya-warito",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "つけめん TETSU 千駄木本店",
@@ -4897,7 +6591,13 @@
     "intro_zh_tw": "將烤石加熱沾汁文化推向全國的沾麵先驅本店，濃厚豚骨魚介沾汁與麥香Q彈粗麵堪稱東京沾麵經典。",
     "intro_ko": "식은 츠케지루를 달군 돌로 데워 먹는 문화를 퍼뜨린 원조 본점, 진한 돈코츠 어패류 츠케멘의 교과서 같은 맛.",
     "intro_en": "The Sendagi pioneer that popularized sizzling reheating stones for dipping ramen, serving textbook-rich pork-and-fish tsukemen.",
-    "id": "tsukemen-tetsu-sendagi-honten"
+    "id": "tsukemen-tetsu-sendagi-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "竹末東京プレミアム",
@@ -4917,7 +6617,13 @@
     "intro_zh_tw": "晴空塔押上站旁的雞白湯名店，招牌為在濃厚雞白湯中拌入干貝醬的雞干貝拉麵。",
     "intro_ko": "스카이트리 인근 오시아게의 토리파이탄 명가로, 진한 닭육수에 가리비 페이스트를 곁들인 소바가 시그니처.",
     "intro_en": "Oshiage favorite near Skytree famed for creamy chicken paitan enriched with savory scallop paste.",
-    "id": "takesue-tokyo-premium"
+    "id": "takesue-tokyo-premium",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "MENSHO",
@@ -4937,7 +6643,13 @@
     "intro_zh_tw": "拉麵鬼才庄野智治的護國寺旗艦店，店內石臼現磨全麥製麵，以和牛與潮拉麵演繹藝術品般極致風味。",
     "intro_ko": "매장 맷돌로 갓 빻은 통밀 자가제면을 선보이는 쇼노 도모하루의 플래그십, 와규와 시오 라멘이 예술적이다.",
     "intro_en": "Chef Tomoharu Shono's Gokokuji flagship milling whole-grain wheat in-house for artistic bowls of Wagyu and delicate shio ramen.",
-    "id": "mensho"
+    "id": "mensho",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "MENSHO TOKYO",
@@ -4957,7 +6669,13 @@
     "intro_zh_tw": "將羊骨與豚骨巧妙融合的獨創「羊豚骨拉麵」革新名店，香料提味的濃郁湯頭配自製麵一試成主顧。",
     "intro_ko": "양뼈와 돼지뼈를 결합한 독보적인 '램 돈코츠 라멘'으로 화제를 모으는 혁신 매장, 향신료 향과 자가제면이 매력.",
     "intro_en": "An inventive Korakuen shop breaking ramen boundaries with spice-kissed lamb-and-pork bone tonkotsu and springy house-made noodles.",
-    "id": "mensho-tokyo"
+    "id": "mensho-tokyo",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "鯛塩そば 灯花 本店",
@@ -4977,7 +6695,13 @@
     "intro_zh_tw": "嚴選愛媛宇和島真鯛魚骨與清水精燉金黃清澈鯛鹽高湯，再配一碗胡麻鯛魚茶泡飯堪稱極致享受。",
     "intro_ko": "에히메 우와지마산 참돔 뼈로 정성껏 우려낸 황금빛 타이시오 라멘과 진한 육수를 부어 먹는 도미 차즈케가 일품.",
     "intro_en": "Brewing gleaming golden broth purely from Uwajima sea bream bones, best finished with sesame-dressed tai chazuke rice.",
-    "id": "taishio-soba-toka-honten"
+    "id": "taishio-soba-toka-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "東京味噌らーめん 鶉",
@@ -4997,7 +6721,13 @@
     "intro_zh_tw": "武藏境人氣味噌拉麵名店，四種味噌秘調芳醇濃郁湯頭，配手揉自製粗麵與酥脆炸牛蒡絲風味絕佳。",
     "intro_ko": "4종 미소를 블렌딩한 깊은 국물에 수타풍 자가제 굵은 면이 감기는 무사시사카이 명가, 고소한 우엉 튀김이 별미.",
     "intro_en": "A Musashi-Sakai miso master blending four misos over chewy hand-massaged thick noodles, accented with crisp fried burdock strips.",
-    "id": "tokyo-miso-ramen-uzura"
+    "id": "tokyo-miso-ramen-uzura",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺屋 海神 新宿店",
@@ -5017,7 +6747,13 @@
     "intro_zh_tw": "每日炙烤鮮魚骨慢熬清澈鹽味湯頭，收尾加入烤飯糰茶泡飯鮮美無比。",
     "intro_ko": "매일 공수한 생선 뼈를 구워 우린 맑은 시오 국물과 마무리 구운 주먹밥이 일품입니다.",
     "intro_en": "Clear, aromatic salt broth simmered from daily roasted fish bones, famously finished with a grilled rice ball.",
-    "id": "menya-kaijin-shinjuku"
+    "id": "menya-kaijin-shinjuku",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "らぁ麺 くろ渦",
@@ -5037,7 +6773,13 @@
     "intro_zh_tw": "林田系紅喉魚拉麵專門店，高級鮮魚甘甜與醬油醇香交織出優雅湯頭。",
     "intro_ko": "하야시다 계열의 금태 전문 라멘집으로 고급 생선의 단맛과 풍미가 감도는 소유 라멘을 선보입니다.",
     "intro_en": "Hayashida-group specialist serving refined shoyu ramen infused with the sweet, smoky richness of prized blackthroat seaperch.",
-    "id": "ramen-kurouzu"
+    "id": "ramen-kurouzu",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺屋 武蔵 新宿総本店",
@@ -5057,7 +6799,13 @@
     "intro_zh_tw": "1996年創立的傳奇總本店，以動物魚介雙湯頭、厚切角煮叉燒與豪邁甩麵聞名。",
     "intro_ko": "1996년 창업한 전설의 총본점으로 동물성·어패류 더블 육수와 박력 넘치는 면 털기가 명물입니다.",
     "intro_en": "Pioneering 1996 flagship famed for its pork-and-seafood double broth, thick braised pork, and theatrical noodle draining.",
-    "id": "menya-musashi-shinjuku-sohonten"
+    "id": "menya-musashi-shinjuku-sohonten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "焼きあご塩らー麺 たかはし 新宿本店",
@@ -5077,7 +6825,13 @@
     "intro_zh_tw": "豪奢選用長崎炙烤飛魚熬煮金黃鹽味湯頭，焦香甘醇，收尾泡飯更是一絕。",
     "intro_ko": "나가사키산 구운 날치를 아낌없이 우린 황금빛 시오 국물과 마무리 오차즈케가 인기입니다.",
     "intro_en": "Fragrant golden salt broth steeped with toasted Nagasaki flying fish, best finished as savory soup-over-rice.",
-    "id": "yakiago-shio-ramen-takahashi-shinjuku-honten"
+    "id": "yakiago-shio-ramen-takahashi-shinjuku-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "えびそば一幻 新宿店",
@@ -5097,7 +6851,13 @@
     "intro_zh_tw": "來自札幌的濃蝦名店，以大量甜蝦頭熬出濃郁蝦湯，鮮蝦鹽味與味噌都極具魅力。",
     "intro_ko": "삿포로발 단새우 머리를 대량으로 끓여낸 초농후 새우 육수의 에비시오·에비미소가 일품입니다.",
     "intro_en": "Sapporo-born favorite simmering mountains of sweet shrimp heads into intensely rich ebi-shio and ebi-miso broths.",
-    "id": "ebisoba-ichigen-shinjuku"
+    "id": "ebisoba-ichigen-shinjuku",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "鬼そば藤谷",
@@ -5117,7 +6877,13 @@
     "intro_zh_tw": "搞笑藝人HEY!Takuchan創辦的實力派拉麵店，由澀谷遷至淺草，招牌鬼鹽與龍蝦味噌人氣極高。",
     "intro_ko": "코미디언 HEY!타쿠짱이 운영하는 실력파 라멘집으로, 시부야에서 아사쿠사로 이전해 오니시오와 랍스터 미소가 인기.",
     "intro_en": "Comedian HEY! Takuchan's serious ramen shop, relocated from Shibuya to Asakusa and famed for Oni Shio and lobster miso.",
-    "id": "onisoba-fujiya"
+    "id": "onisoba-fujiya",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "喜楽",
@@ -5137,7 +6903,13 @@
     "intro_zh_tw": "1952年創業的澀谷道玄坂傳奇老舖，飄散油蔥酥焦香的醬油中華麵與餛飩麵歷久不衰。",
     "intro_ko": "1952년 개업한 시부야 도겐자카의 전설로 고소한 튀긴 파가 뜬 간장 중화소바와 완탕면이 유명합니다.",
     "intro_en": "Shibuya Dogenzaka legend since 1952, serving nostalgic shoyu ramen and wonton noodles crowned with crispy fried shallots.",
-    "id": "kiraku"
+    "id": "kiraku",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺の坊 砦",
@@ -5157,7 +6929,13 @@
     "intro_zh_tw": "一風堂初代店長獨立開設的名店，零雜味綿密博多豚骨搭配極上海苔與明太子飯堪稱絕配。",
     "intro_ko": "잇푸도 초대 점장이 연 명점으로 잡내 없는 크리미한 하카타 돈코츠와 명란밥의 조화가 훌륭합니다.",
     "intro_en": "Opened by Ippudo's original manager, crafting velvety, clean Hakata tonkotsu paired with crisp nori and mentaiko rice.",
-    "id": "men-no-bo-toride"
+    "id": "men-no-bo-toride",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "中華そば すずらん",
@@ -5177,7 +6955,13 @@
     "intro_zh_tw": "佇立惠比壽的高級中華拉麵名店，極粗手揉麵搭配講究餛飩與軟嫩角煮極盡奢華。",
     "intro_ko": "에비스의 고급 추카소바 명점으로 굵은 수타풍 면발과 완탕, 부드러운 돼지고기 조림이 호화롭습니다.",
     "intro_en": "Upscale Ebisu chukasoba institution celebrated for springy hand-massaged thick noodles, plump wontons, and melting braised pork.",
-    "id": "chukasoba-suzuran"
+    "id": "chukasoba-suzuran",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "おおぜき中華そば店",
@@ -5197,7 +6981,13 @@
     "intro_zh_tw": "惠比壽實力派名店，以雞白湯融合小魚乾的濃厚煮干拉麵與淡麗中華拉麵為雙招牌。",
     "intro_ko": "닭 백탕에 멸치 육수를 더한 농후 니보시소바와 깔끔한 담백 중화소바 두 축을 자랑하는 에비스 맛집입니다.",
     "intro_en": "Ebisu standout excelling at both creamy chicken-paitan niboshi ramen and crystal-clear traditional shoyu chukasoba.",
-    "id": "ozeki-chukasobaten"
+    "id": "ozeki-chukasobaten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "つなぎ",
@@ -5217,7 +7007,13 @@
     "intro_zh_tw": "嚴選老舖六款味噌調和湯底，搭佐豬背脂與鑊氣炒蔬菜，打造惠比壽代表性濃厚味噌拉麵。",
     "intro_ko": "노포 양조장의 6종 블렌딩 미소에 등지방과 볶은 채소를 더한 에비스 대표 농후 미소라멘집입니다.",
     "intro_en": "Ebisu's premier miso ramen blending six heirloom misos with rich pork backfat and wok-seared vegetables.",
-    "id": "ramen-tsunagi"
+    "id": "ramen-tsunagi",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺屋 ひょっとこ 交通会館店",
@@ -5237,7 +7033,13 @@
     "intro_zh_tw": "有樂町交通會館地下超人氣排隊名店，清澈和風高湯佐清新柚香的柚子柳麵滋味迷人。",
     "intro_ko": "유라쿠초 코츠카이칸의 줄 서는 맛집으로 상쾌한 유자 향의 일본식 육수 유자야나기멘이 일품입니다.",
     "intro_en": "Beloved Kotsu Kaikan basement counter serving crystal-clear dashi-infused yuzu salt ramen with thick, tender chashu.",
-    "id": "menya-hyottoko-kotsu-kaikan"
+    "id": "menya-hyottoko-kotsu-kaikan",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "中華そば 共楽",
@@ -5257,7 +7059,13 @@
     "intro_zh_tw": "1956年創業的銀座老字號，小魚乾、柴魚與豚骨和諧交織出懷舊東京醬油中華麵與餛飩麵。",
     "intro_ko": "1956년 창업한 긴자 노포로 멸치·가쓰오·돼지뼈가 어우러진 정겨운 도쿄 간장 중화소바와 완탕면을 냅니다.",
     "intro_en": "Historic 1956 Ginza institution ladling nostalgic Tokyo shoyu ramen and silky wonton noodles from niboshi-pork broth.",
-    "id": "chukasoba-kyoraku"
+    "id": "chukasoba-kyoraku",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "中華そば 萬福",
@@ -5277,7 +7085,13 @@
     "intro_zh_tw": "淵源可溯至大正時代的銀座町中華傳奇，點綴三角薄蛋皮的復古東京醬油拉麵別具韻味。",
     "intro_ko": "다이쇼 시대에 뿌리를 둔 긴자 노포 중화식당으로 삼각형 지단이 올라간 클래식 도쿄 중화소바가 상징입니다.",
     "intro_en": "Century-old Ginza machichuka icon famous for its retro Tokyo shoyu ramen topped with a signature triangle of omelette.",
-    "id": "chukasoba-manpuku"
+    "id": "chukasoba-manpuku",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "銀座 鴨そば 九代目けいすけ",
@@ -5297,7 +7111,13 @@
     "intro_zh_tw": "將鴨肉鮮美與脂香發揮極致的銀座專賣名店，芳醇清湯鴨拉麵與濃郁鴨白湯皆令人回味。",
     "intro_ko": "오리의 감칠맛을 극한까지 끌어낸 향긋한 카모소바와 진한 오리 백탕을 맛볼 수 있는 긴자 명점입니다.",
     "intro_en": "Ginza duck-ramen specialist showcasing aromatic clear duck shoyu soba alongside velvety duck paitan.",
-    "id": "ginza-kamosoba-kudaime-keisuke"
+    "id": "ginza-kamosoba-kudaime-keisuke",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "どうとんぼり神座 新宿店",
@@ -5317,7 +7137,13 @@
     "intro_zh_tw": "來自大阪的人氣名店，大量清甜白菜融入秘傳法式高湯風醬油湯頭，深夜依然高朋滿座。",
     "intro_ko": "오사카발 배추의 단맛이 우러난 비법 콘소메풍 간장 '오이시이 라멘'으로 심야까지 붐비는 인기점입니다.",
     "intro_en": "Osaka favorite bustling late into the night with its sweet napa-cabbage, consommé-like shoyu Oishii Ramen.",
-    "id": "dotonbori-kamukura-shinjuku"
+    "id": "dotonbori-kamukura-shinjuku",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "東京駅 斑鳩",
@@ -5337,7 +7163,13 @@
     "intro_zh_tw": "坐鎮東京拉麵街的長青名店，招牌豚骨魚介拉麵將濃醇豚骨與鮮美魚介拿捏得恰到好處。",
     "intro_ko": "동물성 육수와 어패류 육수가 완벽하게 어우러진 돈코츠 교카이 라멘으로 도쿄 라멘스트리트를 지키는 명점입니다.",
     "intro_en": "Tokyo Ramen Street mainstay prized for its impeccably balanced, creamy tonkotsu-seafood signature ramen.",
-    "id": "tokyo-station-ikaruga"
+    "id": "tokyo-station-ikaruga",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺屋 帆のる 恵比寿店",
@@ -5357,7 +7189,13 @@
     "intro_zh_tw": "享譽國際的惠比壽清真與純素拉麵名店，濃郁清真雞白湯及全植物系拉麵皆口碑出眾。",
     "intro_ko": "할랄 인증 닭 백탕과 비건 식물성 라멘으로 전 세계 미식가들에게 사랑받는 에비스 인기점입니다.",
     "intro_en": "Internationally acclaimed Ebisu favorite offering both halal-certified rich chicken paitan and savory plant-based vegan ramen.",
-    "id": "menya-honolu-ebisu"
+    "id": "menya-honolu-ebisu",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺屋 武蔵 神山",
@@ -5377,7 +7215,13 @@
     "intro_zh_tw": "入口即化的巨型整條炙燒叉燒視覺震撼，搭配濃厚魚介豚骨沾麵深受神田老饕熱愛。",
     "intro_ko": "젓가락으로 부드럽게 풀리는 거대한 통차슈와 진한 어패류 돈코츠 츠케멘이 명물인 칸다 인기점입니다.",
     "intro_en": "Kanda crowd-pleaser pairing thick fish-and-pork tsukemen with a colossal, fall-apart braised slab of pork.",
-    "id": "menya-musashi-kanzan"
+    "id": "menya-musashi-kanzan",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "鮮魚らーめん 五ノ神水産",
@@ -5397,7 +7241,13 @@
     "intro_zh_tw": "五之神體系鮮魚拉麵專門店，招牌銀鱈魚榨汁湯頭鮮濃震撼，將海魚鮮味發揮得淋漓盡致。",
     "intro_ko": "은대구를 통째로 짜낸 듯한 충격적인 선어 육수가 압권인 고노카미 그룹의 생선 라멘 전문점입니다.",
     "intro_en": "Gonokami group's seafood specialist famed for its intensely umami, velvety sablefish-pressed ramen broth.",
-    "id": "sengyo-ramen-gonokami-suisan"
+    "id": "sengyo-ramen-gonokami-suisan",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "神保町 可以",
@@ -5417,7 +7267,13 @@
     "intro_zh_tw": "渡邊樹安團隊監製的神保町名店，濃厚味噌、生薑醬油與新潟背脂煮干款款皆具高水準。",
     "intro_ko": "와타나베 스타일이 운영하는 진보초 명점으로 미소·생강간장·니가타 등지방 니보시 모두 완성도가 높습니다.",
     "intro_en": "Watanabe Style's Jinbocho showcase excelling across rich miso, ginger shoyu, and Niigata backfat niboshi bowls.",
-    "id": "jinbocho-kai"
+    "id": "jinbocho-kai",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "覆麺 智",
@@ -5437,7 +7293,13 @@
     "intro_zh_tw": "承襲頑固系血脈的神保町人氣名店，鹹鮮勁道的爆鮮醬油湯頭與每日限定款令老饕癡迷。",
     "intro_ko": "간코 계보의 진보초 컬트 명점으로 강렬한 감칠맛의 간장 육수와 일일 한정 메뉴가 매력입니다.",
     "intro_en": "Cult Jinbocho gem of the Ganko lineage, prized for punchy, umami-packed shoyu broths and inventive daily specials.",
-    "id": "fukumen-tomo"
+    "id": "fukumen-tomo",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "一条流がんこ総本家分家四谷荒木町",
@@ -5457,7 +7319,13 @@
     "intro_zh_tw": "頑固拉麵一派聖地，以牛骨與大量海陸食材熬出鹹鮮猛烈的「惡魔拉麵」，令人一試成主顧。",
     "intro_ko": "소뼈와 아낌없는 재료로 뽑아낸 충격적인 '아쿠마(악마) 라멘'으로 유명한 간코 라멘의 성지입니다.",
     "intro_en": "Pilgrimage site of the Ganko school, famed for its fiercely savory, intensely layered 'Akuma' beef-and-dashi ramen.",
-    "id": "ichijoryu-ganko-sohonke-bunke-yotsuya-arakicho"
+    "id": "ichijoryu-ganko-sohonke-bunke-yotsuya-arakicho",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺屋 睡蓮",
@@ -5477,7 +7345,13 @@
     "intro_zh_tw": "御茶水低調實力名店，從醇香雞清湯醬油、濃厚煮干到沾麵皆展現無懈可擊的細膩功力。",
     "intro_ko": "향긋한 닭 맑은 간장 라멘부터 진한 니보시, 츠케멘까지 빈틈없는 완성도를 자랑하는 오차노미즈 실력파입니다.",
     "intro_en": "Under-the-radar Ochanomizu standout delivering polished chicken chintan shoyu, rich niboshi, and springy tsukemen.",
-    "id": "menya-suiren"
+    "id": "menya-suiren",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "らーめん 忍者",
@@ -5497,7 +7371,13 @@
     "intro_zh_tw": "秋葉原超人氣二郎系名店，厚切豬肉搭佐手撕滷肉與濃厚微乳化豚骨湯，飽足感滿點。",
     "intro_ko": "아키하바라에서 사랑받는 지로계 라멘집으로 두툼한 차슈와 찢은 돼지고기, 진한 미유화 국물이 푸짐합니다.",
     "intro_en": "Akihabara's beloved Jiro-style powerhouse loaded with thick pork slices, shredded pork, and rich emulsified broth.",
-    "id": "ramen-ninja"
+    "id": "ramen-ninja",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺処 花田 上野店",
@@ -5517,7 +7397,13 @@
     "intro_zh_tw": "上野阿美橫丁旁的味噌排隊名店，濃稠豚骨味噌搭配鑊氣炒蔬菜與蒜末令人一吃上癮。",
     "intro_ko": "우에노 아메요코 인근의 미소 줄 서는 맛집으로 걸쭉한 돈코츠 미소에 볶은 채소와 마늘이 중독적입니다.",
     "intro_en": "Ameyoko queue-magnet famous for its thick, creamy tonkotsu-miso broth crowned with wok-fried vegetables and garlic.",
-    "id": "mendokoro-hanada-ueno"
+    "id": "mendokoro-hanada-ueno",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "浅草名代らーめん 与ろゐ屋",
@@ -5537,7 +7423,13 @@
     "intro_zh_tw": "淺草寺旁的日式和風拉麵老舖，柚香雞魚介醬油湯頭清爽甘醇，招牌雙黃蛋拉麵頗具巧思。",
     "intro_ko": "센소지 인근의 일본식 라멘 노포로 유자 향 감도는 닭·어패류 간장 육수와 쌍란 토핑이 명물입니다.",
     "intro_en": "Classic Senso-ji neighbor crafting yuzu-scented poultry-and-dashi shoyu ramen topped with lucky double-yolk eggs.",
-    "id": "asakusa-nadai-ramen-yoroiya"
+    "id": "asakusa-nadai-ramen-yoroiya",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "喜多方ラーメン 坂内 浅草店",
@@ -5557,7 +7449,13 @@
     "intro_zh_tw": "鋪滿整碗的軟嫩叉燒份量十足，搭配清澈豚骨醬油湯頭與彈牙手揉寬捲麵是喜多方經典。",
     "intro_ko": "그릇을 덮는 부드러운 차슈와 맑은 돼지뼈 간장 국물, 쫄깃한 평면이 조화로운 키타카타 정석입니다.",
     "intro_en": "Beloved Kitakata staple layering tender, melt-in-mouth pork slices over wavy flat noodles in clear pork-shoyu broth.",
-    "id": "kitakata-ramen-bannai-asakusa"
+    "id": "kitakata-ramen-bannai-asakusa",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "中華そば つし馬",
@@ -5577,7 +7475,13 @@
     "intro_zh_tw": "在淺草即可品嚐道地青森津輕煮干的名店，微酸回甘的濃厚小魚乾湯頭極具上癮魅力。",
     "intro_ko": "아오모리 쓰가루식 멸치 라멘을 아사쿠사에서 즐기는 명점으로 산미와 감칠맛이 중독적인 바리니보시가 일품입니다.",
     "intro_en": "Asakusa home for Aomori Tsugaru niboshi ramen, spotlighting tangy, boldly savory dried-sardine broths.",
-    "id": "chukasoba-tsushima"
+    "id": "chukasoba-tsushima",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "こってりらーめん なりたけ 錦糸町店",
@@ -5597,7 +7501,13 @@
     "intro_zh_tw": "錦糸町深夜依然大排長龍的背脂系名店，無論醬油或味噌皆覆滿香甜濃郁豬背脂，罪惡卻過癮。",
     "intro_ko": "킨시초에서 심야까지 줄이 이어지는 등지방 라멘 명점으로 간장과 미소 모두 진하고 고소한 등지방이 압권입니다.",
     "intro_en": "Late-night Kinshicho favorite showering hearty shoyu and miso ramen bowls with rich, velvety pork backfat.",
-    "id": "kotteri-ramen-naritake-kinshicho"
+    "id": "kotteri-ramen-naritake-kinshicho",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺屋 音 北千住本店",
@@ -5617,7 +7527,13 @@
     "intro_zh_tw": "北千住首屈一指的人氣名店，將濃厚小魚乾與雞白湯融合成綿密醇厚的招牌煮干拉麵。",
     "intro_ko": "진한 멸치 육수와 닭 백탕을 융합한 크리미한 니보시소바가 간판인 키타센주 최고 인기점입니다.",
     "intro_en": "Kitasenju's top ramen destination, fusing bold dried-sardine depth with creamy chicken paitan.",
-    "id": "menya-oto-kitasenju-honten"
+    "id": "menya-oto-kitasenju-honten",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺屋 音 別邸",
@@ -5637,7 +7553,13 @@
     "intro_zh_tw": "麵屋音旗下的生薑主題別邸，濃厚生薑醬油與生薑雞白湯辛香暖胃，風味獨樹一格。",
     "intro_ko": "진한 생강 간장과 생강 닭 백탕 등 생강을 테마로 몸을 따뜻하게 데워주는 키타센주 실력파 별관입니다.",
     "intro_en": "Menya Oto's ginger-focused sister shop crafting warming ginger shoyu and ginger chicken paitan bowls in Kitasenju.",
-    "id": "menya-oto-bettei"
+    "id": "menya-oto-bettei",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "らーめん 潤 蒲田店",
@@ -5657,7 +7579,13 @@
     "intro_zh_tw": "新潟燕三條背脂煮干拉麵代表名店，滿滿岩海苔、甘甜豬背脂與極粗麵條交織出迷人滋味。",
     "intro_ko": "니가타 쓰바메산조 등지방 멸치 라멘의 대표격으로 듬뿍 올린 바위김과 등지방, 극태면의 조화가 압권입니다.",
     "intro_en": "Niigata Tsubame-Sanjo icon piling crisp rock seaweed and rich pork backfat onto niboshi broth and thick noodles.",
-    "id": "ramen-jun-kamata"
+    "id": "ramen-jun-kamata",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "横浜家系ラーメン 志田家",
@@ -5677,7 +7605,13 @@
     "intro_zh_tw": "承襲新中野武藏家血脈的蒲田人氣家系名店，濃郁均衡的豚骨醬油搭配海苔包飯讓人欲罷不能。",
     "intro_ko": "신나카노 무사시야 계보의 카마타 이에케이로 균형 잡힌 돈코츠 소유와 김밥 조합이 훌륭합니다.",
     "intro_en": "Musashiya-lineage Kamata iekei favorite balancing bold tonkotsu-shoyu richness made for nori-wrapped rice.",
-    "id": "yokohama-iekei-ramen-shidaya"
+    "id": "yokohama-iekei-ramen-shidaya",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "江戸前煮干中華そば きみはん 五反田店",
@@ -5697,7 +7631,13 @@
     "intro_zh_tw": "TETSU團隊打造的江戶前煮干中華麵，清雅無雜味的小魚乾醬油湯點綴清新柚香，溫潤順口。",
     "intro_ko": "TETSU 그룹의 에도마에 멸치 중화소바로 깔끔한 니보시 간장 국물에 은은한 유자 향이 납니다.",
     "intro_en": "TETSU-backed Edomae niboshi specialist serving clean, refined dried-sardine shoyu ramen lifted by fresh yuzu.",
-    "id": "edomae-niboshi-chukasoba-kimihan-gotanda"
+    "id": "edomae-niboshi-chukasoba-kimihan-gotanda",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "広州市場 五反田店",
@@ -5717,7 +7657,13 @@
     "intro_zh_tw": "招牌手工雲吞麵豪氣鋪上十顆飽滿滑嫩雲吞，可選鹽味或醬油湯頭，搭佐豐富桌邊醬料變化無窮。",
     "intro_ko": "손으로 빚은 탱글한 완탕 10개가 올라간 완탕면과 다채로운 테이블 양념의 맛 변주가 즐겁습니다.",
     "intro_en": "Bustling noodle house famous for bowls packed with ten plump handmade wontons and an array of tabletop condiments.",
-    "id": "koshu-ichiba-gotanda"
+    "id": "koshu-ichiba-gotanda",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "AFURI 中目黒",
@@ -5737,7 +7683,13 @@
     "intro_zh_tw": "座落中目黑高架旁的時尚拉麵店，清新淡麗的柚子鹽味拉麵與炭香炙燒叉燒飯皆為必點。",
     "intro_ko": "나카메구로의 세련된 공간에서 즐기는 시그니처 유자 시오라멘과 숯불 향 가득한 차슈 덮밥이 인기입니다.",
     "intro_en": "Sleek Nakameguro outpost serving AFURI's iconic golden yuzu-shio ramen alongside smoky charcoal-seared pork rice.",
-    "id": "afuri-nakameguro"
+    "id": "afuri-nakameguro",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "三ツ矢堂製麺 中目黒店",
@@ -5757,7 +7709,13 @@
     "intro_zh_tw": "主打彈牙自家製粗麵的沾麵專門店，柚香濃厚魚介沾汁與招牌起司淋醬沾麵創意滿點。",
     "intro_ko": "쫄깃한 자가제 굵은 면발을 유자 향 진한 어패류 국물에 찍어 먹는 츠케멘과 치즈 소스 츠케멘이 유명합니다.",
     "intro_en": "House-made noodle specialist known for yuzu-accented seafood tsukemen and its playful cheese-sauce dipping bowl.",
-    "id": "mitsuyado-seimen-nakameguro"
+    "id": "mitsuyado-seimen-nakameguro",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "らーめん 陸 尾山台店",
@@ -5777,7 +7735,13 @@
     "intro_zh_tw": "世田谷人氣二郎系名店分店，溫潤乳化豚骨醬油搭佐炙燒極厚叉燒，帶來滿滿療癒飽足感。",
     "intro_ko": "세타가야 유명 지로계 '리쿠'의 지점으로 부드러운 유화 돈코츠 국물과 두툼한 직화 차슈가 일품입니다.",
     "intro_en": "Setagaya Jiro-style stalwart offering mellow emulsified pork broth crowned with thick, torch-seared chashu.",
-    "id": "ramen-riku-oyamadai"
+    "id": "ramen-riku-oyamadai",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "らーめん 桑嶋",
@@ -5797,7 +7761,13 @@
     "intro_zh_tw": "下北澤人氣無化學調味濃厚雞白湯名店，純粹滑順的雞高湯與細麵完美契合。",
     "intro_ko": "시모키타자와에서 사랑받는 무화학조미료 농후 닭 백탕 명점으로 크리미한 국물과 가는 면의 조화가 탁월합니다.",
     "intro_en": "Shimokitazawa favorite simmering additive-free, velvety chicken paitan broth that clings gracefully to slender noodles.",
-    "id": "ramen-kuwajima"
+    "id": "ramen-kuwajima",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "バサノバ",
@@ -5817,7 +7787,13 @@
     "intro_zh_tw": "獨一無二的南洋風創意豚骨拉麵名店，泰式綠咖哩拉麵與叻沙拉麵香料濃郁令人上癮。",
     "intro_ko": "돈코츠에 동남아 풍미를 접목한 독보적 창작 라멘집으로 그린카레소바와 락사소바가 중독적입니다.",
     "intro_en": "One-of-a-kind Shindaita innovator marrying rich tonkotsu with Thai green curry and aromatic laksa broths.",
-    "id": "bassanova"
+    "id": "bassanova",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "中華そば 青葉 中野本店",
@@ -5837,7 +7813,17 @@
     "intro_zh_tw": "1996年創立於中野的傳奇本店，開創豚骨與魚介雙湯頭先河，改寫東京拉麵發展史。",
     "intro_ko": "1996년 창업해 동물성과 어패류 '더블 스프'를 탄생시킨 도쿄 라멘 역사의 전설적인 나카노 본점입니다.",
     "intro_en": "Historic 1996 Nakano original that invented the pork-and-seafood double soup and reshaped Tokyo ramen.",
-    "id": "chukasoba-aoba-nakano-honten"
+    "id": "chukasoba-aoba-nakano-honten",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2015,
+        2016,
+        2017
+      ]
+    },
+    "history_status": ""
   },
   {
     "name_ja": "中華そば 二葉 上荻店",
@@ -5857,7 +7843,13 @@
     "intro_zh_tw": "承襲1943年荻窪最古老拉麵脈絡的實力名店，醇香背脂煮干拉麵堪稱中央線翹楚。",
     "intro_ko": "1943년 창업한 오기쿠보 최고령 계보를 잇는 실력파로 진한 등지방 니보시소바가 추오선 손꼽히는 명작입니다.",
     "intro_en": "Chuo Line standout carrying Ogikubo's 1943 heritage forward with rich, savory backfat niboshi ramen.",
-    "id": "chukasoba-futaba-kamiogi"
+    "id": "chukasoba-futaba-kamiogi",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ホープ軒本舗 吉祥寺店",
@@ -5877,7 +7869,13 @@
     "intro_zh_tw": "傳承東京背脂豚骨源流的吉祥寺老舖，濃香豚骨湯加入招牌蒜香辣粉「唐華」滋味更上層樓。",
     "intro_ko": "도쿄 등지방 돈코츠 원류를 잇는 키치조지 노포로 특제 마늘 고추 양념 '토카'의 풍미가 별미입니다.",
     "intro_en": "Historic Kichijoji pioneer of Tokyo backfat tonkotsu, enlivened by its signature fiery garlic-chili 'Toka' spice.",
-    "id": "hope-ken-honpo-kichijoji"
+    "id": "hope-ken-honpo-kichijoji",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "ラーメン屋 TOMBO",
@@ -5897,7 +7895,13 @@
     "intro_zh_tw": "名店地雷源出身店主操刀的吉祥寺人氣排隊店，高湯層次豐富的汐鹽與醬油旨味拉麵極為出色。",
     "intro_ko": "명점 지라이겐 출신 점주가 선보이는 키치조지 최고 인기점으로 깊은 감칠맛의 시오·소유 소바가 극상입니다.",
     "intro_en": "Kichijoji's top-rated queue spot from a Jiraigen alumnus, crafting deeply layered shio and shoyu umami ramen.",
-    "id": "ramen-ya-tombo"
+    "id": "ramen-ya-tombo",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺創房 無敵家",
@@ -5917,7 +7921,13 @@
     "intro_zh_tw": "池袋南口終年大排長龍的超人氣名店，濃醇順口的豚骨醬油「本丸麵」搭極厚軟嫩叉燒最為經典。",
     "intro_ko": "이케부쿠로 남쪽 출구 대표 줄 서는 맛집으로 진한 돈코츠 소유 '혼마루멘'과 두툼한 차슈가 간판입니다.",
     "intro_en": "Ikebukuro's perpetual line-maker famed for its rich, creamy Honmarumen tonkotsu-shoyu and ultra-thick melt-in-mouth pork.",
-    "id": "mensobo-mutekiya"
+    "id": "mensobo-mutekiya",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "カラシビ味噌らー麺 鬼金棒 池袋店",
@@ -5937,7 +7947,13 @@
     "intro_zh_tw": "神田名店鬼金棒池袋分店，辣度麻度任選的濃厚麻辣味噌拉麵搭配軟嫩滷五花角煮極具魅力。",
     "intro_ko": "칸다 명점의 이케부쿠로 지점으로 고추와 산초가 어우러진 카라시비 미소라멘과 부드러운 각니가 일품입니다.",
     "intro_en": "Ikebukuro outpost of Kanda's spice legend, firing customizable chili-and-sansho miso ramen topped with tender braised pork.",
-    "id": "karashibi-miso-ramen-kikanbo-ikebukuro"
+    "id": "karashibi-miso-ramen-kikanbo-ikebukuro",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "麺屋 Hulu-lu",
@@ -5957,7 +7973,13 @@
     "intro_zh_tw": "充滿夏威夷咖啡廳氛圍的池袋人氣名店，清澈全雞鹽味與醬油拉麵搭佐午餐肉飯糰別具特色。",
     "intro_ko": "하와이안 카페풍 공간에서 정통 통닭 시오·소유 소바와 스팸 무스비를 즐기는 이케부쿠로 명점입니다.",
     "intro_en": "Hawaiian-cafe-inspired Ikebukuro gem pairing crisp whole-chicken shio and shoyu soba with savory Spam musubi.",
-    "id": "menya-hulu-lu"
+    "id": "menya-hulu-lu",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "北大塚ラーメン",
@@ -5977,7 +7999,13 @@
     "intro_zh_tw": "大塚超人氣排隊名店，鋪滿整碗的五花叉燒份量驚人，醇厚豚骨醬油與激辛拉麵各有擁護者。",
     "intro_ko": "그릇을 가득 덮는 삼겹살 차슈가 압권인 오츠카 줄 서는 맛집으로 깊은 돈코츠 소유와 매운 라멘이 인기입니다.",
     "intro_en": "Otsuka queue favorite blanketing bowls in savory pork-belly chashu over rich pork-shoyu and fiery spicy broths.",
-    "id": "kita-otsuka-ramen"
+    "id": "kita-otsuka-ramen",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "name_ja": "パパパパパイン",
@@ -5997,7 +8025,13 @@
     "intro_zh_tw": "從西荻窪遷至町田的話題名店，酸甜鳳梨汁與鮮美魚介高湯奇蹟融合出清爽鳳梨鹽味拉麵。",
     "intro_ko": "마치다로 이전한 화제점으로 파인애플 과즙과 어패류 육수가 절묘하게 어우러진 파인애플 시오라멘이 명물입니다.",
     "intro_en": "Cult Machida shop—relocated from Nishi-Ogikubo—harmonizing sweet-tart pineapple juice with seafood dashi in its signature salt ramen.",
-    "id": "papapapapine"
+    "id": "papapapapine",
+    "tier": "none",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": []
+    },
+    "history_status": ""
   },
   {
     "id": "jiku",
@@ -6017,7 +8051,16 @@
     "intro_zh": "高井户的盐味拉面专门店，以清澈鱼介汤搭配自制面条。",
     "intro_zh_tw": "高井戶的鹽味拉麵專門店，以清澈魚介湯搭配自製麵條。",
     "intro_ko": "다카이도의 시오 라멘 전문점. 맑은 해산물 국물과 자가제면을 즐겨보세요.",
-    "intro_en": "A Takaido shio specialist pairing clear seafood broth with house-made noodles."
+    "intro_en": "A Takaido shio specialist pairing clear seafood broth with house-made noodles.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2025,
+        2026
+      ]
+    },
+    "history_status": ""
   },
   {
     "id": "sasaki",
@@ -6037,7 +8080,18 @@
     "intro_zh": "在西荻洼漫步，顺道品尝自制面条的细腻风味。",
     "intro_zh_tw": "在西荻窪漫步，順道品嚐自製麵條的細膩風味。",
     "intro_ko": "니시오기쿠보 산책과 함께 즐기는 자가제면 한 그릇.",
-    "intro_en": "House-made noodles worth pairing with a walk around Nishi-Ogikubo."
+    "intro_en": "House-made noodles worth pairing with a walk around Nishi-Ogikubo.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    "history_status": ""
   },
   {
     "id": "asama",
@@ -6057,7 +8111,15 @@
     "intro_zh": "在中目黑品尝手打宽面与酱油汤底。",
     "intro_zh_tw": "在中目黑品嚐手打寬麵與醬油湯底。",
     "intro_ko": "나카메구로에서 즐기는 수타 납작면과 쇼유 국물.",
-    "intro_en": "Handmade flat noodles meet shoyu broth in Naka-Meguro."
+    "intro_en": "Handmade flat noodles meet shoyu broth in Naka-Meguro.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2026
+      ]
+    },
+    "history_status": ""
   },
   {
     "id": "haruchan",
@@ -6077,6 +8139,704 @@
     "intro_zh": "银座的盐味拉面，以猪肉和煮干汤底搭配宽面。",
     "intro_zh_tw": "銀座的鹽味拉麵，以豬肉和煮干湯底搭配寬麵。",
     "intro_ko": "긴자의 시오 라멘. 돼지고기와 말린 생선 국물에 납작면을 더합니다.",
-    "intro_en": "Shio ramen in Ginza with flat noodles and a pork-and-dried-fish broth."
+    "intro_en": "Shio ramen in Ginza with flat noodles and a pork-and-dried-fish broth.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2026
+      ]
+    },
+    "history_status": ""
+  },
+  {
+    "id": "seijo-seika",
+    "name_ja": "成城青果",
+    "name_zh": "成城青果",
+    "name_zh_tw": "成城青果",
+    "name_ko": "세이조 세이카",
+    "name_en": "Seijo Seika",
+    "lat": 35.671318,
+    "lng": 139.608947,
+    "area": "世田谷・狛江",
+    "station": "芦花公園",
+    "soup_type": "shio",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "成城青果はミシュランガイド東京の歴代ビブグルマン掲載店（2022, 2023, 2024年版）。 営業日や移転情報は来店前にご確認ください。",
+    "intro_zh": "成城青果曾入选《米其林指南东京》必比登（2022, 2023, 2024 年版）。 到访前请核实营业日与地址。",
+    "intro_zh_tw": "成城青果曾入選《米其林指南東京》必比登（2022, 2023, 2024 年版）。 到訪前請核實營業日與地址。",
+    "intro_ko": "세이조 세이카: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2022, 2023, 2024년판). 방문 전 영업일과 주소를 확인해 주세요.",
+    "intro_en": "Seijo Seika appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2022, 2023, 2024 editions. Check opening days and the address before visiting.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2022,
+        2023,
+        2024
+      ]
+    },
+    "history_status": ""
+  },
+  {
+    "id": "soshigaya-nanachome-shokudo",
+    "name_ja": "世田谷中華そば 祖師谷七丁目食堂",
+    "name_zh": "祖师谷七丁目食堂",
+    "name_zh_tw": "祖師谷七丁目食堂",
+    "name_ko": "소시가야 나나초메 쇼쿠도",
+    "name_en": "Soshigaya Nanachome Shokudo",
+    "lat": 35.644169,
+    "lng": 139.609408,
+    "area": "世田谷・狛江",
+    "station": "祖師ヶ谷大蔵",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "世田谷中華そば 祖師谷七丁目食堂はミシュランガイド東京の歴代ビブグルマン掲載店（2022, 2023, 2024年版）。 閉店した店舗の記録です。地図は旧店舗所在地を示します。",
+    "intro_zh": "祖师谷七丁目食堂曾入选《米其林指南东京》必比登（2022, 2023, 2024 年版）。 此店已闭店；地图保留原址用于历史记录。",
+    "intro_zh_tw": "祖師谷七丁目食堂曾入選《米其林指南東京》必比登（2022, 2023, 2024 年版）。 此店已閉店；地圖保留原址作歷史記錄。",
+    "intro_ko": "소시가야 나나초메 쇼쿠도: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2022, 2023, 2024년판). 폐점한 가게의 기록이며 지도는 옛 주소를 표시합니다.",
+    "intro_en": "Soshigaya Nanachome Shokudo appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2022, 2023, 2024 editions. This location has closed; the map preserves its former address.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2022,
+        2023,
+        2024
+      ]
+    },
+    "history_status": "closed"
+  },
+  {
+    "id": "ramen-nijubunnoichi",
+    "name_ja": "RAMEN にじゅうぶんのいち",
+    "name_zh": "拉面 二十分之一",
+    "name_zh_tw": "拉麵 二十分之一",
+    "name_ko": "라멘 니주분노이치",
+    "name_en": "Ramen Nijubunnoichi",
+    "lat": 35.744601,
+    "lng": 139.772938,
+    "area": "上野",
+    "station": "東尾久三丁目",
+    "soup_type": "shio",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "RAMEN にじゅうぶんのいちはミシュランガイド東京の歴代ビブグルマン掲載店（2018, 2019, 2020, 2021, 2022, 2023, 2024年版）。 営業日や移転情報は来店前にご確認ください。",
+    "intro_zh": "拉面 二十分之一曾入选《米其林指南东京》必比登（2018, 2019, 2020, 2021, 2022, 2023, 2024 年版）。 到访前请核实营业日与地址。",
+    "intro_zh_tw": "拉麵 二十分之一曾入選《米其林指南東京》必比登（2018, 2019, 2020, 2021, 2022, 2023, 2024 年版）。 到訪前請核實營業日與地址。",
+    "intro_ko": "라멘 니주분노이치: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2018, 2019, 2020, 2021, 2022, 2023, 2024년판). 방문 전 영업일과 주소를 확인해 주세요.",
+    "intro_en": "Ramen Nijubunnoichi appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2018, 2019, 2020, 2021, 2022, 2023, 2024 editions. Check opening days and the address before visiting.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    "history_status": ""
+  },
+  {
+    "id": "jinbocho-kurosu",
+    "name_ja": "神保町黒須",
+    "name_zh": "神保町 黑须",
+    "name_zh_tw": "神保町 黑須",
+    "name_ko": "진보초 쿠로스",
+    "name_en": "Jimbocho Kurosu",
+    "lat": 35.695511,
+    "lng": 139.754891,
+    "area": "神田",
+    "station": "神保町",
+    "soup_type": "shio",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "神保町黒須はミシュランガイド東京の歴代ビブグルマン掲載店（2021, 2022, 2023年版）。 閉店した店舗の記録です。地図は旧店舗所在地を示します。",
+    "intro_zh": "神保町 黑须曾入选《米其林指南东京》必比登（2021, 2022, 2023 年版）。 此店已闭店；地图保留原址用于历史记录。",
+    "intro_zh_tw": "神保町 黑須曾入選《米其林指南東京》必比登（2021, 2022, 2023 年版）。 此店已閉店；地圖保留原址作歷史記錄。",
+    "intro_ko": "진보초 쿠로스: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2021, 2022, 2023년판). 폐점한 가게의 기록이며 지도는 옛 주소를 표시합니다.",
+    "intro_en": "Jimbocho Kurosu appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2021, 2022, 2023 editions. This location has closed; the map preserves its former address.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2021,
+        2022,
+        2023
+      ]
+    },
+    "history_status": "closed"
+  },
+  {
+    "id": "kissui-hananoren",
+    "name_ja": "生粋 花のれん",
+    "name_zh": "生粹 花帘",
+    "name_zh_tw": "生粹 花簾",
+    "name_ko": "킷스이 하나노렌",
+    "name_en": "Kissui Hananoren",
+    "lat": 35.719605,
+    "lng": 139.734258,
+    "area": "本郷・水道橋",
+    "station": "茗荷谷",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "生粋 花のれんはミシュランガイド東京の歴代ビブグルマン掲載店（2021, 2022, 2023年版）。 営業日や移転情報は来店前にご確認ください。",
+    "intro_zh": "生粹 花帘曾入选《米其林指南东京》必比登（2021, 2022, 2023 年版）。 到访前请核实营业日与地址。",
+    "intro_zh_tw": "生粹 花簾曾入選《米其林指南東京》必比登（2021, 2022, 2023 年版）。 到訪前請核實營業日與地址。",
+    "intro_ko": "킷스이 하나노렌: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2021, 2022, 2023년판). 방문 전 영업일과 주소를 확인해 주세요.",
+    "intro_en": "Kissui Hananoren appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2021, 2022, 2023 editions. Check opening days and the address before visiting.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2021,
+        2022,
+        2023
+      ]
+    },
+    "history_status": ""
+  },
+  {
+    "id": "nonokura",
+    "name_ja": "手打ち式超多加水麺 ののくら",
+    "name_zh": "手打面 Nonokura",
+    "name_zh_tw": "手打麵 Nonokura",
+    "name_ko": "노노쿠라",
+    "name_en": "Nonokura",
+    "lat": 35.764074,
+    "lng": 139.847575,
+    "area": "北千住・亀有",
+    "station": "亀有",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "手打ち式超多加水麺 ののくらはミシュランガイド東京の歴代ビブグルマン掲載店（2019, 2020, 2021, 2022, 2023年版）。 閉店した店舗の記録です。地図は旧店舗所在地を示します。",
+    "intro_zh": "手打面 Nonokura曾入选《米其林指南东京》必比登（2019, 2020, 2021, 2022, 2023 年版）。 此店已闭店；地图保留原址用于历史记录。",
+    "intro_zh_tw": "手打麵 Nonokura曾入選《米其林指南東京》必比登（2019, 2020, 2021, 2022, 2023 年版）。 此店已閉店；地圖保留原址作歷史記錄。",
+    "intro_ko": "노노쿠라: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2019, 2020, 2021, 2022, 2023년판). 폐점한 가게의 기록이며 지도는 옛 주소를 표시합니다.",
+    "intro_en": "Nonokura appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2019, 2020, 2021, 2022, 2023 editions. This location has closed; the map preserves its former address.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    "history_status": "closed"
+  },
+  {
+    "id": "chukasoba-sawa",
+    "name_ja": "中華そば さわ",
+    "name_zh": "中华荞麦 泽",
+    "name_zh_tw": "中華蕎麥 澤",
+    "name_ko": "주카소바 사와",
+    "name_en": "Chukasoba Sawa",
+    "lat": 35.75635,
+    "lng": 139.695968,
+    "area": "板橋・成増",
+    "station": "中板橋",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "中華そば さわはミシュランガイド東京の歴代ビブグルマン掲載店（2023年版）。 閉店した店舗の記録です。地図は旧店舗所在地を示します。",
+    "intro_zh": "中华荞麦 泽曾入选《米其林指南东京》必比登（2023 年版）。 此店已闭店；地图保留原址用于历史记录。",
+    "intro_zh_tw": "中華蕎麥 澤曾入選《米其林指南東京》必比登（2023 年版）。 此店已閉店；地圖保留原址作歷史記錄。",
+    "intro_ko": "주카소바 사와: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2023년판). 폐점한 가게의 기록이며 지도는 옛 주소를 표시합니다.",
+    "intro_en": "Chukasoba Sawa appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2023 editions. This location has closed; the map preserves its former address.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2023
+      ]
+    },
+    "history_status": "closed"
+  },
+  {
+    "id": "neiroya",
+    "name_ja": "ねいろ屋",
+    "name_zh": "音色屋",
+    "name_zh_tw": "音色屋",
+    "name_ko": "네이로야",
+    "name_en": "Neiroya",
+    "lat": 35.707163,
+    "lng": 139.619786,
+    "area": "荻窪",
+    "station": "荻窪",
+    "soup_type": "shio",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "ねいろ屋はミシュランガイド東京の歴代ビブグルマン掲載店（2021, 2022年版）。 営業日や移転情報は来店前にご確認ください。",
+    "intro_zh": "音色屋曾入选《米其林指南东京》必比登（2021, 2022 年版）。 到访前请核实营业日与地址。",
+    "intro_zh_tw": "音色屋曾入選《米其林指南東京》必比登（2021, 2022 年版）。 到訪前請核實營業日與地址。",
+    "intro_ko": "네이로야: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2021, 2022년판). 방문 전 영업일과 주소를 확인해 주세요.",
+    "intro_en": "Neiroya appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2021, 2022 editions. Check opening days and the address before visiting.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2021,
+        2022
+      ]
+    },
+    "history_status": ""
+  },
+  {
+    "id": "chukasoba-mitsufuji",
+    "name_ja": "中華蕎麦 三藤",
+    "name_zh": "中华荞麦 三藤",
+    "name_zh_tw": "中華蕎麥 三藤",
+    "name_ko": "주카소바 미쓰후지",
+    "name_en": "Chukasoba Mitsufuji",
+    "lat": 35.610043,
+    "lng": 139.677528,
+    "area": "自由が丘・学芸大学",
+    "station": "緑が丘",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "中華蕎麦 三藤はミシュランガイド東京の歴代ビブグルマン掲載店（2015, 2016, 2017, 2018, 2019, 2020, 2021年版）。 営業日や移転情報は来店前にご確認ください。",
+    "intro_zh": "中华荞麦 三藤曾入选《米其林指南东京》必比登（2015, 2016, 2017, 2018, 2019, 2020, 2021 年版）。 到访前请核实营业日与地址。",
+    "intro_zh_tw": "中華蕎麥 三藤曾入選《米其林指南東京》必比登（2015, 2016, 2017, 2018, 2019, 2020, 2021 年版）。 到訪前請核實營業日與地址。",
+    "intro_ko": "주카소바 미쓰후지: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2015, 2016, 2017, 2018, 2019, 2020, 2021년판). 방문 전 영업일과 주소를 확인해 주세요.",
+    "intro_en": "Chukasoba Mitsufuji appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2015, 2016, 2017, 2018, 2019, 2020, 2021 editions. Check opening days and the address before visiting.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021
+      ]
+    },
+    "history_status": ""
+  },
+  {
+    "id": "nishiogito",
+    "name_ja": "西荻燈",
+    "name_zh": "西荻灯",
+    "name_zh_tw": "西荻燈",
+    "name_ko": "니시오기토",
+    "name_en": "Nishiogito",
+    "lat": 35.70357,
+    "lng": 139.601362,
+    "area": "西荻窪",
+    "station": "西荻窪",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "西荻燈はミシュランガイド東京の歴代ビブグルマン掲載店（2020年版）。 閉店した店舗の記録です。地図は旧店舗所在地を示します。",
+    "intro_zh": "西荻灯曾入选《米其林指南东京》必比登（2020 年版）。 此店已闭店；地图保留原址用于历史记录。",
+    "intro_zh_tw": "西荻燈曾入選《米其林指南東京》必比登（2020 年版）。 此店已閉店；地圖保留原址作歷史記錄。",
+    "intro_ko": "니시오기토: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2020년판). 폐점한 가게의 기록이며 지도는 옛 주소를 표시합니다.",
+    "intro_en": "Nishiogito appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2020 editions. This location has closed; the map preserves its former address.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2020
+      ]
+    },
+    "history_status": "closed"
+  },
+  {
+    "id": "ranchu",
+    "name_ja": "中華蕎麦 蘭鋳",
+    "name_zh": "中华荞麦 兰铸",
+    "name_zh_tw": "中華蕎麥 蘭鑄",
+    "name_ko": "주카소바 란추",
+    "name_en": "Chukasoba Ranchu",
+    "lat": 35.688581,
+    "lng": 139.655064,
+    "area": "荻窪",
+    "station": "方南町",
+    "soup_type": "gyokai",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "中華蕎麦 蘭鋳はミシュランガイド東京の歴代ビブグルマン掲載店（2019, 2020年版）。 営業状況は未確認。地図は資料に記載された所在地です。",
+    "intro_zh": "中华荞麦 兰铸曾入选《米其林指南东京》必比登（2019, 2020 年版）。 营业状态待确认；地图采用历史资料中的位置。",
+    "intro_zh_tw": "中華蕎麥 蘭鑄曾入選《米其林指南東京》必比登（2019, 2020 年版）。 營業狀態待確認；地圖採用歷史資料中的位置。",
+    "intro_ko": "주카소바 란추: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2019, 2020년판). 영업 여부는 미확인이며 지도는 기록에 남은 주소입니다.",
+    "intro_en": "Chukasoba Ranchu appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2019, 2020 editions. Operating status is unconfirmed; the map uses the documented address.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2019,
+        2020
+      ]
+    },
+    "history_status": "uncertain"
+  },
+  {
+    "id": "ramen-sugimoto",
+    "name_ja": "らぁ麺 すぎ本",
+    "name_zh": "拉面 杉本（东京旧址）",
+    "name_zh_tw": "拉麵 杉本（東京舊址）",
+    "name_ko": "라멘 스기모토 (도쿄 옛 점포)",
+    "name_en": "Ramen Sugimoto (former Tokyo shop)",
+    "lat": 35.7231,
+    "lng": 139.637661,
+    "area": "中野",
+    "station": "鷺ノ宮",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "らぁ麺 すぎ本はミシュランガイド東京の歴代ビブグルマン掲載店（2017, 2018, 2019, 2020年版）。 東京の旧店舗所在地を掲載。店舗は移転しています。",
+    "intro_zh": "拉面 杉本（东京旧址）曾入选《米其林指南东京》必比登（2017, 2018, 2019, 2020 年版）。 此店已迁址；地图记录东京旧店位置。",
+    "intro_zh_tw": "拉麵 杉本（東京舊址）曾入選《米其林指南東京》必比登（2017, 2018, 2019, 2020 年版）。 此店已遷址；地圖記錄東京舊店位置。",
+    "intro_ko": "라멘 스기모토 (도쿄 옛 점포): 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2017, 2018, 2019, 2020년판). 이전한 가게이며 지도는 도쿄의 옛 주소를 표시합니다.",
+    "intro_en": "Ramen Sugimoto (former Tokyo shop) appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2017, 2018, 2019, 2020 editions. The shop has relocated; the map shows its former Tokyo location.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2017,
+        2018,
+        2019,
+        2020
+      ]
+    },
+    "history_status": "relocated"
+  },
+  {
+    "id": "ramen-ichifuku",
+    "name_ja": "らぁめん 一福",
+    "name_zh": "拉面 一福",
+    "name_zh_tw": "拉麵 一福",
+    "name_ko": "라멘 이치후쿠",
+    "name_en": "Ramen Ichifuku",
+    "lat": 35.683025,
+    "lng": 139.680875,
+    "area": "渋谷",
+    "station": "初台",
+    "soup_type": "miso",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "らぁめん 一福はミシュランガイド東京の歴代ビブグルマン掲載店（2017, 2018, 2019, 2020年版）。 営業日や移転情報は来店前にご確認ください。",
+    "intro_zh": "拉面 一福曾入选《米其林指南东京》必比登（2017, 2018, 2019, 2020 年版）。 到访前请核实营业日与地址。",
+    "intro_zh_tw": "拉麵 一福曾入選《米其林指南東京》必比登（2017, 2018, 2019, 2020 年版）。 到訪前請核實營業日與地址。",
+    "intro_ko": "라멘 이치후쿠: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2017, 2018, 2019, 2020년판). 방문 전 영업일과 주소를 확인해 주세요.",
+    "intro_en": "Ramen Ichifuku appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2017, 2018, 2019, 2020 editions. Check opening days and the address before visiting.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2017,
+        2018,
+        2019,
+        2020
+      ]
+    },
+    "history_status": ""
+  },
+  {
+    "id": "men-mitsui",
+    "name_ja": "麺 みつヰ",
+    "name_zh": "面 三井",
+    "name_zh_tw": "麵 三井",
+    "name_ko": "멘 미쓰이",
+    "name_en": "Men Mitsui",
+    "lat": 35.709543,
+    "lng": 139.790331,
+    "area": "浅草・蔵前",
+    "station": "田原町",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "麺 みつヰはミシュランガイド東京の歴代ビブグルマン掲載店（2018, 2019年版）。 営業日や移転情報は来店前にご確認ください。",
+    "intro_zh": "面 三井曾入选《米其林指南东京》必比登（2018, 2019 年版）。 到访前请核实营业日与地址。",
+    "intro_zh_tw": "麵 三井曾入選《米其林指南東京》必比登（2018, 2019 年版）。 到訪前請核實營業日與地址。",
+    "intro_ko": "멘 미쓰이: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2018, 2019년판). 방문 전 영업일과 주소를 확인해 주세요.",
+    "intro_en": "Men Mitsui appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2018, 2019 editions. Check opening days and the address before visiting.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2018,
+        2019
+      ]
+    },
+    "history_status": ""
+  },
+  {
+    "id": "mendokoro-kinari",
+    "name_ja": "メンドコロ キナリ",
+    "name_zh": "面处 Kinari",
+    "name_zh_tw": "麵處 Kinari",
+    "name_ko": "멘도코로 키나리",
+    "name_en": "Mendokoro Kinari",
+    "lat": 35.705663,
+    "lng": 139.686173,
+    "area": "中野",
+    "station": "東中野",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "メンドコロ キナリはミシュランガイド東京の歴代ビブグルマン掲載店（2018, 2019年版）。 営業日や移転情報は来店前にご確認ください。",
+    "intro_zh": "面处 Kinari曾入选《米其林指南东京》必比登（2018, 2019 年版）。 到访前请核实营业日与地址。",
+    "intro_zh_tw": "麵處 Kinari曾入選《米其林指南東京》必比登（2018, 2019 年版）。 到訪前請核實營業日與地址。",
+    "intro_ko": "멘도코로 키나리: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2018, 2019년판). 방문 전 영업일과 주소를 확인해 주세요.",
+    "intro_en": "Mendokoro Kinari appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2018, 2019 editions. Check opening days and the address before visiting.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2018,
+        2019
+      ]
+    },
+    "history_status": ""
+  },
+  {
+    "id": "mendokoro-shinohara",
+    "name_ja": "麺処 篠はら",
+    "name_zh": "面处 筱原",
+    "name_zh_tw": "麵處 篠原",
+    "name_ko": "멘도코로 시노하라",
+    "name_en": "Mendokoro Shinohara",
+    "lat": 35.73303,
+    "lng": 139.702208,
+    "area": "池袋",
+    "station": "要町",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "麺処 篠はらはミシュランガイド東京の歴代ビブグルマン掲載店（2017, 2018年版）。 閉店した店舗の記録です。地図は旧店舗所在地を示します。",
+    "intro_zh": "面处 筱原曾入选《米其林指南东京》必比登（2017, 2018 年版）。 此店已闭店；地图保留原址用于历史记录。",
+    "intro_zh_tw": "麵處 篠原曾入選《米其林指南東京》必比登（2017, 2018 年版）。 此店已閉店；地圖保留原址作歷史記錄。",
+    "intro_ko": "멘도코로 시노하라: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2017, 2018년판). 폐점한 가게의 기록이며 지도는 옛 주소를 표시합니다.",
+    "intro_en": "Mendokoro Shinohara appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2017, 2018 editions. This location has closed; the map preserves its former address.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2017,
+        2018
+      ]
+    },
+    "history_status": "closed"
+  },
+  {
+    "id": "chukasoba-shinagawa",
+    "name_ja": "中華そば しながわ",
+    "name_zh": "中华荞麦 品川",
+    "name_zh_tw": "中華蕎麥 品川",
+    "name_ko": "주카소바 시나가와",
+    "name_en": "Chukasoba Shinagawa",
+    "lat": 35.73032,
+    "lng": 139.698829,
+    "area": "池袋",
+    "station": "要町",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "中華そば しながわはミシュランガイド東京の歴代ビブグルマン掲載店（2015, 2016, 2017, 2018年版）。 営業日や移転情報は来店前にご確認ください。",
+    "intro_zh": "中华荞麦 品川曾入选《米其林指南东京》必比登（2015, 2016, 2017, 2018 年版）。 到访前请核实营业日与地址。",
+    "intro_zh_tw": "中華蕎麥 品川曾入選《米其林指南東京》必比登（2015, 2016, 2017, 2018 年版）。 到訪前請核實營業日與地址。",
+    "intro_ko": "주카소바 시나가와: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2015, 2016, 2017, 2018년판). 방문 전 영업일과 주소를 확인해 주세요.",
+    "intro_en": "Chukasoba Shinagawa appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2015, 2016, 2017, 2018 editions. Check opening days and the address before visiting.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2015,
+        2016,
+        2017,
+        2018
+      ]
+    },
+    "history_status": ""
+  },
+  {
+    "id": "men-edoya",
+    "name_ja": "麺 えどや",
+    "name_zh": "面 江户屋",
+    "name_zh_tw": "麵 江戶屋",
+    "name_ko": "멘 에도야",
+    "name_en": "Men Edoya",
+    "lat": 35.731351,
+    "lng": 139.881169,
+    "area": "江東・江戸川",
+    "station": "小岩",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "麺 えどやはミシュランガイド東京の歴代ビブグルマン掲載店（2015, 2016, 2017年版）。 営業日や移転情報は来店前にご確認ください。",
+    "intro_zh": "面 江户屋曾入选《米其林指南东京》必比登（2015, 2016, 2017 年版）。 到访前请核实营业日与地址。",
+    "intro_zh_tw": "麵 江戶屋曾入選《米其林指南東京》必比登（2015, 2016, 2017 年版）。 到訪前請核實營業日與地址。",
+    "intro_ko": "멘 에도야: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2015, 2016, 2017년판). 방문 전 영업일과 주소를 확인해 주세요.",
+    "intro_en": "Men Edoya appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2015, 2016, 2017 editions. Check opening days and the address before visiting.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2015,
+        2016,
+        2017
+      ]
+    },
+    "history_status": ""
+  },
+  {
+    "id": "kojitsu",
+    "name_ja": "好日",
+    "name_zh": "好日",
+    "name_zh_tw": "好日",
+    "name_ko": "코지쓰",
+    "name_en": "Kojitsu",
+    "lat": 35.705339,
+    "lng": 139.684007,
+    "area": "中野",
+    "station": "東中野",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "好日はミシュランガイド東京の歴代ビブグルマン掲載店（2015, 2016, 2017年版）。 営業日や移転情報は来店前にご確認ください。",
+    "intro_zh": "好日曾入选《米其林指南东京》必比登（2015, 2016, 2017 年版）。 到访前请核实营业日与地址。",
+    "intro_zh_tw": "好日曾入選《米其林指南東京》必比登（2015, 2016, 2017 年版）。 到訪前請核實營業日與地址。",
+    "intro_ko": "코지쓰: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2015, 2016, 2017년판). 방문 전 영업일과 주소를 확인해 주세요.",
+    "intro_en": "Kojitsu appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2015, 2016, 2017 editions. Check opening days and the address before visiting.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2015,
+        2016,
+        2017
+      ]
+    },
+    "history_status": ""
+  },
+  {
+    "id": "bum-bun-blau-cafe",
+    "name_ja": "ブンブン ブラウ カフェ",
+    "name_zh": "BumBunBlauCafe",
+    "name_zh_tw": "BumBunBlauCafe",
+    "name_ko": "분분 블라우 카페",
+    "name_en": "BumBunBlauCafe",
+    "lat": 35.60597,
+    "lng": 139.70422,
+    "area": "品川・大森",
+    "station": "旗の台",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "ブンブン ブラウ カフェはミシュランガイド東京の歴代ビブグルマン掲載店（2015, 2016, 2017年版）。 閉店した店舗の記録です。地図は旧店舗所在地を示します。",
+    "intro_zh": "BumBunBlauCafe曾入选《米其林指南东京》必比登（2015, 2016, 2017 年版）。 此店已闭店；地图保留原址用于历史记录。",
+    "intro_zh_tw": "BumBunBlauCafe曾入選《米其林指南東京》必比登（2015, 2016, 2017 年版）。 此店已閉店；地圖保留原址作歷史記錄。",
+    "intro_ko": "분분 블라우 카페: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2015, 2016, 2017년판). 폐점한 가게의 기록이며 지도는 옛 주소를 표시합니다.",
+    "intro_en": "BumBunBlauCafe appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2015, 2016, 2017 editions. This location has closed; the map preserves its former address.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2015,
+        2016,
+        2017
+      ]
+    },
+    "history_status": "closed"
+  },
+  {
+    "id": "tsutanoha",
+    "name_ja": "蔦の葉",
+    "name_zh": "茑之叶",
+    "name_zh_tw": "蔦之葉",
+    "name_ko": "쓰타노하",
+    "name_en": "Tsutanoha",
+    "lat": 35.737385,
+    "lng": 139.733625,
+    "area": "大塚",
+    "station": "庚申塚",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "蔦の葉はミシュランガイド東京の歴代ビブグルマン掲載店（2016年版）。 営業状況は未確認。地図は資料に記載された所在地です。",
+    "intro_zh": "茑之叶曾入选《米其林指南东京》必比登（2016 年版）。 营业状态待确认；地图采用历史资料中的位置。",
+    "intro_zh_tw": "蔦之葉曾入選《米其林指南東京》必比登（2016 年版）。 營業狀態待確認；地圖採用歷史資料中的位置。",
+    "intro_ko": "쓰타노하: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2016년판). 영업 여부는 미확인이며 지도는 기록에 남은 주소입니다.",
+    "intro_en": "Tsutanoha appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2016 editions. Operating status is unconfirmed; the map uses the documented address.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2016
+      ]
+    },
+    "history_status": "uncertain"
+  },
+  {
+    "id": "harimazaka-morizumi",
+    "name_ja": "播磨坂 もりずみ",
+    "name_zh": "播磨坂 森住",
+    "name_zh_tw": "播磨坂 森住",
+    "name_ko": "하리마자카 모리즈미",
+    "name_en": "Harimazaka Morizumi",
+    "lat": 35.716981,
+    "lng": 139.744084,
+    "area": "本郷・水道橋",
+    "station": "茗荷谷",
+    "soup_type": "shoyu",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "播磨坂 もりずみはミシュランガイド東京の歴代ビブグルマン掲載店（2015, 2016年版）。 営業状況は未確認。地図は資料に記載された所在地です。",
+    "intro_zh": "播磨坂 森住曾入选《米其林指南东京》必比登（2015, 2016 年版）。 营业状态待确认；地图采用历史资料中的位置。",
+    "intro_zh_tw": "播磨坂 森住曾入選《米其林指南東京》必比登（2015, 2016 年版）。 營業狀態待確認；地圖採用歷史資料中的位置。",
+    "intro_ko": "하리마자카 모리즈미: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2015, 2016년판). 영업 여부는 미확인이며 지도는 기록에 남은 주소입니다.",
+    "intro_en": "Harimazaka Morizumi appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2015, 2016 editions. Operating status is unconfirmed; the map uses the documented address.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2015,
+        2016
+      ]
+    },
+    "history_status": "uncertain"
+  },
+  {
+    "id": "chukasobaya-ito",
+    "name_ja": "中華そば屋 伊藤",
+    "name_zh": "中华荞麦屋 伊藤",
+    "name_zh_tw": "中華蕎麥屋 伊藤",
+    "name_ko": "주카소바야 이토",
+    "name_en": "Chukasobaya Ito",
+    "lat": 35.763241,
+    "lng": 139.745959,
+    "area": "王子・赤羽",
+    "station": "王子神谷",
+    "soup_type": "gyokai",
+    "price_band": 1,
+    "michelin": "none",
+    "intro_ja": "中華そば屋 伊藤はミシュランガイド東京の歴代ビブグルマン掲載店（2015, 2016年版）。 営業日や移転情報は来店前にご確認ください。",
+    "intro_zh": "中华荞麦屋 伊藤曾入选《米其林指南东京》必比登（2015, 2016 年版）。 到访前请核实营业日与地址。",
+    "intro_zh_tw": "中華蕎麥屋 伊藤曾入選《米其林指南東京》必比登（2015, 2016 年版）。 到訪前請核實營業日與地址。",
+    "intro_ko": "주카소바야 이토: 미쉐린 가이드 도쿄 빕 구르망 선정 이력 (2015, 2016년판). 방문 전 영업일과 주소를 확인해 주세요.",
+    "intro_en": "Chukasobaya Ito appeared in the Tokyo Michelin Guide as a Bib Gourmand in the 2015, 2016 editions. Check opening days and the address before visiting.",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [
+        2015,
+        2016
+      ]
+    },
+    "history_status": ""
   }
 ]
