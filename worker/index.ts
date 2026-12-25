@@ -24,6 +24,10 @@ class HttpError extends Error {
   }
 }
 const checkinPhoto = `(SELECT cp.photo_url FROM checkins cp WHERE cp.shop_id=s.id AND cp.photo_url IS NOT NULL ORDER BY cp.created_at DESC,cp.id DESC LIMIT 1) AS checkin_photo_url`;
+const latestRating = `NOT EXISTS (
+  SELECT 1 FROM checkins newer WHERE newer.shop_id=c.shop_id AND newer.user_id=c.user_id
+  AND (newer.created_at>c.created_at OR (newer.created_at=c.created_at AND newer.id>c.id))
+)`;
 // Each diner contributes their latest rating; repeat visits remain in the check-in history.
 const shopSelect = `SELECT s.*, ${checkinPhoto},
   ROUND(AVG(c.rating),1) AS average_rating, COUNT(c.id) AS rating_count,
@@ -31,10 +35,7 @@ const shopSelect = `SELECT s.*, ${checkinPhoto},
   EXISTS(SELECT 1 FROM wants w WHERE w.shop_id=s.id AND w.user_id=?) AS want,
   EXISTS(SELECT 1 FROM checkins mine WHERE mine.shop_id=s.id AND mine.user_id=?) AS eaten,
   (SELECT mine.rating FROM checkins mine WHERE mine.shop_id=s.id AND mine.user_id=? ORDER BY mine.created_at DESC,mine.id DESC LIMIT 1) AS my_rating
-  FROM shops s LEFT JOIN checkins c ON c.shop_id=s.id AND NOT EXISTS (
-    SELECT 1 FROM checkins newer WHERE newer.shop_id=c.shop_id AND newer.user_id=c.user_id
-    AND (newer.created_at>c.created_at OR (newer.created_at=c.created_at AND newer.id>c.id))
-  )`;
+  FROM shops s LEFT JOIN checkins c ON c.shop_id=s.id AND ${latestRating}`;
 const viewerBindings = (userId: string | null) => [userId, userId, userId];
 async function publicMap(env: Env, username: string, viewer: string | null = null) {
   const user = await env.DB.prepare('SELECT username FROM users WHERE username=? COLLATE NOCASE')
@@ -121,12 +122,30 @@ async function handle(request: Request, env: Env): Promise<Response> {
     const rawOffset = Number(url.searchParams.get('offset') || 0);
     const offset = Number.isSafeInteger(rawOffset) && rawOffset >= 0 ? rawOffset : 0;
     const { results } = await env.DB.prepare(
-      `SELECT c.id,c.rating,c.comment,c.photo_url,c.visited_at,c.created_at,u.username FROM checkins c JOIN users u ON u.id=c.user_id WHERE c.shop_id=? ORDER BY c.created_at DESC,c.id LIMIT 30 OFFSET ?`,
+      `SELECT c.id,c.rating,c.comment,c.photo_url,c.visited_at,c.created_at,u.username FROM checkins c JOIN users u ON u.id=c.user_id WHERE c.shop_id=? AND ${latestRating} ORDER BY c.created_at DESC,c.id DESC LIMIT 30 OFFSET ?`,
     )
       .bind(shop.id, offset)
       .all();
+    const distribution = await env.DB.prepare(
+      `SELECT c.rating,COUNT(*) AS n FROM checkins c WHERE c.shop_id=? AND ${latestRating} GROUP BY c.rating`,
+    )
+      .bind(shop.id)
+      .all<{ rating: number; n: number }>();
+    const rating_distribution: Record<number, number> = { 5: 0, 4: 0, 3: 0, 2: 0, 1: 0 };
+    for (const row of distribution.results) rating_distribution[row.rating] = row.n;
+    const my_review = session
+      ? await env.DB.prepare(
+          'SELECT id,shop_id,rating,comment,photo_url,visited_at,created_at FROM checkins WHERE shop_id=? AND user_id=? ORDER BY created_at DESC,id DESC LIMIT 1',
+        )
+          .bind(shop.id, session.user.id)
+          .first()
+      : null;
     return json({
       shop,
+      avg: shop.average_rating,
+      count: shop.rating_count,
+      rating_distribution,
+      my_review,
       checkins: results,
       nextOffset: results.length === 30 ? offset + 30 : null,
     });
@@ -257,7 +276,16 @@ async function handle(request: Request, env: Env): Promise<Response> {
       await env.PHOTOS.put(key, image, { httpMetadata: { contentType: type } });
     }
     const id = crypto.randomUUID();
-    const photo_url = key ? `/photos/${key}` : null;
+    // Preserve only this diner's existing photo when editing without a new upload.
+    const previous =
+      !key && (data.preserve_photo === 'true' || data.preserve_photo === true)
+        ? await env.DB.prepare(
+            'SELECT photo_url FROM checkins WHERE shop_id=? AND user_id=? ORDER BY created_at DESC,id DESC LIMIT 1',
+          )
+            .bind(shop_id, session.user.id)
+            .first<{ photo_url: string | null }>()
+        : null;
+    const photo_url = key ? `/photos/${key}` : (previous?.photo_url ?? null);
     try {
       await env.DB.batch([
         env.DB.prepare(

@@ -6,6 +6,7 @@ import {
   useMemo,
   useState,
   useId,
+  useRef,
   lazy,
   Suspense,
   type FormEvent,
@@ -36,7 +37,6 @@ import {
   Heart,
   Map,
   MapPin,
-  Plus,
   Share2,
   Soup,
   Star,
@@ -63,7 +63,7 @@ import {
   type Lang,
 } from './i18n';
 import { api, ApiError, auth, preparePhoto } from './api';
-import { localized, type Shop, type Checkin, type Atlas } from './types';
+import { localized, type Shop, type Checkin, type Atlas, type ShopDetail } from './types';
 import { hasAwards, hasBibHistory, hasMichelinHistory } from './awards';
 import './styles.css';
 const SessionContext = createContext<ReturnType<typeof auth.useSession> | null>(null);
@@ -157,10 +157,11 @@ function Badge({ shop }: { shop: Shop }) {
 }
 function Rating({ shop }: { shop: Shop }) {
   const lang = useLang();
+  if (!shop.rating_count) return <span className="rating unrated">{t(lang, 'noRatings')}</span>;
   return (
     <span className="rating">
-      <Star size={13} />
-      {shop.average_rating ? Number(shop.average_rating).toFixed(1) : '—'}
+      <Star size={13} fill="currentColor" aria-hidden="true" />
+      {Number(shop.average_rating).toFixed(1)} ·
       <span>
         {shop.rating_count
           ? t(lang, 'ratingCount').replace('{count}', String(shop.rating_count))
@@ -241,11 +242,6 @@ function ShopActions({ shop, removable = false }: { shop: Shop; removable?: bool
         onClick={() => {
           if (!session) return login();
           navigate(target);
-          requestAnimationFrame(() =>
-            document
-              .querySelector<HTMLInputElement>('#checkin input[name="rating"]:checked')
-              ?.focus(),
-          );
         }}
       >
         {session && shop.eaten ? (
@@ -863,13 +859,34 @@ function ShareAtlas({ username }: { username: string }) {
     </div>
   );
 }
-function CheckinForm({ shop, onSaved }: { shop: Shop; onSaved: () => void }) {
+function CheckinForm({
+  shop,
+  review,
+  onSaved,
+  onClose,
+}: {
+  shop: Shop;
+  review: Checkin | null;
+  onSaved: () => void;
+  onClose: () => void;
+}) {
   const lang = useLang();
-  const { data: session, isPending } = useSession();
-  const [rating, setRating] = useState(5);
+  const dialog = useRef<HTMLDialogElement>(null);
+  const [rating, setRating] = useState(review?.rating ?? 0);
+  useEffect(() => {
+    const previousFocus = document.activeElement as HTMLElement | null;
+    const previousOverflow = document.body.style.overflow;
+    const modal = dialog.current;
+    modal?.showModal();
+    document.body.style.overflow = 'hidden';
+    return () => {
+      modal?.close();
+      document.body.style.overflow = previousOverflow;
+      previousFocus?.focus();
+    };
+  }, []);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
-  const [saved, setSaved] = useState(false);
   const [preview, setPreview] = useState('');
   useEffect(
     () => () => {
@@ -882,19 +899,15 @@ function CheckinForm({ shop, onSaved }: { shop: Shop; onSaved: () => void }) {
     const form = e.currentTarget;
     setBusy(true);
     setError('');
-    setSaved(false);
     try {
       const data = new FormData(form);
       data.set('shop_id', shop.id);
       data.set('rating', String(rating));
+      if (review) data.set('preserve_photo', 'true');
       const photo = data.get('photo');
       if (photo instanceof File && photo.size) data.set('photo', await preparePhoto(photo));
       else data.delete('photo');
       await api('/api/checkins', { method: 'POST', body: data });
-      setSaved(true);
-      form.reset();
-      setRating(5);
-      setPreview('');
       onSaved();
     } catch (err) {
       setError(errorText(lang, err instanceof ApiError ? err.code : 'SERVER_ERROR'));
@@ -903,100 +916,162 @@ function CheckinForm({ shop, onSaved }: { shop: Shop; onSaved: () => void }) {
     }
   }
   return (
-    <section className="checkin-form panel" id="checkin">
+    <dialog
+      ref={dialog}
+      className="rating-dialog checkin-form panel"
+      id="checkin"
+      aria-labelledby="rating-dialog-title"
+      onCancel={(event) => {
+        event.preventDefault();
+        if (!busy) onClose();
+      }}
+      onClick={(event) => {
+        if (event.target === event.currentTarget && !busy) onClose();
+      }}
+    >
       <div className="panel-heading">
-        <Plus size={20} />
-        <h2>{t(lang, 'checkin')}</h2>
-      </div>
-      {isPending ? (
-        <Message loading />
-      ) : !session ? (
-        <Link
-          className="button"
-          to={`/${lang}/login?next=${encodeURIComponent(`/${lang}/shops/${shop.id}`)}`}
+        <h2 id="rating-dialog-title">{t(lang, review ? 'myRating' : 'checkin')}</h2>
+        <button
+          type="button"
+          className="dialog-close"
+          aria-label={t(lang, 'close')}
+          disabled={busy}
+          onClick={onClose}
         >
-          {t(lang, 'loginToCheckin')}
-          <ArrowRight size={16} />
-        </Link>
-      ) : (
-        <form onSubmit={submit}>
-          <fieldset disabled={busy}>
-            <legend>{t(lang, 'rating')} · 1–5</legend>
-            <p className="rating-hint">{t(lang, 'chooseRating')}</p>
-            <div className="star-picker" role="radiogroup" aria-label={t(lang, 'rating')}>
-              {[1, 2, 3, 4, 5].map((n) => (
-                <label key={n}>
-                  <input
-                    type="radio"
-                    name="rating"
-                    value={n}
-                    checked={rating === n}
-                    onChange={() => setRating(n)}
-                    aria-label={`${n} / 5`}
-                  />
-                  <Star fill={n <= rating ? 'currentColor' : 'none'} size={32} />
-                </label>
-              ))}
-              <span>{rating} / 5</span>
-            </div>
-            <label>
-              {t(lang, 'comment')}
-              <textarea
-                name="comment"
-                maxLength={1000}
-                rows={4}
-                placeholder={t(lang, 'commentPlaceholder')}
-              />
-            </label>
-            <label>
-              {t(lang, 'date')}
-              <input required type="date" name="visited_at" max={today()} defaultValue={today()} />
-            </label>
-            <label className="photo-input">
-              <Camera size={19} />
-              {t(lang, 'photo')}
-              <input
-                type="file"
-                name="photo"
-                accept="image/jpeg,image/png,image/webp"
-                onChange={(e) => {
-                  setError('');
-                  const file = e.target.files?.[0];
-                  if (file && file.size > 5 * 1024 * 1024) {
-                    setError(t(lang, 'tooLarge'));
-                    e.target.value = '';
-                    setPreview('');
-                  } else setPreview(file ? URL.createObjectURL(file) : '');
-                }}
-              />
-            </label>
-            <p className="hint">{t(lang, 'photoHint')}</p>
-            {preview && <img className="photo-preview" src={preview} alt={t(lang, 'photoAlt')} />}
-            <p className="public-notice">{t(lang, 'publicNotice')}</p>
-            <button className="button wide" type="submit" disabled={busy}>
-              {busy ? t(lang, 'saving') : t(lang, 'save')}
-              <Check size={17} />
-            </button>
-          </fieldset>
-          {error && (
-            <p className="error" role="alert">
-              {error}
-            </p>
+          <X size={22} />
+        </button>
+      </div>
+      <p className="rating-shop-name">{shop.name_ja}</p>
+      <form onSubmit={submit}>
+        <fieldset disabled={busy}>
+          <legend>{t(lang, 'rating')} · 1–5</legend>
+          <p className="rating-hint">{t(lang, 'chooseRating')}</p>
+          <div className="star-picker" role="radiogroup" aria-label={t(lang, 'rating')}>
+            {[1, 2, 3, 4, 5].map((n) => (
+              <label key={n}>
+                <input
+                  type="radio"
+                  required
+                  name="rating"
+                  value={n}
+                  checked={rating === n}
+                  onChange={() => setRating(n)}
+                  aria-label={`${n} / 5`}
+                />
+                <Star fill={n <= rating ? 'currentColor' : 'none'} size={32} />
+              </label>
+            ))}
+            <span>{rating || '—'} / 5</span>
+          </div>
+          <label>
+            {t(lang, 'comment')}
+            <textarea
+              name="comment"
+              aria-label={t(lang, 'comment')}
+              defaultValue={review?.comment ?? ''}
+              maxLength={1000}
+              rows={4}
+              placeholder={t(lang, 'commentPlaceholder')}
+            />
+          </label>
+          <label>
+            {t(lang, 'date')}
+            <input
+              required
+              type="date"
+              name="visited_at"
+              max={today()}
+              defaultValue={review?.visited_at ?? today()}
+            />
+          </label>
+          <label className="photo-input">
+            <Camera size={19} />
+            {t(lang, 'photo')}
+            <input
+              type="file"
+              name="photo"
+              accept="image/jpeg,image/png,image/webp"
+              onChange={(e) => {
+                setError('');
+                const file = e.target.files?.[0];
+                if (file && file.size > 5 * 1024 * 1024) {
+                  setError(t(lang, 'tooLarge'));
+                  e.target.value = '';
+                  setPreview('');
+                } else setPreview(file ? URL.createObjectURL(file) : '');
+              }}
+            />
+          </label>
+          <p className="hint">{t(lang, 'photoHint')}</p>
+          {(preview || review?.photo_url) && (
+            <img
+              className="photo-preview"
+              src={preview || review!.photo_url!}
+              alt={t(lang, 'photoAlt')}
+            />
           )}
-          {saved && (
-            <p className="success" role="status">
-              {t(lang, 'saved')}{' '}
-              <Link to={`/${lang}/me`}>
-                {t(lang, 'myMap')}
-                <ArrowRight size={14} />
-              </Link>
-            </p>
-          )}
-        </form>
-      )}
+          <p className="public-notice">{t(lang, 'publicNotice')}</p>
+          <button className="button wide" type="submit" disabled={busy}>
+            {busy ? t(lang, 'saving') : t(lang, 'save')}
+            <Check size={17} />
+          </button>
+        </fieldset>
+        {error && (
+          <p className="error" role="alert">
+            {error}
+          </p>
+        )}
+      </form>
+    </dialog>
+  );
+}
+function RatingSummary({ detail }: { detail: ShopDetail }) {
+  const lang = useLang();
+  const count = detail.count ?? detail.shop.rating_count ?? 0;
+  const avg = detail.avg ?? detail.shop.average_rating;
+  return (
+    <section className="rating-summary panel" aria-label={t(lang, 'ratingSummary')}>
+      <h2>{t(lang, 'ratingSummary')}</h2>
+      <div className="rating-summary-body">
+        <div className="rating-score">
+          <strong>{count ? Number(avg).toFixed(1) : '—'}</strong>
+          <span className="summary-stars" aria-hidden="true">
+            <span>★★★★★</span>
+            <span className="filled-stars" style={{ width: `${(avg ?? 0) * 20}%` }}>
+              ★★★★★
+            </span>
+          </span>
+          <span>
+            {count
+              ? t(lang, 'ratingCount').replace('{count}', String(count))
+              : t(lang, 'noRatings')}
+          </span>
+        </div>
+        <div className="rating-distribution">
+          {[5, 4, 3, 2, 1].map((stars) => {
+            const n = detail.rating_distribution?.[stars] ?? 0;
+            const percent = count ? (n / count) * 100 : 0;
+            return (
+              <div className="distribution-row" key={stars} data-stars={stars}>
+                <span>{t(lang, 'starLevel').replace('{stars}', String(stars))}</span>
+                <meter
+                  min={0}
+                  max={count || 1}
+                  value={n}
+                  aria-label={t(lang, 'starLevel').replace('{stars}', String(stars))}
+                />
+                <span>
+                  {n} · {percent.toFixed(1)}%
+                </span>
+              </div>
+            );
+          })}
+        </div>
+      </div>
     </section>
   );
 }
+
 function CheckinList({ checkins }: { checkins: Checkin[] }) {
   const lang = useLang();
   return (
@@ -1009,9 +1084,9 @@ function CheckinList({ checkins }: { checkins: Checkin[] }) {
             </span>
             <div>
               <b>{c.username}</b>
-              <time dateTime={c.visited_at}>
-                {new Intl.DateTimeFormat(lang, { dateStyle: 'medium' }).format(
-                  new Date(`${c.visited_at}T12:00:00`),
+              <time dateTime={c.created_at || c.visited_at}>
+                {new Intl.DateTimeFormat(lang, { dateStyle: 'medium', timeStyle: 'short' }).format(
+                  new Date(c.created_at || `${c.visited_at}T12:00:00`),
                 )}
               </time>
             </div>
@@ -1034,9 +1109,12 @@ function CheckinList({ checkins }: { checkins: Checkin[] }) {
 function ShopPage() {
   const { id } = useParams();
   const lang = useLang();
-  const result = useData<{ shop: Shop; checkins: Checkin[]; nextOffset: number | null }>(
-    `/api/shops/${encodeURIComponent(id || '')}`,
-  );
+  const location = useLocation();
+  const navigate = useNavigate();
+  const { data: session } = useSession();
+  const [saved, setSaved] = useState(false);
+  const closeRating = () => navigate(location.pathname, { replace: true });
+  const result = useData<ShopDetail>(`/api/shops/${encodeURIComponent(id || '')}`);
   const [extra, setExtra] = useState<Checkin[]>([]);
   const [offset, setOffset] = useState<number | null>(null);
   const [moreBusy, setMoreBusy] = useState(false);
@@ -1045,11 +1123,6 @@ function ShopPage() {
     setExtra([]);
     setOffset(result.data?.nextOffset ?? null);
   }, [result.data]);
-  useEffect(() => {
-    if (result.data && window.location.hash === '#checkin') {
-      document.getElementById('checkin')?.scrollIntoView({ block: 'start', behavior: 'instant' });
-    }
-  }, [Boolean(result.data), id]);
   if (!result.data)
     return <Message loading={result.loading} error={result.error} retry={result.reload} />;
   const { shop, checkins } = result.data;
@@ -1120,9 +1193,17 @@ function ShopPage() {
             {t(lang, 'directions')}
             <ArrowRight size={16} />
           </a>
+        </div>
+        <div className="shop-reviews">
+          <RatingSummary detail={result.data} />
+          {saved && (
+            <p className="success" role="status">
+              {t(lang, 'saved')}
+            </p>
+          )}
           <h2 className="notes-heading">
-            {t(lang, 'checkins')}
-            <span>{shop.checkin_count}</span>
+            {t(lang, 'reviews')}
+            <span>{shop.rating_count}</span>
           </h2>
           {checkins.length ? (
             <CheckinList checkins={[...checkins, ...extra]} />
@@ -1161,11 +1242,21 @@ function ShopPage() {
             </p>
           )}
         </div>
-        <div>
-          <CheckinForm key={shop.id} shop={shop} onSaved={refreshShops} />
-          <DatasetNotice className="sample-note" />
-        </div>
+        <DatasetNotice className="sample-note" />
       </div>
+      {session && location.hash === '#checkin' && !result.loading && (
+        <CheckinForm
+          key={shop.id}
+          shop={shop}
+          review={result.data.my_review}
+          onClose={closeRating}
+          onSaved={() => {
+            closeRating();
+            setSaved(true);
+            refreshShops();
+          }}
+        />
+      )}
     </div>
   );
 }

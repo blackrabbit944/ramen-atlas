@@ -39,6 +39,8 @@ test('registration → explicit email login → R2 photo check-in → atlas → 
   await expect(page).toHaveURL(/\/en\/me$/);
   await page.goto('/en/shops/afuri-ebisu');
   await expect(page.getByRole('heading', { name: 'AFURI 恵比寿', exact: true })).toBeVisible();
+  await expect(page.getByRole('dialog')).toHaveCount(0);
+  await page.getByRole('button', { name: 'Eaten', exact: true }).click();
   await page.getByRole('radio', { name: '4 / 5', exact: true }).check();
   await page
     .getByLabel('Your notes', { exact: true })

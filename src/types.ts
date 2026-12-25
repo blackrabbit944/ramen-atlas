@@ -40,6 +40,7 @@ export interface Checkin {
   photo_url: string | null;
   visited_at: string;
   username: string;
+  created_at: string;
 }
 export interface Atlas {
   user: { username: string };
@@ -50,3 +51,13 @@ export interface Atlas {
 }
 export const localized = (shop: Shop, field: 'name' | 'intro' | 'awards', lang: Lang) =>
   shop[`${field}_${lang.replace('-', '_')}` as keyof Shop] as string;
+
+export interface ShopDetail {
+  shop: Shop;
+  avg: number | null;
+  count: number;
+  rating_distribution: Record<number, number>;
+  my_review: Checkin | null;
+  checkins: Checkin[];
+  nextOffset: number | null;
+}
