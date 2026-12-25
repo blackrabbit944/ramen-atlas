@@ -1,0 +1,216 @@
+# Ramen Atlas · 東京ラーメン地図
+
+免费、无社交的东京拉面地图。浏览精选店铺，登录后记录评分、感受与照片，点亮自己的地图，并分享只读链接。
+
+![Ramen Atlas 预览](public/og-card.png)
+
+## 功能
+
+- `/ja/`、`/zh/`、`/zh-tw/`、`/ko/`、`/en/` 五语界面；日文店名始终保留，配有五语名称与简介字段。
+- 首页 MapLibre 地图、汤底/区域/奖项筛选、热门/米其林星级/必比登专区。无打卡时显示未评分，不生成虚假热度。
+- 店铺详情、真实打卡平均分、分页打卡列表、评分/日期/感受/照片表单。
+- Better Auth 邮箱密码注册、登录、退出；D1 持久化用户、凭据、会话和登录限流记录。
+- 我的地图：已到访点亮、未到访灰显，按**不同店铺数**统计 `X / 300`；重复到访只增加打卡次数。
+- `/:lang/u/:username` 及 `/u/:username` 匿名只读分享页。Worker 在 HTML 中注入五语 OG 标题、描述、规范链接和 PNG 预览图，爬虫不需要执行 React。
+- 深色暖调、移动端布局、SVG 图标、键盘焦点、表单标签、错误/空状态、瓦片加载失败提示与可独立使用的店铺列表。
+
+## 技术架构
+
+```text
+浏览器 React + Vite + React Router
+  ├─ MapLibre GL JS → OpenStreetMap 标准栅格瓦片
+  ├─ /api/auth/* → Better Auth → Drizzle D1 adapter
+  ├─ /api/* → Cloudflare Worker → D1
+  ├─ POST /api/checkins (multipart) → Worker → R2 + D1
+  └─ /photos/:key → Worker → R2
+
+Worker ASSETS binding → dist/ SPA
+Worker HTMLRewriter → 公开分享页 OG metadata
+```
+
+同源应用，无额外 Node 服务器、外部认证数据库或外部图片服务。MapLibre 和其 Web Worker 单独打包，登录页不加载地图包。D1 不使用交互式事务；图片写入后数据库失败会删除对应 R2 对象。
+
+主要代码：
+
+| 路径                                    | 内容                                     |
+| --------------------------------------- | ---------------------------------------- |
+| `src/main.tsx`                          | 路由、页面、表单及展示组件               |
+| `src/Map.tsx`                           | 地图、奖项标记、已到访状态、外部瓦片容错 |
+| `src/i18n.ts`                           | 五语文案、汤底及区域标签                 |
+| `src/api.ts`                            | Better Auth 客户端、API 封装、照片重编码 |
+| `worker/index.ts`                       | REST API、上传、照片读取、OG HTML        |
+| `worker/auth.ts` / `worker/schema.ts`   | 认证配置和 Drizzle schema                |
+| `db/migrations/0001_initial.sql`        | D1 建表与索引                            |
+| `db/seed.json` / `db/seed-sources.json` | 20 家样例及来源说明                      |
+| `scripts/import-shops.mjs`              | 校验、幂等 UPSERT 导入                   |
+| `tests/flows.spec.ts`                   | 浏览器与 API 端到端测试                  |
+
+## 本地运行
+
+推荐 Node.js 24（`.nvmrc`），至少 22.12。无需 Cloudflare 登录或远程资源。
+
+```sh
+npm ci
+npm run setup
+npm run dev
+```
+
+打开 **http://127.0.0.1:8787/zh/**。统一使用 `127.0.0.1`，不要混用 `localhost`；认证 Origin 必须与 `BETTER_AUTH_URL` 一致。
+
+`npm run setup` 会：
+
+1. 如果没有 `.dev.vars`，生成随机的本地 `BETTER_AUTH_SECRET`，文件权限为 `0600`，不覆盖已有 secret。
+2. 运行本地 D1 migrations。
+3. 将 20 家样例 UPSERT 到本地 D1。
+
+`npm run dev` 先构建 React，再启动真实 `wrangler dev --ip 127.0.0.1 --port 8787`。D1/R2 数据保存在 `.wrangler/state/`，重启仍保留。Worker 文件自动重载；修改前端后另开终端运行 `npm run build` 即可更新 `dist/`。
+
+`.dev.vars`、`.wrangler`、测试产物和 `dist` 均不会提交。环境参考 `.dev.vars.example`。本项目已使用真实 Wrangler、本地 D1 和本地 R2 验证，不依赖替代 mock 后端。
+
+### 手动验收
+
+1. 注册邮箱与用户名（3–30 位英文字母/数字/下划线），密码 8–128 字符。
+2. 退出后用邮箱和密码登录。
+3. 打开任意店铺，选择 1–5 分、到访日期、填写感受，可选上传 JPEG/PNG/WebP（最大 5 MB）。
+4. 保存后查看店铺打卡列表与平均分；进入“我的地图”，确认店铺被点亮、统计为 `1 / 300`。
+5. 点击“分享地图”，在无痕窗口打开链接。只能浏览，不需要账号。
+6. 再次打卡同一家，店铺统计仍为 `1 / 300`。
+
+### 自动验收
+
+```sh
+npx playwright install chromium
+npm run check
+```
+
+三组测试覆盖完整注册/退出/登录/照片上传/R2 读取/我的地图/匿名分享/OG、重复到访去重、API 鉴权和跨用户隔离、Origin 校验、评分/日期/文本/图片边界、店铺筛选、404、五语页面、390px 手机无横向溢出和空星级状态。测试会在**本地** D1 留下随机测试账号与打卡，可重复运行。
+
+测试仅替换外部瓦片和字体请求以保证 CI 稳定；应用 API、Better Auth、D1 和 R2 均是真实本地实现。实际 OSM 瓦片另做浏览器目视验证。CI 使用同样流程，不包含部署步骤。
+
+```sh
+npm run format:check
+node scripts/import-shops.mjs db/seed.json --validate
+```
+
+## API
+
+成功返回 JSON，业务错误返回 `{ "error": "CODE" }`，前端按五语翻译。Better Auth 使用其自身错误格式。
+
+| 方法与路径                                                         | 说明                                                                                              |
+| ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------- |
+| `GET /api/shops`                                                   | `{ shops, areas }`，按打卡数、平均分、日文名称排序                                                |
+| `GET /api/shops?soup_type=shio&area=Shibuya&michelin=bib_gourmand` | 三项筛选可单独或组合使用                                                                          |
+| `GET /api/shops/:id`                                               | `{ shop, checkins, nextOffset }`，平均分来自真实打卡；列表每页 30 条                              |
+| `GET /api/shops/:id?offset=30`                                     | 后续打卡页                                                                                        |
+| `POST /api/checkins`                                               | 登录必需；同源 `Origin` 必需；推荐 multipart，字段见下                                            |
+| `GET /api/me/checkins`                                             | 登录必需，返回当前用户自己的 `{ user, shops, checkins, visited, target }`                         |
+| `GET /api/users/:username/map`                                     | 公开，只返回 `{ user: { username }, shops, visited, target }`，不包含邮箱、用户 ID 或原始打卡记录 |
+| `GET /api/config`                                                  | 返回 Google 按钮是否启用、是否显示样例提示；不返回凭据                                            |
+| `/api/auth/*`                                                      | Better Auth handler                                                                               |
+| `GET /photos/:key`                                                 | 读取公开的 R2 图片                                                                                |
+
+打卡字段：`shop_id`、`rating`（整数 1–5）、`comment`（最多 1000 字符，可空）、`visited_at`（有效 `YYYY-MM-DD`，不晚于东京当天）、`photo`（可选文件）。也支持无照片的 JSON 请求；不接受外部 `photo_url`，照片 URL 只能由服务器生成。
+
+数据库保存规格中的 shops/checkins 字段。Better Auth 使用 `users`、`sessions`、`accounts`、`verifications`、`rate_limits` 表；`users.username` 唯一、不区分大小写。用户名创建后固定，避免分享链接因改名失效。注册无 username 的 OAuth 用户自动分配 `ramen_<随机值>`。
+
+## 导入正式 300 家数据
+
+**用 `db/seed.json` 作为格式模板**，输出 JSON 数组，每项包含全部 18 个字段：
+
+```json
+{
+  "id": "afuri-ebisu",
+  "name_ja": "AFURI 恵比寿",
+  "name_zh": "阿夫利 惠比寿",
+  "name_zh_tw": "阿夫利 惠比壽",
+  "name_ko": "아후리 에비스",
+  "name_en": "Afuri Ebisu",
+  "lat": 35.6491,
+  "lng": 139.7108,
+  "area": "Shibuya",
+  "station": "恵比寿 / Ebisu",
+  "soup_type": "shio",
+  "price_band": 2,
+  "michelin": "none",
+  "intro_ja": "恵比寿の柚子塩ラーメン。",
+  "intro_zh": "惠比寿的柚子盐味拉面。",
+  "intro_zh_tw": "惠比壽的柚子鹽味拉麵。",
+  "intro_ko": "에비스의 유자 시오 라멘.",
+  "intro_en": "Yuzu shio ramen in Ebisu."
+}
+```
+
+```sh
+# 先校验，再导入本地进行检查
+node scripts/import-shops.mjs path/to/tokyo-300.json --validate
+node scripts/import-shops.mjs path/to/tokyo-300.json --local
+
+# 队长配置真实 D1 后，显式导入远程（不会由本地 setup 自动触发）
+node scripts/import-shops.mjs path/to/tokyo-300.json --remote
+```
+
+- `id` 必须稳定、唯一，为小写字母/数字/连字符 slug；不要因店名翻译变化重新生成 ID。
+- 脚本验证必填五语字段、枚举、价格档位、东京坐标范围（35.4–35.95 N，138.9–140 E）、重复 ID，并安全转义 SQL。
+- UPSERT 更新现有店铺，**不删除**不在文件中的旧店铺，也不会破坏已有打卡外键。若输入是完整 300 家，需包含原样例的稳定 ID；否则原样例仍会保留。
+- `soup_type`：`shoyu/miso/tonkotsu/shio/gyokai/iekei/jiro/tsukemen/tantan/vegan/other`。
+- `price_band`：1 `< ¥1,000`，2 `¥1,000–1,999`，3 `≥ ¥2,000`，按普通一碗的参考价格分类。
+- `michelin`：`none/bib_gourmand/star`；使用当期资料，不把历史星级当作现状。
+- `area` 当前使用英文行政区键；新增区域后在 `src/i18n.ts` 的 `areaRows` 补五语标签。车站字段为专名，可日文加罗马字。
+- 正式数据导入与核验完成后，将 `wrangler.toml` 的 `DATASET_STAGE` 改为 `production`，界面就不再显示“20 家样例/准备 300 家”的提示。
+
+### 样例来源与准确度
+
+20 家均为真实东京店铺，简介为自行编写的简短介绍，未收集或复制用户评论及店铺照片；卡片上的拉面是原创 SVG 示意图，不代表实际出品。来源记录在 `db/seed-sources.json`。
+
+必比登样例参考 [MICHELIN 东京拉面列表](https://guide.michelin.com/en/jp/tokyo-region/restaurants/ramen)（检查日期 2026-12-25）。该列表当前没有拉面星级店，样例因此不人为填充星级专区，但代码、筛选与标记支持 `star`。其他店铺参考 [一兰](https://ichiran.com/shop/tokyo/shibuya/)、[AFURI](https://afuri.com/findus/)、[风云儿](https://www.fu-unji.com/)、[面屋武藏](https://menya634.co.jp/storelist/) 和 [东京站六厘舍](https://www.tokyoeki-1bangai.co.jp/shop/detail/index_cd-000044.html)。
+
+**样例坐标是近似位置、价格为参考档位，不是已逐店核实的正式导航数据。** 正式导入前，队长需按门店地址核准经纬度、价格、营业状态、预约方式和当期奖项。300 家正式内容不在本次实现范围内。
+
+## Cloudflare 交接：本次没有部署
+
+`wrangler.toml` 已配置 Worker、静态资源、`nodejs_compat`、D1 和 R2；生产资源由队长创建/绑定。
+
+| Binding / 环境变量                          | 用途与配置                                                                               |
+| ------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `ASSETS`                                    | Wrangler 上传 `dist/` 产生的静态资源 binding                                             |
+| `DB`                                        | D1，`database_name = ramen-atlas`；将全零 `database_id` 换成真实 UUID                    |
+| `PHOTOS`                                    | R2；创建 `ramen-atlas-photos` 或修改 `bucket_name`。无需启用 R2 公共域名                 |
+| `BETTER_AUTH_URL`                           | 改成唯一的生产 HTTPS origin，例如 `https://ramen.example.com`，不要带路径                |
+| `BETTER_AUTH_SECRET`                        | 用 `wrangler secret put BETTER_AUTH_SECRET` 写入至少 32 字符的高熵随机值；不要提交到 git |
+| `DATASET_STAGE`                             | 默认 `sample`；正式数据准备好后改 `production`                                           |
+| `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` | 可选，配置两者后 Google 登录按钮自动出现；建议均存为 Worker secret                       |
+
+队长部署时的步骤参考（本次未执行）：
+
+```sh
+# 由队长在自己的 Cloudflare 账户创建资源
+npx wrangler d1 create ramen-atlas
+npx wrangler r2 bucket create ramen-atlas-photos
+# 修改 wrangler.toml 中的 D1 ID、域名与需要的 bucket 名
+npx wrangler secret put BETTER_AUTH_SECRET
+npx wrangler d1 migrations apply ramen-atlas --remote
+node scripts/import-shops.mjs db/seed.json --remote
+npm run build
+npx wrangler deploy
+```
+
+`run_worker_first = true` 是有意配置：API、照片和分享页必须先进入 Worker；其余页面通过 ASSETS 返回 SPA。Worker 使用资产根路径读取 index shell，避免 `/index.html` 的自动规范化重定向形成循环。
+
+Google OAuth 的代码已预留。Google Console 需要配置回调：
+
+```text
+https://你的域名/api/auth/callback/google
+```
+
+本地回调为 `http://127.0.0.1:8787/api/auth/callback/google`。OAuth 需要队长提供实际客户端凭据并完成 Google Console 设置后才能线上验收；没有凭据时按钮隐藏，不影响邮箱登录。
+
+## 数据与运行边界
+
+- 邮箱、密码凭据与会话不公开。店铺页展示打卡人的用户名、评分、感受和照片；分享地图展示用户名及到访店铺。界面保存前会明确说明公开范围。
+- 浏览器上传先重编码到 WebP 并缩至最长边 2048，去掉 EXIF/GPS；API 检查 5 MB 上限、文件签名及 MIME，限制整个请求到 6 MB，拒绝 SVG/HTML 与外部图片 URL。直接调用 API 的上传者应自行移除元数据。
+- 自有写接口要求同源 Origin 和有效会话；用户身份从会话提取。认证使用 D1 限流；打卡还有每用户每分钟 5 条的基础限制（非强原子并发配额），正式高流量可再接 Cloudflare 限流规则。
+- OSM 归属信息保持可见，浏览器发送来源、按 HTTP 缓存头使用瓦片，无离线下载/批量预取功能。社区瓦片没有 SLA；上线和流量增长时请按 [OSM 瓦片政策](https://operations.osmfoundation.org/policies/tiles/) 选择合适的供应方式。瓦片 URL 在 `src/Map.tsx`。
+- 目前字体从 Google Fonts 加载，失败使用系统字体；地图从 OSM 加载。Cookie 为 Better Auth 同源登录会话。
+- 本期不含邮件验证/找回密码的发信服务、后台编辑、打卡删除与审核、账号删除面板或社交功能。前两类发信能力需要后续邮件服务配置；账号与内容管理可作为下一期产品能力。规格中的注册/登录/打卡/地图/分享已完整实现。
+
+依赖接入参考：[Better Auth Drizzle](https://better-auth.com/docs/adapters/drizzle)、[用户名插件](https://better-auth.com/docs/plugins/username)、[Cloudflare 静态资源绑定](https://developers.cloudflare.com/workers/static-assets/binding/)。

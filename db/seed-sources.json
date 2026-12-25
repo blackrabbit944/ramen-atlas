@@ -1,0 +1,162 @@
+[
+  {
+    "id": "muginae",
+    "url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/homemade-ramen-muginae",
+    "award_source": "https://guide.michelin.com/en/jp/tokyo-region/restaurants/ramen",
+    "reviewed_at": "2026-12-25",
+    "coordinate_accuracy": "approximate sample location; verify storefront before production",
+    "price_accuracy": "indicative band; verify current menu"
+  },
+  {
+    "id": "gokan",
+    "url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/japanese-ramen-gokan",
+    "award_source": "https://guide.michelin.com/en/jp/tokyo-region/restaurants/ramen",
+    "reviewed_at": "2026-12-25",
+    "coordinate_accuracy": "approximate sample location; verify storefront before production",
+    "price_accuracy": "indicative band; verify current menu"
+  },
+  {
+    "id": "break-beats",
+    "url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/ramen-break-beats",
+    "award_source": "https://guide.michelin.com/en/jp/tokyo-region/restaurants/ramen",
+    "reviewed_at": "2026-12-25",
+    "coordinate_accuracy": "approximate sample location; verify storefront before production",
+    "price_accuracy": "indicative band; verify current menu"
+  },
+  {
+    "id": "matsui",
+    "url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/ramen-matsui",
+    "award_source": "https://guide.michelin.com/en/jp/tokyo-region/restaurants/ramen",
+    "reviewed_at": "2026-12-25",
+    "coordinate_accuracy": "approximate sample location; verify storefront before production",
+    "price_accuracy": "indicative band; verify current menu"
+  },
+  {
+    "id": "jiku",
+    "url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/shiosoba-jiku",
+    "award_source": "https://guide.michelin.com/en/jp/tokyo-region/restaurants/ramen",
+    "reviewed_at": "2026-12-25",
+    "coordinate_accuracy": "approximate sample location; verify storefront before production",
+    "price_accuracy": "indicative band; verify current menu"
+  },
+  {
+    "id": "hachigo",
+    "url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/chukasoba-ginza-hachigo",
+    "award_source": "https://guide.michelin.com/en/jp/tokyo-region/restaurants/ramen",
+    "reviewed_at": "2026-12-25",
+    "coordinate_accuracy": "approximate sample location; verify storefront before production",
+    "price_accuracy": "indicative band; verify current menu"
+  },
+  {
+    "id": "nakiryu",
+    "url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/sosakumenkobo-nakiryu",
+    "award_source": "https://guide.michelin.com/en/jp/tokyo-region/restaurants/ramen",
+    "reviewed_at": "2026-12-25",
+    "coordinate_accuracy": "approximate sample location; verify storefront before production",
+    "price_accuracy": "indicative band; verify current menu"
+  },
+  {
+    "id": "kohaku",
+    "url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/shinjiko-shijimi-chukasoba-kohaku",
+    "award_source": "https://guide.michelin.com/en/jp/tokyo-region/restaurants/ramen",
+    "reviewed_at": "2026-12-25",
+    "coordinate_accuracy": "approximate sample location; verify storefront before production",
+    "price_accuracy": "indicative band; verify current menu"
+  },
+  {
+    "id": "yakumo",
+    "url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/yakumo",
+    "award_source": "https://guide.michelin.com/en/jp/tokyo-region/restaurants/ramen",
+    "reviewed_at": "2026-12-25",
+    "coordinate_accuracy": "approximate sample location; verify storefront before production",
+    "price_accuracy": "indicative band; verify current menu"
+  },
+  {
+    "id": "sasaki",
+    "url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/sasaki-seimenjo",
+    "award_source": "https://guide.michelin.com/en/jp/tokyo-region/restaurants/ramen",
+    "reviewed_at": "2026-12-25",
+    "coordinate_accuracy": "approximate sample location; verify storefront before production",
+    "price_accuracy": "indicative band; verify current menu"
+  },
+  {
+    "id": "iruca",
+    "url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/iruca-tokyo",
+    "award_source": "https://guide.michelin.com/en/jp/tokyo-region/restaurants/ramen",
+    "reviewed_at": "2026-12-25",
+    "coordinate_accuracy": "approximate sample location; verify storefront before production",
+    "price_accuracy": "indicative band; verify current menu"
+  },
+  {
+    "id": "there-is-ramen",
+    "url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/there-is-ramen",
+    "award_source": "https://guide.michelin.com/en/jp/tokyo-region/restaurants/ramen",
+    "reviewed_at": "2026-12-25",
+    "coordinate_accuracy": "approximate sample location; verify storefront before production",
+    "price_accuracy": "indicative band; verify current menu"
+  },
+  {
+    "id": "asama",
+    "url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/teuchi-asama",
+    "award_source": "https://guide.michelin.com/en/jp/tokyo-region/restaurants/ramen",
+    "reviewed_at": "2026-12-25",
+    "coordinate_accuracy": "approximate sample location; verify storefront before production",
+    "price_accuracy": "indicative band; verify current menu"
+  },
+  {
+    "id": "haruchan",
+    "url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/ginza-haru-chan-ramen",
+    "award_source": "https://guide.michelin.com/en/jp/tokyo-region/restaurants/ramen",
+    "reviewed_at": "2026-12-25",
+    "coordinate_accuracy": "approximate sample location; verify storefront before production",
+    "price_accuracy": "indicative band; verify current menu"
+  },
+  {
+    "id": "toy-box",
+    "url": "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/ramenya-toy-box",
+    "award_source": "https://guide.michelin.com/en/jp/tokyo-region/restaurants/ramen",
+    "reviewed_at": "2026-12-25",
+    "coordinate_accuracy": "approximate sample location; verify storefront before production",
+    "price_accuracy": "indicative band; verify current menu"
+  },
+  {
+    "id": "ichiran-shibuya",
+    "url": "https://ichiran.com/shop/tokyo/shibuya/",
+    "award_source": null,
+    "reviewed_at": "2026-12-25",
+    "coordinate_accuracy": "approximate sample location; verify storefront before production",
+    "price_accuracy": "indicative band; verify current menu"
+  },
+  {
+    "id": "afuri-ebisu",
+    "url": "https://afuri.com/findus/",
+    "award_source": null,
+    "reviewed_at": "2026-12-25",
+    "coordinate_accuracy": "approximate sample location; verify storefront before production",
+    "price_accuracy": "indicative band; verify current menu"
+  },
+  {
+    "id": "fuunji",
+    "url": "https://www.fu-unji.com/",
+    "award_source": null,
+    "reviewed_at": "2026-12-25",
+    "coordinate_accuracy": "approximate sample location; verify storefront before production",
+    "price_accuracy": "indicative band; verify current menu"
+  },
+  {
+    "id": "musashi",
+    "url": "https://menya634.co.jp/storelist/",
+    "award_source": null,
+    "reviewed_at": "2026-12-25",
+    "coordinate_accuracy": "approximate sample location; verify storefront before production",
+    "price_accuracy": "indicative band; verify current menu"
+  },
+  {
+    "id": "rokurinsha",
+    "url": "https://www.tokyoeki-1bangai.co.jp/shop/detail/index_cd-000044.html",
+    "award_source": null,
+    "reviewed_at": "2026-12-25",
+    "coordinate_accuracy": "approximate sample location; verify storefront before production",
+    "price_accuracy": "indicative band; verify current menu"
+  }
+]
