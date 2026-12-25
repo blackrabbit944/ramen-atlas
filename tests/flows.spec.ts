@@ -356,7 +356,9 @@ test('award collections: five locales, top navigation, history and current badge
       const navigation = page.getByRole('navigation');
       for (const title of [michelin, bib]) {
         const tab = navigation.getByRole('link', { name: title, exact: true });
-        await expect(tab).toBeInViewport({ ratio: 1 });
+        await tab.scrollIntoViewIfNeeded();
+        // Horizontal scrolling rounds to whole pixels; allow subpixel clipping.
+        await expect(tab).toBeInViewport({ ratio: 0.99 });
         const box = await tab.boundingBox();
         expect(box!.y + box!.height).toBeLessThan(230);
       }

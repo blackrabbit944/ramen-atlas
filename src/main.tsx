@@ -381,6 +381,15 @@ function Layout({ children }: { children: ReactNode }) {
   const navigate = useNavigate();
   const { data: session } = useSession();
   const [error, setError] = useState('');
+  const navigationRef = useRef<HTMLElement>(null);
+  useEffect(() => {
+    const navigation = navigationRef.current;
+    const activeTab = navigation?.querySelector<HTMLElement>('[aria-current="page"]');
+    if (navigation && activeTab) {
+      navigation.scrollLeft =
+        activeTab.offsetLeft - (navigation.clientWidth - activeTab.offsetWidth) / 2;
+    }
+  }, [location.pathname]);
   useEffect(() => {
     document.documentElement.lang = lang === 'zh-tw' ? 'zh-Hant' : lang === 'zh' ? 'zh-Hans' : lang;
     document.title = `Ramen Atlas · ${t(lang, 'mapTitle')}`;
@@ -412,32 +421,29 @@ function Layout({ children }: { children: ReactNode }) {
             <small>東京ラーメン地図</small>
           </span>
         </Link>
-        <nav aria-label={t(lang, 'explore')}>
-          <Link className={location.pathname === `/${lang}/` ? 'active' : ''} to={`/${lang}/`}>
-            <Compass size={17} />
-            <span>{t(lang, 'explore')}</span>
-          </Link>
-          {(['michelin', 'bib'] as const).map((kind) => (
-            <Link
-              key={kind}
-              className={`award-tab ${location.pathname.replace(/\/$/, '').endsWith(`/${kind}`) ? 'active' : ''}`}
-              aria-current={
-                location.pathname.replace(/\/$/, '').endsWith(`/${kind}`) ? 'page' : undefined
-              }
-              to={`/${lang}/${kind}`}
-            >
-              {kind === 'michelin' ? (
-                <Trophy size={17} aria-hidden="true" />
-              ) : (
-                <Award size={17} aria-hidden="true" />
-              )}
-              <span>{t(lang, kind === 'michelin' ? 'michelinTab' : 'bibTab')}</span>
-            </Link>
-          ))}
-          <Link className={location.pathname.endsWith('/me') ? 'active' : ''} to={`/${lang}/me`}>
-            <Map size={17} />
-            <span>{t(lang, 'myMap')}</span>
-          </Link>
+        <nav className="header-nav" ref={navigationRef} aria-label={t(lang, 'explore')}>
+          {(
+            [
+              { path: '', label: 'explore', icon: Compass },
+              { path: 'michelin', label: 'michelinTab', icon: Trophy },
+              { path: 'bib', label: 'bibTab', icon: Award },
+              { path: 'me', label: 'myMap', icon: Map },
+            ] as const
+          ).map(({ path, label, icon: Icon }) => {
+            const target = `/${lang}/${path}`;
+            const active = location.pathname.replace(/\/$/, '') === target.replace(/\/$/, '');
+            return (
+              <Link
+                key={path}
+                className={`header-tab${active ? ' active' : ''}`}
+                aria-current={active ? 'page' : undefined}
+                to={target}
+              >
+                <Icon size={17} aria-hidden="true" />
+                <span>{t(lang, label)}</span>
+              </Link>
+            );
+          })}
         </nav>
         <div className="header-actions">
           <label className="language-picker">

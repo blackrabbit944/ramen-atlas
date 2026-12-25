@@ -132,21 +132,56 @@ main {
   justify-content: center;
   color: var(--gold);
 }
-nav {
-  display: flex;
-  gap: 30px;
-}
-nav a {
-  font-size: 13px;
-  color: var(--muted);
+.header-nav {
+  position: relative;
   display: flex;
   align-items: center;
-  gap: 7px;
-  padding: 10px 0;
+  gap: 6px;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
 }
-nav a:hover,
-nav a.active {
-  color: var(--gold);
+.header-tab {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 10px 13px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 22px;
+  white-space: nowrap;
+  color: var(--muted);
+  background: transparent;
+  transition:
+    background-color 0.18s,
+    color 0.18s,
+    border-color 0.18s;
+}
+.header-tab:hover {
+  color: var(--cream);
+  background: #3b2e1e;
+  border-color: #6d5436;
+}
+.header-tab.active {
+  color: #241c13;
+  background: var(--gold);
+  border-color: var(--gold);
+}
+.header-tab.active:hover {
+  background: #f3cb94;
+  border-color: #f3cb94;
+}
+.header-tab:focus-visible {
+  outline-offset: -3px;
+}
+.header-tab.active:focus-visible {
+  outline-color: #241c13;
 }
 .header-actions {
   display: flex;
@@ -1322,9 +1357,6 @@ input[type='date'] {
     padding: 23px 32px;
     gap: 15px;
   }
-  nav {
-    gap: 18px;
-  }
   .header-actions {
     gap: 12px;
   }
@@ -1379,18 +1411,6 @@ input[type='date'] {
   }
   .header-actions {
     margin-left: auto;
-  }
-  .header nav {
-    order: 3;
-    justify-content: center;
-    width: 100%;
-    border-top: 1px solid var(--line);
-    padding-top: 12px;
-    gap: 45px;
-  }
-  .header nav a {
-    padding: 2px 0;
-    font-size: 12px;
   }
   .hero {
     min-height: auto;
@@ -1535,10 +1555,6 @@ input[type='date'] {
   .header-actions {
     gap: 5px;
   }
-  .header nav {
-    gap: 50px;
-    padding-top: 13px;
-  }
   .hero {
     display: flex;
     flex-direction: column;
@@ -1578,6 +1594,7 @@ input[type='date'] {
     gap: 14px;
   }
   .hero-art {
+    overflow-x: clip;
     height: 230px;
     min-height: 230px;
     margin-top: 7px;
@@ -2015,27 +2032,6 @@ input[type='date'] {
   }
 }
 
-/* Keep both award collections visible in the header, including narrow screens. */
-.header nav {
-  gap: 12px;
-}
-.header nav a {
-  white-space: nowrap;
-}
-.header nav .award-tab {
-  padding: 11px 13px;
-  border: 1px solid #b58b54;
-  border-radius: 6px;
-  color: #f6d399;
-  background: #3b2e1e;
-  font-weight: 700;
-}
-.header nav .award-tab:hover,
-.header nav .award-tab.active {
-  background: var(--gold);
-  color: #241c13;
-  border-color: var(--gold);
-}
 .award-page-intro {
   max-width: 850px;
   padding: 12px 0 28px;
@@ -2103,34 +2099,14 @@ input[type='date'] {
   .header-actions {
     margin-left: auto;
   }
-  .header nav {
+  .header-nav {
     order: 3;
     width: 100%;
-    justify-content: center;
+    justify-content: safe center;
     border-top: 1px solid var(--line);
     padding-top: 12px;
-  }
-}
-@media (max-width: 620px) {
-  .header nav {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: 8px;
-  }
-  .header nav a {
-    justify-content: center;
-    font-size: 11px;
-    white-space: normal;
-    text-align: center;
-    min-height: 40px;
-  }
-  .header nav .award-tab {
-    grid-row: 1;
-    padding: 10px 7px;
-    gap: 6px;
-  }
-  .header nav a:not(.award-tab) {
-    grid-row: 2;
+    padding-bottom: 4px;
+    overscroll-behavior-x: contain;
   }
 }
 

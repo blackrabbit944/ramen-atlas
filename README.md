@@ -217,7 +217,7 @@ https://你的域名/api/auth/callback/google
 
 ### Award history and top navigation
 
-The header links to `/:lang/michelin` and `/:lang/bib` in all five languages. Both links remain visible together at the top of mobile layouts. The Michelin collection includes former starred shops and historical Bib Gourmand recipients; the Bib collection includes every historical Bib recipient. Membership is derived from the five `awards_*` fields in `src/awards.ts`. The existing `michelin` field represents the current reviewed edition and controls the **2026 current Bib Gourmand** badge.
+The header links to `/:lang/michelin` and `/:lang/bib` in all five languages. All four navigation links share the same rounded tab style, with a gold active state and consistent hover/focus states. On narrow screens, the navigation stays on one horizontally scrollable row; the current tab is brought into view automatically. The Michelin collection includes former starred shops and historical Bib Gourmand recipients; the Bib collection includes every historical Bib recipient. Membership is derived from the five `awards_*` fields in `src/awards.ts`. The existing `michelin` field represents the current reviewed edition and controls the **2026 current Bib Gourmand** badge.
 
 `db/awards.json` is the supplied multilingual award-history dataset (139 shops). Both history collections currently contain 48 shops, including 15 current Bib Gourmand recipients; the counts match because all four former one-star shops also have Bib Gourmand history in this dataset.
 
