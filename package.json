@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "npm run build && wrangler dev --ip 127.0.0.1 --port 8787 --infer-origin-from-routes=false",
-    "build": "tsc --noEmit && vite build",
+    "build": "tsc --noEmit && vite build && node scripts/ios-pages.mjs",
     "deploy": "npm run build && node scripts/deploy.mjs",
     "research": "node scripts/research.mjs",
     "test:research": "node --test scripts/research/*.test.mjs",

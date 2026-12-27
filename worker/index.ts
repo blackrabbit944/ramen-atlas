@@ -1,3 +1,4 @@
+import { community, cleanRemovedMedia, unsafePost } from './ios-community';
 import { iosGoogle } from './ios-google';
 import { createAuth, type Env } from './auth';
 import { emailVerificationEnabled } from './email';
@@ -153,10 +154,12 @@ async function handle(request: Request, env: Env): Promise<Response> {
     });
   }
   if (path.startsWith('/api/ios/google/')) return iosGoogle(request, env);
+  if (path.startsWith('/api/ios/')) return community(request, env, path, cappedBody);
   if (path.startsWith('/api/auth/')) return createAuth(env).handler(request);
   if (path === '/api/config')
     return json({
       sample: env.DATASET_STAGE !== 'production',
+      iosApple: true,
       iosGoogle: Boolean(env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET),
       google: Boolean(env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET),
       emailVerification: emailVerificationEnabled(env),
@@ -165,7 +168,16 @@ async function handle(request: Request, env: Env): Promise<Response> {
   if (path.startsWith('/api/') && !['GET', 'POST', 'DELETE'].includes(request.method))
     throw new HttpError('METHOD_NOT_ALLOWED', 405);
   if (path === '/api/users/popular' && request.method === 'GET') {
-    const { results } = await env.DB.prepare(leaderboardSql).all<{
+    const active = await createAuth(env).api.getSession({ headers: request.headers });
+    const leaders = active
+      ? env.DB.prepare(
+          leaderboardSql.replace(
+            'GROUP BY u.id',
+            'AND NOT EXISTS(SELECT 1 FROM community_blocks WHERE viewer=? AND author=u.id) GROUP BY u.id',
+          ),
+        ).bind(active.user.id)
+      : env.DB.prepare(leaderboardSql);
+    const { results } = await leaders.all<{
       username: string;
       image: string | null;
       visited: number;
@@ -263,9 +275,12 @@ async function handle(request: Request, env: Env): Promise<Response> {
     const rawOffset = Number(url.searchParams.get('offset') || 0);
     const offset = Number.isSafeInteger(rawOffset) && rawOffset >= 0 ? rawOffset : 0;
     const { results } = await env.DB.prepare(
-      `SELECT c.id,c.rating,c.comment,c.photo_url,c.photo_urls_json,c.visited_at,c.created_at,u.username FROM checkins c JOIN users u ON u.id=c.user_id WHERE c.shop_id=? AND ${latestRating} ORDER BY c.created_at DESC,c.id DESC LIMIT 30 OFFSET ?`,
+      `SELECT c.id,c.rating,c.comment,c.photo_url,c.photo_urls_json,c.visited_at,c.created_at,u.username FROM checkins c JOIN users u ON u.id=c.user_id WHERE c.shop_id=? AND ${latestRating}
+      AND NOT EXISTS(SELECT 1 FROM community_blocks WHERE viewer=? AND author=c.user_id)
+      AND NOT EXISTS(SELECT 1 FROM community_reports WHERE reporter=? AND checkin=c.id)
+      ORDER BY c.created_at DESC,c.id DESC LIMIT 30 OFFSET ?`,
     )
-      .bind(shop.id, offset)
+      .bind(shop.id, session?.user.id ?? null, session?.user.id ?? null, offset)
       .all();
     const distribution = await env.DB.prepare(
       `SELECT c.rating,COUNT(*) AS n FROM checkins c WHERE c.shop_id=? AND ${latestRating} GROUP BY c.rating`,
@@ -337,6 +352,21 @@ async function handle(request: Request, env: Env): Promise<Response> {
         asResponse: true,
       });
       if (!response.ok && upload) await env.PHOTOS.delete(upload.key);
+      const old = session.user.image;
+      if (
+        response.ok &&
+        image !== undefined &&
+        old &&
+        /^\/photos\/[0-9a-f-]{36}\.(jpg|png|webp)$/.test(old)
+      ) {
+        await env.DB.prepare(
+          `INSERT OR IGNORE INTO removed_media SELECT ? WHERE
+          NOT EXISTS(SELECT 1 FROM users WHERE image=?) AND
+          NOT EXISTS(SELECT 1 FROM checkins c,json_each(c.photo_urls_json) p WHERE p.value=?)`,
+        )
+          .bind(old.slice(8), old, old)
+          .run();
+      }
       return response;
     } catch (error) {
       if (upload) await env.PHOTOS.delete(upload.key);
@@ -430,6 +460,7 @@ async function handle(request: Request, env: Env): Promise<Response> {
     } else throw new HttpError('INVALID_INPUT');
     if (!data || typeof data !== 'object') throw new HttpError('INVALID_INPUT');
     const { shop_id, comment = '' } = data;
+    if (typeof comment === 'string' && unsafePost(comment)) throw new HttpError('UNSAFE_POST');
     const today = new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 10);
     let visited_at = data.visited_at ?? today;
     const rating = Number(data.rating);
@@ -610,6 +641,8 @@ async function handle(request: Request, env: Env): Promise<Response> {
       })
       .transform(html);
   }
+  if (/^\/ios\/(ja|zh|zh-tw|en|ko)\/(privacy|support)\/?$/.test(path))
+    return env.ASSETS.fetch(request);
   if (path.includes('.') && !path.endsWith('/')) return env.ASSETS.fetch(request);
   const first = path.split('/')[1];
   if (!langs.includes(first)) throw new HttpError('NOT_FOUND', 404);
@@ -617,6 +650,13 @@ async function handle(request: Request, env: Env): Promise<Response> {
 }
 export default {
   async scheduled(_event: ScheduledController, env: Env) {
+    await Promise.allSettled([
+      env.DB.prepare("DELETE FROM rate_limits WHERE key LIKE 'apple:%' AND last_request<?")
+        .bind(Date.now() - 3600000)
+        .run(),
+      cleanRemovedMedia(env),
+      env.DB.prepare('DELETE FROM apple_logins WHERE expires_at<=?').bind(Date.now()).run(),
+    ]);
     await processSubmissions(env);
   },
   async fetch(request: Request, env: Env): Promise<Response> {
