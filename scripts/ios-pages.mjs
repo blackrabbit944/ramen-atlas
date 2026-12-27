@@ -1,0 +1,116 @@
+import { mkdirSync, writeFileSync } from 'node:fs';
+const contact = 'rabbitblack944+jlpt@gmail.com';
+const translations = {
+  zh: [
+    '东京拉面地图',
+    '隐私政策',
+    '帮助与支持',
+    '简体中文',
+    '浏览和登录',
+    '无需登录即可搜索店铺和查看地图。注册或登录时，我们处理邮箱、用户名、昵称、头像、登录方式和会话信息。邮箱注册使用密码的安全散列值。选择 Google 或 Apple 登录时，我们接收账号标识和获准分享的资料，也支持 Apple 隐藏邮箱。为保护账号，我们会处理 IP 地址、设备请求信息及登录时间。',
+    '哪些内容会公开',
+    '想吃清单和邮箱不公开。用户名、头像、去过的店、评分、文字、照片和公开地图可被其他人看到或转发。请勿发布他人的隐私或未经许可的照片。我们只读取你选择的照片，上传前会重新编码。我们不请求设备精确位置，店铺坐标来自店铺资料。',
+    '推荐店铺',
+    '你确认提交后，Google Gemini 会分析提供的线索和照片，Exa 会用生成的查询搜索公开资料。请勿包含个人信息。通过核查的店铺资料可能公开，原始投稿照片不会作为店铺封面直接发布。举报和屏蔽信息用于处理滥用和隐藏内容。',
+    '使用统计和服务商',
+    '我们使用 Google Firebase Analytics 了解使用情况，包括应用实例标识、设备和系统版本、由 IP 推断的大致地区、页面、店铺编号、点击、登录方式和照片数量。自定义事件不包含邮箱、账号标识、搜索词、评论或照片内容。我们不出售个人资料，不以跨应用广告追踪为目的使用这些数据。Cloudflare 提供托管、存储及验证邮件服务。Apple 地图、YouTube 缩略图及外部链接服务商会按各自政策处理网络请求。数据可能在你所在地区以外处理。',
+    '保存与删除',
+    '账号和记录保留至你删除或不再需要提供服务时。登录凭据保留至过期或撤销。删除账号会移除关联的个人资料、收藏、打卡和上传内容。公开店铺事实、汇总统计、他人的副本可能保留，缓存和备份会有延迟。安全、争议处理和法定义务所需资料仅在必要期间保留。未成年人请在监护人指导下使用。可联系下方邮箱申请查阅、更正、删除或撤回授权。',
+    '如何使用',
+    '在首页或搜索页按车站、线路和汤底找店。验证邮箱后点右上角「新增」推荐店铺。登录后在「我的拉面地图」编辑个人信息、查看收藏或删除账号。可在评论旁的菜单举报和屏蔽用户。',
+    '需要帮助或更正店铺资料？请附店名、设备型号、系统版本和问题描述。不要发送密码或验证码。',
+  ],
+  'zh-tw': [
+    '東京拉麵地圖',
+    '隱私權政策',
+    '使用說明與支援',
+    '繁體中文',
+    '瀏覽與登入',
+    '不用登入即可搜尋店家及瀏覽地圖。註冊或登入時，我們處理電子郵件地址、使用者名稱、暱稱、頭像、登入方式與工作階段資訊。密碼以安全雜湊值儲存。使用 Google 或 Apple 登入時，我們會收到帳號識別碼及你同意分享的資料。可使用 Apple 隱藏電子郵件地址。為保障帳號安全，我們會處理 IP 位址、裝置請求資訊和登入時間。',
+    '公開範圍',
+    '電子郵件與想吃清單不公開。使用者名稱、頭像、去過的店、評分、心得、照片與公開地圖可供他人瀏覽和分享。請勿上傳他人隱私或未經授權的照片。我們僅讀取你選取的照片，上傳前會重新編碼。店家座標來自店家資料，不會要求裝置的精確位置。',
+    '推薦店家',
+    '經你確認送出後，Google Gemini 會分析線索和照片，Exa 會依產生的查詢搜尋公開資訊。請勿提供個人資料。核實的店家資訊可能公開，原始照片不會直接作為店家封面。檢舉和封鎖紀錄用於處理濫用及隱藏內容。',
+    '統計與服務商',
+    '我們使用 Google Firebase Analytics 分析應用程式執行個體識別碼、裝置和系統版本、由 IP 推估的大致地區、頁面、店家編號、點擊、登入方式和照片數量。自訂事件不包含信箱、帳號識別碼、搜尋字詞、評論或照片內容。我們不販售個資，也不用於跨應用程式廣告追蹤。Cloudflare 提供主機、儲存與驗證郵件服務。Apple 地圖、YouTube 縮圖與外部網站依各自政策處理請求。資料可能在境外處理。',
+    '保留與刪除',
+    '帳號與紀錄保留至你刪除或服務不再需要時。登入憑證保留至到期或撤銷。刪除帳號會移除個人資料、收藏、造訪紀錄與上傳內容。店家公開事實、彙整統計及他人持有的副本可能保留，快取與備份清除需時。基於安全、爭議處理或法律義務的資料僅保留必要期間。未成年人請在監護人指導下使用。可來信申請查閱、更正、刪除或撤回授權。',
+    '使用方式',
+    '在首頁或搜尋頁依車站、路線和湯頭找店。驗證信箱後點右上角「新增」推薦店家。登入後可在「我的拉麵地圖」編輯個人資料、查看收藏或刪除帳號。在評論旁的選單可檢舉及封鎖使用者。',
+    '需要協助或更正店家資訊？來信請附店名、裝置型號、系統版本與問題描述。請勿提供密碼或驗證碼。',
+  ],
+  en: [
+    'Tokyo Ramen Map',
+    'Privacy Policy',
+    'Help & Support',
+    'English',
+    'Browsing and sign-in',
+    'You can browse and search without an account. We process your email, username, display name, avatar, sign-in method and session details to operate your account. Email passwords are stored as secure hashes. Google or Apple sign-in provides an account identifier and the details you agree to share. You can hide your email with Apple. We process IP addresses, device request information and sign-in times for security.',
+    'What other people see',
+    'Your email and wish list stay private. People can see and share your username, avatar, visited shops, ratings, notes, photos and public map. Please respect others’ privacy and photo rights. The app reads only photos you select and re-encodes them before upload. Shop locations come from our directory. We do not request your precise device location.',
+    'Shop suggestions',
+    'With your confirmation, Google Gemini processes your clues and photos. Exa searches public sources using a derived query. Leave out personal details. Verified shop facts may be published. Your original suggestion photos are not posted directly as shop covers. We use reports and blocks to handle abuse and hide content.',
+    'Analytics and providers',
+    'We use Google Firebase Analytics to understand app use. Data includes an app instance ID, device and OS details, approximate region derived from IP, screens, shop IDs, taps, login method and photo counts. Custom events exclude email, account IDs, searches, reviews and photo contents. We do not sell personal data or use it for cross-app ad tracking. Cloudflare provides hosting, storage and verification email. Apple Maps, YouTube thumbnail servers and external sites process requests under their own policies. Data may be processed outside your country.',
+    'Retention and your choices',
+    'We keep account records until you delete them or they are no longer needed. Sessions expire or can be revoked. Deletion removes your profile, saved shops, check-ins and linked uploads. Public shop facts, aggregate statistics and copies others saved may remain. Caches and backups may take time to clear. We retain records for security, disputes or legal obligations only as needed. Minors should use the app with a guardian. Contact us to access, correct or erase your data or withdraw permission.',
+    'Using the app',
+    'Search by station, line or broth. After verifying your email, tap Add on Home or Search to suggest a shop. Sign in and open your ramen map to edit your profile, view saved shops or delete your account. Use the menu beside a review to report it or block its author.',
+    'Need help or a shop correction? Include the shop name, device, OS version and a description of the issue. Never send passwords or verification codes.',
+  ],
+  ja: [
+    '東京ラーメン地図',
+    'プライバシーポリシー',
+    'ヘルプとサポート',
+    '日本語',
+    '閲覧とログイン',
+    'お店の検索や閲覧にアカウントは不要です。アカウントの管理にメールアドレス、ユーザー名、表示名、画像、ログイン方法、セッション情報を使います。パスワードは安全なハッシュ値として保存します。Google または Apple でログインすると、識別子と共有を許可した情報を受け取ります。Apple ではメールを非公開にできます。安全対策のため IP アドレス、端末のリクエスト情報、ログイン日時を処理します。',
+    '公開される情報',
+    'メールアドレスと行きたいお店のリストは非公開です。ユーザー名、画像、訪問店、評価、感想、写真、公開地図は他の方も閲覧・共有できます。第三者のプライバシーや写真の権利にご注意ください。選択した写真のみを読み取り、再エンコードして送信します。お店の座標は店舗情報に基づくもので、端末の正確な位置情報は求めません。',
+    'お店の推薦',
+    '送信に同意すると、Google Gemini が手がかりと写真を解析し、Exa が生成された検索語で公開情報を調べます。個人情報は含めないでください。確認できた店舗情報は公開されることがあります。投稿写真をそのまま店舗のカバーには使いません。通報とブロックの記録は、不正対応と表示制限に利用します。',
+    '利用状況と委託先',
+    'Google Firebase Analytics でアプリのインスタンス ID、端末と OS、IP に基づく概略地域、画面、店舗 ID、タップ、ログイン方法、写真枚数を分析します。独自イベントにメール、アカウント ID、検索語、感想、画像の中身は含めません。個人情報の販売やアプリをまたぐ広告追跡は行いません。Cloudflare はホスティング、保存、確認メールを担当します。Apple マップ、YouTube のサムネイル、外部サイトには各社の方針が適用されます。データが国外で処理される場合があります。',
+    '保存と削除',
+    'アカウント情報は削除するか不要になるまで、セッションは失効まで保持します。退会するとプロフィール、保存したお店、訪問記録と関連する投稿が削除されます。公開済みの店舗情報、集計結果や第三者のコピーが残る場合があります。キャッシュやバックアップの消去には時間がかかります。安全対策、紛争対応、法令上必要な記録は必要期間に限り保持します。未成年の方は保護者とご利用ください。開示、訂正、削除、同意撤回は下記までご連絡ください。',
+    '使い方',
+    '駅、路線、スープでお店を探せます。メール認証後、ホームや検索画面の「追加」から推薦できます。ログイン後、自分の地図でプロフィールの編集、保存したお店の確認、退会ができます。口コミ横のメニューから通報とブロックができます。',
+    'お問い合わせや情報の訂正には店舗名、端末、OS、状況をお知らせください。パスワードや認証コードは送らないでください。',
+  ],
+  ko: [
+    '도쿄 라멘 지도',
+    '개인정보 처리방침',
+    '도움말 및 지원',
+    '한국어',
+    '검색과 로그인',
+    '회원 가입 없이 가게를 검색하고 지도를 볼 수 있습니다. 계정 관리를 위해 이메일, 사용자 이름, 별명, 프로필 이미지, 로그인 방식과 세션 정보를 처리합니다. 비밀번호는 안전한 해시로 저장합니다. Google 또는 Apple로 로그인하면 계정 식별자와 공유에 동의한 정보를 받습니다. Apple의 이메일 가리기를 사용할 수 있습니다. 보안을 위해 IP 주소, 기기 요청 정보, 로그인 시간을 처리합니다.',
+    '공개 범위',
+    '이메일과 가고 싶은 가게 목록은 비공개입니다. 사용자 이름, 프로필 이미지, 방문한 가게, 평점, 후기, 사진과 공개 지도는 다른 사람이 보고 공유할 수 있습니다. 타인의 사생활과 사진에 대한 권리를 존중해 주세요. 직접 선택한 사진만 읽어 다시 인코딩한 뒤 전송합니다. 가게 좌표는 가게 정보에서 가져오며 기기의 정확한 위치를 요청하지 않습니다.',
+    '가게 제보',
+    '전송에 동의하면 Google Gemini가 단서와 사진을 분석하고 Exa가 생성된 검색어로 공개 정보를 조회합니다. 개인정보를 포함하지 마세요. 확인된 가게 정보는 공개될 수 있으며 제보 원본 사진을 대표 사진으로 바로 게시하지 않습니다. 신고와 차단 내역은 악용 방지 및 콘텐츠 숨김에 사용합니다.',
+    '이용 통계 및 서비스 제공업체',
+    'Google Firebase Analytics로 앱 인스턴스 ID, 기기 및 OS 정보, IP 기반 대략적인 지역, 화면, 가게 ID, 탭 동작, 로그인 방식과 사진 수를 분석합니다. 맞춤 이벤트에는 이메일, 계정 ID, 검색어, 후기 및 사진 내용이 포함되지 않습니다. 개인정보를 판매하거나 앱 간 광고 추적에 사용하지 않습니다. Cloudflare는 호스팅, 저장 및 인증 메일을 제공합니다. Apple 지도, YouTube 미리보기 이미지 및 외부 사이트에는 해당 업체의 정책이 적용됩니다. 정보는 국외에서 처리될 수 있습니다.',
+    '보관 및 삭제',
+    '계정 기록은 삭제하거나 더 이상 필요하지 않을 때까지, 세션은 만료 또는 취소될 때까지 보관합니다. 탈퇴 시 프로필, 저장한 가게, 방문 기록과 관련 업로드를 삭제합니다. 가게의 공개 정보, 집계 통계와 타인이 저장한 사본은 남을 수 있습니다. 캐시와 백업 삭제에는 시간이 걸릴 수 있습니다. 보안, 분쟁 또는 법적 의무에 필요한 자료는 필요한 기간에만 보관합니다. 미성년자는 보호자와 함께 이용해 주세요. 열람, 정정, 삭제 및 동의 철회는 아래 이메일로 요청하세요.',
+    '이용 방법',
+    '역, 노선 또는 국물 종류로 가게를 찾아보세요. 이메일 인증 후 홈이나 검색 화면의 추가 버튼으로 가게를 제보할 수 있습니다. 로그인 후 내 지도에서 프로필 수정, 저장한 가게 확인과 회원 탈퇴가 가능합니다. 후기 옆 메뉴에서 신고하거나 작성자를 차단할 수 있습니다.',
+    '문의 및 정보 수정 요청 시 가게 이름, 기기, OS 버전과 문제를 알려 주세요. 비밀번호나 인증 코드는 보내지 마세요.',
+  ],
+};
+for (const [lang, t] of Object.entries(translations))
+  for (const kind of ['privacy', 'support']) {
+    const privacy = kind === 'privacy',
+      title = t[privacy ? 1 : 2],
+      dir = 'dist/ios/' + lang + '/' + kind;
+    const links = Object.entries(translations)
+      .map(([key, labels]) => '<a href="/ios/' + key + '/' + kind + '/">' + labels[3] + '</a>')
+      .join(' ');
+    const blocks = (privacy ? [4, 6, 8, 10, 12] : [14])
+      .map((i) => '<h2>' + t[i] + '</h2><p>' + t[i + 1] + '</p>')
+      .join('');
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(
+      dir + '/index.html',
+      `<!doctype html><html lang="${lang}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title} · ${t[0]}</title><style>body{margin:auto;max-width:44rem;padding:24px;font:16px/1.75 system-ui,sans-serif;color:#171717;border-top:5px solid #1238a0}a{color:#1238a0;text-underline-offset:4px;overflow-wrap:anywhere}nav{display:flex;gap:14px;flex-wrap:wrap;font-size:14px}h1{line-height:1.2;letter-spacing:-.03em}h2{font-size:1.18rem;margin:32px 0 0}p{margin:8px 0 16px}footer{border-top:1px solid #ccc;margin-top:32px;padding-top:18px}small{color:#555}</style><header><strong><a href="/${lang}/">${t[0]}</a></strong> · iOS</header><main><h1>${title}</h1><nav>${links}</nav>${blocks}<p>${t[16]}</p><a href="mailto:${contact}?subject=Tokyo%20Ramen%20Map">${contact}</a></main><footer><a href="/ios/${lang}/${privacy ? 'support' : 'privacy'}/">${t[privacy ? 2 : 1]}</a><br><small>Xiuyuan Huang · 2026-12-27</small></footer></html>`,
+    );
+  }
