@@ -1,4 +1,5 @@
-import { test, expect, type APIRequestContext, type APIResponse } from '@playwright/test';
+import { type APIRequestContext, type APIResponse } from '@playwright/test';
+import { test, expect } from './helpers/test';
 import { appendFileSync, readFileSync } from 'node:fs';
 const origin = process.env.ATLAS_TEST_URL || 'http://127.0.0.1:8787';
 const png = readFileSync(new URL('./fixtures/bowl.png', import.meta.url));
