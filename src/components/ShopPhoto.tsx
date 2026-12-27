@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { referenceUrl } from '../../worker/submission-types';
 import { type Lang } from '../i18n';
 import { localized, type Shop } from '../types';
 
@@ -38,7 +39,8 @@ export function ShopPhoto({
     !photo ||
     !source ||
     failedUrl === photo.url ||
-    !/^\/images\/reading\/[a-z0-9-]+\.(?:jpg|jpeg|png|webp)$/.test(photo.url)
+    (!/^\/images\/reading\/[a-z0-9-]+\.(?:jpg|jpeg|png|webp)$/.test(photo.url) &&
+      !referenceUrl(photo.url))
   ) {
     const illustration = (
       <img
@@ -69,6 +71,7 @@ export function ShopPhoto({
       alt={`${localized(shop, 'name', lang) || shop.name_ja} · ${copy[photo.subject === 'shop' ? 2 : 0]}`}
       loading={small ? 'lazy' : 'eager'}
       decoding="async"
+      referrerPolicy="no-referrer"
       onError={() => setFailedUrl(photo.url)}
     />
   );

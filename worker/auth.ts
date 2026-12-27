@@ -4,7 +4,9 @@ import { username } from 'better-auth/plugins';
 import { drizzle } from 'drizzle-orm/d1';
 import * as schema from './schema';
 import { emailVerificationEnabled, sendVerification, type EmailEnv } from './email';
-export interface Env extends EmailEnv {
+import type { SubmissionEnv } from './submission-types';
+export interface Env extends EmailEnv, SubmissionEnv {
+  SHOP_CACHE?: KVNamespace;
   DB: D1Database;
   PHOTOS: R2Bucket;
   ASSETS: Fetcher;

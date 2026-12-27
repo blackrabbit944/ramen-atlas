@@ -1,4 +1,4 @@
-import catalog from '../db/transit/lines.json';
+import catalog from '../db/transit/lines.json' with { type: 'json' };
 import type { Lang } from './i18n';
 import type { Shop } from './types';
 

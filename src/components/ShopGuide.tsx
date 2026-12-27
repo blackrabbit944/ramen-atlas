@@ -1,3 +1,4 @@
+import { submissionText } from './submission-copy';
 import { ExternalLink, MapPin } from 'lucide-react';
 import { useState } from 'react';
 import type { Lang } from '../i18n';
@@ -107,6 +108,9 @@ export function ShopGoogleMap({
         <p className="shop-address" lang="ja">
           {guide.address}
         </p>
+      )}
+      {guide?.location_precision === 'address_area' && (
+        <p className="hint">{submissionText(lang, 'approximate')}</p>
       )}
       {embed && (
         <iframe

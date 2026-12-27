@@ -1,0 +1,210 @@
+.submission-entry {
+  position: absolute;
+  right: 0;
+  top: 100%;
+  height: 24px;
+  line-height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: 600;
+  margin: 0;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.submission-page {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 20px 0 48px;
+}
+.submission-heading {
+  margin: 24px 0 32px;
+}
+.submission-heading h1 {
+  font-size: clamp(26px, 5vw, 36px);
+  margin: 12px 0;
+}
+.submission-heading p {
+  line-height: 1.8;
+}
+.submission-lead {
+  font-weight: 600;
+  font-size: 18px;
+}
+.submission-warning {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px;
+  border-left: 3px solid var(--blue);
+  background: #1238a00c;
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+.submission-warning a {
+  color: var(--blue);
+  white-space: nowrap;
+  text-decoration: underline;
+}
+.submission-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid var(--ink);
+  margin-bottom: 24px;
+}
+.submission-tabs button {
+  min-height: 48px;
+  padding: 10px;
+  font-weight: 600;
+}
+.submission-tabs button + button {
+  border-left: 1px solid var(--ink);
+}
+.submission-tabs [aria-selected='true'] {
+  color: white;
+  background: var(--blue);
+}
+.submission-tabs button:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+.submission-form fieldset {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  border: 0;
+  padding: 0;
+}
+.submission-detail-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.submission-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+.submission-form [data-slot='button'] {
+  align-self: flex-start;
+  margin-top: 8px;
+}
+.submission-form .hint {
+  margin: 0;
+  line-height: 1.7;
+}
+.submission-remaining {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+.submission-success {
+  color: var(--blue);
+  border-left: 3px solid var(--blue);
+  padding: 12px;
+  margin-top: 20px;
+  line-height: 1.8;
+}
+.submission-photos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 8px 0;
+}
+.submission-photos > div {
+  position: relative;
+}
+.submission-photos img {
+  width: 88px;
+  height: 88px;
+  object-fit: cover;
+  border: 1px solid var(--line);
+}
+.submission-photos button {
+  position: absolute;
+  right: 0;
+  top: 0;
+  background: white;
+  padding: 5px;
+  border: 1px solid var(--ink);
+}
+.submission-history {
+  margin-top: 48px;
+  border-top: 1px solid var(--ink);
+  padding-top: 28px;
+}
+.submission-history h2 {
+  font-size: 23px;
+  margin-bottom: 24px;
+}
+.submission-record {
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.submission-record-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13px;
+}
+.submission-record-heading strong {
+  color: var(--blue);
+}
+.submission-record-heading time {
+  color: var(--text-muted);
+}
+.submission-record h3 {
+  font-size: 18px;
+  margin: 12px 0;
+  white-space: pre-wrap;
+}
+.submission-record p {
+  line-height: 1.8;
+  font-size: 14px;
+}
+.submission-record details {
+  margin: 16px 0;
+  font-size: 13px;
+}
+.submission-record summary {
+  cursor: pointer;
+}
+.submission-record ul {
+  padding-left: 20px;
+  line-height: 1.8;
+}
+.submission-shop-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--blue);
+  font-weight: 600;
+  text-decoration: underline;
+}
+.submission-record [data-slot='button'] {
+  margin-top: 14px;
+}
+@media (max-width: 620px) {
+  .submission-page {
+    padding-top: 8px;
+  }
+  .submission-heading {
+    margin-top: 20px;
+  }
+  .submission-form [data-slot='button'] {
+    width: 100%;
+  }
+  .submission-warning {
+    font-size: 13px;
+    padding: 12px;
+  }
+  .submission-entry {
+    font-size: 12px;
+  }
+}

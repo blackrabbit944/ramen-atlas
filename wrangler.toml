@@ -22,6 +22,10 @@ binding = "PHOTOS"
 # Existing production photo bucket; local development uses Wrangler's emulator.
 bucket_name = "ramen-atlas-photos"
 
+[[kv_namespaces]]
+binding = "SHOP_CACHE"
+id = "86755480eafd445cb7b721916e5efb24"
+
 [[send_email]]
 name = "EMAIL"
 allowed_sender_addresses = ["ramen@xiaofushi.com"]
@@ -32,9 +36,16 @@ remote = false
 BETTER_AUTH_URL = "https://ramen.xiaofushi.com"
 AUTH_EMAIL_FROM = "ramen@xiaofushi.com"
 EMAIL_VERIFICATION_ENABLED = "true"
+SUBMISSIONS_ENABLED = "true"
+SUBMISSIONS_DAILY_LIMIT = "20"
+SUBMISSIONS_USER_LIMIT = "3"
+SUBMISSIONS_MODEL = "gemini-3.8-flash"
 
 # Switch to production after importing the full reviewed dataset.
 DATASET_STAGE = "production"
+
+[triggers]
+crons = ["*/2 * * * *"]
 
 [[routes]]
 pattern = "ramen.xiaofushi.com"

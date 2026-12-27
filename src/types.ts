@@ -43,7 +43,7 @@ export interface Shop {
   photo_url: string | null;
   checkin_photo_url: string | null;
   editorial_photo?: EditorialPhoto | null;
-  price_band: number;
+  price_band: number | null;
   michelin: 'none' | 'bib_gourmand' | 'star';
   tier: 'none' | 'bib_gourmand' | 'star';
   michelin_years: { star: number[]; bib_gourmand: number[] };
@@ -112,6 +112,8 @@ export interface ShopResources {
 }
 
 export interface ShopGuide {
+  location_precision?: 'address_area';
+  location_source?: string;
   checked_at?: string;
   address?: string;
   google_place_id?: string;
