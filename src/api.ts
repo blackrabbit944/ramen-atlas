@@ -12,8 +12,10 @@ export class ApiError extends Error {
 export async function api<T>(url: string, options?: RequestInit): Promise<T> {
   const response = await fetch(url, options);
   const body = await response.json();
-  if (!response.ok)
-    throw new ApiError((body as { error?: string }).error || 'SERVER_ERROR', response.status);
+  if (!response.ok) {
+    const failure = body as { error?: string; code?: string };
+    throw new ApiError(failure.error || failure.code || 'SERVER_ERROR', response.status);
+  }
   return body as T;
 }
 // Re-encode browser uploads to discard EXIF/GPS metadata and bound pixel dimensions.

@@ -1,0 +1,40 @@
+{
+  "checked_at": "2026-12-26",
+  "notes": [
+    {
+      "shop_id": "bum-bun-blau-cafe",
+      "status": "reviewed",
+      "issue": "供应商访谈页注明旗之台店于2025-04-25闭店；历史店介绍和可能的后继品牌需要分开核对。",
+      "sources": [
+        "https://osmicfoods.com/interviews/23_bumbunblaucafe/",
+        "https://samura-men.com/michelin/bumbun_blau_cafe01/",
+        "https://www.tv-tokyo.co.jp/adomachi/backnumber/20221126/143359.html"
+      ],
+      "resolution": "已核对正文，按正确分店及历史状态撰写，审核通过；见对应 editorial draft / audit / provenance。"
+    },
+    {
+      "shop_id": "menya-sakamoto-01",
+      "status": "reviewed",
+      "issue": "王子时期的拉面店与后来大森的乌冬店存在迁址、业态变化及闭店记录；不能混用菜单或营业状态。",
+      "sources": [
+        "https://www.tablemark.co.jp/udon/tkubiyori/70.html",
+        "https://tabelog.com/tokyo/A1315/A131502/13232215",
+        "https://tabelog.com/tokyo/A1323/A132304/13207599/dtlphotolst/smp2"
+      ],
+      "resolution": "已核对正文，按正确分店及历史状态撰写，审核通过；见对应 editorial draft / audit / provenance。"
+    },
+    {
+      "shop_id": "ginza-kagari-otemachi",
+      "status": "reviewed",
+      "issue": "应核对大手町金融城店；OOTEMORI商场及其他商户搜索结果已排除。",
+      "sources": ["https://www.otemachi-financialcity.jp/shop/kagari/"],
+      "resolution": "已核对正文，按正确分店及历史状态撰写，审核通过；见对应 editorial draft / audit / provenance。"
+    },
+    {
+      "shop_id": "yokohama-iekei-ramen-ryu",
+      "status": "blocked_identity",
+      "issue": "原始名单写横浜家系ラーメン 龍，东中野；未找到与店名及位置同时吻合的独立来源。同名近似店在荻窪、成城，不能直接替换。已发布待核实说明，等待具体店名或Google Maps链接。",
+      "sources": []
+    }
+  ]
+}

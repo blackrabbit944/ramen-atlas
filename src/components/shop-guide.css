@@ -1,0 +1,132 @@
+.shop-google-map,
+.shop-reading {
+  margin-bottom: 24px;
+  padding: 24px;
+}
+.shop-google-map h2,
+.shop-reading h2 {
+  font-size: 18px;
+  margin: 0 0 14px;
+}
+.shop-map-heading h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.shop-address {
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 18px;
+  overflow-wrap: anywhere;
+}
+.google-map-frame {
+  display: block;
+  width: 100%;
+  height: 360px;
+  border: 1px solid var(--line);
+  margin-bottom: 16px;
+}
+.google-map-open {
+  display: flex;
+  width: 100%;
+  min-height: 52px;
+  background: #1238a0;
+  color: white;
+  gap: 10px;
+}
+.google-map-open:hover {
+  background: #0d2a7a;
+  color: white;
+}
+.shop-reading ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.shop-reading li {
+  min-width: 0;
+}
+.shop-reading li + li {
+  border-top: 1px solid var(--line);
+}
+.shop-reading li a {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 0;
+  color: inherit;
+  text-decoration: none;
+}
+.reading-copy {
+  display: grid;
+  gap: 8px;
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.reading-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 156px;
+  width: 156px;
+  height: 112px;
+  background: #f7f7f5;
+  overflow: hidden;
+}
+.reading-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: none;
+}
+.shop-reading li a:hover .reading-title {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.reading-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+.reading-meta > span {
+  color: #1238a0;
+  font-weight: 700;
+}
+.reading-title {
+  display: block;
+  font-weight: 650;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.reading-description {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.8;
+}
+.reading-checked {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin: 14px 0 0;
+}
+@media (max-width: 600px) {
+  .shop-reading li a {
+    gap: 12px;
+  }
+  .reading-image {
+    flex-basis: 80px;
+    width: 80px;
+    height: 80px;
+  }
+  .shop-google-map,
+  .shop-reading {
+    padding: 18px;
+  }
+  .google-map-frame {
+    height: 300px;
+  }
+}

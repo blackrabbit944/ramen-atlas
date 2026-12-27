@@ -1,0 +1,104 @@
+.rail-dot {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  border-radius: 0;
+  flex: 0 0 11px;
+  box-shadow: 0 0 0 1px rgb(128 128 128 / 22%);
+}
+.select-option-label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+}
+.select-option-label > span:last-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.rail-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+}
+.rail-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+.transit-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  margin: 10px 0;
+}
+.transit-summary-station {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.rail-extra {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+.shop-access {
+  padding: 24px;
+  margin-bottom: 20px;
+}
+.shop-access h2 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0 0 8px;
+  font-size: 17px;
+}
+.station-access-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.station-access-list > li {
+  padding: 16px 0 10px;
+  border-bottom: 1px solid var(--line);
+}
+.station-access-heading {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.station-access-heading h3 {
+  margin: 0;
+  font-size: 15px;
+}
+.station-access-heading > span {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+.station-access-note {
+  color: var(--text-muted);
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 16px 0 0;
+}
+@media (max-width: 600px) {
+  .shop-access {
+    padding: 18px;
+  }
+  .filters > .line-filter {
+    grid-column: 1 / -1;
+  }
+  .filters:has(.line-filter):not(:has(.bib-year-filter)) .text-button {
+    grid-column: 1 / -1;
+    order: 0;
+  }
+}

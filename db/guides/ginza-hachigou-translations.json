@@ -1,0 +1,115 @@
+{
+  "shop_id": "ginza-hachigou",
+  "model": "gemini-3.8-flash",
+  "status": "reviewed",
+  "translations": {
+    "ja": {
+      "intro": "銀座 八五はフレンチのコンソメ技法でラーメンを仕立てています。鴨、鶏、貝柱で出汁を取り、生ハムの塩味を生かし、浅草開化楼の特製細麺を合わせています。",
+      "long": "銀座 八五はフランス料理のコンソメ技法をラーメンに取り入れています。スープは鴨と鶏をベースに貝柱や椎茸を加え、ラーメンで一般的に使われるタレ（かえし）を使わず、生ハムの塩味で調味しています。麺は浅草開化楼が特別に製麺した細麺を採用し、弾力と歯切れの良さを重視しています。\n\n初めて訪れる際は、「中華そば」でスープと麺の調和を味わうのがおすすめです。トッピングを充実させたい場合は、味玉とチャーシューが付く「特製中華そば」を選ぶことができます。また、フォアグラやトリュフを包んだラビオリが入る1日数量限定の「ラビオリグルマンディーズ中華そば」もありますが、座席の予約によって限定麺の注文が保証されるわけではありません。\n\n2026年12月26日現在の公式情報によると、11:00からは店頭の並び順での案内となり、12:00～16:00は予約客を受け入れています。予約はTableCheckのみで受け付け、毎週土曜9:00に翌週火曜から日曜までの枠が開放されます。具体的な営業日や来店ルールは、来店前に改めてご確認ください。",
+      "links": [
+        {
+          "source_id": "S1",
+          "title": "公式メニューと店舗紹介",
+          "description": "タレを使わないスープや浅草開化楼の特製細麺、現在のメニューと営業体制について確認できます。"
+        },
+        {
+          "source_id": "S2",
+          "title": "公式予約・来店案内",
+          "description": "予約枠の開放時間、店頭の並び順と予約時間帯、1人あたり500円の予約手数料およびキャンセル規定を確認できます。"
+        },
+        {
+          "source_id": "S3",
+          "title": "ミシュランによる銀座 八五の紹介",
+          "description": "フレンチのバックグラウンドとコンソメ技法から、この店の調理アプローチを知ることができます。"
+        },
+        {
+          "source_id": "S4",
+          "title": "2026年訪問記：限定ラビオリ中華そば",
+          "description": "予約での来店や限定メニューの体験が記録されており、筆者自身の濃厚な味を好む傾向も記されているため、店選びの参考になります。"
+        }
+      ]
+    },
+    "zh-tw": {
+      "intro": "銀座 八五以法式清湯技法製作拉麵：以鴨、雞與貝柱熬湯，用生火腿帶出鹽味，搭配淺草開化樓特製細麵。",
+      "long": "銀座 八五將法餐的澄清湯技法融入拉麵之中。湯底以鴨、雞為基礎，加入貝柱與香菇，再以生火腿帶出鹹味，不另加通常用於拉麵的調味醬汁（醬底）。麵條由淺草開化樓專門製作，採用細麵，強調彈性與俐落的口感。\n\n初次到訪可從「中華そば」體會湯與麵的搭配；若希望配料更豐富，可選擇附有味玉與叉燒的「特製中華そば」。另有每日限量的「ラビオリグルマンディーズ中華そば」，加入以鵝肝、松露為餡料的義式餃子；預約到座位並不保證一定能點到限量款。\n\n截至 2026 年 12 月 26 日，官方安排為 11:00 起依現場排隊順序入店，12:00–16:00 接待預約客人。預約僅能透過 TableCheck 進行，每週六 9:00 開放下一週週二至週日的時段；具體營業日與到店規則請在出發前再次確認。",
+      "links": [
+        {
+          "source_id": "S1",
+          "title": "官方菜單與店鋪介紹",
+          "description": "了解不使用調味醬底的湯頭、淺草開化樓特製細麵，以及當前菜單與營業安排。"
+        },
+        {
+          "source_id": "S2",
+          "title": "官方預約與到店須知",
+          "description": "查看放號時間、現場排隊與預約時段、每人 500 日圓預約手續費及取消規定。"
+        },
+        {
+          "source_id": "S3",
+          "title": "米其林如何介紹銀座 八五",
+          "description": "從法餐背景與清湯技法，了解這家店的烹飪思維。"
+        },
+        {
+          "source_id": "S4",
+          "title": "2026 年探店：限量義式餃子拉麵",
+          "description": "作者記錄了預約到店與限量款的體驗，並說明自己偏好濃郁口味，可作為選店參考。"
+        }
+      ]
+    },
+    "ko": {
+      "intro": "긴자 하치고는 프렌치 콘소메 기법으로 라멘을 만듭니다. 오리, 닭, 관자로 육수를 내고 생햄으로 짠맛을 조율하며, 아사쿠사 카이카로(浅草開化楼)의 특제 가는 면을 곁들입니다.",
+      "long": "긴자 하치고는 프렌치 요리의 콘소메 기법을 라멘에 도입했습니다. 육수는 오리와 닭을 베이스로 관자와 표고버섯을 더하고, 일반적인 라멘 타레(소스)를 사용하지 않는 대신 생햄으로 짠맛을 조율합니다. 면은 아사쿠사 카이카로(浅草開化楼)에서 전용으로 제작한 가는 면을 사용하여 탄력과 깔끔하게 끊어지는 식감을 살렸습니다.\n\n처음 방문한다면 '中華そば'로 육수와 면의 조화를 경험해 보길 권합니다. 고명이 더 푸짐한 구성을 원한다면 맛달걀과 차슈가 올라가는 '特製中華そば'를 선택할 수 있습니다. 또한 매일 한정 수량으로 푸아그라와 트러플 소를 넣은 이탈리아식 만두가 곁들여진 'ラビオリグルマンディーズ中華そば'도 판매되나, 좌석을 예약했다고 해서 한정 메뉴 주문이 보장되는 것은 아닙니다.\n\n2026년 12월 26일 기준 공식 안내에 따르면, 11:00부터는 현장 대기 순서대로 입장하며, 12:00–16:00에는 예약 손님을 맞이합니다. 예약은 TableCheck를 통해서만 가능하며 매주 토요일 9:00에 다음 주 화요일부터 일요일까지의 시간대가 열립니다. 구체적인 영업일과 매장 방문 수칙은 출발 전 다시 한번 확인하시기 바랍니다.",
+      "links": [
+        {
+          "source_id": "S1",
+          "title": "공식 메뉴 및 매장 소개",
+          "description": "타레를 쓰지 않는 육수와 아사쿠사 카이카로 특제 가는 면, 현재 메뉴 및 영업 방식을 확인할 수 있습니다."
+        },
+        {
+          "source_id": "S2",
+          "title": "공식 예약 및 방문 안내",
+          "description": "예약 오픈 시간, 현장 대기 및 예약 시간대, 1인당 500엔의 예약 수수료와 취소 규정을 확인할 수 있습니다."
+        },
+        {
+          "source_id": "S3",
+          "title": "미쉐린 가이드의 긴자 하치고 소개",
+          "description": "프렌치 요리 배경과 콘소메 기법을 통해 이 식당의 조리 철학을 살펴볼 수 있습니다."
+        },
+        {
+          "source_id": "S4",
+          "title": "2026년 방문기: 한정 라비올리 라멘",
+          "description": "작성자가 예약 방문과 한정 메뉴를 체험한 기록으로, 본인이 진한 맛을 선호한다는 점도 함께 언급되어 있어 매장 선택 시 참고할 수 있습니다."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Ginza Hachigou crafts ramen using French consommé techniques: a broth simmered from duck, chicken, and scallop, seasoned with cured ham instead of traditional tare, and paired with custom thin noodles from Asakusa Kaikaro.",
+      "long": "Ginza Hachigou introduces French consommé techniques into ramen. Its broth is built on a base of duck and chicken with scallops and shiitake mushrooms, seasoned with the natural saltiness of cured ham rather than the tare seasoning sauce typically used in ramen. The thin noodles, crafted specifically by Asakusa Kaikaro, emphasize elasticity and a clean bite.\n\nFirst-time visitors can start with the \"中華そば\" to experience the pairing of broth and noodles. Those who prefer richer toppings can choose the \"特製中華そば,\" which includes an ajitama (seasoned egg) and chashu. There is also a daily limited-quantity \"ラビオリグルマンディーズ中華そば\" featuring ravioli stuffed with foie gras and truffle; securing a table reservation does not guarantee the availability of limited items.\n\nAs of December 26, 2026, the official schedule accommodates walk-ins on a first-come, first-served basis starting at 11:00, and welcomes guests with reservations from 12:00 to 16:00. Reservations are available exclusively through TableCheck, opening every Saturday at 9:00 for the following Tuesday through Sunday slots. Please check specific operating days and dining policies again before heading out.",
+      "links": [
+        {
+          "source_id": "S1",
+          "title": "Official Menu and Shop Introduction",
+          "description": "Learn about the tare-free broth, custom thin noodles from Asakusa Kaikaro, current menu offerings, and operating arrangements."
+        },
+        {
+          "source_id": "S2",
+          "title": "Official Reservation and Dining Guidelines",
+          "description": "Check reservation release times, walk-in vs. reserved dining slots, the 500-yen-per-person reservation fee, and cancellation policies."
+        },
+        {
+          "source_id": "S3",
+          "title": "How Michelin Introduces Ginza Hachigou",
+          "description": "Understand the culinary philosophy behind this shop through its French cuisine background and consommé techniques."
+        },
+        {
+          "source_id": "S4",
+          "title": "2026 Visit Review: Limited Ravioli Ramen",
+          "description": "The author documents the reservation visit and limited-edition dish experience, noting a personal preference for richer flavors as a reference for diners."
+        }
+      ]
+    }
+  },
+  "review_fixes": [
+    "Corrected English cured ham and removed unsupported dried qualifier for scallops.",
+    "Aligned Japanese and Korean noodle texture with the Chinese text."
+  ]
+}

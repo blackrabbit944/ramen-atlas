@@ -2,16 +2,17 @@ import { readFileSync, mkdtempSync, writeFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { spawnSync } from 'node:child_process';
+import { validateGuide } from './research/guide-validation.mjs';
 
 const [kind, input, mode, ...extra] = process.argv.slice(2);
 if (
-  !['youtube', 'intros'].includes(kind) ||
+  !['youtube', 'intros', 'guide'].includes(kind) ||
   !input ||
   extra.length ||
   !['--validate', '--local', '--remote'].includes(mode)
 ) {
   throw new Error(
-    'Usage: node scripts/import-resources.mjs youtube|intros file.json --validate|--local|--remote',
+    'Usage: node scripts/import-resources.mjs youtube|intros|guide file.json --validate|--local|--remote',
   );
 }
 const data = JSON.parse(readFileSync(input, 'utf8'));
@@ -21,31 +22,47 @@ const known = new Set(
   JSON.parse(readFileSync(new URL('../db/seed-300.json', import.meta.url))).map((s) => s.id),
 );
 const locales = ['ja', 'zh', 'zh_tw', 'ko', 'en'];
+const excludedVideos =
+  kind === 'youtube'
+    ? JSON.parse(readFileSync(new URL('../db/youtube-exclusions.json', import.meta.url)))
+    : {};
 const fields =
   kind === 'youtube'
     ? ['youtube_json']
-    : [...locales.map((l) => `long_${l}`), 'official_url', 'michelin_url'];
+    : kind === 'guide'
+      ? ['guide_json']
+      : [...locales.map((l) => `long_${l}`), 'official_url', 'michelin_url'];
 const normalized = new Map();
 for (const [id, row] of Object.entries(data)) {
   if (!known.has(id)) throw new Error(`Unknown shop ID: ${id}`);
   const values = {};
-  if (kind === 'youtube') {
-    if (!Array.isArray(row) || row.length > 3) throw new Error(`Invalid video list: ${id}`);
+  if (kind === 'guide') {
+    values.guide_json = JSON.stringify(validateGuide(row.guide));
+  } else if (kind === 'youtube') {
+    if (!Array.isArray(row) || row.length > 32) throw new Error(`Invalid video list: ${id}`);
     const seen = new Set();
+    const languageCounts = {};
     for (const video of row) {
       if (
         !video ||
+        excludedVideos[id]?.includes(video.video_id) ||
         !/^[A-Za-z0-9_-]{11}$/.test(video.video_id) ||
         seen.has(video.video_id) ||
         typeof video.title !== 'string' ||
         !video.title.trim() ||
         video.title.length > 1000 ||
-        video.title.includes('\0')
+        video.title.includes('\0') ||
+        !['ja', 'zh', 'ko', 'en'].includes(video.language)
       )
-        throw new Error(`Invalid/duplicate video: ${id}`);
+        throw new Error(`Invalid, excluded or duplicate video: ${id}`);
       seen.add(video.video_id);
+      languageCounts[video.language] = (languageCounts[video.language] || 0) + 1;
+      if (languageCounts[video.language] > 8)
+        throw new Error(`More than eight videos in one language: ${id}`);
     }
-    values.youtube_json = JSON.stringify(row.map(({ video_id, title }) => ({ video_id, title })));
+    values.youtube_json = JSON.stringify(
+      row.map(({ video_id, title, language }) => ({ video_id, title, language })),
+    );
   } else {
     if (!row || typeof row !== 'object' || Array.isArray(row))
       throw new Error(`Invalid intro: ${id}`);

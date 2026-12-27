@@ -1,0 +1,2058 @@
+{
+  "chukasoba-shibata": {
+    "intro_zh": "东京代表性酱油清汤名店，2024年9月由仙川迁至狛江站旁。以地鸡高汤融合多种酱油为招牌，提供细面与手揉粗面两种选择。",
+    "intro_ja": "東京を代表する清湯醤油ラーメンの名店。2024年9月に仙川から狛江駅近くへと移転しました。地鶏出汁に複数の醤油を合わせたスープが看板で、細麺と手揉み太麺の2種類から選べます。",
+    "intro_zh_tw": "東京代表性醬油清湯名店，2024年9月由仙川遷至狛江站旁。以地雞高湯融合多種醬油為招牌，提供細麵與手揉粗麵兩種選擇。",
+    "intro_ko": "도쿄를 대표하는 쇼유 칭탕 명점으로, 2024년 9월 센가와에서 고마에역 인근으로 이전했습니다. 지토리고기 육수에 여러 간장을 블렌딩한 스프가 간판 메뉴이며, 얇은 면과 손으로 주무른 굵은 면 두 가지 선택지를 제공합니다.",
+    "intro_en": "A representative Tokyo clear broth (chintan) shoyu ramen shop, relocated from Sengawa to near Komae Station in September 2024. Featuring a local chicken broth blended with multiple soy sauces, it offers a choice between thin noodles and hand-massaged thick noodles.",
+    "history_status": ""
+  },
+  "tsukemen-kinryu": {
+    "intro_zh": "「つけめん 金龍」邻近淡路町与小川町站，是小池系列旗下主打沾面与云吞的紧凑型门店，招牌为鲣昆布水沾面与清爽系鱼介高汤。",
+    "intro_ja": "「つけめん 金龍」は淡路町駅・小川町駅の近くに位置し、小池系列の手がけるつけめんとワンタンを主軸としたコンパクトな店舗で、鰹昆布水つけめんと淡麗な魚介スープを看板としています。",
+    "intro_zh_tw": "「つけめん 金龍」鄰近淡路町與小川町站，是小池系列旗下主打沾麵與餛飩的緊湊型門市，招牌為鰹昆布水沾麵與清爽系魚介高湯。",
+    "intro_ko": "'츠케멘 킨류(つけめん 金龍)'는 아와지초역과 오가와마치역 인근에 위치하며, 코이케 계열이 운영하는 츠케멘과 완탕 중심의 아담한 매장으로, 가쓰오 다시마물 츠케멘과 깔끔한 어패류 육수를 대표 메뉴로 선보입니다.",
+    "intro_en": "Located near Awajicho and Ogawamachi stations, Tsukemen Kinryu is a compact shop under the Koike group specializing in tsukemen and wontons, known for its bonito and kombu water tsukemen and clean-tasting seafood broth.",
+    "history_status": ""
+  },
+  "kazuya": {
+    "intro_zh": "创业于1989年的目黑支那荞麦老牌名店。店主出自浜田山“たんたん亭”，以澄澈醇和的鸡猪鱼介清汤、细直条面与滑嫩多汁的云吞著称。",
+    "intro_ja": "1989年創業、目黒にある支那ソバの老舗有名店。店主は浜田山「たんたん亭」出身で、澄み渡るまろやかな鶏豚魚介清湯、細直麺、そして滑らかでジューシーなワンタンで知られる。",
+    "intro_zh_tw": "創業於1989年的目黑支那蕎麥老牌名店。店主出自濱田山「たんたん亭」，以澄澈醇和的雞豬魚介清湯、細直麵與滑嫩多汁的雲吞著稱。",
+    "intro_ko": "1989년에 창업한 메구로의 유서 깊은 시나소바 명점. 하마다야마 '탄탄테이(たんたん亭)' 출신의 점주가 맑고 온화한 닭·돼지·어패류 청탕, 얇은 스트레이트 면, 부드럽고 즙이 풍부한 완탕을 선보인다.",
+    "intro_en": "A venerable Shina Soba shop in Meguro, founded in 1989. The owner trained at Hamadayama's 'Tantan-tei', serving a clear, mellow chicken, pork, and seafood broth paired with thin straight noodles and tender, juicy wontons.",
+    "history_status": ""
+  },
+  "mendokoro-honda-akihabara-honten": {
+    "intro_zh": "由本田裕树创立的名店，2020年从东十条迁至秋叶原高架桥下。招牌酱油拉面融合多重高汤与自制面，支援预约。",
+    "intro_ja": "本田裕樹氏が創業した名店で、2020年に東十条から秋葉原の高架下へ移転。看板の醤油ラーメンは多重スープと自家製麺を融合させており、予約にも対応している。",
+    "intro_zh_tw": "由本田裕樹創立的名店，2020年從東十條遷至秋葉原高架橋下。招牌醬油拉麵融合多重高湯與自製麵，支援預約。",
+    "intro_ko": "혼다 유키가 창업한 유명점으로, 2020년 히가시주조에서 아키하바라 고가 밑으로 이전했다. 간판 메뉴인 쇼유 라멘은 다중 육수와 자가제면을 결합했으며, 예약 시스템을 지원한다.",
+    "intro_en": "Founded by Yuki Honda, this renowned shop relocated from Higashi-Jujo to beneath the elevated railway tracks at Akihabara in 2020. Its signature shoyu ramen combines multi-layered broth with house-made noodles and supports reservations.",
+    "history_status": ""
+  },
+  "shio-shoga-ramen-mannish-awajicho-honten": {
+    "intro_zh": "位于东京千代田区淡路町的盐味生姜拉面专卖店。以熊本县产“黄生姜”搭配清澈鸡汤为特色，碗底铺有粗研磨生姜，风味层层递进。",
+    "intro_ja": "東京・千代田区淡路町にある塩生姜ラーメン専門店。熊本県産「黄生姜」と澄んだ鶏スープを合わせ、丼の底に粗削り生姜を忍ばせることで、徐々に深まる風味が特徴です。",
+    "intro_zh_tw": "位於東京千代田區淡路町的鹽味生薑拉麵專賣店。以熊本縣產「黃生薑」搭配清澈雞湯為特色，碗底鋪有粗研磨生薑，風味層層遞進。",
+    "intro_ko": "도쿄 지요다구 아와지초에 위치한 시오 쇼가 라멘 전문점. 구마모토현산 '기나쇼가(황생강)'와 맑은 닭 육수의 조화가 특징이며, 그릇 바닥에 굵게 간 생강을 깔아 맛이 점진적으로 깊어집니다.",
+    "intro_en": "A salt-and-ginger ramen specialty shop located in Awajicho, Chiyoda Ward, Tokyo. It features Kumamoto-grown \"Kina Shoga\" paired with a clear chicken broth, with coarsely ground ginger placed at the bottom of the bowl for layers of evolving flavor.",
+    "history_status": ""
+  },
+  "ramen-sukoyaka": {
+    "intro_zh": "位于三鹰站北口的无化调拉面店，主打以贝类与动物系高汤为基底的盐味拉面及煮干拉面，搭配国产小麦自制细面。",
+    "intro_ja": "三鷹駅北口にある完全無化調のラーメン店。貝類と動物系出汁をベースにした塩ラーメンや煮干ラーメンを、国産小麦を使った自家製細麺とともに提供する。",
+    "intro_zh_tw": "位於三鷹站北口的無化調拉麵店，主打以貝類與動物系高湯為基底的鹽味拉麵及煮干拉麵，搭配國產小麥自製細麵。",
+    "intro_ko": "미타카역 북쪽 출구에 위치한 무화조(화학조미료 미사용) 라멘집으로, 조개류와 동물계 육수를 기반으로 한 시오라멘 및 니보시라멘을 국산 밀로 만든 자가제 세면과 함께 선보인다.",
+    "intro_en": "A chemical-seasoning-free ramen shop located near the North Exit of Mitaka Station, specializing in shio ramen based on shellfish and animal broth, as well as niboshi ramen, served with homemade thin noodles made from domestic wheat.",
+    "history_status": ""
+  },
+  "harukiya-ogikubo-honten": {
+    "intro_zh": "春木屋荻洼本店创立于1949年，是东京荻洼拉面的代表性老铺。主打传统酱油风味的中华荞麦面与云吞面，搭配中粗卷面与特制高汤。",
+    "intro_ja": "春木屋 荻窪本店は1949年創業、東京・荻窪ラーメンを代表する老舗です。伝統的な醤油風味の「中華そば」や「わんたん麺」を主力とし、中太ちぢれ麺と特製スープを合わせて提供しています。",
+    "intro_zh_tw": "春木屋荻窪本店創立於1949年，是東京荻窪拉麵的代表性老店。主打傳統醬油風味的中華蕎麥麵與雲吞麵，搭配中粗捲麵與特製高湯。",
+    "intro_ko": "1949년에 창업한 하루키야 오기쿠보 본점은 도쿄 오기쿠보 라멘을 대표하는 노포입니다. 전통적인 간장 풍미의 중화소바와 완탕면을 주력으로 하며, 중간 굵기의 꼬불꼬불한 면과 특제 육수를 선보입니다.",
+    "intro_en": "Founded in 1949, Harukiya Ogikubo Honten is an iconic heritage shop representing Tokyo's Ogikubo ramen. It specializes in traditional soy sauce-flavored chuka soba and wonton noodles, served with medium-thick wavy noodles and a house broth.",
+    "history_status": ""
+  },
+  "chukasoba-mitaka": {
+    "intro_zh": "位于三鹰站南口地下街的中华人气老铺，承袭了名店“江ぐち”的风味，以质朴温润的酱油汤底、独具咬劲的中粗面与皮薄滑溜的馄饨著称。",
+    "intro_ja": "三鷹駅南口の地下街に位置する人気の老舗中華そば店。名店「江ぐち」の味を受け継ぎ、素朴で優しい醤油スープ、独特のコシを持つ中太麺、薄皮でつるりとしたワンタンで親しまれています。",
+    "intro_zh_tw": "位於三鷹站南口地下街的人氣中華蕎麥老店，承襲了名店「江ぐち」的風味，以質樸溫潤的醬油湯底、獨具咬勁的中粗麵與皮薄滑順的餛飩著稱。",
+    "intro_ko": "미타카역 남쪽 출구 지하 상가에 위치한 인기 있는 노포 중화소바 전문점으로, 명점 '에구치(江ぐち)'의 맛을 계승하여 소박하고 온화한 간장 육수, 독특한 쫄깃함의 중간 굵기 면, 얇고 부드러운 완탕으로 유명합니다.",
+    "intro_en": "A popular, long-standing chuka soba shop located in the basement arcade by Mitaka Station's South Exit. Inheriting the legacy of the famed shop \"Eguchi,\" it is renowned for its rustic, mild soy sauce broth, chewy medium-thick noodles, and delicate, slippery wontons.",
+    "history_status": ""
+  },
+  "aoshima-shokudo-akihabara": {
+    "intro_zh": "发源自新潟长冈的生姜酱油拉面名店。深色酱油汤底覆有油脂并带有生姜风味，搭配多加水面条与薄切叉烧，秋叶原店常年大排长龙。",
+    "intro_ja": "新潟県長岡市発祥の生姜醤油ラーメンの名店。濃い色合いの醤油スープには油分が覆い生姜の風味が効いており、多加水麺や薄切りチャーシューと合わせられ、秋葉原店は常に長い行列を作っている。",
+    "intro_zh_tw": "發源自新潟長岡的生薑醬油拉麵名店。深色醬油湯底覆有油脂並帶有生薑風味，搭配多加水麵條與薄切叉燒，秋葉原店常年大排長龍。",
+    "intro_ko": "니가타현 나가오카에서 시작된 생강 쇼유 라멘의 명점. 짙은 색의 쇼유 국물 표면은 기름으로 덮여 있고 생강 풍미가 감돌며, 다가수면과 얇게 썬 차슈의 조합으로 아키하바라점은 항상 긴 대기 행렬을 이룬다.",
+    "intro_en": "A famous shop serving Nagaoka-style ginger soy sauce ramen originating from Niigata. The dark soy sauce broth is topped with an oil layer and infused with ginger aroma, paired with high-hydration noodles and thinly sliced chashu; the Akihabara branch consistently draws long queues.",
+    "history_status": ""
+  },
+  "santora": {
+    "intro_zh": "「三ん寅」由札幌名店「すみれ」出身的店主创立，以厚油保温、蒜姜提香的道地札幌味噌拉面闻名，并入选东京拉面百名店。",
+    "intro_ja": "「三ん寅」は札幌の名店「すみれ」出身の店主が創業し、厚い油の層による保温とニンニク・生姜を効かせた本場仕込みの札幌味噌ラーメンで知られ、東京ラーメン百名店にも選出されている。",
+    "intro_zh_tw": "「三ん寅」由札幌名店「すみれ」出身的店主創立，以厚油保溫、蒜薑提香的道地札幌味噌拉麵聞名，並入選東京拉麵百名店。",
+    "intro_ko": "'산토라(三ん寅)'는 삿포로의 유명점 '스미레(すみれ)' 출신 점주가 창업한 곳으로, 두터운 라드 기름막의 보온 효과와 마늘·생강의 풍미를 살린 정통 삿포로 미소 라멘으로 유명하며, 도쿄 라멘 100명점에도 선정되었다.",
+    "intro_en": "Founded by a chef trained at the famed Sapporo shop \"Sumire,\" Santora is renowned for its authentic Sapporo miso ramen featuring an insulating layer of lard and aromatic garlic and ginger, and has been selected for the Tokyo Ramen Hyakumeiten.",
+    "history_status": ""
+  },
+  "ramen-oshima": {
+    "intro_zh": "位于东京船堀的札幌味噌拉面名店，店主曾在札幌名店“すみれ”修业十二年并获暖帘分。招牌味噌拉面以猪油覆顶保温，醇厚滚烫并配以生姜解腻。",
+    "intro_ja": "東京・船堀に位置する札幌味噌ラーメンの名店。店主は札幌の名店「すみれ」で12年間修業し、暖簾分けを受けました。看板メニューの味噌ラーメンはラードの油膜で熱を閉じ込め、濃厚で熱々な一杯に生姜がアクセントを添えて後味をすっきりとさせます。",
+    "intro_zh_tw": "位於東京船堀的札幌味噌拉麵名店，店主曾在札幌名店「すみれ」修業十二年並獲暖簾分。招牌味噌拉麵以豬油覆頂保溫，醇厚滾燙並配以生薑解膩。",
+    "intro_ko": "도쿄 후나보리에 위치한 삿포로 미소 라멘의 명점. 점주는 삿포로의 유명 점포 '스미레'에서 12년간 수행을 거쳐 노렌와케를 받았습니다. 간판 메뉴인 미소 라멘은 라드 기름막으로 열기를 가두어 깊고 뜨거우며, 생강을 곁들여 깔끔한 뒷맛을 냅니다.",
+    "intro_en": "A renowned Sapporo miso ramen shop located in Funabori, Tokyo. The owner trained for twelve years at the celebrated Sapporo establishment Sumire and received an official noren-wake branch status. Its signature miso ramen is capped with a layer of lard to retain piping-hot heat, offering a rich broth balanced with fresh ginger.",
+    "history_status": ""
+  },
+  "junteuchi-daruma": {
+    "intro_zh": "位于中野富士见町站旁的清汤手打酱油拉面店。由“七彩”出身店主主理，主打接单后现场切条、手揉的高加水扁平卷面与温和酱油汤底。",
+    "intro_ja": "中野富士見町駅の近くに位置する清湯手打醤油ラーメン店。「七彩」出身の店主が営み、注文後に切り出され手揉みされる多加水扁平縮れ麺と、まろやかな醤油スープを看板とする。",
+    "intro_zh_tw": "位於中野富士見町站旁的清湯手打醬油拉麵店。由「七彩」出身店主主理，主打接單後現場切條、手揉的高加水扁平捲麵與溫和醬油湯底。",
+    "intro_ko": "나카노후지미초역 인근에 위치한 청탕 수타 소유 라멘 전문점. '시치사이(七彩)' 출신 점주가 운영하며, 주문 후 즉석에서 썰고 손으로 주물러 만드는(데모미) 고가수 납작 꼬불면과 부드러운 소유 수프를 선보인다.",
+    "intro_en": "A clear broth, hand-cut shoyu ramen shop located near Nakano-fujimicho Station. Operated by an owner trained at Shichisai, it features high-hydration flat curly noodles cut and hand-kneaded to order, paired with a mild soy sauce broth.",
+    "history_status": ""
+  },
+  "ramen-feel": {
+    "intro_zh": "【已闭店】青梅市知名拉面店，由汤河原名店“饭田商店”出身的渡边大介于2021年创立，曾获 TRY 拉面大赏多项殊荣。因店主计划进修其他料理领域，店铺已于2026年2月末正式闭店。",
+    "intro_ja": "【閉店】湯河原の名店「飯田商店」出身の渡邊大介氏が2021年に創業した、青梅市の名高いラーメン店。TRYラーメン大賞で数々の栄誉に輝いた。店主が他の料理ジャンルの研鑽を積む計画のため、2026年2月末をもって正式に閉店した。",
+    "intro_zh_tw": "【已閉店】青梅市知名拉麵店，由湯河原名店「飯田商店」出身的渡邊大介於2021年創立，曾獲 TRY 拉麵大賞多項殊榮。因店主計劃進修其他料理領域，店鋪已於2026年2月末正式閉店。",
+    "intro_ko": "【폐업】유가와라의 유명점 '이이다 쇼텐' 출신 와타나베 다이스케가 2021년 창업한 오메시의 유명 라멘집으로, TRY 라멘 대상에서 다수의 상을 수상했다. 점주가 다른 요리 분야를 연수하기 위해 2026년 2월 말을 끝으로 정식 폐업했다.",
+    "intro_en": "[Closed] A renowned ramen shop in Ome City founded in 2021 by Daisuke Watanabe, an alumnus of Yugawara's famous Iida Shoten. Having won multiple accolades at the TRY Ramen Awards, the shop officially closed at the end of February 2026 as the owner plans to train in other culinary fields.",
+    "history_status": "closed"
+  },
+  "e-chan-shokudo": {
+    "intro_zh": "えーちゃん食堂位于不动前一带，是由佐藤荣市于2023年创立的清晨拉面店。以青花鱼与猪骨熬制纯正汤底，搭配自家制面，清晨便常大排长龙并不定时提前售罄。",
+    "intro_ja": "不動前エリアに位置する「えーちゃん食堂」は、佐藤栄市氏が2023年に創業した朝ラーメン専門店です。サバと豚骨で炊き出す純粋なスープに自家製麺を合わせ、早朝から行列ができ、不定期に早仕舞いすることでも知られています。",
+    "intro_zh_tw": "えーちゃん食堂位於不動前一帶，是由佐藤榮市於2023年創立的清晨拉麵店。以青花魚與豬骨熬製純正湯底，搭配自家製麵，清晨便常大排長龍並不定時提前售罄。",
+    "intro_ko": "후도마에 인근에 위치한 '에찬 식당(えーちゃん食堂)'은 사토 에이이치 씨가 2023년에 창업한 아침 라멘 전문점입니다. 고등어와 돼지뼈로 우려낸 정통 육수에 자가제면을 조합하여, 이른 아침부터 긴 줄이 늘어서며 비정기적으로 조기 마감되기도 합니다.",
+    "intro_en": "Located in the Fudomae area, E-chan Shokudo is an early-morning ramen shop founded in 2023 by Eiichi Sato. Pairing an authentic broth brewed from mackerel and pork bones with homemade noodles, it frequently draws long queues early in the morning and irregularly sells out ahead of schedule.",
+    "history_status": ""
+  },
+  "ramen-kajiwara": {
+    "intro_zh": "らーめん 梶原位于世田谷区千岁乌山站附近，曾获2023 TRY新店大奖综合第5位。店内主打自家制面，提供层次丰富的盐味、酱油拉面及鱼介沾面。",
+    "intro_ja": "「らーめん 梶原」は世田谷区千歳烏山駅近くに位置し、2023年TRY新店大賞総合第5位を受賞した実績を持つ。自家製麺を看板とし、重層的な味わいの塩・醤油らーめんおよび魚介つけ麺を提供している。",
+    "intro_zh_tw": "らーめん 梶原位於世田谷區千歲烏山站附近，曾獲2023 TRY新店大賞綜合第5位。店內主打自家製麵，提供層次豐富的鹽味、醬油拉麵及魚介沾麵。",
+    "intro_ko": "라멘 카지와라(らーめん 梶原)는 세타가야구 지토세카라스야마역 인근에 위치하며, 2023 TRY 신인 대상 종합 5위를 차지한 바 있다. 자가제면을 내세워 풍부한 층위의 시오, 쇼유 라멘 및 어패류 츠케멘을 선보인다.",
+    "intro_en": "Ramen Kajiwara (らーめん 梶原) is located near Chitose-Karasuyama Station in Setagaya Ward and placed 5th overall in the 2023 TRY Newcomer Grand Prix. Featuring in-house crafted noodles, it offers richly layered shio and shoyu ramen, as well as seafood tsukemen.",
+    "history_status": ""
+  },
+  "chukasoba-waka-tokyo": {
+    "intro_zh": "位于北品川站旁二楼的淡丽系名店，以信玄鸡与岩中豚熬制的酱油拉面及海味“三位一体”汤底闻名，支持无现金支付。",
+    "intro_ja": "北品川駅近くの2階に位置する淡麗系の名店。信玄鶏と岩中豚で炊き出した醤油ラーメンや、海の恵みを活かした「三位一体」スープで知られ、キャッシュレス決済に対応しています。",
+    "intro_zh_tw": "位於北品川站旁二樓的淡麗系名店，以信玄雞與岩中豚熬製的醬油拉麵及海味「三位一體」湯底聞名，支援無現金支付。",
+    "intro_ko": "기타시나가와역 인근 2층에 위치한 담려계 유명 라멘집. 신겐도리와 이와추돈으로 우려낸 쇼유 라멘과 해산물 풍미의 '삼위일체(三位一体)' 육수로 유명하며, 캐시리스 결제를 지원합니다.",
+    "intro_en": "A renowned tanrei-style ramen shop located on the second floor near Kita-Shinagawa Station, famous for its shoyu ramen made with Shingen chicken and Iwachu pork, as well as its seafood-based 'Sanmi Ittai' soup. Cashless payments are supported.",
+    "history_status": ""
+  },
+  "mendokoro-haru": {
+    "intro_zh": "位于台东区入谷站附近的煮干拉面名店，入选Tabelog百名店。以煮干中华荞麦闻名，汤头风味醇厚且甘苦鲜明，配菜搭配笋干与叉烧。",
+    "intro_ja": "台東区入谷駅近くにある煮干しラーメンの名店で、食べログ百名店にも選出。煮干し中華そばで知られ、重厚でほろ苦さと旨味が際立つスープに、メンマとチャーシューが添えられています。",
+    "intro_zh_tw": "位於台東區入谷站附近的煮干拉麵名店，入選Tabelog百名店。以煮干中華蕎麥聞名，湯頭風味醇厚且甘苦鮮明，配菜搭配筍乾與叉燒。",
+    "intro_ko": "다이토구 이리야역 인근에 위치한 유명 니보시 라멘 전문점으로, 타베로그 백명점에 선정된 바 있습니다. 니보시 중화소바로 유명하며, 쌉싸름함과 감칠맛이 돋보이는 진한 풍미의 육수에 멘마와 차슈가 함께 제공됩니다.",
+    "intro_en": "A renowned niboshi ramen shop near Iriya Station in Taito Ward, previously selected for the Tabelog Hyakumeiten. Famous for its niboshi chuka soba, it features a rich broth with pronounced bitter-savory notes, served with bamboo shoots and chashu.",
+    "history_status": ""
+  },
+  "ramen-kai": {
+    "intro_zh": "位于东京藏前的知名拉面店，以贝类海鲜风味为主打。招牌为浓郁的贝类盐味拉面与厚重的煮干沾面，搭配弹牙的手揉面或粗面，多次入选食べログ百名店。",
+    "intro_ja": "東京・蔵前に位置する、貝出汁を中心とした人気ラーメン店。濃厚な貝塩らーめんと重厚な煮干つけ麺が看板メニューで、コシのある手もみ麺や太麺を合わせ、食べログ百名店にも度々選出されている。",
+    "intro_zh_tw": "位於東京藏前的知名拉麵店，以貝類海鮮風味為主打。招牌為濃郁的貝類鹽味拉麵與厚重的煮干沾麵，搭配彈牙的手揉麵或粗麵，多次入選食べログ百名店。",
+    "intro_ko": "도쿄 구라마에에 위치한 조개류 해산물 풍미 중심의 유명 라멘 전문점. 진한 조개 시오 라멘과 묵직한 니보시 츠케멘이 대표 메뉴이며, 쫄깃한 테모미멘(손반죽면) 또는 굵은 면을 조합해 타베로그 백명점에 여러 차례 선정되었다.",
+    "intro_en": "A renowned ramen shop in Kuramae, Tokyo, specializing in shellfish seafood broth. Its signature offerings are rich shellfish shio ramen and heavy niboshi tsukemen paired with springy hand-massaged or thick noodles, earning repeated selections in the Tabelog Hyakumeiten.",
+    "history_status": ""
+  },
+  "chukasoba-katsumoto": {
+    "intro_zh": "水道桥站附近的胜本开业于2015年，是名店“银座 八五”的源头本店。店内主打煮干与鸡汤交融的经典酱油清汤拉面，搭配浅草开化楼面条与和食风格细致服务。",
+    "intro_ja": "水道橋駅近くの勝本は2015年に開業した、名店「銀座 八五」のルーツとなる本店です。煮干しと鶏スープが調和する王道の醤油清湯ラーメンを主軸に、浅草開化楼の麺と和食仕込みの行き届いたサービスを提供しています。",
+    "intro_zh_tw": "水道橋站附近的勝本開業於2015年，是名店「銀座 八五」的源頭本店。店內主打煮干與雞湯交融的經典醬油清湯拉麵，搭配淺草開化樓麵條與和食風格細緻服務。",
+    "intro_ko": "스이도바시역 근처의 가쓰모토는 2015년에 개업한 곳으로, 유명 라멘집 '긴자 하치고'의 뿌리가 되는 본점입니다. 멸치(니보시)와 닭 육수가 어우러진 정통 쇼유 청탕 라멘을 대표 메뉴로 내세우며, 아사쿠사 카이카로 면과 정갈한 일식 스타일의 섬세한 서비스를 제공합니다.",
+    "intro_en": "Opened in 2015 near Suidobashi Station, Katsumoto is the original flagship shop that gave rise to the famed Ginza Hachigo. It specializes in classic shoyu chintan ramen blending niboshi and chicken broth, paired with Asakusa Kaikarou noodles and attentive, Japanese culinary-style service.",
+    "history_status": ""
+  },
+  "kashiwagi": {
+    "intro_zh": "「かしわぎ」位于东中野，自2017年开业以来以高性价比的清汤拉面闻名。主打盐味与酱油拉面，汤底醇厚且层次丰富，是当地常需排队的人气拉面店。",
+    "intro_ja": "「かしわぎ」は東中野に位置し、2017年のオープン以来、高いコストパフォーマンスを誇る清湯ラーメンで知られています。塩ラーメンと醤油ラーメンを看板メニューとし、芳醇で奥深いスープが評判を呼び、地元で常に行列ができる人気ラーメン店です。",
+    "intro_zh_tw": "「かしわぎ」位於東中野，自2017年開業以來以高性價比的清湯拉麵聞名。主打鹽味與醬油拉麵，湯底醇厚且層次豐富，是當地常需排隊的人氣拉麵店。",
+    "intro_ko": "'카시와기(かしわぎ)'는 히가시나카노에 위치하며, 2017년 오픈 이래 높은 가성비의 청탕 라멘으로 잘 알려져 있습니다. 소금(시오) 라멘과 간장(쇼유) 라멘이 대표 메뉴로, 깊고 풍부한 감칠맛의 육수 덕분에 현지에서 대기 행렬이 자주 생기는 인기 라멘집입니다.",
+    "intro_en": "Located in Higashi-Nakano, Kashiwagi has been known since its opening in 2017 for high-cost-performance chintan (clear broth) ramen. Specializing in shio and shoyu ramen with deep, multi-layered broths, it is a popular local shop that frequently draws queues.",
+    "history_status": ""
+  },
+  "chukasoba-chigonoki": {
+    "intro_zh": "位于落合站附近的小巧煮干拉面专卖店，主打使用约150克小鱼干萃取的纯煮干拉面与背脂煮干拉面，面条搭配考究且支持多种和え玉。",
+    "intro_ja": "落合駅近くに位置する小ぢんまりとした煮干しラーメン専門店。煮干し約150gを抽出した純煮干しラーメンや背脂煮干しラーメンを主軸とし、こだわりの麺合わせや多彩な和え玉も提供しています。",
+    "intro_zh_tw": "位於落合站附近的小巧煮干拉麵專賣店，主打使用約150克小魚乾萃取的純煮干拉麵與背脂煮干拉麵，麵條搭配考究且支援多種和え玉。",
+    "intro_ko": "오치아이역 근처에 위치한 아담한 니보시 라멘 전문점으로, 약 150g의 멸치를 우려낸 순 니보시 라멘과 세아부라 니보시 라멘을 주력으로 선보이며 정갈한 면 조합과 다양한 아에다마를 제공합니다.",
+    "intro_en": "A compact niboshi ramen specialty shop near Ochiai Station, highlighting pure niboshi ramen extracted from approximately 150 grams of dried sardines alongside seabura niboshi ramen, thoughtfully paired noodles, and diverse ae-dama options.",
+    "history_status": ""
+  },
+  "chukasoba-nishikawa": {
+    "intro_zh": "世田谷区千岁船桥的煮干拉面名店，店主曾于永福町大胜轩等店修业。以无化调煮干汤底见长，近年交替供应经典款与新作酱油、盐味拉面。",
+    "intro_ja": "世田谷区千歳船橋の煮干しラーメンの名店。店主は永福町大勝軒などで修業。無化調の煮干しスープを特徴とし、近年は定番メニューと新作の醤油・塩ラーメンを交互に提供している。",
+    "intro_zh_tw": "世田谷區千歲船橋的煮干拉麵名店，店主曾於永福町大勝軒等店修業。以無化調煮干湯底見長，近年交替供應經典款與新作醬油、鹽味拉麵。",
+    "intro_ko": "세타가야구 지토세후나바시의 니보시 라멘 명점. 점주는 에이후쿠초 다이쇼켄 등에서 수학했다. 무화학조미료 니보시 육수가 강점이며, 최근에는 클래식 메뉴와 신작 소유·시오 라멘을 교대로 제공하고 있다.",
+    "intro_en": "A renowned niboshi ramen shop near Chitose-Funabashi in Setagaya Ward, led by an owner trained at shops including Eifukucho Taishoken. Known for its additive-free niboshi broth, it has rotated between its classic menu and new shoyu and shio ramen in recent years.",
+    "history_status": ""
+  },
+  "do-miso-kyobashi-honten": {
+    "intro_zh": "位于东京京桥的“东京风味”味噌拉面专门店，以混入背脂的浓厚味噌与浅草开化楼中粗卷面为招牌，常年无休且营业至深夜。",
+    "intro_ja": "東京・京橋に位置する「東京スタイル」味噌ラーメン専門店。背脂を合わせた濃厚な味噌と浅草開化楼の中太縮れ麺を看板とし、年中無休で深夜まで営業しています。",
+    "intro_zh_tw": "位於東京京橋的「東京風味」味噌拉麵專門店，以融入背脂的濃厚味噌與淺草開化樓中粗捲麵為招牌，全年無休且營業至深夜。",
+    "intro_ko": "도쿄 교바시에 위치한 '도쿄 스타일' 미소 라멘 전문점으로, 등지방(세아부라)을 더한 농후한 미소와 아사쿠사 카이카로의 중간 굵기 꼬불면을 간판으로 내세우며 연중무휴로 심야까지 영업합니다.",
+    "intro_en": "A \"Tokyo-style\" miso ramen specialty shop located in Kyobashi, Tokyo, known for its rich miso broth infused with back fat and medium-thick wavy noodles from Asakusa Kaikarō, open daily until late at night.",
+    "history_status": ""
+  },
+  "ramen-tenjinshita-daiki": {
+    "intro_zh": "东京老牌拉面名店，曾历经汤岛与仲御徒町时期，2026年4月已迁至入谷站附近。店内以招牌鸡盐拉面与带清爽酸味的酱油沾面闻名。",
+    "intro_ja": "湯島および仲御徒町時代を経て、2026年4月に入谷駅近くへ移転した東京の老舗ラーメン名店。看板メニューの鶏塩ラーメンや、すっきりとした酸味の醤油つけ麺で知られています。",
+    "intro_zh_tw": "東京老牌拉麵名店，曾歷經湯島與仲御徒町時期，2026年4月已遷至入谷站附近。店內以招牌雞鹽拉麵與帶清爽酸味的醬油沾麵聞名。",
+    "intro_ko": "유시마와 나카오카치마치 시절을 거쳐 2026년 4월 이리야역 인근으로 이전한 도쿄의 유서 깊은 라멘 명점. 대표 메뉴인 토리시오 라멘과 산뜻한 산미의 간장 쓰케멘으로 유명합니다.",
+    "intro_en": "A long-established Tokyo ramen institution that operated in Yushima and Naka-Okachimachi before relocating near Iriya Station in April 2026. It is known for its signature chicken-salt ramen and soy sauce tsukemen with a refreshing tartness.",
+    "history_status": ""
+  },
+  "menya-haruka": {
+    "intro_zh": "麺屋 悠位于大久保站附近，店主曾于目黑名店“かづ屋”修业。店内以招牌的双层高汤“味噌そば”与经典支那そば为特色，并搭配低加水细面与云吞等配料。",
+    "intro_ja": "「麺屋 悠」は大久保駅近くに位置し、店主は目黒の名店「かづ屋」で修業を積みました。看板メニューであるWスープの「味噌そば」や定番の「支那そば」が特徴で、低加水細麺やワンタンなどのトッピングを組み合わせています。",
+    "intro_zh_tw": "麵屋 悠位於大久保站附近，店主曾於目黑名店「かづ屋」修業。店內以招牌的雙層高湯「味噌そば」與經典支那そば為特色，並搭配低加水細麵與雲吞等配料。",
+    "intro_ko": "멘야 하루카는 오쿠보역 인근에 위치하며, 점주는 메구로의 명점 '카즈야'에서 수학했습니다. 매장의 시그니처인 더블 스프 '미소소바'와 클래식한 시나소바가 특징이며, 저가수 세면 및 완탕 등의 토핑을 곁들입니다.",
+    "intro_en": "Menya Haruka is located near Okubo Station, founded by an owner-chef who trained at the famous Meguro shop Kazuya. The shop features its signature double-soup Miso Soba and classic Shina Soba, paired with low-hydration thin noodles and wonton toppings.",
+    "history_status": ""
+  },
+  "homemade-ramen-aomugi": {
+    "intro_zh": "【已闭店】东京大森知名名店麦苗旗下的二传品牌，主打培育年轻职人。曾以融入茶香的小鱼干清汤与豚骨鱼介拉面闻名，已于2026年9月底停业闭店。",
+    "intro_ja": "【閉店】東京・大森の有名店「麦苗」のセカンドブランドで、若手職人の育成を主目的としていました。お茶の香りを忍ばせた煮干し清湯と豚骨魚介ラーメンで知られていましたが、2026年9月末をもって閉店しました。",
+    "intro_zh_tw": "【已閉店】東京大森知名名店麥苗旗下的二傳品牌，主打培育年輕職人。曾以融入茶香的小魚乾清湯與豚骨魚介拉麵聞名，已於2026年9月底停業閉店。",
+    "intro_ko": "【폐업】도쿄 오모리의 유명 라멘집 '무기나에(麦苗)' 산하의 세컨드 브랜드로, 젊은 장인 육성을 주축으로 운영되었습니다. 은은한 차 향을 더한 멸치(니보시) 청탕과 돈코츠 어개 라멘으로 유명했으나, 2026년 9월 말 영업을 종료하고 폐업했습니다.",
+    "intro_en": "[Closed] A second brand under the renowned Omori shop Muginae, originally established to nurture young artisans. Once famous for its tea-infused niboshi (dried sardine) clear broth and tonkotsu-gyokai ramen, it permanently closed at the end of September 2026.",
+    "history_status": "closed"
+  },
+  "ramenya-shima": {
+    "intro_zh": "らぁ麺や 嶋位于西新宿五丁目，由师从“支那そばや”佐野实的店主盛岛博志于2020年创立，曾获2020 TRY新人大赏综合第一。店内仅设6个吧台席，主打酱油、盐与白酱油拉面，目前全面采用TableCheck预约制。",
+    "intro_ja": "西新宿五丁目に位置する「らぁ麺や 嶋」は、「支那そばや」の佐野実氏に師事した店主・盛島博志氏により2020年に創業され、2020 TRYラーメン大賞新人大賞総合1位を受賞しました。店内はカウンター6席のみで、醤油、しお、白醤油らぁ麺を主力とし、現在は完全TableCheck予約制を採用しています。",
+    "intro_zh_tw": "らぁ麺や 嶋位於西新宿五丁目，由師從「支那そばや」佐野實的店主盛島博志於2020年創立，曾獲2020 TRY新人大賞綜合第一。店內僅設6個吧台席，主打醬油、鹽味與白醬油拉麵，目前全面採用TableCheck預約制。",
+    "intro_ko": "니시신주쿠5초메에 위치한 '라멘야 시마(らぁ麺や 嶋)'는 '시나소바야'의 사노 미노루에게 사사한 점주 모리시마 히로시가 2020년에 창업하였으며, 2020 TRY 신인대상 종합 1위를 수상했습니다. 매장 내부는 카운터 6석뿐이며, 쇼유, 시오, 시로쇼유 라멘을 주력으로 하고 현재는 전면 TableCheck 예약제를 운영하고 있습니다.",
+    "intro_en": "Located in Nishi-Shinjuku-gochome, Ramen-ya Shima was founded in 2020 by owner-chef Hiroshi Morishima, who trained under Minoru Sano of \"Shinasobaya,\" and won 1st Place Overall in the 2020 TRY Newcomer Grand Prix. The shop has only 6 counter seats, specializes in shoyu, salt, and white shoyu ramen, and currently operates fully via a TableCheck reservation system.",
+    "history_status": ""
+  },
+  "ramen-hayashida-shinjuku-honten": {
+    "intro_zh": "らぁ麺 はやし田 新宿本店位于新宿三丁目站旁，以清汤酱油拉面闻名。汤底由鸭肉与鸡肉熬制，搭配全粒粉直条细面与低温叉烧，常年吸引众多食客排队。",
+    "intro_ja": "らぁ麺 はやし田 新宿本店は新宿三丁目駅のすぐそばに位置し、清湯醤油らぁ麺で知られています。鴨と丸鶏からとったスープに全粒粉入りのストレート細麺と低温調理チャーシューを合わせ、常に多くの客が列を作っています。",
+    "intro_zh_tw": "らぁ麺 はやし田 新宿本店位於新宿三丁目站旁，以清湯醬油拉麵聞名。湯底由鴨肉與雞肉熬製，搭配全粒粉直條細麵與低溫叉燒，常年吸引眾多食客排隊。",
+    "intro_ko": "신주쿠산초메역 바로 옆에 위치한 라멘 하야시다 신주쿠 본점(らぁ麺 はやし田 新宿本店)은 맑은 청탕 소유 라멘으로 유명합니다. 오리와 닭으로 우려낸 육수에 통밀가루 스트레이트 얇은 면, 저온 조리 차슈를 곁들여 늘 많은 손님이 줄을 섭니다.",
+    "intro_en": "Located near Shinjuku-sanchome Station, Ramen Hayashida Shinjuku Honten (らぁ麺 はやし田 新宿本店) is renowned for its clear-broth shoyu ramen. Its soup, brewed with duck and chicken, paired with thin, straight whole-wheat noodles and low-temperature chashu, consistently draws queues of diners.",
+    "history_status": ""
+  },
+  "ramen-kamo-to-negi-ueno-okachimachi-honten": {
+    "intro_zh": "本店于2024年7月迁至旧址对面并实行24小时营业。主打仅用鸭肉、葱和水熬制清汤的鸭汤拉面，食客可在丸太白葱等配料中自选两种。",
+    "intro_ja": "2024年7月に旧店舗の向かいへ移転し、24時間営業を開始。鴨・葱・水のみで炊き出す清湯の鴨らーめんを主力とし、丸太白葱などのトッピングから2種類を選択できる。",
+    "intro_zh_tw": "本店於2024年7月遷至舊址對面並實行24小時營業。主打僅用鴨肉、蔥與水熬製清湯的鴨湯拉麵，食客可在丸太白蔥等配料中自選兩種。",
+    "intro_ko": "2024년 7월 기존 매장 맞은편으로 이전하여 24시간 영업을 시작했다. 오리, 파, 물로만 우려낸 맑은 육수의 카모 라멘을 대표 메뉴로 하며, 마루타 시로네기(통흰파) 등의 토핑 중 두 종류를 선택할 수 있다.",
+    "intro_en": "Relocated across from its former location in July 2024 to begin 24-hour service. Specializing in duck ramen with a clear broth made exclusively from duck, scallions, and water, diners can choose two scallion toppings such as maruta white scallion.",
+    "history_status": ""
+  },
+  "madai-ramen-mengyo-honten": {
+    "intro_zh": "位于东京墨田区锦糸町的知名鲜鱼系拉面店，以真鲷熬制的浓郁或清亮鱼汤为特色，配有低温慢煮樱花木熏制叉烧，常搭配米饭制成真鲷杂炊。",
+    "intro_ja": "東京都墨田区錦糸町に位置する鮮魚系ラーメンの有名店。真鯛からとる濃厚または澄んだ魚介スープを特徴とし、低温調理後に桜チップで燻製したチャーシューが添えられ、締めには真鯛雑炊として楽しむスタイルも親しまれている。",
+    "intro_zh_tw": "位於東京墨田區錦糸町的知名鮮魚系拉麵店，以真鯛熬製的濃郁或清澈魚湯為特色，配有低溫慢煮櫻花木燻製叉燒，常搭配米飯製成真鯛雜炊。",
+    "intro_ko": "도쿄 스미다구 긴시초에 위치한 유명 선어계(鮮魚系) 라멘 전문점. 참돔으로 우려낸 진하거나 맑은 생선 육수가 특징이며, 저온 조리 후 벚나무로 훈연한 차슈가 곁들여지고 밥을 말아 참돔 조스이(雑炊)로 즐기기도 한다.",
+    "intro_en": "A well-known fresh-fish-style ramen shop in Kinshicho, Sumida Ward, Tokyo, featuring rich or clear broths brewed from red sea bream (madai), served with cherrywood-smoked low-temperature chashu, and often finished as madai zosui with rice.",
+    "history_status": ""
+  },
+  "ramen-mankeiken": {
+    "intro_zh": "坐落于锦糸町的人气拉面店，由“真鲷拉面 麺鱼”创办人开设。主打仅用整只鸭与水熬制的高纯度鸭汤，搭配真空低温慢煮并烟熏的鸭肉叉烧与中细直面。",
+    "intro_ja": "錦糸町に位置する人気ラーメン店。「真鯛らーめん 麺魚」の創業者によって開業された。丸鴨と水のみで炊き出される高純度な鴨スープを主軸に、真空低温調理後に燻製した鴨チャーシューと中細ストレート麺を組み合わせている。",
+    "intro_zh_tw": "座落於錦糸町的人氣拉麵店，由「真鯛拉麵 麵魚」創辦人開設。主打僅用整隻鴨與水熬製的高純度鴨湯，搭配真空低溫慢煮並煙燻的鴨肉叉燒與中細直麵。",
+    "intro_ko": "긴시초에 위치한 인기 라멘 전문점으로, '마다이 라멘 멘교'의 창업자가 오픈했다. 온전한 통오리와 물만으로 우려낸 고순도 오리 육수를 중심으로, 수비드 저온 조리 후 훈연한 오리 차슈와 중간 굵기 직선면(중세면)의 조화를 선보인다.",
+    "intro_en": "A popular ramen shop in Kinshicho founded by the creator of Madai Ramen Mengyo. It centers on a high-purity duck broth brewed solely from whole duck and water, paired with sous-vide smoked duck chashu and medium-thin straight noodles.",
+    "history_status": ""
+  },
+  "chukasoba-hi-wa-mata-noboru": {
+    "intro_zh": "位于足立区绫濑的煮干拉面名店，由入谷“麺処 晴”出身的店主于2017年创立。主打清汤与泥状极浓煮干汤底，搭配低加水硬面，店名与店内音乐均致敬乐团 Dragon Ash。",
+    "intro_ja": "足立区綾瀬に位置する煮干しラーメンの名店。入谷「麺処 晴」出身の店主が2017年に創業。淡麗清湯とセメント系極濃煮干しスープを看板とし、低加水の硬め麺を合わせる。店名と店内のBGMはロックバンド「Dragon Ash」へのオマージュとなっている。",
+    "intro_zh_tw": "位於足立區綾瀨的煮干拉麵名店，由入谷「麵處 晴」出身的店主於2017年創立。主打清湯與泥狀極濃煮干湯底，搭配低加水硬麵，店名與店內音樂均致敬樂團 Dragon Ash。",
+    "intro_ko": "아다치구 아야세에 위치한 니보시(멸치) 라멘의 명점으로, 이리야의 '멘도코로 하루' 출신 점주가 2017년에 창업했다. 맑은 청탕과 진흙 형태의 시멘트계 극농 니보시 수프를 간판으로 하며 가수율이 낮은 단단한 면을 조합한다. 점포명과 매장 내 음악은 밴드 Dragon Ash에 대한 오마주이다.",
+    "intro_en": "A renowned niboshi ramen shop located in Ayase, Adachi Ward, founded in 2017 by an owner trained at Iriya's 'Mendokoro Haru'. It is best known for its clear niboshi chintan and cement-like ultra-rich broths paired with low-hydration firm noodles, with its name and background music paying homage to the band Dragon Ash.",
+    "history_status": ""
+  },
+  "menya-sakurai": {
+    "intro_zh": "麺屋 さくら井已于2025年10月迁至武藏野市西久保新址营业。由名店ほん田出身的店主主理，主打淡丽酱油、盐味、煮干及昆布水沾面，特上配置提供五种叉烧。",
+    "intro_ja": "「麺屋 さくら井」は2025年10月に武蔵野市西久保の新店舗へ移転オープンしました。名店「ほん田」出身の店主が手掛け、淡麗醤油、塩、煮干し、昆布水つけ麺を主力とし、特上トッピングでは5種類のチャーシューが提供されます。",
+    "intro_zh_tw": "麺屋 さくら井已於2025年10月遷至武藏野市西久保新址營業。由名店ほん田出身的店主主理，主打淡麗醬油、鹽味、煮干及昆布水沾麵，特上配置提供五種叉燒。",
+    "intro_ko": "멘야 사쿠라이(麺屋 さくら井)는 2025년 10월 무사시노시 니시쿠보의 새 매장으로 이전하여 영업 중입니다. 유명점 '혼다(ほん田)' 출신 점주가 운영하며, 담려한 소유, 시오, 니보시 및 다시마물 츠케멘을 주력으로 내세우고 특상 토핑에는 5종류의 차슈가 제공됩니다.",
+    "intro_en": "Menya Sakurai relocated to a new location in Nishikubo, Musashino City in October 2025. Run by an owner-chef trained at the renowned Men-dokoro Honda, it focuses on light, refined shoyu, shio, niboshi ramen, and konbu water tsukemen, with the deluxe \"Tokujo\" option featuring five varieties of chashu.",
+    "history_status": ""
+  },
+  "menya-sho-honten": {
+    "intro_zh": "位于西新宿的拉面名店，以“鸡之鲜美”为核心概念。招牌为香彩鸡高汤盐味拉面，搭配菅野制面所特制面条与双重叉烧。",
+    "intro_ja": "西新宿に位置するラーメンの名店。「鶏の旨味」をコンセプトの核とし、菅野製麺所の特製麺とダブルチャーシューを合わせた「香彩鶏だし塩ラーメン」を看板メニューとする。",
+    "intro_zh_tw": "位於西新宿的拉麵名店，以「雞之鮮美」為核心概念。招牌為香彩雞高湯鹽味拉麵，搭配菅野製麵所特製麵條與雙重叉燒。",
+    "intro_ko": "니시신주쿠에 위치한 라멘 명점으로, '닭의 감칠맛'을 핵심 콘셉트로 내세운다. 대표 메뉴는 향채 닭 육수 소금 라멘(香彩鶏だし塩ラーメン)이며, 간노제면소의 특제 면과 두 종류의 차슈를 조합했다.",
+    "intro_en": "A renowned ramen shop in Nishi-Shinjuku centered on the concept of rich chicken umami. Its signature bowl is the fragrant chicken broth salt ramen, served with custom noodles from Kanno Seimensho and two types of chashu.",
+    "history_status": ""
+  },
+  "ramen-nagi-shinjuku-golden-gai-honkan": {
+    "intro_zh": "位于新宿黄金街的超浓小鱼干拉面名店，以20余种小鱼干熬制的醇厚汤底与嚼劲中粗卷面、滑溜“一反面”的双重面条口感闻名，提供24小时营业。",
+    "intro_ja": "新宿ゴールデン街に位置する超濃厚煮干ラーメンの名店。20種類以上の煮干しから抽出された濃厚スープと、コシのある中太縮れ麺、なめらかな「いったん麺」という2種類の麺の食感で知られ、24時間営業を実施している。",
+    "intro_zh_tw": "位於新宿黃金街的超濃小魚乾拉麵名店，以20餘種小魚乾熬製的醇厚湯底與嚼勁中粗捲麵、滑溜「一反麵」的雙重麵條口感聞名，提供24小時營業。",
+    "intro_ko": "신주쿠 골든가이에 위치한 초농축 멸치 라멘 명소. 20여 종의 멸치로 우려낸 진한 육수와 쫄깃한 중태 축레면, 매끄러운 '잇탄멘'의 이중 면 식감으로 잘 알려져 있으며 24시간 영업을 제공한다.",
+    "intro_en": "A renowned ultra-rich niboshi (dried sardine) ramen shop located in Shinjuku Golden Gai, known for its rich broth simmered from over 20 varieties of dried fish and the dual texture of chewy medium-thick curly noodles and smooth \"Ittan-men\" flat sheets, offering 24-hour service.",
+    "history_status": ""
+  },
+  "afuri-ebisu": {
+    "intro_zh": "AFURI 恵比寿位于JR惠比寿站附近，主打以高知县产柚子果汁与鸡鱼高汤调配的“柚子盐拉面”。全店仅设18个吧台座且实行完全无现金支付。",
+    "intro_ja": "「AFURI 恵比寿」はJR恵比寿駅近くに位置し、高知県産柚子果汁と鶏・魚介出汁を合わせた「柚子塩らーめん」を看板メニューとしています。店内はカウンター18席のみで、完全キャッシュレス決済を導入しています。",
+    "intro_zh_tw": "AFURI 惠比壽位於JR惠比壽站附近，主打以高知縣產柚子果汁與雞魚高湯調配的「柚子鹽拉麵」。全店僅設18個吧台座且實行完全無現金支付。",
+    "intro_ko": "AFURI 에비스는 JR 에비스역 인근에 위치하며, 고치현산 유자 과즙과 닭·해산물 육수를 조합한 '유자시오라멘'을 대표 메뉴로 선보이고 있습니다. 매장 내부는 카운터 18석으로만 구성되어 있으며 완전 무현금 결제를 시행합니다.",
+    "intro_en": "Located near JR Ebisu Station, AFURI Ebisu is known for its signature \"Yuzu Shio Ramen,\" crafted with fresh yuzu juice from Kochi Prefecture and a chicken-and-fish broth. The shop features exclusively 18 counter seats and operates entirely cashless.",
+    "history_status": ""
+  },
+  "shiosoba-senmonten-kuwabara": {
+    "intro_zh": "位于东池袋的盐味拉面专卖店，前身为“まるきゅうらあめん”。以极致纯粹且强劲直白的浓咸盐味清汤闻名，搭配偏硬细面与厚切叉烧。",
+    "intro_ja": "東池袋に位置する塩ラーメン専門店で、前身は「まるきゅうらあめん」。極めて純粋でストレートな力強いしょっぱさの塩清湯スープに、硬めの細麺と厚切りチャーシューを合わせることで知られている。",
+    "intro_zh_tw": "位於東池袋的鹽味拉麵專賣店，前身為「まるきゅうらあめん」。以極致純粹且強勁直白的濃鹹鹽味清湯聞名，搭配偏硬細麵與厚切叉燒。",
+    "intro_ko": "히가시이케부쿠로에 위치한 시오 라멘 전문점으로, 전신은 '마루큐 라멘(まるきゅうらあめん)'. 극도로 순수하고 직관적이면서 강렬한 짠맛의 시오 청탕 수프에 단단한 식감의 가는 면과 두툼한 차슈를 조합한 것으로 유명하다.",
+    "intro_en": "A shio ramen specialty shop in Higashi-Ikebukuro, formerly known as \"Marukyu Ramen.\" It is known for its intensely straightforward, purely salty clear soup paired with firm, thin noodles and thick-cut chashu.",
+    "history_status": ""
+  },
+  "jikaseimen-ito-akabane": {
+    "intro_zh": "位于赤羽站东口巷内的煮干拉面名店，系东京名店“中华そば屋 伊藤”店主之子创办。主打微浊浓醇的纯粹煮干汤头与硬弹自家制低加水直面。",
+    "intro_ja": "赤羽駅東口の路地裏に位置する煮干しラーメンの名店で、東京の名店「中華そば屋 伊藤」店主の息子が創業。やや濁りのある濃厚で純粋な煮干しスープと、硬めで歯切れの良い自家製低加水ストレート麺が特徴。",
+    "intro_zh_tw": "位於赤羽站東口巷內的煮干拉麵名店，由東京名店「中華そば屋 伊藤」店主之子創辦。主打微濁濃醇的純粹煮干湯頭與硬彈自家製低加水直麵。",
+    "intro_ko": "아카바네역 동쪽 출구 골목길에 위치한 니보시 라멘의 명점으로, 도쿄의 유명 점포인 '中華そば屋 伊藤' 점주의 아들이 창업한 곳입니다. 약간 탁하고 진하며 순수한 니보시 수프와 단단하고 탄력 있는 자가제 저가수 스트레이트 면을 선보입니다.",
+    "intro_en": "A renowned niboshi ramen shop tucked in an alley near the East Exit of Akabane Station, founded by the son of the owner behind Tokyo's famed 'Chuka Soba-ya Ito'. It is known for its slightly cloudy, rich, and pure niboshi broth paired with firm, bouncy house-made low-hydration straight noodles.",
+    "history_status": ""
+  },
+  "eifukucho-taishoken": {
+    "intro_zh": "1955年创立于永福町站旁的煮干拉面老字号，为「永福町大胜轩系」总本山。以覆盖猪油的热烫煮干汤底与约两份面量的大碗中华面闻名。",
+    "intro_ja": "1955年に永福町駅前で創業した煮干しラーメンの老舗で、「永福町大勝軒系」の総本山。ラードで覆われた熱々の煮干しスープと、通常の約2玉分におよぶ大盛りの大丼中華麺で知られる。",
+    "intro_zh_tw": "1955年創立於永福町站旁的煮干拉麵老字號，為「永福町大勝軒系」總本山。以覆蓋豬油的熱燙煮干湯底與約兩份麵量的大碗中華麵聞名。",
+    "intro_ko": "1955년 에이후쿠초역 인근에 문을 연 유서 깊은 니보시 라멘 전문점이자 '에이후쿠초 다이쇼켄계'의 총본산. 라드를 덮어 끝까지 뜨거운 니보시 육수와 일반적인 양의 약 2배에 달하는 대형 그릇 중화소바로 잘 알려져 있다.",
+    "intro_en": "Founded in 1955 near Eifukucho Station, this long-standing niboshi ramen shop is the birthplace and headquarter of the 'Eifukucho Taishoken' lineage. It is famous for its piping-hot niboshi broth sealed with a lard layer and oversized bowls containing roughly two servings of noodles.",
+    "history_status": ""
+  },
+  "chukasoba-benten": {
+    "intro_zh": "1995年创于高田马场、2016年迁至成增复活的传奇名店。以自家制中粗直面搭配动物鱼介汤底著称，招牌沾面与高温热油激香的盐味拉面份量扎实且长年大排长龙。",
+    "intro_ja": "1995年に高田馬場で創業し、2016年に成増へ移転・復活を遂げた伝説的名店。自家製の中太ストレート麺と動物魚介スープの組み合わせで知られ、看板のつけ麺や高温の熱油で香りを引き立てる塩ラーメンはボリューム満点で、長年にわたり大行列を作っています。",
+    "intro_zh_tw": "1995年創於高田馬場、2016年遷至成增復活的傳奇名店。以自家製中粗直麵搭配動物魚介湯底著稱，招牌沾麵與高溫熱油激香的鹽味拉麵份量扎實且長年大排長龍。",
+    "intro_ko": "1995년 다카다노바바에서 창업하여 2016년 나리마스로 이전해 부활한 전설적인 명점. 자가제 중태 스트레이트 면과 동물계·어패류 육수의 조화로 유명하며, 대표 메뉴인 츠케멘과 고온의 기름으로 풍미를 돋운 시오라멘은 푸짐한 양을 자랑하며 오랜 세월 긴 대기 줄을 형성하고 있습니다.",
+    "intro_en": "Founded in Takadanobaba in 1995 and revived after moving to Narimasu in 2016, this legendary shop is renowned for pairing house-made medium-thick straight noodles with a combined animal and seafood broth. Its signature tsukemen and hot-oil-scented shio ramen offer generous portions and draw enduring, long queues.",
+    "history_status": ""
+  },
+  "ramen-horiuchi-shinjuku-honten": {
+    "intro_zh": "坐落于新宿西口的经典老铺系拉面店，传承自老字号“满来”血统。以清亮柔和的动物系酱油汤底、滑顺的多加水扁平直面与分量豪迈的厚切叉烧闻名。",
+    "intro_ja": "新宿西口に位置するクラシックな老舗系ラーメン店。「らあめん 満来」の系譜を受け継ぎ、澄んだ優しい動物系醤油スープ、滑らかな多加水の平打ちストレート麺、そして豪快なボリュームの厚切りチャーシューで知られる。",
+    "intro_zh_tw": "坐落於新宿西口的經典老鋪系拉麵店，傳承自老字號「滿來」血統。以清亮柔和的動物系醬油湯底、滑順的多加水扁平直麵與份量豪邁的厚切叉燒聞名。",
+    "intro_ko": "신주쿠 서쪽 출구에 위치한 클래식 노포 계열 라멘집으로, 유서 깊은 '만라이(満来)'의 계보를 잇고 있다. 맑고 부드러운 동물계 쇼유 수프, 매끄러운 다가수 납작 스트레이트면, 그리고 푸짐한 두께의 두툼한 차슈로 잘 알려져 있다.",
+    "intro_en": "A classic old-school ramen shop located near Shinjuku's west exit, inheriting the lineage of the venerable Manrai. It is renowned for its clear, gentle animal-based soy sauce broth, smooth high-hydration flat straight noodles, and generous thick-cut chashu pork.",
+    "history_status": ""
+  },
+  "ramen-manrai": {
+    "intro_zh": "1961年创立的东京新宿老字号面店，邻近新宿西口。店内主打清爽的酱油风味拉面与沾面，尤以份量惊人的厚切叉烧及打入细致泡沫的纳豆沾面闻名。",
+    "intro_ja": "1961年創業、新宿駅西口近くに位置する東京・新宿の老舗麺処。あっさりとした醤油味のラーメンとつけ麺を主軸とし、とりわけ圧倒的なボリュームを誇る厚切りチャーシューや、きめ細やかな泡が立った納豆ざるで知られています。",
+    "intro_zh_tw": "1961年創立的東京新宿老字號麵店，鄰近新宿西口。店內主打清爽的醬油風味拉麵與沾麵，尤以份量驚人的厚切叉燒及打入細緻泡沫的納豆沾麵聞名。",
+    "intro_ko": "1961년에 창업한 도쿄 신주쿠의 노포 라멘 전문점으로, 신주쿠역 서쪽 출구 인근에 위치해 있습니다. 깔끔한 간장(쇼유) 풍미의 라멘과 쓰케멘을 중심으로 선보이며, 특히 압도적인 볼륨의 두툼한 차슈와 곱게 거품을 낸 낫토 쓰케멘으로 유명합니다.",
+    "intro_en": "Founded in 1961, this long-standing Tokyo noodle shop near Shinjuku Station's West Exit specializes in refreshing shoyu ramen and tsukemen, widely renowned for its colossal thick-cut chashu pork and frothy natto tsukemen.",
+    "history_status": ""
+  },
+  "chukasoba-mutahiro-1st-shop": {
+    "intro_zh": "位于国分寺站南口附近的煮干拉面名店，为Mutahiro集团创立于2011年的1号店。主打伊吹岛小鱼干熬煮的浓郁清香汤底，搭配手揉粗面与云吞皮般的极宽面，风味扎实。",
+    "intro_ja": "国分寺駅南口近くに位置する煮干しラーメンの名店で、ムタヒログループが2011年に立ち上げた1号店。伊吹島産煮干しで炊き出したコク深く清らかなスープに、手もみ太麺とワンタンの皮のような極幅広麺を合わせ、確かな味わいを提供している。",
+    "intro_zh_tw": "位於國分寺站南口附近的小魚乾拉麵名店，為Mutahiro集團創立於2011年的1號店。主打伊吹島小魚乾熬煮的濃郁清香湯底，搭配手揉粗麵與雲吞皮般的極寬麵，風味扎實。",
+    "intro_ko": "고쿠분지역 남쪽 출구 인근에 위치한 니보시 라멘 명점으로, 무타히로(Mutahiro) 그룹이 2011년에 창업한 1호점이다. 이부키지마산 멸치로 끓여낸 깊고 깔끔한 풍미의 수프에 수타식 굵은 면과 완탕 피 같은 극광폭 면을 더해 탄탄한 맛을 낸다.",
+    "intro_en": "A renowned niboshi ramen shop near the South Exit of Kokubunji Station, serving as the original first shop founded by the Mutahiro Group in 2011. It features a rich yet clean broth brewed from Ibukijima dried sardines, paired with hand-massaged thick noodles and flat, wonton-wrapper-like extra-wide noodles for a robust flavor.",
+    "history_status": ""
+  },
+  "ramen-hosenka": {
+    "intro_zh": "らぁ麺 凤仙花位于新宿歌舞伎町，邻近西武新宿站，是以金目鲷鱼介汤底闻名的清汤系拉面店，并提供以残汤搭配的茶泡饭。",
+    "intro_ja": "「らぁ麺 鳳仙花」は新宿歌舞伎町に位置し、西武新宿駅の近くにある、金目鯛のアラから取る魚介スープで知られる清湯系ラーメン店で、残ったスープをかけて食べる茶漬けも提供しています。",
+    "intro_zh_tw": "らぁ麺 鳳仙花位於新宿歌舞伎町，鄰近西武新宿站，是以金目鯛魚介湯底聞名的清湯系拉麵店，並提供以殘湯搭配的茶泡飯。",
+    "intro_ko": "라멘 호센카(らぁ麺 鳳仙花)는 신주쿠 가부키초에 위치하며 세이부신주쿠역에서 가까운 곳으로, 금눈돔 어패류 육수로 유명한 칭탕계 라멘 전문점이며 남은 육수를 부어 먹는 오차즈케도 제공합니다.",
+    "intro_en": "Located in Shinjuku's Kabukicho near Seibu-Shinjuku Station, Ramen Hosenka (らぁ麺 鳳仙花) is a chintan ramen shop known for its seafood broth made with alfonsino (kinmedai), and also serves chazuke to be paired with leftover soup.",
+    "history_status": ""
+  },
+  "menya-kisso": {
+    "intro_zh": "位于东京木场的面屋吉左右是主打鱼介豚骨拉面与沾面的自家制面名店。营业日仅限周一、周四与周六中午，以细腻温和的浓厚汤头与极具弹性的中粗面著称。",
+    "intro_ja": "東京・木場に位置する「麺屋 吉左右」は、魚介豚骨ラーメンとつけ麺を主軸とする自家製麺の名店です。営業日は月曜・木曜・土曜の昼のみで、繊細でまろやかな濃厚スープと極めて弾力のある中太麺で知られています。",
+    "intro_zh_tw": "位於東京木場的麵屋吉左右是主打魚介豚骨拉麵與沾麵的自家製麵名店。營業日僅限週一、週四與週六中午，以細膩溫和的濃厚湯頭與極具彈性的中粗麵著稱。",
+    "intro_ko": "도쿄 기바에 위치한 멘야 킷소(麺屋 吉左右)는 어패류 돈코츠 라멘과 쓰케멘을 전문으로 하는 자가제면 명점입니다. 영업일은 월요일, 목요일, 토요일 점심으로 한정되어 있으며, 섬세하고 부드러운 농후한 육수와 탄력 넘치는 중간 굵기 면으로 유명합니다.",
+    "intro_en": "Located in Kiba, Tokyo, Menya Kisso is a renowned house-made noodle shop specializing in gyokai tonkotsu (pork bone and seafood) ramen and tsukemen. Open only for lunch on Mondays, Thursdays, and Saturdays, it is noted for its delicate, mild yet rich broth and remarkably springy medium-thick noodles.",
+    "history_status": ""
+  },
+  "niboshi-tsukemen-miyamoto": {
+    "intro_zh": "东京蒲田的名店「煮干しつけ麺 宮元」由出身「面屋一灯」的店主于2015年创立，以大量小鱼干搭配动物系底汤熬制的超高黏度「水泥系」沾面闻名。",
+    "intro_ja": "東京・蒲田の名店「煮干しつけ麺 宮元」は、「麺屋一燈」出身の店主が2015年に創業し、大量の煮干しに動物系スープを合わせた超高粘度の「セメント系」つけ麺で知られています。",
+    "intro_zh_tw": "東京蒲田的名店「煮干しつけ麺 宮元」由出身「麵屋一燈」的店主於2015年創立，以大量小魚乾搭配動物系底湯熬製的超高黏度「水泥系」沾麵聞名。",
+    "intro_ko": "도쿄 가마타의 유명 라멘집 '니보시 츠케멘 미야모토(煮干しつけ麺 宮元)'는 '멘야 잇토(麺屋一燈)' 출신의 점주가 2015년에 창업하였으며, 대량의 멸치(니보시)에 동물계 육수를 우려낸 초고점도의 '시멘트계' 츠케멘으로 잘 알려져 있습니다.",
+    "intro_en": "Niboshi Tsukemen Miyamoto, a well-known shop in Kamata, Tokyo, was founded in 2015 by an owner trained at Menya Itto, and is famous for its ultra-viscous, \"cement-style\" tsukemen combining copious amounts of dried sardines (niboshi) with an animal-based broth.",
+    "history_status": ""
+  },
+  "shinasoba-tanaka": {
+    "intro_zh": "位于东池袋住宅区的小店，由具意餐背景的店主主理。特色在于选用九十九里产小鱼干，打造松露小鱼干荞麦面与浓厚小鱼干拉面等创新风味。",
+    "intro_ja": "東池袋の住宅街に位置し、イタリアン出身の店主が切り盛りする小さなラーメン店。九十九里産の煮干しを使用し、煮干トリュフかけそばや濃厚な煮干しラーメンなど独創的な一杯を提供しています。",
+    "intro_zh_tw": "位於東池袋住宅區的小店，由具義式料理背景的店主主理。特色在於選用九十九里產小魚乾，打造松露小魚乾蕎麥麵與濃厚小魚乾拉麵等創新風味。",
+    "intro_ko": "히가시이케부쿠로 주택가에 자리한 작은 라멘집으로, 이탈리안 요리 경력을 지닌 점주가 운영합니다. 구주쿠리산 멸치를 사용해 트러플 멸치 소바와 농후한 멸치 라멘 등 독창적인 풍미를 선보입니다.",
+    "intro_en": "A small ramen shop in a residential area of Higashi-Ikebukuro, helmed by an owner-chef with an Italian culinary background. It features Kujukuri-sourced dried sardines to craft innovative bowls like truffle dried sardine soba and rich niboshi ramen.",
+    "history_status": ""
+  },
+  "tanaka-soba-ten-akihabara": {
+    "intro_zh": "「田中そば店 秋葉原店」位于末广町附近，以喜多方拉面为概念，提供清汤盐味风格的中华荞麦面与山形辛味噌拉面，支持免费加背脂。",
+    "intro_ja": "「田中そば店 秋葉原店」は末広町駅近くに位置し、喜多方ラーメンをコンセプトに、清湯塩味スタイルの「中華そば」や「山形辛味噌らーめん」を提供しており、背脂の無料追加（こってり）にも対応しています。",
+    "intro_zh_tw": "「田中そば店 秋葉原店」位於末廣町附近，以喜多方拉麵為概念，提供清湯鹽味風格的中華蕎麥麵與山形辛味噌拉麵，並支援免費添加背脂。",
+    "intro_ko": "'다나카 소바텐 아키하바라점(田中そば店 秋葉原店)'은 스에히로초역 인근에 위치하며, 기타카타 라멘을 콘셉트로 한 맑은 국물(칭탕) 소금맛 스타일의 츄카소바와 야마가타 매운된장 라멘을 선보이고 있으며, 무료 등지방(세아부라) 추가가 가능합니다.",
+    "intro_en": "Located near Suehirocho, Tanaka Soba-ten Akihabara Branch serves Kitakata-inspired ramen, offering clear-broth shio-style chuka soba and Yamagata spicy miso ramen, with free back fat (kotteri) additions available.",
+    "history_status": ""
+  },
+  "ecchan-ramen": {
+    "intro_zh": "位于新宿歌舞伎町的“酱系”拉面店，以满溢碗沿的澄澈酱油动物系清汤、滑顺的中粗扁平高加水面及大量叉烧为特色。",
+    "intro_ja": "新宿歌舞伎町に位置する「ちゃん系」ラーメン店。なみなみと注がれた澄んだ醤油の動物系清湯スープ、滑らかな中太の平打ち多加水麺、そしてたっぷりのチャーシューが特徴。",
+    "intro_zh_tw": "位於新宿歌舞伎町的「醬系」拉麵店，以滿溢碗沿的澄澈醬油動物系清湯、滑順的中粗扁平高加水麵及大量叉燒為特色。",
+    "intro_ko": "신주쿠 가부키초에 위치한 '짱계(ちゃん系)' 라멘 전문점으로, 그릇 가장자리까지 가득 찬 맑은 간장 동물계 칭탕(청탕) 수프, 매끄러운 중태 납작 고가수면, 푸짐한 차슈가 특징이다.",
+    "intro_en": "A \"chan-kei\" ramen shop in Shinjuku Kabukicho, featuring animal-based clear soy sauce broth poured to the brim, smooth medium-thick flat high-hydration noodles, and an abundance of chashu pork.",
+    "history_status": ""
+  },
+  "chiechan-ramen": {
+    "intro_zh": "位于神田站附近的“Chiechan Ramen”是“酱系”（ちゃん系）拉面的代表性原点门店，以碗边满溢的清亮咸香汤头与现切叉烧著称。",
+    "intro_ja": "神田駅近くに位置する「ちえちゃんラーメン」は、「ちゃん系」ラーメンを代表する発祥の原点店であり、丼からあふれんばかりの澄んだ塩気の利いたスープと切り立てのチャーシューで知られています。",
+    "intro_zh_tw": "位於神田站附近的「Chiechan Ramen」是「醬系」（ちゃん系）拉麵的代表性原點門市，以碗邊滿溢的清亮鹹香湯頭與現切叉燒著稱。",
+    "intro_ko": "간다역 근처에 위치한 'Chiechan Ramen(ちえちゃんラーメン)'은 '짱계(ちゃん系)' 라멘의 대표적인 원조 매장으로, 그릇 가득 넘칠 듯 담긴 맑고 짭짤한 감칠맛의 육수와 갓 썰어낸 차슈로 유명합니다.",
+    "intro_en": "Located near Kanda Station, Chiechan Ramen is a seminal origin shop of the \"chan-kei\" ramen genre, known for its clear, boldly savory broth filled right to the brim and freshly sliced chashu.",
+    "history_status": ""
+  },
+  "nagichan-ramen-kabukicho": {
+    "intro_zh": "位于新宿歌舞伎町的“酱系”拉面店，主打清亮中带深度的汤底与滑顺扁平打面，24小时营业且附设免费米饭。",
+    "intro_ja": "新宿歌舞伎町に位置する「ちゃん系」ラーメン店。澄みながらも深みのあるスープとなめらかな平打ち麺が特徴で、24時間営業かつ無料のライスが付きます。",
+    "intro_zh_tw": "位於新宿歌舞伎町的「醬系」拉麵店，主打清亮中帶深度的湯底與滑順扁平打麵，24小時營業且附設免費白飯。",
+    "intro_ko": "신주쿠 가부키초에 위치한 '찬계(ちゃん系)' 라멘 전문점으로, 맑으면서도 깊은 맛의 육수와 부드러운 납작 면이 특징이며 24시간 영업 및 무료 밥을 제공합니다.",
+    "intro_en": "A \"chan-kei\" ramen shop in Shinjuku Kabukicho, featuring a clear yet deep broth and smooth flat noodles, open 24 hours with free rice included.",
+    "history_status": ""
+  },
+  "setagaya-komazawa-honten": {
+    "intro_zh": "位于东京世田谷环七通旁的知名拉面店，以多款小鱼干调制的浓郁鱼介酱油汤底著称。本店夜晚以“Setaga屋”营业，提供炭火炙烤叉烧与自家制面条。",
+    "intro_ja": "東京・世田谷の環七通り沿いに位置する有名ラーメン店。数種の煮干しを合わせた濃厚な魚介醤油スープで知られる。夜は「せたが屋」として営業し、炭火で炙ったチャーシューと自家製麺を提供する。",
+    "intro_zh_tw": "位於東京世田谷環七通旁的知名拉麵店，以多款小魚乾調製的濃郁魚介醬油湯底著稱。本店夜晚以「Setaga屋」營業，提供炭火炙烤叉燒與自家製麵條。",
+    "intro_ko": "도쿄 세타가야의 칸나나도리 변에 위치한 유명 라멘 전문점으로, 여러 종류의 멸치(니보시)를 우려낸 진한 어패류 쇼유 스프가 특징이다. 밤에는 '세타가야'로 영업하며 숯불에 구운 차슈와 자가제면을 선보인다.",
+    "intro_en": "A well-known ramen shop located along Kannana-dori in Setagaya, Tokyo, renowned for its rich seafood soy sauce broth made with multiple varieties of dried sardines (niboshi). Operating as 'Setagaya' at night, it serves charcoal-grilled chashu and house-made noodles.",
+    "history_status": ""
+  },
+  "hirugao-komazawa-honten": {
+    "intro_zh": "位于世田谷区环七通旁的盐味拉面名店，与夜间营业的“せたが屋”共用同址实行双重招牌营业，仅在午间提供融合干贝与海盐风味的厚实盐味拉面。",
+    "intro_ja": "世田谷区の環七通り沿いに位置する塩ラーメンの名店。夜間に営業する「せたが屋」と同じ場所で二毛作営業を行っており、昼間限定で干し貝柱と自然海塩の旨みを合わせた重厚な塩ラーメンを提供しています。",
+    "intro_zh_tw": "位於世田谷區環七通旁的鹽味拉麵名店，與夜間營業的「せたが屋」共用同址實行雙重招牌營業，僅在午間提供融合干貝與海鹽風味的厚實鹽味拉麵。",
+    "intro_ko": "세타가야구 간나나도리 변에 위치한 소금 라멘 명점으로, 야간에 영업하는 '세타가야(せたが屋)'와 같은 장소에서 주야 교대 영업(니모사쿠)을 실시하며 낮에만 말린 가리비 관자와 천연 해염의 풍미가 어우러진 묵직한 소금 라멘을 제공합니다.",
+    "intro_en": "A renowned shio ramen specialty shop along Kannana-dori in Setagaya Ward, operating as a dual-concept shop sharing its premises with the evening brand 'Setagaya', serving a rich, full-bodied shio ramen infused with dried scallop and sea salt exclusively during daytime.",
+    "history_status": ""
+  },
+  "chukasoba-izuru": {
+    "intro_zh": "位于东京大门的煮干拉面专营店，以原味煮干荞麦面与水泥灰色的浓厚煮干荞麦面为核心，搭配低加水细直面和特制拌面（和え玉）。",
+    "intro_ja": "東京・大門に位置する煮干しラーメン専門店。王道の煮干そばとセメント色の濃厚煮干そばを軸に、低加水ストレート細麺や「和え玉」を提供している。",
+    "intro_zh_tw": "位於東京大門的煮干拉麵專賣店，以原味煮干蕎麥麵與水泥灰色的濃厚煮干蕎麥麵為核心，搭配低加水細直麵和特製拌麵（和え玉）。",
+    "intro_ko": "도쿄 다이몬에 위치한 니보시 라멘 전문점으로, 기본 니보시 소바와 시멘트 빛깔의 농후 니보시 소바를 중심으로 저가수 얇은 스트레이트 면과 아에다마(和え玉)를 선보인다.",
+    "intro_en": "A niboshi ramen specialty shop in Daimon, Tokyo, featuring classic niboshi soba and cement-gray濃厚 (rich) niboshi soba paired with low-hydration straight thin noodles and aedama.",
+    "history_status": ""
+  },
+  "kanda-katsumoto": {
+    "intro_zh": "位于神保町站附近的沾面名店，隶属于胜本集团。招牌清汤沾面以煮干与酱油为底，提供细面与扁平面的双拼搭配。",
+    "intro_ja": "神保町駅近くに位置する、勝本グループ傘下のつけ麺の名店。看板メニューの清湯つけそばは煮干しと醤油をベースにし、細麺と平打ち麺の相盛りスタイルで提供されます。",
+    "intro_zh_tw": "位於神保町站附近的沾麵名店，隸屬於勝本集團。招牌清湯沾麵以煮干與醬油為底，提供細麵與扁平麵的雙拼搭配。",
+    "intro_ko": "진보초역 근처에 위치한 쓰케멘 명점으로, 가쓰모토(勝本) 그룹 계열입니다. 간판 메뉴인 청탕 쓰케소바는 니보시(멸치)와 간장을 베이스로 하며, 얇은 면과 납작한 면의 두 가지 면을 함께 담아 제공합니다.",
+    "intro_en": "A renowned tsukemen shop located near Jimbocho Station, operating under the Katsumoto Group. The signature Chintan Tsukesoba features a niboshi and soy sauce base, served with a combination of both thin and flat noodles.",
+    "history_status": ""
+  },
+  "niboshi-iwashi-ramen-en": {
+    "intro_zh": "位于东京八王子的煮干拉面名店，以澄澈醇厚的沙丁鱼干酱油汤底见长。自2009年创立，后由立川名店“镜花”店主接手维续营业。",
+    "intro_ja": "東京・八王子に位置する煮干しラーメンの名店。澄んだコク深い煮干し醤油スープを特徴とする。2009年創業で、その後立川の名店「鏡花」の店主が引き継ぎ営業を続けている。",
+    "intro_zh_tw": "位於東京八王子的煮干拉麵名店，以澄澈醇厚的沙丁魚乾醬油湯底見長。自2009年創立，後由立川名店「鏡花」店主接手維續營業。",
+    "intro_ko": "도쿄 하치오지에 위치한 니보시 라멘 명점으로, 맑고 깊은 정어리(니보시) 간장 육수가 특징이다. 2009년에 창업했으며, 이후 다치카와의 명점 '교카(鏡花)'의 점주가 인수하여 영업을 이어오고 있다.",
+    "intro_en": "A renowned niboshi ramen shop located in Hachioji, Tokyo, known for its clear yet rich dried sardine soy sauce broth. Founded in 2009, its ongoing operations were later taken over by the owner of Tachikawa's acclaimed ramen shop, Kyoka.",
+    "history_status": ""
+  },
+  "minmin-ramen-honten": {
+    "intro_zh": "创业于1982年的みんみんラーメン本店是八王子拉面的经典代表店之一。以秘传酱油与猪骨蔬菜熬制的汤底覆有厚层猪板油，配以手工与机器混合切制的碎洋葱与低加水中细直面，店内设榻榻米座席，充满市井温情。",
+    "intro_ja": "1982年創業の「みんみんラーメン 本店」は、八王子ラーメンを代表する名店のひとつです。秘伝の醤油ダレに豚骨や香味野菜を合わせたスープにはラードの層が厚めに浮かび、手切りと機械切りをブレンドした刻み玉ねぎや低加水の中細ストレート麺が合わされています。店内には座敷席も備わり、温かみのある庶民的な雰囲気に満ちています。",
+    "intro_zh_tw": "創業於1982年的みんみんラーメン本店是八王子拉麵的經典代表店之一。以秘傳醬油與豬骨蔬菜熬製的湯底覆有厚層豬板油，配上手工與機器混合切製的碎洋蔥與低加水中細直麵，店內設有榻榻米座席，洋溢著市井溫情。",
+    "intro_ko": "1982년에 창업한 ‘민민 라멘 본점(みんみんラーメン 本店)’은 하치오지 라멘의 클래식한 대표 전문점 중 하나입니다. 비전 간장과 돼지뼈, 채소를 우려낸 육수 위에 두터운 라드 층을 덮고, 손칼질과 기계칼질을 혼합해 썬 다진 양파와 저가수 중세 스트레이트 면을 조합했습니다. 매장 내에는 다다미 좌석도 마련되어 있어 따뜻하고 소박한 정취를 풍깁니다.",
+    "intro_en": "Founded in 1982, Minmin Ramen Honten (みんみんラーメン 本店) is one of the classic representatives of Hachioji ramen. Its secret soy sauce broth brewed with pork bones and vegetables is topped with a layer of lard, paired with finely chopped onions prepared with a blend of hand-cut and machine-cut techniques and low-hydration medium-thin straight noodles. Featuring tatami seating, the shop exudes a welcoming, neighborhood warmth.",
+    "history_status": ""
+  },
+  "goemon": {
+    "intro_zh": "「吾卫门」是西八王子区域的代表性八王子拉面店，曾入选食べログ百名店2017，以鲭节鸡汤与粗细双重洋葱碎见长。",
+    "intro_ja": "「吾衛門」は西八王子エリアを代表する八王子ラーメン店で、食べログ百名店2017への選出歴があり、鯖節と鶏ガラによるスープや粗細2種類の刻みタマネギを特徴としています。",
+    "intro_zh_tw": "「吾衛門」是西八王子區域的代表性八王子拉麵店，曾入選食べログ百名店2017，以鯖節雞湯與粗細雙重洋蔥碎見長。",
+    "intro_ko": "'고에몬'은 니시하치오지 지역의 대표적인 하치오지 라멘 전문점으로, 타베로그 햐쿠메이텐 2017에 선정된 이력이 있으며, 고등어절임(사바부시) 닭육수와 굵고 곱게 썬 이중 양파 토핑이 특징입니다.",
+    "intro_en": "Goemon is a representative Hachioji ramen shop in the Nishi-Hachioji area with a past selection in Tabelog Hyakumeiten 2017, noted for its mackerel flake and chicken broth as well as dual-cut chopped onions.",
+    "history_status": ""
+  },
+  "ichiban-ichiban": {
+    "intro_zh": "一番いちばん是位于町田的手打中华荞麦面店。店主曾于福岛白河手打名店“とら食堂”修业，以清亮酱油汤底搭配每日青竹手打的平打卷面闻名。",
+    "intro_ja": "一番いちばんは、町田にある手打ち中華そば店です。店主は福島・白河の手打ちの名店「とら食堂」で修業し、澄んだ醤油スープと毎日青竹で手打ちする平打ち縮れ麺で知られています。",
+    "intro_zh_tw": "一番いちばん是位於町田的手打中華蕎麥麵店。店主曾於福島白河手打名店「とら食堂」修業，以清亮醬油湯底搭配每日青竹手打的平打捲麵聞名。",
+    "intro_ko": "이치반이치반(一番いちばん)은 마치다에 위치한 수타 주카소바 전문점입니다. 후쿠시마 시라카와의 수타 명점 '토라쇼쿠도(とら食堂)'에서 수련한 점주가 맑은 간장 수프와 매일 푸른 대나무로 반죽해 뽑아내는 납작한 곱슬면으로 널리 알려져 있습니다.",
+    "intro_en": "Ichiban-Ichiban is a handmade chuka soba shop located in Machida. The owner trained at the renowned Fukushima Shirakawa handmade noodle shop Tora Shokudo, and the shop is known for its clear soy sauce broth paired with flat, curly noodles pounded daily using green bamboo.",
+    "history_status": ""
+  },
+  "machida-jiruba-shio-ramen-shinka-machida-ekimae": {
+    "intro_zh": "町田汁场 しおらーめん进化 町田駅前店是町田知名盐味拉面店「进化」的2号店，曾有自森野迁至原町田的地址记录。主打鸡骨与飞鱼干等鱼介熬制的高汤，配以多种盐调制的盐味酱汁，并供应限定款鯵煮干盐味拉面。",
+    "intro_ja": "町田汁場 しおらーめん進化 町田駅前店は、町田の名高い塩ラーメン店「進化」の2号店で、森野から原町田への移転記録があります。鶏ガラやトビウオ（あご）などの魚介でとった出汁に複数の塩をブレンドしたタレを合わせ、限定メニューの鯵煮干し塩ラーメンも提供しています。",
+    "intro_zh_tw": "町田汁場 しおらーめん進化 町田駅前店是町田知名鹽味拉麵店「進化」的2號店，曾有自森野遷至原町田的地址記錄。主打雞骨與飛魚乾等魚介熬高湯，配以多種鹽調製的鹽味醬汁，並供應限定款鯵煮干鹽味拉麵。",
+    "intro_ko": "마치다 시루바 시오라멘 신카 마치다에키마에점(町田汁場 しおらーめん進化 町田駅前店)은 마치다의 유명 시오 라멘 전문점 '신카'의 2호점으로, 모리노에서 하라마치다로 이전한 주소 기록이 있습니다. 닭뼈와 날치(아고) 등의 어패류로 우려낸 육수에 여러 종류의 소금을 배합한 시오 타레를 더하며, 한정 메뉴인 전갱이 니보시 시오 라멘도 선보입니다.",
+    "intro_en": "Machida Jiruba Shio Ramen Shinka Machida Ekimae is the second branch of Machida's renowned salt-ramen shop Shinka, with records showing a relocation from Morino to Haramachida. Its soup combines chicken bones and seafood such as dried flying fish (ago) with a blend of multiple salts, alongside a limited-edition horse mackerel niboshi shio ramen.",
+    "history_status": ""
+  },
+  "menya-itto": {
+    "intro_zh": "麺屋 一灯位于葛饰区新小岩，以熬制13小时的高浓度鸡白汤搭配鱼介与甲壳类的浓厚蘸汁，以及全麦自家制粗面闻名，支持线上预约。",
+    "intro_ja": "葛飾区新小岩に位置する「麺屋 一灯」は、13時間炊き上げた高濃度鶏白湯に魚介や甲殻類を合わせた濃厚つけ汁と、全粒粉入りの自家製太麺で知られ、オンライン予約にも対応しています。",
+    "intro_zh_tw": "麵屋 一燈位於葛飾區新小岩，以熬製13小時的高濃度雞白湯搭配魚介與甲殼類的濃厚沾汁，以及全麥自家製粗麵聞名，支援線上預約。",
+    "intro_ko": "가쓰시카구 신코이와에 위치한 '멘야 잇토(麺屋 一灯)'는 13시간 동안 우려낸 고농도 닭백탕에 어패류와 갑각류를 더한 농후한 츠케지루, 통밀 자가제 굵은 면으로 유명하며, 온라인 예약을 지원합니다.",
+    "intro_en": "Located in Shinkoiwa, Katsushika Ward, Menya Itto is renowned for its rich dipping broth combining 13-hour high-density chicken paitan with seafood and crustaceans, served with homemade whole-wheat thick noodles, and supports online reservations.",
+    "history_status": ""
+  },
+  "tsukemen-michi": {
+    "intro_zh": "位于东京葛饰区龟有站附近的知名沾面店，以极粗面搭配浓厚鱼介动物系汤头闻名。店内按星期轮换供应不同风味的汤底，就餐实行4人一批的完全轮换制。",
+    "intro_ja": "東京・葛飾区の亀有駅近くに位置する有名なつけ麺店。極太麺と濃厚な魚介動物系スープの組み合わせで知られる。曜日ごとに異なるスープを提供しており、店内は4人ごとの完全総入替制を採用している。",
+    "intro_zh_tw": "位於東京葛飾區龜有站附近的知名沾麵店，以極粗麵搭配濃厚魚介動物系湯頭聞名。店內按星期輪換供應不同風味的湯底，就餐實行4人一批的完全輪換制。",
+    "intro_ko": "도쿄 가쓰시카구 가메아리역 인근에 위치한 유명 쓰케멘 전문점으로, 극태면과 농후한 어패류 동물계 육수의 조화로 잘 알려져 있습니다. 요일별로 다른 풍미의 수프를 번갈아 제공하며, 4인 단위의 완전 교체제로 매장을 운영합니다.",
+    "intro_en": "A well-known tsukemen shop located near Kameari Station in Katsushika, Tokyo, renowned for pairing extra-thick noodles with a rich seafood-animal broth. The shop rotates different broth styles by day of the week and seats diners in complete four-person batches.",
+    "history_status": ""
+  },
+  "fuunji-shinjuku-honten": {
+    "intro_zh": "坐落于新宿南口附近的沾面名店，以浓郁的鸡白汤与鱼介双重汤头为特色，口感醇厚且常年排队。",
+    "intro_ja": "新宿南口近くに位置するつけ麺の名店。濃厚な鶏白湯と魚介のダブルスープが特徴で、まろやかなコクがあり連日行列ができています。",
+    "intro_zh_tw": "坐落於新宿南口附近的沾麵名店，以濃郁的雞白湯與魚介雙重湯頭為特色，口感醇厚且常年排隊。",
+    "intro_ko": "신주쿠 남쪽 출구 부근에 자리한 쓰케멘 명점으로, 진한 토리파이탄(닭백탕)과 어패류의 더블 수프가 특징이며 깊은 감칠맛으로 상시 대기 줄이 늘어섭니다.",
+    "intro_en": "A renowned tsukemen shop near Shinjuku's South Exit, known for its rich double soup combining tori paitan (chicken white broth) and seafood, mellow flavor, and perpetual lines.",
+    "history_status": ""
+  },
+  "rokurinsha-tokyo-ramen-street": {
+    "intro_zh": "位于东京站一番街地下拉面街的沾面名店，以浓厚鱼介豚骨汤底配粗面闻名，早间提供质感相对清爽的限定朝沾面。",
+    "intro_ja": "東京駅一番街の地下ラーメンストリートに位置するつけ麺の名店。濃厚な魚介豚骨スープと太麺で知られ、朝の時間帯には比較的あっさりとした限定の「朝つけめん」を提供しています。",
+    "intro_zh_tw": "位於東京站一番街地下拉麵街的沾麵名店，以濃厚魚介豚骨湯底搭配粗麵聞名，早間提供質地相對清爽的限定「朝沾麵」。",
+    "intro_ko": "도쿄역 이치반가이 지하 라멘 스트리트에 위치한 쓰케멘 명점으로, 농후한 어패류 돈골 육수와 굵은 면으로 유명하며 아침 시간에는 비교적 담백한 한정 메뉴인 '아침 쓰케멘(朝つけめん)'을 제공합니다.",
+    "intro_en": "A renowned tsukemen shop located in the basement Tokyo Ramen Street of First Avenue Tokyo Station, known for its rich fish-and-pork-bone broth paired with thick noodles, offering a comparatively lighter limited morning tsukemen during early hours.",
+    "history_status": ""
+  },
+  "higashi-ikebukuro-taishoken-honten": {
+    "intro_zh": "由山岸一雄创立的沾面发祥名店，现已迁至南池袋现址。招牌“特制もりそば”以豚骨鸡骨搭配鱼介甘酸微辣汤汁及大份自家制面闻名。",
+    "intro_ja": "山岸一雄氏が創業したつけ麺発祥の名店で、現在は南池袋の現店舗に移転。「特製もりそば」は、豚骨・鶏ガラに魚介を合わせた甘酸っぱくピリ辛のつけ汁と、大盛りの自家製麺で知られています。",
+    "intro_zh_tw": "由山岸一雄創立的沾麵發祥名店，現已遷至南池袋現址。招牌「特製もりそば」以豚骨雞骨搭配魚介甘酸微辣湯汁及大份自家製麵聞名。",
+    "intro_ko": "야마기시 가즈오가 창업한 츠케멘 발상의 유명점으로, 현재는 미나미이케부쿠로의 현 위치로 이전했습니다. 간판 메뉴인 '특제 모리소바(特製もりそば)'는 돼지뼈와 닭뼈 육수에 해산물을 더한 새콤달콤하고 매콤한 츠케지루와 넉넉한 양의 자가제면으로 유명합니다.",
+    "intro_en": "The birthplace of tsukemen founded by Kazuo Yamagishi, now relocated to its current site in Minami-Ikebukuro. Its signature \"Tokusei Morisoba\" is renowned for generous portions of house-made noodles and a sweet, tangy, mildly spicy soup made with pork and chicken bones plus seafood.",
+    "history_status": ""
+  },
+  "tsukemen-ya-yasubee-shibuya": {
+    "intro_zh": "位于涩谷站附近的沾面连锁店，自家制面从小份到大份同价，支持热面与丰富免费调料，营业至深夜。",
+    "intro_ja": "渋谷駅近くに位置するつけ麺チェーン店。小盛から大盛まで同一価格の自家製麺を提供し、あつもり対応や豊富な無料トッピングも揃い、深夜まで営業しています。",
+    "intro_zh_tw": "位於澀谷站附近的沾麵連鎖店，自家製麵從小盛到大盛同價，支援熱麵與豐富免費調料，營業至深夜。",
+    "intro_ko": "시부야역 인근에 위치한 쓰케멘 체인점으로, 소(小)자부터 대(大)자까지 동일한 가격의 자가제면을 제공하며, 아쓰모리와 풍부한 무료 양념을 지원하고 심야까지 영업합니다.",
+    "intro_en": "A tsukemen chain near Shibuya Station offering in-house made noodles from small to large sizes at the same price, with hot noodle options, abundant free condiments, and late-night hours.",
+    "history_status": ""
+  },
+  "mentoku-nidaime-tsujita-iidabashi": {
+    "intro_zh": "「めん徳 二代目 つじ田 飯田橋店」邻近饭田桥站，主打浓厚豚骨鱼介汤底与特制中粗面。店内备有京都原了郭黑七味供食客中途变换风味。",
+    "intro_ja": "「めん徳 二代目 つじ田 飯田橋店」は飯田橋駅近くに位置し、濃厚な豚骨魚介スープと特製中太麺を看板にしています。店内には味変用として京都「原了郭」の黒七味が用意されています。",
+    "intro_zh_tw": "「めん徳 二代目 つじ田 飯田橋店」鄰近飯田橋站，主打濃厚豚骨魚介湯底與特製中粗麵。店內備有京都原了郭黑七味供食客中途變換風味。",
+    "intro_ko": "‘멘토쿠 아이다이메 츠지타 이다바시점(めん徳 二代目 つじ田 飯田橋店)’은 이다바시역 인근에 위치하며, 진한 돈골 어패류(돈코츠 교카이) 육수와 특제 중태면을 간판 메뉴로 내세우고 있습니다. 매장 내에는 중간에 풍미를 바꾸는 용도로 교토 ‘하라료카쿠(原了郭)’의 구로시치미가 비치되어 있습니다.",
+    "intro_en": "Located near Iidabashi Station, Mentoku Nidaime Tsujita Iidabashi features a rich tonkotsu-gyokai broth paired with custom medium-thick noodles. Kyoto Gion's Hara Ryokaku black shichimi is provided on counter tables for diners to alter the flavor profile midway through the meal.",
+    "history_status": ""
+  },
+  "tsukemen-enji-kichijoji-sohonten": {
+    "intro_zh": "位于吉祥寺站公园口附近的沾面名店，以融入蔬菜泥的浓稠“蔬菜浓汤（ベジポタ）”猪骨鱼介汤底闻名，并提供极太胚芽面等多种面条可选。",
+    "intro_ja": "吉祥寺駅公園口近くにあるつけ麺の名店。野菜ペーストを溶け込ませた濃厚な「ベジポタ」豚骨魚介スープで知られ、極太胚芽麺など複数種類の麺から選択できる。",
+    "intro_zh_tw": "位於吉祥寺站公園口附近的沾麵名店，以融入蔬菜泥的濃稠「蔬菜濃湯（ベジポタ）」豚骨魚介湯底聞名，並提供極太胚芽麵等多種麵條可選。",
+    "intro_ko": "기치조지역 공원 출구 근처에 위치한 쓰케멘 전문점으로, 채소 퓌레를 더한 걸쭉한 '베지포타(ベジポタ)' 돈골 어패류 육수로 유명하며, 고쿠부토 배아면 등 여러 종류의 면을 선택할 수 있다.",
+    "intro_en": "A well-known tsukemen shop near the Park Exit of Kichijoji Station, famous for its thick \"vege-pota\" pork-bone and seafood broth blended with vegetable puree, offering a choice of several noodle types including extra-thick wheat germ noodles.",
+    "history_status": ""
+  },
+  "jikasei-chukasoba-toshioka": {
+    "intro_zh": "早稻田的排队名店，由传奇老铺“辨天”出身的店主于2015年创立。提供分量扎实的动物与鱼介双汤拉面、沾面及盐味拉面，曾获 TRY 大赏相关奖项。",
+    "intro_ja": "伝説の老舗「べんてん」出身の店主が2015年に創業した早稲田の行列店。しっかりとしたボリュームの動物系・魚介系Wスープによるラーメン、つけめん、塩ラーメンを提供し、過去にはTRY大賞の関連部門で受賞歴を持つ。",
+    "intro_zh_tw": "早稻田的排隊名店，由傳奇老鋪「辨天」出身的店主於2015年創立。提供份量扎實的動物與魚介雙湯拉麵、沾麵及鹽味拉麵，曾獲 TRY 大賞相關獎項。",
+    "intro_ko": "전설적인 노포 '벤텐' 출신 점주가 2015년에 창업한 와세다의 줄 서는 명점. 푸짐한 양을 자랑하는 동물계와 어패류 더블 수프의 라멘, 츠케멘, 시오라멘을 제공하며, 과거 TRY 대상 관련 부문 수상 경력이 있다.",
+    "intro_en": "A popular shop with frequent queues in Waseda, founded in 2015 by an owner trained at the legendary historic shop Benten. Known for hearty portions of ramen, tsukemen, and shio ramen made with a rich animal and seafood double soup, it has previously won awards in the TRY competition.",
+    "history_status": ""
+  },
+  "menya-musashi-takatora": {
+    "intro_zh": "面屋武藏 鹰虎位于高田马场站旁，主打浓厚豚骨鸡汤搭配鲣节鱼介的沾面与拉面，粗直面条口感劲道，份量感十足。",
+    "intro_ja": "高田馬場駅近くに位置する「麺屋武蔵 鷹虎」は、濃厚な豚骨鶏スープに鰹節などの魚介を合わせたつけ麺とラーメンを主軸とし、コシの強いストレート太麺と食べ応えあるボリュームが特徴です。",
+    "intro_zh_tw": "麵屋武藏 鷹虎位於高田馬場站旁，主打濃厚豚骨雞湯搭配鰹節魚介的沾麵與拉麵，粗直麵條口感勁道，份量感十足。",
+    "intro_ko": "다카다노바바역 근처에 위치한 '멘야 무사시 타카토라'는 진한 돼지뼈와 닭 육수에 가쓰오부시 등 어패류 풍미를 더한 쓰케멘과 라멘을 선보이며, 쫄깃한 굵은 직선 면과 푸짐한 양이 특징입니다.",
+    "intro_en": "Located near Takadanobaba Station, Menya Musashi Takatora specializes in rich tonkotsu and chicken broth infused with katsuobushi fish flavors for tsukemen and ramen, served with firm, thick straight noodles in generous portions.",
+    "history_status": ""
+  },
+  "menya-musashi-niten": {
+    "intro_zh": "面屋武藏二天位于池袋站东口附近，以特殊炸锅现炸的“豚天”与“鸡天”天妇罗搭配浓郁豚骨鱼介沾面及拉面闻名。",
+    "intro_ja": "池袋駅東口近くに位置する「麺屋武蔵 二天」は、特殊フライヤーで揚げた「豚天」と「鶏天」を、濃厚な豚骨魚介つけ麺やラーメンと組み合わせることで知られる店舗です。",
+    "intro_zh_tw": "麵屋武藏二天位於池袋站東口附近，以特殊炸鍋現炸的「豚天」與「雞天」天婦羅搭配濃郁豚骨魚介沾麵及拉麵聞名。",
+    "intro_ko": "이케부쿠로역 동쪽 출구 근처에 위치한 멘야 무사시 니텐은 특수 튀김기로 튀겨낸 '부타텐(돼지고기 튀김)'과 '토리텐(닭고기 튀김)'을 진한 돈코츠 어패류 츠케멘 및 라멘과 조합한 메뉴로 잘 알려져 있습니다.",
+    "intro_en": "Located near the East Exit of Ikebukuro Station, Menya Musashi Niten is known for pairing thick tonkotsu-gyokai tsukemen and ramen with freshly fried \"butaten\" (pork tempura) and \"toriten\" (chicken tempura) prepared in a specialized fryer.",
+    "history_status": ""
+  },
+  "ginza-oborozuki": {
+    "intro_zh": "坐落于银座核心区的小巧沾面名店，以浓郁猪骨鱼介双重汤头配三河屋制面极粗面闻名，吧台仅约7至8席，常现排队人潮。",
+    "intro_ja": "銀座の中心部に位置する小規模なつけ麺の名店。三河屋製麺の極太麺に合わせる濃厚豚骨魚介Wスープで知られ、カウンターわずか7〜8席ほどで、常に順番待ちの列ができている。",
+    "intro_zh_tw": "坐落於銀座核心區的小巧沾麵名店，以濃郁豬骨魚介雙重湯頭配三河屋製麵極粗麵聞名，吧檯僅約7至8席，常現排隊人潮。",
+    "intro_ko": "긴자 중심가에 위치한 아담한 츠케멘 명점으로, 미카와야 제면의 극태면과 진한 돈골 어개 더블 수프로 잘 알려져 있으며, 카운터 약 7~8석 규모로 늘 대기 줄이 늘어선다.",
+    "intro_en": "A compact tsukemen specialty shop in the heart of Ginza, famous for its rich pork bone and seafood double soup paired with extra-thick Mikawaya Seimen noodles, featuring only about 7 to 8 counter seats and frequent queues.",
+    "history_status": ""
+  },
+  "chukasoba-tsukemen-gyoku-tokyo-station": {
+    "intro_zh": "位于东京站一番街地下拉面街，是川崎发祥品牌“玉”旗下的煮干主题店。主打浓郁鸡白汤煮干汤底，兼供清爽系中华荞麦，交通极为便捷。",
+    "intro_ja": "東京駅一番街地下のラーメンストリートに位置する、川崎発祥のブランド「玉」系列の煮干しテーマ店。濃厚な鶏白湯煮干しスープを主力とし、あっさり系の中華そばも提供しており、アクセスが非常に便利です。",
+    "intro_zh_tw": "位於東京站一番街地下拉麵街，為川崎發祥品牌「玉」旗下的煮干主題店。主打濃郁雞白湯煮干湯底，兼供清爽系中華蕎麥，交通極為便捷。",
+    "intro_ko": "도쿄역 일번가 지하 라멘 스트리트에 위치한, 가와사키 발상 브랜드 '교쿠(玉)' 산하의 니보시 테마 전문점입니다. 진한 토리파이탄(닭백탕) 니보시 육수를 주력으로 하며 깔끔한 계열의 중화소바도 함께 제공하여 접근성이 매우 뛰어납니다.",
+    "intro_en": "Located on Tokyo Ramen Street in the basement of Tokyo Station Ichibangai, this is a niboshi-themed shop under the Kawasaki-born brand Gyoku. It features a rich tori paitan niboshi broth alongside a lighter-style chuka soba, offering exceptional transport convenience.",
+    "history_status": ""
+  },
+  "menkoidokoro-isoji": {
+    "intro_zh": "「麺恋処 いそじ」位于东京代代木，于2007年开业。店家以加入木薯粉的自家制面条为特色，口感弹韧顺滑；搭配动物系与鱼介双拼浓郁汤底，备受面客青睐。",
+    "intro_ja": "「麺恋処 いそじ」は東京・代々木に位置し、2007年にオープンしました。タピオカ粉を練り込んだ自家製麺が特徴で、モチモチとした滑らかな食感が楽しめ、動物系と魚介系の濃厚なWスープとあわせて多くの麺ファンに親しまれています。",
+    "intro_zh_tw": "「麵戀處 いそじ」位於東京代代木，於2007年開業。店家以加入木薯粉的自家製麵條為特色，口感彈韌滑順；搭配動物系與魚介雙拼濃郁湯底，深受麵客青睞。",
+    "intro_ko": "‘멘코이도코로 이소지(麺恋処 いそじ)’는 도쿄 요요기에 위치하며 2007년에 개업했습니다. 타피오카 분말을 넣은 자가제면 특유의 쫄깃하고 매끄러운 식감과 함께, 동물계와 어패류계를 블렌딩한 진한 더블 수프로 많은 라멘 마니아들에게 사랑받고 있습니다.",
+    "intro_en": "Located in Yoyogi, Tokyo, Menkoidokoro Isoji opened in 2007. The shop is known for its house-made noodles infused with tapioca flour, offering a bouncy and smooth texture, paired with a rich double soup combining animal and seafood broths.",
+    "history_status": ""
+  },
+  "menya-suzuharu": {
+    "intro_zh": "坐落于东京本乡三丁目的面屋铃春由名店面屋一灯出身的店主创立，以清汤拉面与昆布水沾面闻名。沾面可自选牡蛎油、名古屋交趾鸡油等多款香味油，支持线上预约。",
+    "intro_ja": "東京・本郷三丁目に位置する「麺屋 鈴春」は、名店「麺屋一燈」出身の店主が創業し、清湯ラーメンと昆布水つけ麺で知られています。つけ麺ではかき油やコーチン油など多彩な香味油を選択可能で、オンライン予約にも対応しています。",
+    "intro_zh_tw": "坐落於東京本鄉三丁目的麵屋鈴春由名店麵屋一燈出身的店主創立，以清湯拉麵與昆布水沾麵聞名。沾麵可自選牡蠣油、名古屋交趾雞油等多款香味油，支援線上預約。",
+    "intro_ko": "도쿄 혼고산초메에 위치한 멘야 스즈하루는 유명 라멘 전문점 '멘야 잇토' 출신 점주가 창업한 곳으로, 청탕 라멘과 다시마물 쓰케멘으로 잘 알려져 있습니다. 쓰케멘 주문 시 굴 기름, 나고야 코친 닭기름 등 다양한 향미유를 직접 선택할 수 있으며 온라인 예약도 지원합니다.",
+    "intro_en": "Located in Hongo-sanchome, Tokyo, Menya Suzuharu was founded by an owner-chef trained at the acclaimed Menya Itto, and is well known for its clear-soup ramen and kombu water tsukemen. Diners can select from various flavored oils such as oyster oil and Nagoya Cochin chicken oil for their tsukemen, and online reservations are supported.",
+    "history_status": ""
+  },
+  "tsukemen-kazu-takenotsuka-honten": {
+    "intro_zh": "位于足立区竹之冢的人气沾面店，店主出身于名店“沾面 道”。招牌沾面主打炖煮两天的浓厚鸡豚鱼介浓汤与特制极粗面，并搭配自制大蒜酱油与水果醋转换风味。",
+    "intro_ja": "足立区竹の塚にある人気つけ麺店。店主は名店「つけ麺 道」出身。看板メニューのつけ麺は、2日間炊き込んだ濃厚な鶏豚魚介ポタージュスープと特製極太麺が主軸で、自家製にんにく醤油やフルーツ酢による味変も楽しめる。",
+    "intro_zh_tw": "位於足立區竹之塚的人氣沾麵店，店主出身於名店「沾麵 道」。招牌沾麵主打燉煮兩天的濃厚雞豚魚介濃湯與特製極粗麵，並搭配自製大蒜醬油與水果醋轉換風味。",
+    "intro_ko": "아다치구 다케노츠카에 위치한 인기 츠케멘 전문점으로, 점주는 유명 맛집 '츠케멘 미치' 출신이다. 이틀간 우려낸 농후한 닭·돼지·어패류 포타주 수프와 특제 극태면이 시그니처이며, 수제 마늘간장과 과일 식초로 맛의 변화를 즐길 수 있다.",
+    "intro_en": "A popular tsukemen shop in Takenotsuka, Adachi Ward, founded by an owner trained at the renowned Tsukemen Michi. Its signature dish features a rich chicken, pork, and seafood potage-style broth simmered for two days, paired with specially made extra-thick noodles, homemade garlic soy sauce, and fruit vinegar for changing up flavors.",
+    "history_status": ""
+  },
+  "mendokoro-inosho-shakujiikoen-honten": {
+    "intro_zh": "2006年创业于石神井公园的激辛拉面名店，以浓郁豚骨鱼介搭配辛鱼粉的「辛辛鱼」闻名，邻近车站且营业时间长。",
+    "intro_ja": "2006年に石神井公園で創業した激辛ラーメンの名店。濃厚な豚骨魚介に辛魚粉を合わせた「辛辛魚」で知られ、駅近で長い営業時間も特徴。",
+    "intro_zh_tw": "2006年創業於石神井公園的激辛拉麵名店，以濃郁豚骨魚介搭配辛魚粉的「辛辛魚」聞名，鄰近車站且營業時間長。",
+    "intro_ko": "2006년 샤쿠지이코엔에서 창업한 극강의 매운맛 라멘 명점. 진한 돈코츠 어개에 신교훈(매운 어분)을 더한 '카라카라우오'로 유명하며, 역세권에 긴 영업시간을 갖추고 있다.",
+    "intro_en": "Founded in 2006 in Shakujiikoen, this acclaimed spicy ramen shop is renowned for its \"Karakarauo,\" featuring a rich pork bone and seafood broth topped with spicy fish powder, along with a station-adjacent location and long business hours.",
+    "history_status": ""
+  },
+  "tsukemen-gonokami-seisakusho": {
+    "intro_zh": "位于新宿南侧巷弄内的浓厚虾味沾面专卖店，以浓郁的虾风味沾汤搭配褐色极粗面闻名，常年吸引大批食客排队。",
+    "intro_ja": "新宿南側の路地に位置する濃厚海老つけ麺の専門店。海老の風味豊かな濃厚つけ汁と褐色の極太麺で知られ、連日多くの行列を作っている。",
+    "intro_zh_tw": "位於新宿南側巷弄內的濃厚蝦味沾麵專賣店，以濃郁的蝦風味沾湯搭配褐色極粗麵聞名，常年吸引大批食客排隊。",
+    "intro_ko": "신주쿠 남쪽 골목에 위치한 농후 새우 츠케멘 전문점으로, 진한 새우 풍미의 츠케지루와 갈색 극태면의 조화로 잘 알려져 늘 긴 대기 행렬이 이어지는 곳이다.",
+    "intro_en": "A rich shrimp-flavored tsukemen specialty shop tucked away in an alley south of Shinjuku, known for pairing an intensely flavorful shrimp broth with thick brown noodles, consistently drawing long lines.",
+    "history_status": ""
+  },
+  "sharin-osaki": {
+    "intro_zh": "位于品川区Gate City大崎的沾面店，主打以猪肉与鸡肉动物系汤底搭配特制中粗面的日常风味，支持多种移动支付且不可预约。",
+    "intro_ja": "品川区ゲートシティ大崎に位置するつけ麺店。豚肉と鶏肉の動物系スープに特製中太麺を合わせた日常使いできる味わいが特徴で、各種コード決済に対応し、予約は不可。",
+    "intro_zh_tw": "位於品川區Gate City大崎的沾麵店，主打以豬肉與雞肉動物系高湯搭配特製中粗麵的日常風味，支援多種行動支付且不可預約。",
+    "intro_ko": "시나가와구 게이트시티 오사키에 위치한 쓰케멘 전문점으로, 돼지고기와 닭고기 동물계 육수에 특제 중태면을 곁들인 일상적인 맛이 특징이며, 다양한 간편결제를 지원하고 예약은 불가합니다.",
+    "intro_en": "A tsukemen shop located in Gate City Ohsaki, Shinagawa Ward, featuring an everyday flavor that pairs an animal-based pork and chicken broth with special medium-thick noodles; multiple mobile payments are accepted, and reservations are not available.",
+    "history_status": ""
+  },
+  "menya-musashi-kosho": {
+    "intro_zh": "位于东京六本木的“面屋武藏 虎啸”，主打浓厚豚骨鱼介汤底与揉入胡椒的平打卷面，搭配招牌大块叉烧，风格扎实饱满。",
+    "intro_ja": "東京・六本木に位置する「麺屋武蔵 虎嘯」は、濃厚な豚骨魚介スープと胡椒を練り込んだ平打ち縮れ麺を看板とし、名物の大ぶりなチャーシューを合わせた、しっかりとした重厚感のあるスタイルが特徴です。",
+    "intro_zh_tw": "位於東京六本木的「麵屋武藏 虎嘯」，主打濃厚豚骨魚介湯底與揉入胡椒的平打捲麵，搭配招牌大塊叉燒，風格紮實飽滿。",
+    "intro_ko": "도쿄 롯폰기에 위치한 '멘야무사시 코쇼'는 농후한 돈코츠 어개 육수와 후추를 반죽해 넣은 납작한 꼬불면을 내세우며, 시그니처 큼직한 차슈를 곁들인 묵직하고 푸짐한 스타일이 특징입니다.",
+    "intro_en": "Located in Roppongi, Tokyo, Menya Musashi Kosho features a rich tonkotsu-gyokai broth and flat curly noodles kneaded with black pepper, paired with signature thick-cut chashu for a hearty, substantial profile.",
+    "history_status": ""
+  },
+  "menya-shono": {
+    "intro_zh": "「麺や 庄の」是庄野智治主理的 MENSHO 集团在市谷设立的本店。店内以浓厚豚骨鱼介拉面与沾面闻名，全店为14席吧台座位。",
+    "intro_ja": "「麺や 庄の」は、庄野智治氏が率いるMENSHOグループが市ヶ谷に構える本店です。濃厚な豚骨魚介ラーメンとつけ麺で知られ、店内はカウンター14席のみとなっています。",
+    "intro_zh_tw": "「麺や 庄の」是庄野智治主理的 MENSHO 集團在市谷設立的本店。店內以濃厚豚骨魚介拉麵與沾麵聞名，全店為14席吧檯座位。",
+    "intro_ko": "‘멘야 쇼노(麺や 庄の)’는 쇼노 도모하루가 이끄는 MENSHO 그룹이 이치가야에 설립한 본점입니다. 농후한 돈코츠 어개 라멘과 쓰케멘으로 유명하며, 전 좌석은 14석의 카운터석으로 구성되어 있습니다.",
+    "intro_en": "Menya Shono is the flagship shop in Ichigaya established by Tomoharu Shono's MENSHO group. Known for its rich tonkotsu gyokai ramen and tsukemen, the entire shop consists of 14 counter seats.",
+    "history_status": ""
+  },
+  "watanabe": {
+    "intro_zh": "渡なべ于2002年创业，是东京浓厚鱼介豚骨流派的代表性名店。招牌拉面以柴鱼、鲭节的香气结合浓厚猪骨汤底，搭配大块极厚笋干。",
+    "intro_ja": "「渡なべ」は2002年創業、東京の濃厚魚介豚骨スタイルを代表する名店です。看板のラーメンは鰹節や鯖節の風味に濃厚な豚骨スープを合わせ、大ぶりで極厚のメンマを添えています。",
+    "intro_zh_tw": "渡なべ於2002年創業，是東京濃厚魚介豚骨流派的代表性名店。招牌拉麵以柴魚、鯖節的香氣結合濃厚豬骨湯底，搭配大塊極厚筍乾。",
+    "intro_ko": "2002년에 창업한 와타나베(渡なべ)는 도쿄 농후 어패류 돈코츠(교카이 돈코츠) 계열을 대표하는 유명점입니다. 간판 라멘은 가쓰오부시와 사바부시의 풍미에 진한 돼지뼈 육수를 결합하고 큼직하고 매우 두툼한 멘마를 곁들입니다.",
+    "intro_en": "Founded in 2002, Watanabe is a quintessential Tokyo shop representing the rich seafood-tonkotsu style. Its signature ramen combines the aroma of katsuobushi and sababushi with a thick pork bone broth, topped with large, extra-thick menma.",
+    "history_status": ""
+  },
+  "mita-seimenjo-mita-honten": {
+    "intro_zh": "2008年创立于港区三田的沾面专门店第1号创始店，主打以豚骨与鱼介熬煮的浓厚沾汁，搭配冷水冰镇的自家制极粗面。",
+    "intro_ja": "2008年に港区三田で創業したつけ麺専門店の1号店（発祥店）。豚骨と魚介を炊き出した濃厚なつけ汁と、冷水で締めた自家製極太麺が看板。",
+    "intro_zh_tw": "2008年創立於港區三田的沾麵專門店第1號創始店，主打以豚骨與魚介熬煮的濃厚沾汁，搭配冷水冰鎮的自家製極粗麵。",
+    "intro_ko": "2008년 미나토구 미타에서 창업한 츠케멘 전문점의 제1호 발상점. 돈골과 어패류를 우려낸 농후한 츠케지루와 찬물에 헹궈낸 자가제 극태면을 선보입니다.",
+    "intro_en": "Founded in 2008 in Mita, Minato Ward, this is the original No. 1 shop of the tsukemen specialty chain, featuring a rich pork bone and seafood dipping broth paired with chilled, firm homemade extra-thick noodles.",
+    "history_status": ""
+  },
+  "menya-mugiwemon": {
+    "intro_zh": "【注意：已闭店】曾位于新宿西口的沾面店，主打可在同一碗中品尝多种面条的合盛沾面，搭配酱油清汤与多种配料。",
+    "intro_ja": "【ご注意：閉店済み】かつて新宿西口に位置していたつけ麺店。同一の器で複数種類の麺を味わえる「合盛つけ麺」を看板とし、清湯醤油スープや多彩な具材とともに提供していた。",
+    "intro_zh_tw": "【注意：已閉店】曾位於新宿西口的沾麵店，主打可在同一碗中品嚐多種麵條的合盛沾麵，搭配醬油清湯與多種配料。",
+    "intro_ko": "【주의: 폐업】신주쿠 서쪽 출구에 위치했던 쓰케멘 전문점으로, 한 그릇에서 여러 종류의 면을 맛볼 수 있는 '모둠 쓰케멘(合盛つけ麺)'과 쇼유 청탕 스프, 다양한 토핑이 특징이었다.",
+    "intro_en": "[Notice: Permanently Closed] A tsukemen shop formerly located near the Shinjuku West Exit, featuring 'Aimori Tsukemen' which allowed diners to sample multiple types of noodles in a single bowl, served with a clear soy sauce broth and assorted toppings.",
+    "history_status": "closed"
+  },
+  "karashibi-miso-ramen-kikanbo-kanda-honten": {
+    "intro_zh": "2009年创立于神田的麻辣味噌拉面名店，以辣椒的“辣”与花椒的“麻”各分5档自主定制为特色，招牌为厚切炖五花肉。",
+    "intro_ja": "2009年に神田で創業したカラシビ味噌らーめんの名店。唐辛子の「辛さ」と花椒の「痺れ」をそれぞれ5段階から選べるカスタマイズ性と、看板の厚切り角煮が特徴。",
+    "intro_zh_tw": "2009年創立於神田的辣麻味噌拉麵名店，以辣椒的「辣」與花椒的「麻」各分5級自主客製為特色，招牌為厚切燉五花肉。",
+    "intro_ko": "2009년 간다에서 창업한 매운맛·얼얼한 맛 미소 라멘의 명점으로, 고추의 '매운맛'과 화조의 '얼얼함'을 각각 5단계로 조절할 수 있는 점과 시그니처인 두툼한 돼지고기 조림(가쿠니)이 특징이다.",
+    "intro_en": "Founded in Kanda in 2009, this renowned spicy and numbing miso ramen shop is famous for letting diners customize chili heat and Sichuan pepper numbness across 5 levels, as well as its signature thick-cut braised pork belly.",
+    "history_status": ""
+  },
+  "misokko-fukku": {
+    "intro_zh": "“味噌っ子 ふっく”是位于东京荻湾的知名味噌拉面专卖店，店主曾修业于“味噌麺処 花道”。以镬气十足的现炒豆芽与醇厚浓郁的味噌汤头见长。",
+    "intro_ja": "「味噌っ子 ふっく」は東京・荻窪にある名高い味噌ラーメン専門店で、店主は「味噌麺処 花道」出身。中華鍋で炒めた香ばしいもやしと、濃厚でコク深い味噌スープが特徴です。",
+    "intro_zh_tw": "「味噌っ子 ふっく」是位於東京荻窪的知名味噌拉麵專門店，店主曾修業於「味噌麺処 花道」。以鑊氣十足的現炒豆芽與醇厚濃郁的味噌湯頭見長。",
+    "intro_ko": "'미솟코 훅쿠(味噌っ子 ふっく)'는 도쿄 오기쿠보에 위치한 유명 미소 라멘 전문점으로, 점주는 '미소멘도코로 하나미치'에서 수련했습니다. 불향 가득 즉석에서 볶아낸 숙주와 진하고 깊은 미소 국물이 특징입니다.",
+    "intro_en": "\"Misokko Fukku\" is a renowned miso ramen specialty shop located in Ogikubo, Tokyo, founded by an owner-chef who trained at \"Miso Mendokoro Hanamichi.\" It is celebrated for its wok-fried bean sprouts packed with wok aroma and its rich, thick miso broth.",
+    "history_status": ""
+  },
+  "mouko-tanmen-nakamoto-kami-itabashi-honten": {
+    "intro_zh": "“辛旨”拉面名店蒙古汤面中本的总店，现位于上板桥站前。招牌为肉菜味噌汤底搭配特制麻婆豆腐的“蒙古タンメン”，嗜辣者亦可选激辛的“北极ラーメン”。",
+    "intro_ja": "「辛旨」ラーメンの名店「蒙古タンメン中本」の総本店で、現在は上板橋駅前に位置します。看板メニューは肉や野菜の味噌スープに特製麻婆豆腐を合わせた「蒙古タンメン」で、辛党向けには激辛の「北極ラーメン」も選べます。",
+    "intro_zh_tw": "「辛旨」拉麵名店蒙古湯麵中本的總店，現位於上板橋站前。招牌為肉菜味噌湯底搭配特製麻婆豆腐的「蒙古タンメン」，嗜辣者亦可選激辛的「北極ラーメン」。",
+    "intro_ko": "'카라우마(매콤하면서도 감칠맛 나는)' 라멘 명점 모코 탄멘 나카모토의 본점으로, 현재 가미이타바시역 앞에 위치해 있습니다. 간판 메뉴는 고기·채소 미소 육수에 특제 마파두부를 얹은 '蒙古タンメン(모코 탄멘)'이며, 매운맛을 즐긴다면 극강의 매운맛인 '北極ラーメン(홋쿄쿠 라멘)'도 선택할 수 있습니다.",
+    "intro_en": "The flagship shop of the renowned \"kara-uma\" (spicy and flavorful) ramen brand Mouko Tanmen Nakamoto, now situated in front of Kami-Itabashi Station. Its signature dish is \"Mouko Tanmen,\" featuring a meat and vegetable miso broth topped with special mapo tofu, while spice enthusiasts can also opt for the intensely spicy \"Hokkyoku Ramen.\"",
+    "history_status": ""
+  },
+  "mouko-tanmen-nakamoto-shinjuku": {
+    "intro_zh": "位于新宿小泷桥通地下的中本分店，以招牌辣味“蒙古タンメン”著称，同时备有完全不辣的盐汤面与激辛北极拉面。",
+    "intro_ja": "新宿小滝橋通りの地下に位置する中本の店舗で、看板メニューの旨辛な「蒙古タンメン」をはじめ、辛さゼロの塩タンメンや激辛の北極ラーメンも取り揃えています。",
+    "intro_zh_tw": "位於新宿小瀧橋通地下的中本分店，以招牌辣味「蒙古タンメン」著稱，同時備有完全不辣的鹽湯麵與激辛北極拉麵。",
+    "intro_ko": "신주쿠 오타키바시도리 지하에 위치한 나카모토 지점으로, 시그니처 매운맛인 '모우코 탄멘'으로 잘 알려져 있으며, 전혀 맵지 않은 시오 탄멘과 극강의 매운맛인 호쿠쿄쿠 라멘도 갖추고 있습니다.",
+    "intro_en": "A Nakamoto branch located in the basement along Otakibashi-dori in Shinjuku, famous for its signature spicy Mouko Tanmen, while also serving non-spicy Shio Tanmen and the fiery Hokkyoku Ramen.",
+    "history_status": ""
+  },
+  "mendokoro-hanada-ikebukuro": {
+    "intro_zh": "「面处 花田 池袋店」主打浓厚系味噌拉面与沾面。汤头浓醇甘甜，搭配粗面与炒煮入味的蔬菜，排队前须先至店内购买食券。",
+    "intro_ja": "「麺処 花田 池袋店」は、濃厚系味噌ラーメンとつけ麺を主軸とする人気店です。とろみと甘みのある濃厚スープに太麺、そして炒め煮した香ばしい野菜を合わせています。並ぶ前に店内での食券購入が必要です。",
+    "intro_zh_tw": "「麵處 花田 池袋店」主打濃厚系味噌拉麵與沾麵。湯頭濃醇甘甜，搭配粗麵與炒煮入味的蔬菜，排隊前須先至店內購買食券。",
+    "intro_ko": "'멘도코로 하나다 이케부쿠로점'은 농후 계열 미소 라멘과 츠케멘을 선보이는 곳입니다. 달착지근하면서 진하고 걸쭉한 육수에 굵은 면과 볶아서 졸인 채소를 곁들이며, 줄을 서기 전 먼저 매장 안에서 식권을 구매해야 합니다.",
+    "intro_en": "Mendokoro Hanada Ikebukuro specializes in rich-style miso ramen and tsukemen. The soup is thick, rich, and slightly sweet, paired with thick noodles and stir-fried simmered vegetables. Diners must purchase a meal ticket inside before joining the queue.",
+    "history_status": ""
+  },
+  "sapporo-miso-ramen-asahi-chonaikai": {
+    "intro_zh": "位于板桥区役所前站附近的札幌味噌拉面店，店主曾于名店“纯连・すみれ”系修业。汤底以猪油封温，搭配北海道直送中卷面与姜泥，风格温和醇厚。",
+    "intro_ja": "板橋区役所前駅の近くに位置する札幌味噌ラーメン店。店主は名店「純連・すみれ」系で修業を重ねた経歴を持つ。スープはラードで熱を閉じ込め、北海道直送の中縮れ麺と生姜を合わせ、まろやかで芳醇なスタイルに仕上げられている。",
+    "intro_zh_tw": "位於板橋區役所前站附近的札幌味噌拉麵店，店主曾於名店「純連・すみれ」系修業。湯底以豬油封溫，搭配北海道直送中捲麵與薑泥，風格溫和醇厚。",
+    "intro_ko": "이타바시구야쿠쇼마에역 부근에 위치한 삿포로 미소 라멘 전문점. 점주는 유명 라멘 계열인 '준렌・스미레(純連・すみれ)' 계열에서 수련한 경력이 있다. 돼지기름으로 온도를 가둔 수프에 홋카이도 직송 중간 굵기 꼬불면과 간 생강을 곁들여 부드럽고 깊은 맛을 낸다.",
+    "intro_en": "Located near Itabashikuyakushomae Station, this Sapporo-style miso ramen shop is run by an owner trained in the renowned Junren/Sumire lineage. The broth is sealed with lard to retain heat and paired with medium-thick wavy noodles shipped from Hokkaido and grated ginger, delivering a mild and rich profile.",
+    "history_status": ""
+  },
+  "hokkaido-ramen-himuro-ueno": {
+    "intro_zh": "北海道拉面ひむろ上野店主打温和白味噌汤底与热炒蔬菜，招牌包括札幌味噌拉面及微辣的味噌オロチョン，店内设14个吧台席并采用食券机点餐。",
+    "intro_ja": "北海道らーめん ひむろ 上野店は、まろやかな白味噌スープと炒め野菜を特徴とし、看板メニューの「札幌味噌らーめん」やピリ辛の「味噌オロチョン」を提供しています。店内はカウンター14席で、食券機方式を採用しています。",
+    "intro_zh_tw": "北海道拉麵ひむろ上野店主打溫和白味噌湯底與熱炒蔬菜，招牌包括札幌味噌拉麵及微辣的味噌オロチョン，店內設有14個吧檯席並採用食券機點餐。",
+    "intro_ko": "홋카이도 라멘 히무로 우에노점은 부드러운 백미소 육수와 볶은 채소를 내세우며, 간판 메뉴인 삿포로 미소 라멘과 살짝 매콤한 미소 오로촌을 선보입니다. 내부는 카운터 14석 규모이며 식권 발매기로 주문합니다.",
+    "intro_en": "Hokkaido Ramen Himuro Ueno features a mild white miso broth and stir-fried vegetables, serving signatures such as Sapporo Miso Ramen and the mildly spicy Miso Orochon in a 14-counter-seat shop with a ticket machine.",
+    "history_status": ""
+  },
+  "miso-ramen-manbaken-shinjuku-south-exit": {
+    "intro_zh": "「万马轩 新宿南口店」邻近新宿站东南口，主打昭和63年始于目黑的浓郁味噌拉面。以豚骨鸡汤搭配多种调和味噌，配上三河屋制面粗卷面与热炒蔬菜，分量十足。",
+    "intro_ja": "「万馬軒 新宿南口店」は新宿駅東南口近くに位置し、昭和63年に目黒で始まった濃厚味噌ラーメンを看板に掲げています。豚骨鶏ガラスープにブレンド味噌を合わせ、三河屋製麺の太縮れ麺と炒め野菜が添えられた、ボリューム満点の一杯です。",
+    "intro_zh_tw": "「萬馬軒 新宿南口店」鄰近新宿站東南口，主打昭和63年始於目黑的濃郁味噌拉麵。以豚骨雞湯搭配多種調和味噌，配上三河屋製麵粗捲麵與熱炒蔬菜，份量十足。",
+    "intro_ko": "'만바켄 신주쿠 남쪽출구점(万馬軒 新宿南口店)'은 신주쿠역 동남쪽 출구 인근에 위치하며, 쇼와 63년 메구로에서 시작된 진한 미소 라멘을 대표 메뉴로 선보입니다. 돼지뼈와 닭 육수에 혼합 미소를 더하고 미카와야 제면의 굵은 꼬불면과 볶은 채소를 곁들여 푸짐한 양을 자랑합니다.",
+    "intro_en": "Located near the Southeast Exit of Shinjuku Station, \"Manbaken Shinjuku South Exit\" specializes in rich miso ramen originating from Meguro in Showa 63 (1988). Combining a pork-and-chicken broth with a proprietary miso blend, it features Mikawaya Seimen thick curly noodles and stir-fried vegetables for a hearty bowl.",
+    "history_status": ""
+  },
+  "misoya-hachiro-shoten-shinjuku": {
+    "intro_zh": "「味噌屋 八郎商店 新宿店」由神奈川名店「なんつッ亭」打造，主打浓厚咸口味噌拉面与黑麻油的组合，面条口感筋道且支持免费加大面量。",
+    "intro_ja": "「味噌屋 八郎商店 新宿店」は神奈川の名店「なんつッ亭」が手掛ける店舗で、濃厚で塩気の効いた味噌ラーメンと黒マー油の組み合わせが特徴。コシのある麺は大盛り無料に対応しています。",
+    "intro_zh_tw": "「味噌屋 八郎商店 新宿店」由神奈川名店「なんつッ亭」打造，主打濃厚鹹口味噌拉麵與黑麻油的組合，麵條口感勁道且支援免費加大麵量。",
+    "intro_ko": "'미소야 하치로 쇼텐 신주쿠점'은 카나가와의 유명 라멘 전문점 '난츠테이'가 선보이는 매장으로, 진하고 짭짤한 미소 라멘과 흑마유의 조합이 주를 이루며, 쫄깃한 면은 무료 곱빼기를 지원합니다.",
+    "intro_en": "Misoya Hachiro Shoten Shinjuku is produced by the renowned Kanagawa shop Nantsuttei, highlighting a combination of rich, savory-salty miso ramen and black mayu (garlic oil), served with chewy noodles and free size upgrades.",
+    "history_status": ""
+  },
+  "sichuan-tantanmen-aun-yushima-honten": {
+    "intro_zh": "2007年创立于汤岛的知名担担面专卖店，主打自选辣度与麻度的正宗川味担担面及无汤担担面，芝麻醇厚且香料层次丰富。",
+    "intro_ja": "2007年に湯島で創業した実力派の担担麺専門店。辛さと痺れを自分好みにカスタマイズできる本格四川風担担麺やつゆ無し担担麺を看板にし、濃厚な胡麻と重層的なスパイスの風味が楽しめます。",
+    "intro_zh_tw": "2007年創立於湯島的知名擔擔麵專賣店，主打自選辣度與麻度的正宗川味擔擔麵及無湯擔擔麵，芝麻醇厚且香料層次豐富。",
+    "intro_ko": "2007년 유시마에서 창업한 유명 탄탄멘 전문점으로, 매운맛과 얼얼한 맛의 단계를 직접 조절할 수 있는 정통 사천식 탄탄멘 및 국물 없는 탄탄멘을 선보이며, 진한 참깨 향과 다채로운 향신료의 풍미를 자랑합니다.",
+    "intro_en": "Established in Yushima in 2007, this renowned specialty restaurant offers authentic Sichuan-style soup and soupless tantanmen with customizable levels of spice and numbing heat, distinguished by rich sesame depth and complex aromatics.",
+    "history_status": ""
+  },
+  "yunlinbo-akihabara": {
+    "intro_zh": "由神田知名四川料理「神田云林」打造的担担面与麻婆豆腐专门店。以慢熬老鸡高汤搭配自制辣油与全粒粉特制面，提供辣度与麻度分级调整，店内仅有10席吧台座。",
+    "intro_ja": "神田の名高い四川料理店「神田雲林」が手掛ける担担麺と麻婆豆腐の専門店。じっくり煮込んだ老鶏スープに自家製ラー油と全粒粉特製麺を合わせ、辛さと痺れのレベル調整が可能。店内はカウンター10席のみ。",
+    "intro_zh_tw": "由神田知名四川料理「神田雲林」打造的擔擔麵與麻婆豆腐專門店。以慢熬老雞高湯搭配自製辣油與全粒粉特製麵，提供辣度與麻度分級調整，店內僅有10席吧台座。",
+    "intro_ko": "간다의 유명 사천요리점 '간다 운린'이 선보이는 탄탄면 및 마파두부 전문점. 푹 끓여낸 노계 육수에 수제 고추기름과 통밀 특제면을 조합하였으며, 매운맛과 얼얼한 맛의 단계 조절이 가능하다. 매장 내부는 카운터 10석만 갖추고 있다.",
+    "intro_en": "A dandan noodles and mapo tofu specialty shop created by the renowned Kanda Sichuan restaurant 'Kanda Yunrin.' Featuring slow-simmered mature chicken broth paired with homemade chili oil and special whole-wheat noodles, it offers adjustable levels of spiciness and numbness, with just 10 counter seats.",
+    "history_status": ""
+  },
+  "shinamen-hashigo-honten": {
+    "intro_zh": "1964年创立的银座老牌拉面店，招牌为清爽微辛的担々面（だんだんめん）与酥脆炸猪排配料，附赠白饭，是深夜宵夜热门去处。",
+    "intro_ja": "1964年創業の銀座の老舗ラーメン店。すっきりとピリ辛な「だんだんめん（担々麺）」とサクサクの排骨（豚の唐揚げ）のトッピングが看板メニューで、無料のライスも付き、深夜の夜食スポットとしても人気を集めています。",
+    "intro_zh_tw": "1964年創立的銀座老牌拉麵店，招牌為清爽微辛的擔擔麵（だんだんめん）與酥脆炸豬排配料，附贈白飯，是深夜宵夜熱門去處。",
+    "intro_ko": "1964년 창업한 긴자의 노포 라멘 전문점. 깔끔하면서도 은은하게 매콤한 탄탄멘(だんだんめん)과 바삭한 파이코(돼지고기 튀김) 토핑이 대표 메뉴이며, 무료 공깃밥이 제공되어 심야 야식 명소로도 인기가 높습니다.",
+    "intro_en": "Established in 1964, this longstanding Ginza ramen shop is renowned for its refreshing, mildly spicy dan dan noodles (dandanmen) and crispy fried pork rib (paiko) topping, served with complimentary rice and popular as a late-night dining spot.",
+    "history_status": ""
+  },
+  "tantanmen-hozuki": {
+    "intro_zh": "中野站北口步行约7分钟的担担面专卖店，以多种风味的汤面和干拌面闻名。基本辣度分为普通到特辣四档，支持按喜好调整。",
+    "intro_ja": "中野駅北口から徒歩約7分の場所にある担々麺専門店。多彩な風味の汁あり・汁なし担々麺で知られ、辛さは普通から特辣までの4段階から好みに合わせて選べます。",
+    "intro_zh_tw": "中野站北口步行約7分鐘的擔擔麵專賣店，以多種風味的湯麵和乾拌麵聞名。基本辣度分為普通到特辣四檔，可依喜好調整。",
+    "intro_ko": "나카노역 북쪽 출구에서 도보 약 7분 거리에 위치한 탄탄멘 전문점으로, 다양한 풍미의 국물 탄탄멘과 비빔 탄탄멘으로 유명합니다. 기본 맵기는 보통부터 특라(特辣)까지 4단계로 나뉘며 취향에 맞게 조절할 수 있습니다.",
+    "intro_en": "A dandan noodles specialty shop located about a 7-minute walk from the North Exit of Nakano Station, known for its wide variety of soup-based and brothless noodles. The basic spice level ranges across four tiers from regular to extra spicy, customizable to personal preference.",
+    "history_status": ""
+  },
+  "seito-shoso-tantanmen-tsujita": {
+    "intro_zh": "沾面名店 Tsujita 打造的担担面专营店，坐落于神田小川町。店内主打浓郁醇厚的“正宗式”与麻辣鲜明的“成都式”，各自均提供有汤与无汤版本。",
+    "intro_ja": "つけ麺の名店「つじ田」が手掛ける担々麺専門店で、神田小川町に位置する。濃厚でまろやかな「正宗式」と、麻辣が際立つ「成都式」を主軸とし、それぞれに汁あり・汁なしの両方を用意している。",
+    "intro_zh_tw": "沾麵名店 Tsujita 打造的擔擔麵專營店，坐落於神田小川町。店內主打濃郁醇厚的「正宗式」與麻辣鮮明的「成都式」，各自均提供有湯與無湯版本。",
+    "intro_ko": "츠케멘의 명가 Tsujita가 선보이는 탄탄멘 전문점으로, 간다 오가와마치에 자리잡고 있다. 깊고 진한 '정종식(正宗式)'과 마라의 자극이 돋보이는 '청두식(成都式)'을 메인으로 내세우며, 두 종류 모두 국물 있는 버전과 비빔 버전을 제공한다.",
+    "intro_en": "A tantanmen specialty shop created by renowned tsukemen brand Tsujita, located in Kanda Ogawamachi. It features the rich and mellow 'Seito-style' and the sharply numbing-spicy 'Shoso-style,' both offered in soup and soupless versions.",
+    "history_status": ""
+  },
+  "soryu-togyokudo-roppongi": {
+    "intro_zh": "位于六本木的担担面专门店，隶属际集团（Kiwagroup），以满碗辣椒花椒的刺激感与大饺子著称，营业至深夜。",
+    "intro_ja": "際コーポレーション（Kiwagroup）系列の六本木にある担々麺専門店。器いっぱいの唐辛子と花椒による刺激と大餃子で知られ、深夜まで営業している。",
+    "intro_zh_tw": "位於六本木的擔擔麵專門店，隸屬際集團（Kiwagroup），以滿碗辣椒花椒的刺激感與大餃子著稱，營業至深夜。",
+    "intro_ko": "롯폰기에 위치한 탄탄멘 전문점으로, 기와그룹(Kiwagroup) 산하에 속해 있으며 그릇을 가득 채운 고추와 화자오의 강렬한 자극 및 큼직한 교자로 잘 알려져 있고 심야까지 영업한다.",
+    "intro_en": "A dandan noodle specialty shop in Roppongi under Kiwagroup, known for its late-night hours, giant gyoza, and the intense sensation of chili peppers and Sichuan peppercorns filling the bowl.",
+    "history_status": ""
+  },
+  "kingken-tokyo": {
+    "intro_zh": "广岛发祥的无汤担担面专卖店，落户于东京芝公园一带。以当天现磨花椒带来的鲜明香麻感与特制酱汁中细面为特色，上桌后需充分搅拌享用。",
+    "intro_ja": "広島発祥の汁なし担担麺専門店で、東京・芝公園エリアに店を構える。当日に挽いた花椒ならではの鮮烈な痺れと香り、そして特製ダレが絡む中細麺が特徴で、着丼後はしっかりとかき混ぜて味わう。",
+    "intro_zh_tw": "廣島發祥的無湯擔擔麵專賣店，坐落於東京芝公園一帶。以當天現磨花椒帶來的鮮明香麻感與特製醬汁中細麵為特色，上桌後需充分攪拌享用。",
+    "intro_ko": "히로시마에서 발상한 국물 없는 탄탄멘 전문점으로, 도쿄 시바코엔 일대에 자리 잡고 있다. 당일 갓 간 화자오의 선명한 얼얼한 향미와 특제 소스가 어우러지는 중간 굵기 가는 면이 특징이며, 서빙 후 충분히 비벼서 즐겨야 한다.",
+    "intro_en": "A Hiroshima-originated soupless tantanmen specialty shop located in the Shiba Park area of Tokyo. It is characterized by the vivid aroma and numbing sensation of freshly ground huajiao (Sichuan pepper) of the day and medium-thin noodles in a special sauce, meant to be thoroughly mixed before eating.",
+    "history_status": ""
+  },
+  "chugoku-ramen-yoshu-shonin-meguro-honten": {
+    "intro_zh": "中国ラーメン 扬州商人 目黒本店位于目黑区，主打中式风味拉面。店内的酸辣汤面与担担面人气颇高，点单时通常可按喜好选择细面或粗面等不同面条。",
+    "intro_ja": "目黒区に位置する「中国ラーメン 揚州商人 目黒本店」は、中国風ラーメンを主力とする店舗です。店内ではスーラータンメンやタンタンメンの人気が高く、注文時には通常、好みに応じて細麺や太麺などの麺を選ぶことができます。",
+    "intro_zh_tw": "中國拉麵 揚州商人 目黑本店位於目黑區，主打中式風味拉麵。店內的酸辣湯麵與擔擔麵人氣頗高，點餐時通常可按喜好選擇細麵或粗麵等不同麵條。",
+    "intro_ko": "메구로구에 위치한 '중국라멘 요슈쇼닌 메구로 본점(中国ラーメン 揚州商人 目黒本店)'은 중국풍 라멘을 중심으로 선보이는 곳입니다. 매장 내에서는 산라탕면(수라탄멘)과 탄탄멘의 인기가 높으며, 주문 시 취향에 따라 얇은 면이나 굵은 면 등 다양한 면 종류를 선택할 수 있습니다.",
+    "intro_en": "Located in Meguro Ward, Chugoku Ramen Yoshu Shonin Meguro Honten specializes in Chinese-style ramen. The hot and sour soup noodles (su-ra-tanmen) and tantanmen are particularly popular, and diners can generally choose between thin or thick noodles according to their preference when ordering.",
+    "history_status": ""
+  },
+  "t-s-tantan-tokyo-station-keiyo-street": {
+    "intro_zh": "位于JR东京站检票口内京叶Street的纯素拉面店，主打不含肉、鱼、蛋、奶等动物性原料的素食担担面。",
+    "intro_ja": "JR東京駅の改札内・京葉ストリートに位置するヴィーガンラーメン店。肉、魚、卵、乳製品などの動物性原料を使用しない素食担担麺を主軸としています。",
+    "intro_zh_tw": "位於JR東京站剪票口內京葉Street的純素拉麵店，主打不含肉、魚、蛋、奶等動物性原料的素食擔擔麵。",
+    "intro_ko": "JR 도쿄역 개찰구 안 게이요 스트리트에 위치한 비건 라멘 전문점으로, 고기, 생선, 계란, 유제품 등 동물성 원료를 사용하지 않는 비건 탄탄멘을 선보입니다.",
+    "intro_en": "A vegan ramen shop located inside the ticket gates of JR Tokyo Station in Keiyo Street, featuring vegetarian dandan noodles made without animal ingredients such as meat, fish, eggs, and dairy.",
+    "history_status": ""
+  },
+  "t-s-tantan-ikebukuro": {
+    "intro_zh": "位于JR池袋站检票口内的纯素拉面店，全菜单不使用肉类、海鲜、蛋与乳制品。主打浓郁醇厚的芝麻担担面，并提供蒟蒻面替换选项。",
+    "intro_ja": "JR池袋駅の改札内にあるヴィーガンラーメン店。全メニューで肉・魚介・卵・乳製品不使用。濃厚でまろやかなゴマ担々麺を看板メニューとし、こんにゃく麺への変更オプションも提供しています。",
+    "intro_zh_tw": "位於JR池袋站剪票口內的純素拉麵店，全菜單不使用肉類、海鮮、蛋與乳製品。主打濃郁醇厚的芝麻擔擔麵，並提供蒟蒻麵替換選項。",
+    "intro_ko": "JR 이케부쿠로역 개찰구 내에 위치한 비건 라멘 전문점으로, 전 메뉴에 육류, 해산물, 달걀, 유제품을 사용하지 않습니다. 진하고 부드러운 참깨 탄탄멘이 대표 메뉴이며, 곤약면 변경 옵션도 제공합니다.",
+    "intro_en": "A vegan ramen shop located inside the ticket gates of JR Ikebukuro Station, with a menu completely free of meat, seafood, eggs, and dairy. Known for its rich, creamy sesame tantanmen, with konjac noodles available as an option.",
+    "history_status": ""
+  },
+  "t-s-tantan-ecute-ueno": {
+    "intro_zh": "位于JR上野站改札内ecute 3楼的纯素拉面店，主打不含肉、鱼介、蛋及乳制品的植物性担担面与拉面，交通极为便利。",
+    "intro_ja": "JR上野駅改札内エキュート3階にあるヴィーガンラーメン店。肉、魚介、卵、乳製品不使用の植物性担々麺やラーメンを提供しており、アクセスも非常に便利です。",
+    "intro_zh_tw": "位於JR上野站剪票口內ecute 3樓的純素拉麵店，主打不含肉、海鮮、蛋及乳製品的植物性擔擔麵與拉麵，交通極為便利。",
+    "intro_ko": "JR 우에노역 개찰구 안 ecute 3층에 위치한 비건 라멘 전문점으로, 육류, 해산물, 달걀, 유제품을 사용하지 않은 식물성 탄탄멘과 라멘을 선보이며 접근성이 매우 뛰어납니다.",
+    "intro_en": "Located on the 3rd floor inside the JR Ueno Station ticket gates (ecute), this vegan ramen shop specializes in plant-based tantanmen and ramen made without meat, seafood, eggs, or dairy, offering exceptional convenience.",
+    "history_status": ""
+  },
+  "t-s-restaurant": {
+    "intro_zh": "位于自由之丘的纯素食餐厅，完全不使用肉类、海鲜、蛋及奶制品，以蔬菜与大豆蛋白制作咖喱、甜点等纯植物料理。",
+    "intro_ja": "自由が丘にあるヴィーガンレストラン。肉、魚介、卵、乳製品を一切使用せず、野菜や大豆ミートを用いたカレーやスイーツなどの完全植物性料理を提供しています。",
+    "intro_zh_tw": "位於自由之丘的純素食餐廳，完全不使用肉類、海鮮、蛋及奶製品，以蔬菜與大豆蛋白製作咖哩、甜點等純植物料理。",
+    "intro_ko": "지유가오카에 위치한 비건 레스토랑으로, 육류, 해산물, 달걀, 유제품을 일절 사용하지 않고 채소와 대두 단백질로 카레, 디저트 등 순수 식물성 요리를 선보입니다.",
+    "intro_en": "A vegan restaurant in Jiyugaoka that uses no meat, seafood, eggs, or dairy products, serving plant-based dishes such as curry and desserts made with vegetables and soy protein.",
+    "history_status": ""
+  },
+  "vegan-bistro-jangara": {
+    "intro_zh": "位于原宿站附近二楼的纯素餐厅，由九州Jangara拉面团队打造。主打纯植物重现的豚骨风味拉面，并供应大豆素肉料理与饺子等全素餐点。",
+    "intro_ja": "原宿駅近くのビル2階に位置する、「九州じゃんがら」グループが手掛けるヴィーガンレストラン。植物性原料のみで再現した豚骨風ラーメンを主力とし、大豆ミート料理や餃子などの完全菜食メニューを提供しています。",
+    "intro_zh_tw": "位於原宿站附近二樓的純素餐廳，由九州Jangara拉麵團隊打造。主打純植物重現的豚骨風味拉麵，並供應大豆素肉料理與餃子等全素餐點。",
+    "intro_ko": "하라주쿠역 부근 건물 2층에 위치한 비건 레스토랑으로, 규슈 장가라(九州Jangara) 라멘 팀이 선보인 곳입니다. 식물성 재료만으로 재현한 돈코츠 풍미의 라멘을 주력으로 하며, 콩고기 요리와 교자 등 완전 채식 메뉴를 제공합니다.",
+    "intro_en": "Located on the second floor near Harajuku Station, this vegan restaurant is created by the team behind Kyushu Jangara. It specializes in plant-based recreations of tonkotsu-style ramen, alongside soy meat dishes, gyoza, and other fully vegan fare.",
+    "history_status": ""
+  },
+  "vegan-ramen-uzu-tokyo": {
+    "intro_zh": "位于东京丰洲 teamLab Planets 园区内的纯素拉面店，仅限持展馆门票入场者用餐。主打无动物成分的特制纯素味噌拉面与艺术用餐空间。",
+    "intro_ja": "東京・豊洲の teamLab Planets 敷地内にあるヴィーガンラーメン店。展示の入場チケット所持者のみ利用可能。動物性素材不使用の特製ヴィーガン味噌ラーメンと、アートな食空間が特徴。",
+    "intro_zh_tw": "位於東京豐洲 teamLab Planets 園區內的純素拉麵店，僅限持展館門票入場者用餐。主打無動物成分的特製純素味噌拉麵與藝術用餐空間。",
+    "intro_ko": "도쿄 도요스의 teamLab Planets 부지 내에 위치한 비건 라멘 전문점으로, 전시 티켓 소지자만 이용 가능합니다. 동물성 식재료를 배제한 특제 비건 미소라멘과 예술적인 식사 공간을 선보입니다.",
+    "intro_en": "A vegan ramen shop located within teamLab Planets in Toyosu, Tokyo, accessible only to exhibition ticket holders. It features an animal-free signature vegan miso ramen and an artistic dining space.",
+    "history_status": ""
+  },
+  "soranoiro-nippon": {
+    "intro_zh": "位于东京站一番街拉面街，以全蔬菜制作的“ベジソバ”与淡丽地鸡酱油拉面见长，提供素食选择且交通便利。",
+    "intro_ja": "東京駅一番街のラーメンストリートに位置し、すべて野菜で作られた「ベジソバ」や淡麗地鶏醤油ラーメンが特徴。ベジタリアン向けの選択肢も備え、アクセスも便利です。",
+    "intro_zh_tw": "位於東京站一番街拉麵街，以全蔬菜製作的「ベジソバ」與淡麗地雞醬油拉麵見長，提供素食選擇且交通便利。",
+    "intro_ko": "도쿄역 이치반가이 라멘 스트리트에 위치하며, 모든 재료를 채소로 만든 '베지소바(ベジソバ)'와 담려(탄레이) 지닭 소유라멘이 특징으로, 채식 옵션을 제공하며 접근성이 좋습니다.",
+    "intro_en": "Located on Tokyo Ramen Street inside Tokyo Station First Avenue, known for its all-vegetable 'veggie soba' and light jidori chicken shoyu ramen, offering vegetarian options and convenient access.",
+    "history_status": ""
+  },
+  "shinjuku-gyoen-ramen-ouka": {
+    "intro_zh": "位于新宿御苑前的清真与素食友好拉面店。招牌以真鲷高汤搭配番茄与酱油汁，附带米饭可做鲷鱼茶泡饭，吸引大量国际食客。",
+    "intro_ja": "新宿御苑前にあるハラール・ヴィーガン対応のラーメン店。真鯛出汁にトマトと醤油ダレを合わせた看板メニューは、ご飯が付いて鯛茶漬けとしても楽しめ、多くの外国人客を惹きつけている。",
+    "intro_zh_tw": "位於新宿御苑前的清真與素食友善拉麵店。招牌以真鯛高湯搭配番茄與醬油汁，附帶米飯可做鯛魚茶泡飯，吸引大量國際食客。",
+    "intro_ko": "신주쿠교엔마에에 위치한 할랄 및 비건 친화 라멘 전문점. 참돔 육수에 토마토와 간장 소스를 곁들인 대표 메뉴는 밥이 함께 제공되어 도미 오차즈케로도 즐길 수 있어 수많은 외국인 손님을 끌어모으고 있다.",
+    "intro_en": "A Halal- and vegan-friendly ramen shop located in front of Shinjuku Gyoen. Its signature bowl pairs a red sea bream broth with tomatoes and soy sauce tare, and comes with rice to make sea bream chazuke, drawing many international diners.",
+    "history_status": ""
+  },
+  "ramen-jiro-mita-honten": {
+    "intro_zh": "拉面二郎的总本店，自1968年开创以来成为二郎风潮的发源地。以份量庞大的粗面、豚骨酱油汤底与厚切叉烧著称，点单包含独特的免费配料定制规则。",
+    "intro_ja": "ラーメン二郎の総本店。1968年の創業以来、二郎系ムーブメントの発祥の地となっています。圧倒的なボリュームの太麺、豚骨醤油スープ、そして厚切りチャーシューで知られ、注文時には独自の無料トッピング調整ルールが存在します。",
+    "intro_zh_tw": "拉麵二郎的總本店，自1968年開創以來成為二郎風潮的發源地。以份量龐大的粗麵、豚骨醬油湯底與厚切叉燒著稱，點單包含獨特的免費配料客製規則。",
+    "intro_ko": "라멘 지로의 총본점으로, 1968년 창업 이래 지로계 열풍의 발상지가 되었습니다. 엄청난 양의 굵은 면, 돈코츠 소유 국물, 두툼한 차슈로 유명하며, 주문 시 독특한 무료 토핑 커스텀 규칙이 있습니다.",
+    "intro_en": "The flagship headquarters of Ramen Jiro and the birthplace of the Jiro movement since its founding in 1968. It is renowned for massive portions of thick noodles, tonkotsu-shoyu broth, thick-cut chashu, and a unique system of free topping customizations.",
+    "history_status": ""
+  },
+  "ramen-jiro-meguro": {
+    "intro_zh": "拉面二郎目黑店被爱好者昵称为“Meguji”，以少乳化的清亮酱油猪骨汤底、较紧凑的分量及无汤匙的直接端碗风格闻名。",
+    "intro_ja": "ラーメン二郎 目黒店は愛好家から「メグジ」の愛称で親しまれ、乳化の少ない澄んだ醤油豚骨スープ、比較的小ぶりなボリューム、そしてレンゲを使わず丼を持って直接飲むスタイルで知られています。",
+    "intro_zh_tw": "拉麵二郎目黑店被愛好者暱稱為「Meguji」，以少乳化的清澈醬油豚骨湯底、較緊湊的份量及無湯匙直接端碗飲用的風格聞名。",
+    "intro_ko": "라멘 지로 메구로점은 마니아들에게 '메구지'라는 애칭으로 불리며, 유화가 적은 맑은 간장 돈골 육수, 비교적 아담한 양, 그리고 렌게(숟가락) 없이 그릇째 마시는 스타일로 잘 알려져 있습니다.",
+    "intro_en": "Ramen Jiro Meguro, affectionately known by fans as \"Meguji,\" is renowned for its lightly emulsified, clear shoyu-tonkotsu broth, comparatively compact portions, and a ladle-free style where soup is sipped directly from the bowl.",
+    "history_status": ""
+  },
+  "ramen-jiro-kanda-jimbocho": {
+    "intro_zh": "位于东京神保町的直系拉面二郎，以直系中名列前茅的巨大分量和极长候位时间闻名。面量极大，初次到访建议点半份或减量。",
+    "intro_ja": "東京・神保町に位置する直系のラーメン二郎。直系の中でも屈指の大ボリュームと非常に長い待ち時間で知られる。麺量が極めて多いため、初訪問時は麺半分や麺少なめでの注文が推奨される。",
+    "intro_zh_tw": "位於東京神保町的直系拉麵二郎，以直系中名列前茅的巨大份量和極長候位時間聞名。麵量極大，初次造訪建議點半份或減量。",
+    "intro_ko": "도쿄 진보초에 위치한 직계 라멘 지로로, 직계 중에서도 손꼽히는 거대한 양과 극도로 긴 대기 시간으로 유명하다. 면의 양이 매우 많아 첫 방문 시 면 반 혹은 양 줄임을 주문하는 것을 권장한다.",
+    "intro_en": "A directly affiliated Ramen Jiro branch located in Jimbocho, Tokyo, renowned for having some of the most massive portions among direct shops and exceptionally long wait times. Due to the enormous noodle volume, first-time visitors are advised to order half or reduced noodles.",
+    "history_status": ""
+  },
+  "ramen-jiro-hibarigaoka-ekimae": {
+    "intro_zh": "位于西东京市云雀之丘站附近的直系拉面二郎分店，被爱好者称为“Hibaji”。以浓郁的超乳化豚骨酱油汤底和高耸蔬菜塔闻名。",
+    "intro_ja": "西東京市のひばりヶ丘駅近くに位置するラーメン二郎直系店で、ファンから「ヒバジ」の愛称で親しまれています。濃厚な超乳化豚骨醤油スープと高く盛られたヤサイタワーで知られています。",
+    "intro_zh_tw": "位於西東京市雲雀之丘站附近的直系拉麵二郎分店，被愛好者稱為「Hibaji」。以濃郁的超乳化豚骨醬油湯底與高聳蔬菜塔聞名。",
+    "intro_ko": "니시토쿄시 히바리가오카역 인근에 위치한 직계 라멘 지로 지점으로, 팬들 사이에서 '히바지'라는 애칭으로 불립니다. 진한 초유화 돈골 간장 육수와 높이 쌓아 올린 야채 타워로 유명합니다.",
+    "intro_en": "A direct branch of Ramen Jiro located near Hibarigaoka Station in Nishi-Tokyo, affectionately known by fans as 'Hibaji.' It is famous for its rich, ultra-emulsified tonkotsu-shoyu broth and towering vegetable mound.",
+    "history_status": ""
+  },
+  "ramen-jiro-kabukicho": {
+    "intro_zh": "位于新宿大久保公园旁的拉面二郎直系店。营业至深夜且气氛相对亲切，提供招牌豚骨酱油拉面与直系中少见的沾面，适合初次体验二郎的新手。",
+    "intro_ja": "新宿大久保公園の隣に位置するラーメン二郎直系店。深夜まで営業しており比較的親しみやすい雰囲気で、看板メニューの豚骨醤油ラーメンや直系では珍しいつけ麺を提供しており、二郎初心者にも適しています。",
+    "intro_zh_tw": "位於新宿大久保公園旁的拉麵二郎直系店。營業至深夜且氣氛相對親切，提供招牌豚骨醬油拉麵與直系中少見的沾麵，適合初次體驗二郎的新手。",
+    "intro_ko": "신주쿠 오쿠보 공원 옆에 위치한 라멘 지로 직계점. 심야까지 영업하며 비교적 친절한 분위기로, 대표 메뉴인 돈코츠 소유 라멘과 직계점에서 흔치 않은 쓰케멘을 제공하여 지로 초심자에게도 적합합니다.",
+    "intro_en": "A directly affiliated Ramen Jiro branch located next to Shinjuku's Okubo Park. Open late into the night with a relatively welcoming atmosphere, it serves signature tonkotsu shoyu ramen along with tsukemen—a rarity among direct Jiro branches—making it suitable for beginners.",
+    "history_status": ""
+  },
+  "ramen-jiro-shinjuku-otakibashi-dori": {
+    "intro_zh": "位于新宿小泷桥通的拉面二郎直系店。店内提供微乳化豚骨酱油拉面与极粗平打面，点单时可选择块状背脂，环境包含吧台与桌席，对新手相对友好。",
+    "intro_ja": "新宿小滝橋通りに位置するラーメン二郎の直系店。微乳化豚骨醤油スープと極太平打ち麺を提供し、注文時には固まりアブラも選択可能。カウンター席に加えテーブル席も備え、初心者にも比較的利用しやすい環境となっています。",
+    "intro_zh_tw": "位於新宿小瀧橋通的拉麵二郎直系店。店內提供微乳化豚骨醬油拉麵與極粗平打麵，點單時可選擇塊狀背脂，環境包含吧台與桌席，對新手相對友善。",
+    "intro_ko": "신주쿠 오타키바시도리에 위치한 라멘 지로 직계점. 미유화 돈코츠 소유 라멘과 극태 평타면을 제공하며, 주문 시 덩어리 세아부라를 선택할 수 있습니다. 카운터석과 테이블석을 모두 갖추고 있어 초심자에게도 비교적 친숙한 환경입니다.",
+    "intro_en": "A direct branch of Ramen Jiro located on Shinjuku Otakibashi-dori. It serves lightly emulsified tonkotsu soy sauce ramen with extra-thick flat noodles and offers solid-chunk back fat options upon ordering, featuring both counter and table seating in a relatively beginner-friendly setting.",
+    "history_status": ""
+  },
+  "ramen-jiro-ikebukuro-higashiguchi": {
+    "intro_zh": "位于池袋站东口附近的直系拉面二郎，官方主打拉面与加量叉烧选项，食客评价其汤底偏重乳化且叉烧厚实，并支持减量。",
+    "intro_ja": "池袋駅東口近くに位置する直系のラーメン二郎。公式にはラーメンと豚増しオプションを主力としており、食客からはスープの乳化傾向が強めで豚（チャーシュー）が分厚く、麺少なめ等の減量にも対応していると評価されている。",
+    "intro_zh_tw": "位於池袋站東口附近的直系拉麵二郎，官方主打拉麵與加量叉燒選項，食客評價其湯底偏重乳化且叉燒厚實，並支援減量。",
+    "intro_ko": "이케부쿠로역 동쪽 출구 부근에 위치한 직계 라멘 지로. 공식 메뉴로는 라멘과 차슈 증량 옵션이 주력이며, 손님들 사이에서는 육수의 유화 정도가 짙고 차슈가 두툼하며 양 줄이기가 가능하다는 평가를 받고 있다.",
+    "intro_en": "A directly affiliated Ramen Jiro branch located near Ikebukuro Station's East Exit. Officially featuring standard ramen and extra pork options, diners review its broth as notably emulsified, with thick-cut pork slices and the option to request smaller portions.",
+    "history_status": ""
+  },
+  "ramen-jiro-kameido": {
+    "intro_zh": "位于江东区藏前桥通沿线的拉面二郎分店，主打非乳化酱油汤底与微卷平打粗面。店内不提供“マシマシ（加特多）”选项，店规明确。",
+    "intro_ja": "江東区の蔵前橋通り沿いに位置するラーメン二郎の店舗。非乳化の醤油スープと微ウェーブのかかった平打ち太麺が特徴。「マシマシ」には非対応で、独自のハウスルールが明確に定められている。",
+    "intro_zh_tw": "位於江東區藏前橋通沿線的拉麵二郎分店，主打非乳化醬油湯底與微捲平打粗麵。店內不提供「マシマシ（加特多）」選項，店規明確。",
+    "intro_ko": "고토구 구라마에바시도리 변에 위치한 라멘 지로 지점으로, 비유화 쇼유 육수와 약간의 웨이브가 있는 납작한 굵은 면을 선보인다. '마시마시(더 듬뿍)' 옵션은 제공하지 않으며 매장 규칙이 명확하다.",
+    "intro_en": "A Ramen Jiro branch along Kuramaebashi-dori in Koto Ward, featuring a non-emulsified shoyu broth and thick, flat, slightly wavy noodles. The shop has clear house rules and does not offer the \"mashimashi\" (extra-extra) topping option.",
+    "history_status": ""
+  },
+  "ramen-jiro-ogikubo": {
+    "intro_zh": "位于杉并区荻洼站南侧的拉面二郎直系分店。2016年由樱台店出身的店主接手重开，以微乳化且带甜味的浓厚豚骨酱油汤底为特色，支持电子支付。",
+    "intro_ja": "杉並区・荻窪駅南側に位置するラーメン二郎の直系店舗。2016年に桜台店出身の店主が引き継いでリニューアルオープンし、微乳化で甘みのある濃厚な豚骨醤油スープが特徴。キャッシュレス決済にも対応している。",
+    "intro_zh_tw": "位於杉並區荻窪站南側的拉麵二郎直系分店。2016年由櫻台店出身的店主接手重開，以微乳化且帶甜味的濃厚豚骨醬油湯底為特色，支援電子支付。",
+    "intro_ko": "스기나미구 오기쿠보역 남쪽에 위치한 라멘 지로 직계 지점. 2016년 사쿠라다이점 출신 점주가 인수하여 재오픈하였으며, 미유화되어 단맛이 도는 농후한 돈코츠 쇼유 수프가 특징이다. 전자결제를 지원한다.",
+    "intro_en": "A direct-line Ramen Jiro branch located south of Ogikubo Station in Suginami Ward. Reopened in 2016 under a head chef trained at the Sakuradai branch, it features a slightly emulsified, subtly sweet, and rich pork bone-soy sauce broth, and accepts electronic payments.",
+    "history_status": ""
+  },
+  "ramen-jiro-shinagawa": {
+    "intro_zh": "拉面二郎品川店位于北品川，店内设10个吧台席，以分量扎实的平打粗面、微乳化咸甜猪骨酱油汤底和大量蔬菜著称。",
+    "intro_ja": "ラーメン二郎 品川店は北品川に位置し、カウンター10席を備え、食べ応えのある平打ち太麺、微乳化の甘辛い豚骨醤油スープ、そして山盛りの野菜で知られています。",
+    "intro_zh_tw": "拉麵二郎品川店位於北品川，店內設有10個吧檯席，以份量扎實的平打粗麵、微乳化鹹甜豬骨醬油湯底與大量蔬菜著稱。",
+    "intro_ko": "라멘 지로 시나가와점은 기타시나가와에 위치하며, 카운터 10석을 갖추고 묵직한 볼륨감의 납작하고 굵은 면(평타면), 미유화된 단짠 돼지뼈 간장 육수, 푸짐한 채소로 유명합니다.",
+    "intro_en": "Located in Kita-Shinagawa, Ramen Jiro Shinagawa features a 10-seat counter and is known for its substantial flat, thick noodles, slightly emulsified sweet-and-savory tonkotsu-shoyu broth, and generous portions of vegetables.",
+    "history_status": ""
+  },
+  "ramen-jiro-sakuradai-ekimae": {
+    "intro_zh": "位于东京练马区樱台站旁的拉面二郎直系分店，以适度乳化的浓郁猪骨酱油汤底和厚切叉烧著称，份量充足，常吸引排队人潮。",
+    "intro_ja": "東京・練馬区の桜台駅近くにあるラーメン二郎の直系店舗。適度に乳化した濃厚な豚骨醤油スープと厚切りチャーシューで知られ、ボリューム満点で常に行列ができています。",
+    "intro_zh_tw": "位於東京練馬區櫻台站旁的拉麵二郎直系分店，以適度乳化的濃郁豬骨醬油湯底和厚切叉燒著稱，份量充足，常吸引排隊人潮。",
+    "intro_ko": "도쿄 네리마구 사쿠라다이역 인근에 위치한 라멘 지로 직계 매장으로, 적당히 유화된 진한 돈골 소유 스프와 두툼한 차슈로 유명하며 양이 푸짐해 늘 대기 줄이 이어집니다.",
+    "intro_en": "A direct branch of Ramen Jiro located near Sakuradai Station in Nerima, Tokyo, known for its moderately emulsified rich tonkotsu-shoyu broth, thick-cut chashu pork, and generous portions that frequently draw queues.",
+    "history_status": ""
+  },
+  "ramen-jiro-nishidai-ekimae": {
+    "intro_zh": "位于东京都板桥区的拉面二郎直系分店，地处高架桥下。以扎实的微乳化或非乳化猪骨酱油汤底、厚切叉烧与扁平粗面著称，提供带烤海苔的汁干捞面。",
+    "intro_ja": "東京都板橋区の高架下に位置するラーメン二郎直系店。しっかりとした微乳化または非乳化の豚骨醤油スープ、厚切りチャーシュー、平打ち太麺で知られ、焼き海苔が付く「汁なし」も提供している。",
+    "intro_zh_tw": "位於東京都板橋區的拉麵二郎直系分店，地處高架橋下。以扎實的微乳化或非乳化豬骨醬油湯底、厚切叉燒與扁平粗麵著稱，提供附烤海苔的汁乾撈麵（汁なし）。",
+    "intro_ko": "도쿄도 이타바시구 고가 아래에 위치한 라멘 지로 직계 지점. 묵직한 미유화 또는 비유화 돈골 간장 육수, 두툼한 차슈, 납작한 굵은 면으로 유명하며, 구운 김이 곁들여지는 국물 없는 라멘(시루나시)도 제공한다.",
+    "intro_en": "A directly affiliated Ramen Jiro branch situated beneath an elevated railway in Itabashi Ward, Tokyo. It is noted for its solid micro-emulsified or non-emulsified pork bone soy sauce broth, thick-cut chashu, and flat thick noodles, and also serves a brothless ramen (shirunashi) with toasted nori.",
+    "history_status": ""
+  },
+  "ramen-jiro-sengawa": {
+    "intro_zh": "位于东京都调布市仙川町的拉面二郎直系分店。提供粗面、叉烧与大量蔬菜搭配的厚重汤底，店内不设汤匙，食客直接端碗饮汤。",
+    "intro_ja": "東京都調布市仙川町に位置するラーメン二郎の直系店舗。太麺、チャーシュー、たっぷりの野菜を合わせた重厚なスープを提供しており、店内にはレンゲがなく、丼から直接スープを飲むスタイルをとる。",
+    "intro_zh_tw": "位於東京都調布市仙川町的拉麵二郎直系分店。提供粗麵、叉燒與大量蔬菜搭配的厚重湯底，店內不設湯匙，食客直接端碗飲湯。",
+    "intro_ko": "도쿄도 조후시 센가와초에 위치한 라멘 지로 직계 지점. 두꺼운 면, 차슈, 푸짐한 야채를 곁들인 묵직한 육수를 제공하며, 매장 내에 렌게(숟가락)가 없어 손님이 그릇째 들고 국물을 마신다.",
+    "intro_en": "A directly operated Ramen Jiro branch located in Sengawacho, Chofu, Tokyo. It serves heavy broth paired with thick noodles, chashu pork, and generous vegetables; with no spoons provided, guests drink broth directly from the bowl.",
+    "history_status": ""
+  },
+  "ramen-jiro-koiwa": {
+    "intro_zh": "位于JR小岩站附近的拉面二郎分店，以酱油感鲜明的非乳化汤头为特色。店内仅有11个吧台位，主营平日白天时段，到访门槛较高。",
+    "intro_ja": "JR小岩駅近くに位置するラーメン二郎の直系店。醤油感が際立つ非乳化スープを特徴とする。店内はカウンター11席のみで、主に平日の昼間を中心に営業しており、訪問の難易度は比較的高めである。",
+    "intro_zh_tw": "位於JR小岩站附近的拉麵二郎分店，以醬油感鮮明的非乳化湯頭為特色。店內僅有11個吧台座，主營平日白天時段，到訪門檻較高。",
+    "intro_ko": "JR 코이와역 부근에 위치한 라멘 지로 지점으로, 간장 풍미가 뚜렷한 비유화 스프가 특징이다. 매장 내 좌석은 카운터 11석뿐이며 평일 낮 시간대를 중심으로 영업하여 방문 문턱이 비교적 높다.",
+    "intro_en": "A Ramen Jiro branch located near JR Koiwa Station, distinguished by its non-emulsified soup with a pronounced soy sauce profile. With only 11 counter seats and operating primarily during weekday daytime hours, it presents a relatively high barrier to visit.",
+    "history_status": ""
+  },
+  "ramen-jiro-hachioji-yaenkaido-2": {
+    "intro_zh": "位于京王堀之内的拉面二郎分店，以浓郁乳化豚骨汤头、极具份量的自家制粗面和厚切叉烧著称，排队前需先购买食券。",
+    "intro_ja": "京王堀之内に位置するラーメン二郎の直系店。濃厚な乳化豚骨スープ、圧倒的なボリュームを誇る自家製極太麺、厚切りチャーシューで知られ、並ぶ前に食券を購入するルールとなっている。",
+    "intro_zh_tw": "位於京王堀之內的拉麵二郎分店，以濃郁乳化豚骨湯頭、極具份量的自家製粗麵和厚切叉燒著稱，排隊前需先購買食券。",
+    "intro_ko": "게이오호리노우치에 위치한 라멘 지로 직계점으로, 진한 유화 돈골 육수, 압도적인 양의 자가제 극태면, 두툼한 차슈로 유명하며 줄을 서기 전 식권을 먼저 구매해야 한다.",
+    "intro_en": "A Ramen Jiro branch in Keio-Horinouchi renowned for its rich emulsified pork broth, massive portions of thick homemade noodles, and thick-cut chashu; customers must purchase meal tickets before queuing.",
+    "history_status": ""
+  },
+  "ramen-jiro-tachikawa": {
+    "intro_zh": "立川的直系拉面二郎，历经长期休业后于2023年换由环七一之江店出身的新店主重新开业。主打微乳化汤底与平打粗面，不可加硬且不提供マシマシ。",
+    "intro_ja": "立川にある直系ラーメン二郎。長期休業を経て、2023年に環七一之江店出身の新店主のもとで再オープンしました。微乳化スープと平打ち太麺が特徴で、麺カタメ不可、「マシマシ」の提供はありません。",
+    "intro_zh_tw": "立川的直系拉麵二郎，歷經長期休業後於2023年換由環七一之江店出身的新店主重新開業。主打微乳化湯底與平打粗麵，不可加硬且不提供マシマシ（特多）。",
+    "intro_ko": "다치카와의 직계 라멘 지로로, 장기 휴업을 거쳐 2023년 간나나이치노에점 출신의 새 점주와 함께 재개업했습니다. 미유화 수프와 납작한 굵은 면이 주를 이루며, 면 삶기 조절(카타메) 불가 및 마시마시(특대 증량)는 제공되지 않습니다.",
+    "intro_en": "A direct-line Ramen Jiro shop in Tachikawa, reopened in 2023 under a new owner originally from the Kannana-Ichinoe branch after an extended hiatus. It features a slightly emulsified broth and thick flat noodles, with no firm noodles (katame) or 'mashimashi' toppings available.",
+    "history_status": ""
+  },
+  "ramen-jiro-fuchu": {
+    "intro_zh": "ラーメン二郎 府中店开业于2001年，位于东京都府中市。店内仅在平日晚间营业，提供经典拉面、二郎少见的沾面以及温玉、芝士等配料。",
+    "intro_ja": "ラーメン二郎 府中店は2001年に開業し、東京都府中市に位置する。平日夜間のみ営業し、定番のラーメンや二郎直系店では珍しいつけ麺のほか、温泉玉子やチーズなどのトッピングを提供している。",
+    "intro_zh_tw": "ラーメン二郎 府中店開業於2001年，位於東京都府中市。店內僅在平日晚間營業，提供經典拉麵、二郎少見的沾麵以及溫泉蛋、起司等配料。",
+    "intro_ko": "라멘 지로 후추점(ラーメン二郎 府中店)은 2001년에 개업하여 도쿄도 후추시에 위치해 있다. 평일 야간에만 영업하며, 기본 라멘과 지로 계열에서 드문 츠케멘, 온천달걀 및 치즈 등의 토핑을 제공한다.",
+    "intro_en": "Ramen Jiro Fuchu opened in 2001 and is located in Fuchu, Tokyo. Operating exclusively on weekday evenings, the shop serves classic ramen, tsukemen (a rarity within the Jiro chain), and toppings such as onsen tamago (soft-boiled egg) and cheese.",
+    "history_status": ""
+  },
+  "ramen-jiro-senju-ohashi-ekimae": {
+    "intro_zh": "位于足立区千住大桥站旁的直系拉面二郎，以酱油感强烈的非乳化汤底与偏软面条为特色，并提供二郎体系中罕见的免费辣油加料。",
+    "intro_ja": "足立区の千住大橋駅至近に位置する直系のラーメン二郎。醤油感が強く際立つ非乳化スープと柔らかめの麺が特徴で、二郎直系店としては珍しい無料トッピングのラー油も提供しています。",
+    "intro_zh_tw": "位於足立區千住大橋站旁的直系拉麵二郎，以醬油感強烈的非乳化湯底與偏軟麵條為特色，並提供二郎體系中罕見的免費辣油加料。",
+    "intro_ko": "아다치구 센주오하시역 바로 옆에 위치한 직계 라멘 지로로, 간장 풍미가 강렬한 비유화 스프와 부드러운 면발이 특징이며, 지로 계열에서 흔치 않은 무료 고추기름 토핑을 제공합니다.",
+    "intro_en": "A direct-line Ramen Jiro branch located near Senju-Ohashi Station in Adachi Ward, noted for its sharply soy-forward non-emulsified broth, softer flat noodles, and the rare offering within the Jiro system of free chili oil toppings.",
+    "history_status": ""
+  },
+  "senrigan": {
+    "intro_zh": "千里眼是位于目黑区驹场（邻近东北泽站）的二郎风拉面名店，以浓郁乳化豚骨汤头、极具嚼劲的粗面与份量感十足的配料著称。",
+    "intro_ja": "千里眼は目黒区駒場（東北沢駅近く）に位置する二郎インスパイア系の名店で、濃厚な乳化豚骨スープ、強いコシを持つ太麺、そしてボリューム感あふれるトッピングで知られています。",
+    "intro_zh_tw": "千里眼是位於目黑區駒場（鄰近東北澤站）的二郎風拉麵名店，以濃郁乳化豚骨湯頭、極具嚼勁的粗麵與份量感十足的配料著稱。",
+    "intro_ko": "센리가안(千里眼)은 메구로구 고마바(히가시카타자와역 인근)에 위치한 지로 스타일 라멘 명점으로, 진한 유화 돈골 육수, 쫄깃한 식감의 굵은 면, 푸짐한 토핑으로 잘 알려져 있습니다.",
+    "intro_en": "Senrigan is a renowned Jiro-style ramen shop located in Komaba, Meguro Ward (near Higashi-Kitazawa Station), known for its rich emulsified tonkotsu broth, chewy thick noodles, and generously portioned toppings.",
+    "history_status": ""
+  },
+  "ramen-fujimaru-kamiya-honten": {
+    "intro_zh": "东京北区神谷的二郎系名店，以甜咸浓郁的微乳化重油汤底、自家制平打粗面、软烂蔬菜及调味猪背脂闻名。仅夜间营业且排队人潮众多。",
+    "intro_ja": "東京・北区神谷にある二郎系の名店。甘辛く濃厚な微乳化ヘビー油スープ、自家製平打ち極太麺、クタ野菜、味付け豚背脂で知られる。夜間営業のみで、行列が絶えない。",
+    "intro_zh_tw": "東京北區神谷的二郎系名店，以甜鹹濃郁的微乳化重油湯底、自家製平打粗麵、軟爛蔬菜及調味豬背脂聞名。僅夜間營業且排隊人潮眾多。",
+    "intro_ko": "도쿄 기타구 카미야에 위치한 지로계 유명 라멘집. 달고 짭짤하며 진한 미유화 헤비 오일 수프, 자가제 평타 굵은 면, 푹 익힌 야채 및 양념 돼지 등지방으로 잘 알려져 있다. 야간에만 영업하며 대기 줄이 길다.",
+    "intro_en": "A renowned Jiro-style shop in Kamiya, Kita Ward, Tokyo, famous for its sweet-and-savory, rich, lightly emulsified heavy-oil broth, homemade thick flat noodles, tender-boiled vegetables, and seasoned pork back fat. Open only at night with long queues.",
+    "history_status": ""
+  },
+  "ramen-riku-kamimachi-honten": {
+    "intro_zh": "位于世田谷区的知名二郎系拉面店。以带甜味的乳化豚骨酱油汤底、扁平粗面与厚切叉烧闻名，氛围相对亲切，但营业时间多变需提前确认。",
+    "intro_ja": "世田谷区にある有名な二郎系ラーメン店。甘みのある乳化豚骨醤油スープ、平打ちの太麺、厚切りチャーシューで知られ、比較的親しみやすい雰囲気を持つが、営業時間が変動しやすいため事前の確認が必要。",
+    "intro_zh_tw": "位於世田谷區的知名二郎系拉麵店。以帶甜味的乳化豚骨醬油湯底、扁平粗麵與厚切叉燒聞名，氛圍相對親切，但營業時間多變需提前確認。",
+    "intro_ko": "세타가야구에 위치한 유명 지로계 라멘 전문점. 단맛이 감도는 유화 돈코츠 쇼유 수프, 납작한 굵은 면, 두툼하게 썬 차슈로 유명하며, 비교적 친근한 분위기이지만 영업시간 변동이 잦아 사전 확인이 필요하다.",
+    "intro_en": "A well-known Jiro-style ramen shop located in Setagaya Ward. It is known for its sweet, emulsified tonkotsu-shoyu broth, flat thick noodles, and thick-cut chashu, with a relatively approachable atmosphere; however, operating hours vary frequently, so advance checking is required.",
+    "history_status": ""
+  },
+  "ramen-butayama-shibuya": {
+    "intro_zh": "位于涩谷 Sakura Stage 的二郎系拉面店，交通便利，营业至深夜2点，招牌为厚切叉烧与堆叠蔬菜。",
+    "intro_ja": "渋谷サクラステージに位置する二郎系ラーメン店。アクセスが良く、深夜2時まで営業しており、厚切りチャーシューと山盛りの野菜が名物。",
+    "intro_zh_tw": "位於澀谷 Sakura Stage 的二郎系拉麵店，交通便利，營業至深夜2點，招牌為厚切叉燒與堆疊蔬菜。",
+    "intro_ko": "시부야 사쿠라 스테이지에 위치한 지로계 라멘 전문점으로, 접근성이 뛰어나고 심야 2시까지 영업하며 두툼한 차슈와 수북한 채소가 시그니처입니다.",
+    "intro_en": "A Jiro-inspired ramen shop located in Shibuya Sakura Stage offering convenient access and late-night hours until 2:00 AM, known for thick-cut chashu and towering piles of vegetables.",
+    "history_status": ""
+  },
+  "ramen-hasumi-shinmachi-1-chome": {
+    "intro_zh": "位于世田谷区驹泽的二郎系名店，前身为“三驹店”。以极具嚼劲的超极粗硬面、浓郁酱油豚骨汤及大块炖猪肉著称，面量极大且门规严格。",
+    "intro_ja": "世田谷区駒沢に位置する二郎インスパイア系の名店で、前身は「さんこま店」。極めて噛みごたえのある超極太硬め麺、濃厚な醤油豚骨スープ、そして大ぶりな煮豚で知られ、麺量が非常に多く独自のルールが厳格に定められています。",
+    "intro_zh_tw": "位於世田谷區駒澤的二郎系名店，前身為「三駒店」。以極具嚼勁的超極粗硬麵、濃郁醬油豚骨湯及大塊燉豬肉著稱，麵量極大且店規嚴格。",
+    "intro_ko": "세타가야구 코마자와에 위치한 지로계 유명 라멘집으로, 전신은 '산코마점(三駒店)'입니다. 강한 식감의 초극태 단단한 면, 진한 쇼유 돈코츠 수프, 큼직한 삶은 돼지고기로 유명하며, 면의 양이 매우 많고 매장 규칙이 엄격합니다.",
+    "intro_en": "A renowned Jiro-inspired ramen shop located in Komazawa, Setagaya Ward, formerly known as 'Sankoma-ten.' It is known for its ultra-thick, firm noodles with intense chewiness, rich soy-sauce tonkotsu broth, and large chunks of stewed pork, featuring very large portions and strict house rules.",
+    "history_status": ""
+  },
+  "kaminari-tokyo-honmaru": {
+    "intro_zh": "位于JR东京站改札内的二郎风味拉面店，由知名拉面品牌“中华荞麦 とみ田”打造，以浓厚猪骨酱油汤底与自制粗面为特色。",
+    "intro_ja": "JR東京駅改札内に位置する二郎インスパイア系のラーメン店。有名店「中華蕎麦 とみ田」が手掛け、濃厚な豚骨醤油スープと自家製極太麺が特徴。",
+    "intro_zh_tw": "位於JR東京站剪票口內的二郎風格拉麵店，由知名拉麵品牌「中華蕎麥 とみ田」打造，以濃厚豬骨醬油湯底與自製粗麵為特色。",
+    "intro_ko": "JR 도쿄역 개찰구 내에 위치한 지로 스타일 라멘집. 유명 라멘 브랜드 '주카소바 토미타(中華蕎麦 とみ田)'가 기획하였으며, 진한 돈골 소유 스프와 자가제 극태면이 특징이다.",
+    "intro_en": "A Jiro-style ramen shop located inside the JR Tokyo Station ticket gates, produced by the renowned brand Chuka Soba Tomita and featuring a rich tonkotsu soy sauce broth with thick house-made noodles.",
+    "history_status": ""
+  },
+  "ramen-dai-horikiri": {
+    "intro_zh": "「らーめん 大 堀切店」位于东京葛饰区，邻近堀切菖蒲园站，是二郎风格连锁体系「らーめん 大」的发源店。店内主打份量充足的非乳化豚骨酱油拉面配粗面，并提供蔬菜增量等免费自选配料。",
+    "intro_ja": "「らーめん 大 堀切店」は東京・葛飾区に位置し、堀切菖蒲園駅の近くにある、二郎系チェーン「らーめん 大」の発祥店です。ボリューム満点の非乳化豚骨醤油ラーメンと太麺をメインに提供しており、野菜増量などの無料トッピングも用意されています。",
+    "intro_zh_tw": "「らーめん 大 堀切店」位於東京葛飾區，鄰近堀切菖蒲園站，是二郎風格連鎖體系「らーめん 大」的發源店。店內主打份量充足的非乳化豚骨醬油拉麵配粗麵，並提供蔬菜增量等免費自選配料。",
+    "intro_ko": "‘라멘 다이 호리키리점(らーめん 大 堀切店)’은 도쿄 가쓰시카구 호리키리쇼부엔역 인근에 위치한 지로 스타일 프랜차이즈 체인 ‘라멘 다이’의 발상점입니다. 푸짐한 양의 비유화 돈코츠 소유 라멘과 굵은 면을 주력으로 선보이며, 야채 증량 등 무료 토핑 선택지를 제공합니다.",
+    "intro_en": "\"Ramen Dai Horikiri\" is located in Katsushika Ward, Tokyo, near Horikiri-shobuen Station, and serves as the birthplace of the Jiro-style chain \"Ramen Dai.\" The shop specializes in hearty non-emulsified tonkotsu shoyu ramen served with thick noodles, offering free customizable toppings such as extra vegetables.",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-musashiya-nakano-honten": {
+    "intro_zh": "位于新中野站旁的横滨家系名店武藏家总店，主打极浓厚的猪骨酱油汤底搭配酒井制面中粗面，并提供免费续添白饭。",
+    "intro_ja": "新中野駅近くに位置する横浜家系の名店「武蔵家」総本店。酒井製麺の中太麺を合わせた極めて濃厚な豚骨醤油スープを看板とし、無料のライスおかわり自由サービスも提供しています。",
+    "intro_zh_tw": "位於新中野站旁的橫濱家系名店武藏家總店，主打極濃厚的豬骨醬油湯底搭配酒井製麵中粗麵，並提供免費續添白飯。",
+    "intro_ko": "신나카노역 인근에 위치한 요코하마 이에케이 라멘의 명점 무사시야 총본점. 사카이 제면의 중간 굵기 면을 곁들인 극도로 진한 돈코츠 간장 육수를 선보이며, 밥 무료 리필을 제공합니다.",
+    "intro_en": "Located near Shin-Nakano Station, Yokohama Iekei Ramen Musashiya Nakano Honten is a renowned flagship shop featuring an ultra-rich tonkotsu-shoyu broth paired with medium-thick noodles from Sakai Seimen, complete with free rice refills.",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-musashiya-shin-nakano-honten": {
+    "intro_zh": "位于新中野站旁的武蔵家中野本店创立于1997年，是广为人知的横滨家系拉面老店。以长时间熬制的浓厚豚骨酱油汤底搭配酒井制面中粗面，并提供免费续添的白饭与桌边渍物配料。",
+    "intro_ja": "新中野駅至近に位置する「武蔵家 中野本店」は1997年創業、広く知られる横浜家系ラーメンの老舗です。長時間炊き出した濃厚な豚骨醤油スープに酒井製麺の中太麺を合わせ、無料でおかわり自由のライスと卓上漬物を提供しています。",
+    "intro_zh_tw": "位於新中野站旁的武藏家中野本店創立於1997年，是廣為人知的橫濱家系拉麵老店。以長時間熬煮的濃厚豚骨醬油湯底搭配酒井製麵中粗麵，並提供免費續添的白飯與桌邊漬物配料。",
+    "intro_ko": "신나카노역 바로 옆에 위치한 무사시야 나카노 본점은 1997년에 창업한 널리 알려진 요코하마 이에케이 라멘 노포입니다. 장시간 우려낸 농후한 돈골 소유 스프에 사카이 제면의 중태면을 조합하며, 무료 리필이 가능한 공깃밥과 테이블 위 절임류를 제공합니다.",
+    "intro_en": "Located right next to Shin-Nakano Station, Musashiya Nakano Honten was founded in 1997 and is a widely known Yokohama Iekei ramen institution. It pairs a rich tonkotsu shoyu broth simmered for hours with Sakai Seimen medium-thick noodles, accompanied by free refills of rice and tabletop pickles.",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-budoka-honten": {
+    "intro_zh": "武道家 本店位于新宿早稻田，创立于2006年，源自武藏家谱系。以每日大火熬煮大量猪骨的超浓稠汤底著称，搭配酒井制面中粗扁面与米饭，是当地学生街极具代表性的重口味家系拉面。",
+    "intro_ja": "新宿・早稲田に位置する「武道家 本店」は2006年創業、武蔵家の系譜を引く名店です。毎日強火で大量の豚骨を炊き上げる超濃厚スープが特徴で、酒井製麺の中太平打ち麺やライスとともに親しまれ、学生街を代表する力強い家系ラーメンとして知られています。",
+    "intro_zh_tw": "武道家 本店位於新宿早稻田，創立於2006年，源自武藏家譜系。以每日大火熬煮大量豬骨的超濃稠湯底著稱，搭配酒井製麵中粗扁麵與米飯，是當地學生街極具代表性的重口味家系拉麵。",
+    "intro_ko": "신주쿠 와세다에 위치한 부도카 본점(武道家 本店)은 2006년에 창업하여 무사시야(武蔵家) 계보를 잇는 곳입니다. 매일 강한 불로 대량의 돼지뼈를 끓여낸 초농후 육수가 특징이며, 사카이 제면의 중간 굵기 납작면 및 밥과 함께 즐기는 현지 학생가의 대표적인 묵직한 맛의 이에케 라멘입니다.",
+    "intro_en": "Located in Waseda, Shinjuku, Budoka Honten was founded in 2006 and traces its roots to the Musashiya lineage. Known for its ultra-rich broth boiled daily over high heat with massive amounts of pork bones, paired with Sakai Seimen medium-thick flat noodles and rice, it stands as an iconic heavy-flavor Iekei ramen shop in the local student quarter.",
+    "history_status": ""
+  },
+  "nidaime-budoka": {
+    "intro_zh": "早稻田家系名店“武道家”的2号店，主打以极浓豚骨为特色的重口味豚骨酱油拉面，搭配酒井制面中粗面，是中野站旁的深夜热店。",
+    "intro_ja": "早稲田の家系名店「武道家」の2号店。極めて濃厚な豚骨が特徴のパンチの効いた豚骨醤油ラーメンに酒井製麺の中太麺を合わせ、中野駅近くで深夜も賑わう人気店。",
+    "intro_zh_tw": "早稻田家系名店「武道家」的2號店，主打以極濃豚骨為特色的重口味豚骨醬油拉麵，搭配酒井製麵中粗麵，是中野站旁的深夜熱門店家。",
+    "intro_ko": "와세다의 이에케이 라멘 명점 '부도카'의 2호점으로, 극도로 진한 돈골이 돋보이는 묵직한 돈골소유 라멘과 사카이 제면의 중태면을 조합한 나카노역 근처의 심야 인기점.",
+    "intro_en": "The second location of Waseda's renowned Iekei shop 'Budoka,' serving punchy tonkotsu-shoyu ramen characterized by an intensely rich pork bone broth paired with medium-thick noodles from Sakai Seimen, making it a popular late-night spot near Nakano Station.",
+    "history_status": ""
+  },
+  "iekei-ramen-katsuraya": {
+    "intro_zh": "家系拉面桂家曾位于杉并区方南町，已于2017年10月闭店。其招牌为浓厚猪骨酱油汤底搭配酒井制面，风味由弟子店铺继承。",
+    "intro_ja": "杉並区方南町にあった家系ラーメン 桂家は、2017年10月に閉店しました。濃厚な豚骨醤油スープに酒井製麺の麺を合わせた一杯が看板で、その味わいは弟子の店舗へと受け継がれています。",
+    "intro_zh_tw": "家系拉麵桂家曾位於杉並區方南町，已於2017年10月閉店。其招牌為濃厚豬骨醬油湯底搭配酒井製麵，風味由弟子店鋪繼承。",
+    "intro_ko": "이에케 라멘 카츠라야는 과거 스기나미구 호난초에 위치했으나 2017년 10월 폐업했습니다. 진한 돈골 소유 스프와 사카이 제면의 조합이 간판 메뉴였으며, 그 맛은 제자들의 점포로 이어지고 있습니다.",
+    "intro_en": "Formerly located in Honancho, Suginami Ward, Iekei Ramen Katsuraya closed in October 2017. Its signature was a rich tonkotsu shoyu broth paired with Sakai Seimen noodles, a flavor continued by disciples' shops.",
+    "history_status": "closed"
+  },
+  "yokohama-ramen-samurai-shibuya": {
+    "intro_zh": "位于涩谷站附近的“横滨家系侍拉面 涩谷本店”，以浓厚猪骨酱油汤底搭配酒井制面中粗扁面闻名。店面紧邻涩谷Mark City，交通便捷。",
+    "intro_ja": "渋谷駅近くに位置する「横浜家系らーめん侍 渋谷本店」は、濃厚な豚骨醤油スープに酒井製麺の中太縮れ平打ち麺を合わせた一杯で知られています。渋谷マークシティに隣接し、アクセスの良さも特徴です。",
+    "intro_zh_tw": "位於澀谷站附近的「橫濱家系侍拉麵 澀谷本店」，以濃厚豬骨醬油湯底搭配酒井製麵中粗扁麵聞名。店面緊鄰澀谷Mark City，交通便捷。",
+    "intro_ko": "시부야역 근처에 위치한 '요코하마 이에케이 라멘 사무라이 시부야 본점'은 진한 돈골 소유 스프와 사카이 제면의 중간 굵기 납작한 면의 조합으로 유명합니다. 시부야 마크 시티와 바로 인접해 있어 접근성이 좋습니다.",
+    "intro_en": "Located near Shibuya Station, Yokohama Iekei Ramen Samurai Shibuya Main Branch is known for its rich pork bone and soy sauce broth paired with Sakai Seimen's medium-thick flat noodles. It is immediately adjacent to Shibuya Mark City, offering convenient access.",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-machidaya-shinjuku-south-exit": {
+    "intro_zh": "「町田家 新宿南口店」是2000年11月开业的横滨家系老铺，源自たかさご家谱系。汤底风格相对清爽平衡，搭配酒井制面中粗面与经典配料。",
+    "intro_ja": "「町田家 新宿南口店」は2000年11月に開業した、「たかさご家」系譜を汲む老舗の横浜家系ラーメン店です。スープは比較的あっさりとしたバランス型で、酒井製麺の中太麺や定番のトッピングと合わされています。",
+    "intro_zh_tw": "「町田家 新宿南口店」是2000年11月開業的橫濱家系老店，源自「たかさご家」譜系。湯頭風格相對清爽平衡，搭配酒井製麵中粗麵與經典配料。",
+    "intro_ko": "'마치다야 신주쿠 남쪽출구점(町田家 新宿南口店)'은 2000년 11월에 개업한 '다카사고야(たかさご家)' 계보의 유서 깊은 요코하마 이에케 라멘 전문점입니다. 비교적 깔끔하고 균형 잡힌 육수에 사카이 제면(酒井製麺)의 중굵기 면과 클래식한 토핑을 곁들입니다.",
+    "intro_en": "Machidaya Shinjuku South Exit, opened in November 2000, is a long-standing Yokohama Ie-kei ramen shop tracing its lineage to Takasagoya. It features a relatively clean and balanced soup paired with medium-thick noodles from Sakai Seimen and classic toppings.",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-taniseya": {
+    "intro_zh": "位于新桥的横滨家系拉面店，系谱源自新中野武藏家。汤底为浓郁豚骨酱油风味，配酒井制面中粗面，并全天提供免费米饭及多款调味小菜。",
+    "intro_ja": "新橋にある横浜家系ラーメン店。新中野武蔵家をルーツに持つ系譜。濃厚な豚骨醤油スープに酒井製麺の中太麺を合わせ、終日無料のライスと多彩な卓上調味料を提供する。",
+    "intro_zh_tw": "位於新橋的橫濱家系拉麵店，系譜源自新中野武藏家。湯底為濃郁豚骨醬油風味，配酒井製麵中粗麵，並全天提供免費米飯及多款調味小菜。",
+    "intro_ko": "신바시에 위치한 요코하마 이에케 라멘 전문점으로, 신나카노 무사시야에 뿌리를 두고 있다. 진한 돈코츠 쇼유 수프에 사카이 제면의 중태면을 사용하며, 종일 무료 밥과 다양한 양념을 제공한다.",
+    "intro_en": "A Yokohama Ie-kei ramen shop located in Shinbashi, tracing its lineage back to Shin-Nakano Musashiya. It pairs a rich tonkotsu-shoyu broth with Sakai Seimen medium-thick noodles, offering complimentary rice all day alongside various condiments.",
+    "history_status": ""
+  },
+  "odoya-chokkei-iekei-tokyo": {
+    "intro_zh": "位于外神田的“王道家”直系家系拉面店，以浓厚豚骨鸡油汤底、自制弹韧中粗面与烟熏叉烧闻名，常配米饭与丰富蒜泥调味享用。",
+    "intro_ja": "外神田に位置する「王道家」直系の家系ラーメン店。濃厚な豚骨鶏油スープ、自家製のもちもちとした中太麺、スモーキーなチャーシューで知られ、ご飯や多彩なニンニク調味料とともに楽しまれている。",
+    "intro_zh_tw": "位於外神田的「王道家」直系家系拉麵店，以濃厚豚骨雞油湯底、自製彈韌中粗麵與煙燻叉燒聞名，常配米飯與豐富蒜泥調味享用。",
+    "intro_ko": "소토칸다에 위치한 '오도야(王道家)' 직계 이에케 라멘 전문점으로, 진한 돈골 치유(닭기름) 육수, 자가제 탄력 있는 중태면, 훈제 차슈로 잘 알려져 있으며, 밥 및 다양한 마늘 양념과 곁들여 먹는 경우가 많다.",
+    "intro_en": "Located in Soto-Kanda, this direct-line Iekei ramen shop from \"Odoya\" is renowned for its rich tonkotsu broth with chiyu (chicken oil), springy house-made medium-thick noodles, and smoked chashu, often enjoyed with rice and an array of garlic condiments.",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-kidoya": {
+    "intro_zh": "坐落于中野区野方站附近的横滨家系拉面店，以极度浓厚的豚骨酱油汤底与酒井制面粗扁面著称，重口风格特别适合搭配米饭享用。",
+    "intro_ja": "中野区野方駅近くに位置する横浜家系ラーメン店。極めて濃厚な豚骨醤油スープと酒井製麺の平打ち太麺が特徴で、パンチのある味わいはライスとの相性も抜群です。",
+    "intro_zh_tw": "坐落於中野區野方站附近的橫濱家系拉麵店，以極度濃厚的豚骨醬油湯底與酒井製麵粗扁麵著稱，重口風格特別適合搭配米飯享用。",
+    "intro_ko": "나카노구 노가타역 인근에 위치한 요코하마 이에케 라멘 전문점으로, 극도로 농후한 돈코츠 쇼유 수프와 사카이 제면의 굵은 납작면으로 유명하며 강한 맛으로 밥과 곁들여 먹기 좋습니다.",
+    "intro_en": "A Yokohama Ie-kei ramen shop located near Nogata Station in Nakano Ward, known for its extremely rich tonkotsu shoyu broth and Sakai Seimen flat thick noodles, with a punchy profile that pairs exceptionally well with rice.",
+    "history_status": ""
+  },
+  "ramen-hiki": {
+    "intro_zh": "位于蒲田的「飞粋」是打破传统粗犷印象的家系拉面代表店。汤头以豚骨融合鸡汤炊煮，搭配酒井制麺特制短面，以细腻平衡著称。",
+    "intro_ja": "蒲田に位置する「飛粋」は、従来の無骨なイメージを覆す家系ラーメンの代表格です。豚骨に鶏ガラを合わせて炊き上げたスープに酒井製麺の特製短尺麺を合わせ、繊細なバランス感で知られています。",
+    "intro_zh_tw": "位於蒲田的「飛粋」是打破傳統粗獷印象的家系拉麵代表店。湯頭以豚骨融合雞湯炊煮，搭配酒井製麺特製短麵，以細膩平衡著稱。",
+    "intro_ko": "가마타에 위치한 '히키(飛粋)'는 기존의 투박한 이미지를 탈피한 이에케이 라멘의 대표적인 곳입니다. 돈골과 닭 육수를 조화롭게 우려낸 수프에 사카이 제면의 특제 짧은 면을 조합하여 섬세한 균형감으로 유명합니다.",
+    "intro_en": "Located in Kamata, Ramen Hiki is a representative Iekei ramen shop that breaks away from the traditionally rustic image. Featuring a soup brewed by blending pork bone and chicken broth paired with specially made short noodles from Sakai Seimen, it is celebrated for its delicate balance.",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-rasta-yoyogi": {
+    "intro_zh": "「Rasta 代代木店」源自横滨日吉的「极乐汁面 Rasta」，店主承袭世田谷「百面」体系，是代代木车站旁极具辨识度的家系流派拉面店。",
+    "intro_ja": "「らすた 代々木店」は横浜・日吉の「極楽汁麺 らすた」をルーツに持ち、店主は世田谷「百麺」の流れを汲む、代々木駅至近で高い知名度を誇る家系スタイルのラーメン店です。",
+    "intro_zh_tw": "「Rasta 代代木店」源自橫濱日吉的「極樂汁麵 Rasta」，店主承襲世田谷「百麵」體系，是代代木車站旁極具辨識度的家系流派拉麵店。",
+    "intro_ko": "'라스타 요요기점'은 요코하마 히요시의 '고쿠라쿠지루멘 라스타'에 뿌리를 두고 있으며, 점주는 세타가야의 '라멘' 계통을 이어받은 요요기역 인근의 개성 넘치는 이에케이 스타일 라멘 전문점입니다.",
+    "intro_en": "Originating from \"Gokuraku Shirumen Rasta\" in Hiyoshi, Yokohama, and with a lineage tracing back to \"Pāmen\" in Setagaya, Rasta Yoyogi is a distinct Iekei-style ramen shop located right near Yoyogi Station.",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-kizunaya-ikebukuro": {
+    "intro_zh": "皇纲家池袋店邻近池袋站西口，主打极浓郁的豚骨酱油家系拉面，以醇厚猪骨汤底、熏制叉烧与多样化白饭调味佐料为特色。",
+    "intro_ja": "池袋駅西口近くに位置する皇綱家池袋店は、極めて濃厚な豚骨醤油家系ラーメンを主力とし、コク深い豚骨スープ、燻製チャーシュー、そして多彩なご飯用調味料を特徴としています。",
+    "intro_zh_tw": "皇綱家池袋店鄰近池袋站西口，主打極濃郁的豚骨醬油家系拉麵，以醇厚豬骨湯底、燻製叉燒與多樣化白飯調味佐料為特色。",
+    "intro_ko": "이케부쿠로역 서쪽 출구 인근에 위치한 키즈나야(皇綱家) 이케부쿠로점은 극도로 진한 돈코츠 간장 이에케 라멘을 선보이며, 진한 돼지뼈 육수, 훈제 차슈, 다양한 밥용 양념이 특징입니다.",
+    "intro_en": "Located near the West Exit of Ikebukuro Station, Kizunaya Ikebukuro specializes in ultra-rich tonkotsu-shoyu Iekei ramen, featuring a full-bodied pork bone broth, smoked chashu, and a variety of rice condiments.",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-kichijoji-musashiya": {
+    "intro_zh": "吉祥寺的老牌横滨家系拉面店，以醇厚且适口的豚骨酱油汤头著称，搭配家系经典配料，并提供独具特色的飞鱼干盐味拉面。",
+    "intro_ja": "吉祥寺の老舗横浜家系ラーメン店。まろやかで食べやすい豚骨醤油スープが特徴で、家系の王道トッピングに加え、個性的なあご塩ラーメンも提供しています。",
+    "intro_zh_tw": "吉祥寺的老牌橫濱家系拉麵店，以醇厚且適口的豚骨醬油湯頭著稱，搭配家系經典配料，並提供獨具特色的飛魚乾鹽味拉麵。",
+    "intro_ko": "키치죠지의 유서 깊은 요코하마 이에케이 라멘 전문점으로, 진하면서도 부담 없는 돈코츠 소유 수프와 이에케이 클래식 고명, 특색 있는 아고시오(날치 소금) 라멘을 선보입니다.",
+    "intro_en": "A long-established Yokohama Iekei ramen shop in Kichijoji, known for its rich yet approachable tonkotsu-shoyu broth, classic Iekei toppings, and a distinctive flying fish salt ramen.",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-dokutsuya": {
+    "intro_zh": "「洞くつ家」是吉祥寺代表性的横滨家系拉面店，源自名门六角家谱系。以圆润适口、富含鸡油香气的豚骨酱油汤底，搭配酒井制面特注面条闻名。",
+    "intro_ja": "「洞くつ家」は、名門・六角家の系譜を引く吉祥寺を代表する横浜家系ラーメン店です。まろやかで口当たりがよく、鶏油の香り豊かな豚骨醤油スープに、酒井製麺の特注麺を合わせた一杯で知られています。",
+    "intro_zh_tw": "「洞くつ家」是吉祥寺代表性的橫濱家系拉麵店，源自名門六角家譜系。以圓潤適口、富含雞油香氣的豚骨醬油湯底，搭配酒井製麵特注麵條聞名。",
+    "intro_ko": "'도쿠츠야(洞くつ家)'는 명문 롯카쿠야 계보를 잇는 기치조지의 대표적인 요코하마 이에케이 라멘 전문점입니다. 부드럽고 깔끔하며 치유(닭기름)의 풍미가 풍부한 돈코츠 쇼유 육수에 사카이 제면의 특주면을 조합한 것으로 유명합니다.",
+    "intro_en": "Dokutsuya is a representative Yokohama Iekei ramen shop in Kichijoji, tracing its lineage back to the prestigious Rokkakuya. It is known for its smooth, well-rounded tonkotsu-shoyu broth enriched with the aroma of chicken oil, paired with custom noodles from Sakai Seimen.",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-makotoya": {
+    "intro_zh": "まこと家位于青物横丁，是1996年创立的经典家系拉面店。浓郁豚骨酱油汤底搭配粗面与厚切煮豚叉烧，深受喜爱浓厚风味的食客推崇。",
+    "intro_ja": "まこと家は青物横丁に位置し、1996年に創業したクラシックな家系ラーメン店です。濃厚な豚骨醤油スープに太麺と厚切りの煮豚チャーシューを合わせ、濃厚な味わいを好む客から高く支持されています。",
+    "intro_zh_tw": "まこと家位於青物橫丁，是1996年創立的經典家系拉麵店。濃郁豚骨醬油湯底搭配粗麵與厚切煮豚叉燒，深受喜愛濃厚風味的食客推崇。",
+    "intro_ko": "아오모노요코초에 위치한 마코토야(まこと家)는 1996년에 창업한 클래식 이에케 라멘 전문점입니다. 진한 돈코츠 쇼유 수프에 굵은 면과 두툼하게 썬 조린 돼지고기 차슈를 곁들여 진한 풍미를 선호하는 손님들에게 큰 지지를 받고 있습니다.",
+    "intro_en": "Located in Aomono-yokocho, Makotoya is a classic Iekei ramen shop founded in 1996. Featuring a rich tonkotsu shoyu broth paired with thick noodles and thick-cut braised pork chashu, it is highly favored by diners who love deep, hearty flavors.",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-miuraya": {
+    "intro_zh": "由“武藏家”二代目总大将创立于金町，以醇厚动物系高汤结合利落酱油风味闻名，并在昼夜采用双招牌形态运营。",
+    "intro_ja": "「武蔵家」の二代目総大将が金町に創業。コク深い動物系出汁とキレのある醤油ダレの調和で知られ、昼夜で異なる二毛作スタイルで営業しています。",
+    "intro_zh_tw": "由「武藏家」二代目總大將創立於金町，以醇厚動物系高湯結合俐落醬油風味聞名，並在晝夜採用雙招牌形態營運。",
+    "intro_ko": "'무사시야'의 2대 총대장이 가나마치에 창업한 곳으로, 깊고 진한 동물계 육수에 깔끔한 간장 풍미가 어우러진 맛으로 유명하며 주야간 이모사쿠(이중 간판) 형태로 운영됩니다.",
+    "intro_en": "Founded in Kanamachi by the second-generation head of Musashiya, this shop is known for its rich animal-broth base combined with sharp shoyu flavors, operating under a dual-concept model between day and night.",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-daikiya": {
+    "intro_zh": "位于京急蒲田站旁的横滨家系拉面店，以浓厚骨汤结合鲜明酱油咸香闻名，搭配酒井制面与大片叉烧，并提供白饭放题与极蒜等丰富配料。",
+    "intro_ja": "京急蒲田駅のそばに位置する横浜家系ラーメン店。濃厚な豚骨スープにキレのある醤油ダレを合わせ、酒井製麺の中太麺や大判チャーシュー、食べ放題のライスや極ニンニクなど豊富な卓上調味料とともに提供している。",
+    "intro_zh_tw": "位於京急蒲田站旁的橫濱家系拉麵店，以濃厚骨湯結合鮮明醬油鹹香聞名，搭配酒井製麵與大片叉燒，並提供白飯放題與極蒜等豐富配料。",
+    "intro_ko": "게이큐 가마타역 인근에 위치한 요코하마 이에케이 라멘 전문점으로, 진한 뼈 육수에 또렷한 간장 풍미의 짠맛을 조화시키며, 사카이 제면의 면발과 큼직한 차슈, 밥 무한리필 및 고쿠닌니쿠(극마늘) 등 다양한 양념을 제공한다.",
+    "intro_en": "Located near Keikyu Kamata Station, this Yokohama Iekei ramen shop is known for its rich pork bone broth balanced by a distinct soy sauce punch, served with Sakai Seimen noodles, large chashu slices, all-you-can-eat rice, and condiments like kiwami garlic.",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-toraibu-sohonten": {
+    "intro_zh": "渡来武源自横滨家系名店武蔵家，武藏小杉的“总本店”设12个吧台位；自由之丘店则为品牌1号店。主打浓郁豚骨酱油拉面配米饭。",
+    "intro_ja": "横浜家系の名店「武蔵家」出身の店主による「渡来武」。武蔵小杉の「総本店」はカウンター12席を備え、自由が丘店はブランドの1号店です。濃厚な豚骨醤油ラーメンとライスの組み合わせを主軸としています。",
+    "intro_zh_tw": "渡來武源自橫濱家系名店武藏家，武藏小杉的「總本店」設有12個吧台座；自由之丘店則為品牌1號店。主打濃郁豚骨醬油拉麵配米飯。",
+    "intro_ko": "도라이부(渡来武)는 요코하마 이에케이 명점 무사시야(武蔵家) 출신 점주가 차린 곳으로, 무사시코스기의 '총본점'은 카운터 12석을 갖추고 있으며 자유가오카점은 브랜드 1호점입니다. 진한 돈코츠 쇼유 라멘과 밥의 조합이 대표적입니다.",
+    "intro_en": "Originating from the renowned Yokohama Iekei shop Musashiya, Toraibu features a 12-counter-seat \"Sohonten\" (main shop) in Musashi-Kosugi, while its Jiyugaoka location serves as the brand's first shop. It is known for rich tonkotsu-shoyu ramen paired with rice.",
+    "history_status": ""
+  },
+  "iekei-ramen-seiya-harajuku": {
+    "intro_zh": "位于原宿竹下口附近的横滨家系拉面店，以约20小时熬制的豚骨酱油汤底为特色，深夜营业且交通极为便利。",
+    "intro_ja": "原宿・竹下口近くに位置する横浜家系ラーメン店。約20時間かけて炊き出す豚骨醤油スープが特徴で、深夜営業かつ利便性に優れています。",
+    "intro_zh_tw": "位於原宿竹下口附近的橫濱家系拉麵店，以熬製約20小時的豚骨醬油湯底為特色，深夜營業且交通極為便利。",
+    "intro_ko": "하라주쿠 다케시타구치 근처에 위치한 요코하마 이에케이 라멘 전문점으로, 약 20시간 동안 끓여낸 돈코츠 쇼유 육수가 특징이며 심야 영업과 뛰어난 접근성을 갖추고 있습니다.",
+    "intro_en": "A Yokohama Iekei ramen shop near Harajuku's Takeshita Exit, featuring a tonkotsu-shoyu broth simmered for about 20 hours, with late-night hours and convenient access.",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-gochome-house": {
+    "intro_zh": "五丁目ハウス是位于中野站北口附近的高人气横滨家系拉面店。店内主打浓郁醇厚的豚骨酱油汤底搭配有嚼劲的中粗面，并提供多种经典客制化与配料选择。",
+    "intro_ja": "五丁目ハウスは、中野駅北口近くに位置する高い人気を誇る横浜家系ラーメン店です。濃厚でコク深い豚骨醤油スープにもちもちとした中太麺を合わせ、多彩な定番のお好み調整やトッピングを提供しています。",
+    "intro_zh_tw": "五丁目House是位於中野站北口附近的高人氣橫濱家系拉麵店。店內主打濃郁醇厚的豚骨醬油湯底搭配有嚼勁的中粗麵，並提供多種經典客製化與配料選擇。",
+    "intro_ko": "고초메 하우스(五丁目ハウス)는 나카노역 북쪽 출구 인근에 위치한 높은 인기의 요코하마 이에케 라멘 전문점입니다. 진하고 깊은 돈코츠 쇼유 육수에 쫄깃한 중태면을 조합하며, 다양한 정통 맞춤 옵션과 토핑을 제공합니다.",
+    "intro_en": "Gochome House is a highly popular Yokohama Iekei ramen shop located near the North Exit of Nakano Station. It features a rich, savory tonkotsu-shoyu broth paired with chewy medium-thick noodles, along with classic customization options and toppings.",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-bushoya": {
+    "intro_zh": "武将家是位于秋叶原电气街口附近的横滨家系拉面店，属于武藏家（中野系）谱系。招牌搭配酒井制面中粗面与浓郁豚骨酱油汤底，仅设吧台席。",
+    "intro_ja": "武将家は秋葉原電気街口近くにある横浜家系ラーメン店で、武蔵家（中野系）の系譜に属します。酒井製麺の中太麺と濃厚な豚骨醤油スープの看板の組み合わせを特徴とし、カウンター席のみを備えています。",
+    "intro_zh_tw": "武將家是位於秋葉原電氣街口附近的橫濱家系拉麵店，屬於武藏家（中野系）譜系。招牌搭配酒井製麵中粗麵與濃郁豚骨醬油湯底，僅設吧台席。",
+    "intro_ko": "무쇼야(武将家)는 아키하바라 전기거리 출구 부근에 위치한 요코하마 이에케 라멘 전문점으로, 무사시야(나카노 계열) 계보에 속합니다. 사카이 제면의 중태면과 진한 돈코츠 간장 육수의 대표적인 조화를 선보이며, 카운터석만 마련되어 있습니다.",
+    "intro_en": "Bushoya is a Yokohama Ie-kei ramen shop located near the Electric Town Exit of Akihabara, belonging to the Musashiya (Nakano branch) lineage. It features its signature combination of medium-thick noodles from Sakai Seimen and a rich pork bone soy sauce broth, with counter seating only.",
+    "history_status": ""
+  },
+  "kanda-ramen-waizu": {
+    "intro_zh": "神田拉面 Waizu 位于千代田区内神田，邻近JR神田站西口，以浓郁醇厚的豚骨酱油家系风格拉面闻名。浓稠咸香的汤底搭配弹牙中粗卷面，是神田地带的人气排队名店。",
+    "intro_ja": "「神田ラーメン わいず」は千代田区内神田に位置し、JR神田駅西口に隣接する、濃厚でコクのある豚骨醤油の家系風ラーメンで知られる名店です。とろみと塩気のあるスープにコシのある中太縮れ麺を合わせた、神田エリア屈指の行列店となっています。",
+    "intro_zh_tw": "神田拉麵 Waizu 位於千代田區內神田，鄰近JR神田站西口，以濃郁醇厚的豚骨醬油家系風格拉麵聞名。濃稠鹹香的湯底搭配彈牙中粗捲麵，是神田地帶的人氣排隊名店。",
+    "intro_ko": "간다 라멘 와이즈(Kanda Ramen Waizu)는 지요다구 우치칸다에 위치하며, JR 간다역 서쪽 출구 인근에서 진하고 깊은 돈코츠 쇼유 이에케풍 라멘으로 유명합니다. 걸쭉하고 짭짤고소한 육수와 탄력 있는 중태 축레면의 조합으로 간다 지역의 인기 줄 서는 명소입니다.",
+    "intro_en": "Located in Uchi-Kanda, Chiyoda Ward, near the West Exit of JR Kanda Station, Kanda Ramen Waizu is renowned for its rich, robust tonkotsu-shoyu Iekei-style ramen. Featuring a thick, savory broth paired with springy, medium-thick curly noodles, it is a popular queue-forming shop in the Kanda area.",
+    "history_status": ""
+  },
+  "menya-taisei": {
+    "intro_zh": "麺家 たいせい位于中野坂上站旁，是主打“鸡与酱油”的新派家系拉面店，选用酒井制面中粗面，并搭配低温烹调等多款叉烧。",
+    "intro_ja": "「麺家 たいせい」は中野坂上駅の近くに位置し、「鶏と醤油」を主軸にした新進気鋭の家系ラーメン店です。酒井製麺の中太麺を使用し、低温調理チャーシューなどを組み合わせています。",
+    "intro_zh_tw": "麺家 たいせい位於中野坂上站旁，是主打「雞與醬油」的新派家系拉麵店，選用酒井製麵中粗麵，並搭配低溫烹調等多款叉燒。",
+    "intro_ko": "멘야 타이세이(麺家 たいせい)는 나카노사카우에역 인근에 위치하며, '닭과 간장'을 전면에 내세운 신흥 이에케 라멘 전문점으로, 사카이 제면의 중태면과 저온 조리 차슈 등을 곁들입니다.",
+    "intro_en": "Located near Nakanosakaue Station, Menya Taisei is a modern Iekei ramen shop centered on \"chicken and soy sauce,\" featuring medium-thick Sakai Seimen noodles and toppings such as low-temperature cooked chashu.",
+    "history_status": ""
+  },
+  "hakata-nagahama-ramen-tanaka-shoten-honten": {
+    "intro_zh": "东京足立区老牌博多长滨豚骨拉面店，2025年8月迁至花畑现址。主打整头猪经三日熬煮的浓醇汤底，搭配福冈直送极细面与窑烤叉烧。",
+    "intro_ja": "東京都足立区にある博多長浜豚骨ラーメンの老舗で、2025年8月に花畑の現住所へ移転。豚1頭分を3日間炊き上げた濃厚でコクのあるスープに、福岡直送の極細麺と窯焼きチャーシューを合わせる。",
+    "intro_zh_tw": "東京足立區老牌博多長濱豚骨拉麵店，2025年8月遷至花畑現址。主打整頭豬經三日熬煮的濃醇湯底，搭配福岡直送極細麵與窯烤叉燒。",
+    "intro_ko": "도쿄도 아다치구의 유서 깊은 하카타 나가하마 돈코츠 라멘 전문점으로, 2025년 8월 하나하타 현 위치로 이전했다. 돼지 한 마리를 3일간 우려낸 진하고 깊은 육수에 후쿠오카 직송 극세면과 가마구이 차슈를 곁들인다.",
+    "intro_en": "A long-established Hakata Nagahama tonkotsu ramen shop in Adachi Ward, Tokyo, which relocated to its current Hanahata location in August 2025. It is known for its rich broth simmered from whole pigs over three days, paired with ultra-thin noodles shipped directly from Fukuoka and kiln-roasted chashu.",
+    "history_status": ""
+  },
+  "kyushu-jangara-akihabara-honten": {
+    "intro_zh": "1984年创业于秋叶原的知名豚骨拉面店，以无浓烈腥味、温和醇厚的汤头著称，提供多国语言菜单与素食选项。",
+    "intro_ja": "1984年に秋葉原で創業した有名な豚骨ラーメン店。独特の強い臭みを抑えた、まろやかでコクのあるスープが特徴で、多言語メニューやヴィーガン対応の選択肢も用意されています。",
+    "intro_zh_tw": "1984年創業於秋葉原的知名豚骨拉麵店，以無濃烈腥味、溫和醇厚的湯頭著稱，提供多國語言菜單與素食選項。",
+    "intro_ko": "1984년 아키하바라에서 창업한 유명 돈코츠 라멘 전문점으로, 강한 잡내 없이 부드럽고 진한 국물로 잘 알려져 있으며 다국어 메뉴와 비건 옵션을 제공합니다.",
+    "intro_en": "Founded in Akihabara in 1984, this well-known tonkotsu ramen shop is recognized for its mild, rich broth without strong gaminess, offering multilingual menus and vegan options.",
+    "history_status": ""
+  },
+  "kyushu-jangara-harajuku": {
+    "intro_zh": "1986年创立的东京知名豚骨拉面店，位于原宿站表参道口旁。招牌包含温和乳白汤底的九州Jangara与蒜香黑麻油的Kobonshan，配料丰富。",
+    "intro_ja": "1986年創業、原宿駅表参道口すぐそばにある東京の有名な豚骨ラーメン店。マイルドな白濁スープの「九州じゃんがら」や、ニンニクの効いた黒マー油の「こぼんしゃん」、多彩なトッピングが看板メニューです。",
+    "intro_zh_tw": "1986年創立的東京知名豚骨拉麵店，位於原宿站表參道口旁。招牌包含溫和乳白湯底的九州Jangara與蒜香黑麻油的Kobonshan，配料豐富。",
+    "intro_ko": "1986년에 창업한 도쿄의 유명 돈코츠 라멘 전문점으로, 하라주쿠역 오모테산도 출구 바로 옆에 위치해 있습니다. 부드러운 뽀얀 국물의 규슈 장가라와 마늘 흑마유를 더한 코본샨, 다채로운 토핑이 대표 메뉴입니다.",
+    "intro_en": "Founded in 1986, this renowned Tokyo tonkotsu ramen shop sits right beside the Omotesando Exit of Harajuku Station. Its signatures include the mild, cloudy Kyushu Jangara, the garlic black ma-yu Kobonshan, and an array of hearty toppings.",
+    "history_status": ""
+  },
+  "ippudo-ebisu": {
+    "intro_zh": "一风堂东京1号店，位于惠比寿明治通り沿线。主打温润经典的白丸元味与带香油辛味噌的赤丸新味，店内设有平板点餐与儿童友善设施。",
+    "intro_ja": "恵比寿の明治通り沿いに位置する一風堂の東京1号店。まろやかで定番の「白丸元味」と、香味油・辛味噌を加えた「赤丸新味」を看板とし、店内にはタブレット注文や子供連れ向けの設備が整えられている。",
+    "intro_zh_tw": "一風堂東京1號店，位於惠比壽明治通り沿線。主打溫潤經典的白丸元味與帶香油辛味噌的赤丸新味，店內設有平板點餐與兒童友善設施。",
+    "intro_ko": "에비스 메이지도리 변에 위치한 잇푸도의 도쿄 1호점. 부드럽고 클래식한 시로마루 모토아지와 향유 및 신미소를 더한 아카마루 신아지를 주력으로 선보이며, 매장 내 태블릿 주문 및 어린이 친화 설비를 갖추고 있다.",
+    "intro_en": "Ippudo's first Tokyo location, situated along Meiji-dori in Ebisu. Known for its mild, classic Shiromaru Motoaji and the aromatic oil- and spicy miso-infused Akamaru Shinaji, the shop features tablet ordering and child-friendly amenities.",
+    "history_status": ""
+  },
+  "ichiran-shibuya": {
+    "intro_zh": "位于涩谷站附近的天然豚骨拉面专门店，主打招牌豚骨拉面配秘传赤红酱汁，店内设21个“味集中柜位”，官方营业时间为24小时。",
+    "intro_ja": "渋谷駅近くにある天然とんこつラーメン専門店。秘伝の赤い秘伝のたれを合わせた看板のとんこつラーメンを主軸とし、店内には21席の「味集中カウンター」を設置、公式営業時間は24時間。",
+    "intro_zh_tw": "位於澀谷站附近的天然豚骨拉麵專門店，主打招牌豚骨拉麵配秘傳赤紅醬汁，店內設有21席「味集中座位」，官方營業時間為24小時。",
+    "intro_ko": "시부야역 인근에 위치한 천연 돈코츠 라멘 전문점. 비전 붉은 비밀 소스를 곁들인 대표 돈코츠 라멘을 주력으로 선보이며, 매장 내에 21석의 '맛 집중 카운터'를 갖추고 공식 영업시간은 24시간이다.",
+    "intro_en": "A natural tonkotsu ramen specialty shop near Shibuya Station, featuring its signature tonkotsu ramen paired with original spicy red sauce, equipped with 21 'Flavor Concentration Booths', with official 24-hour operation.",
+    "history_status": ""
+  },
+  "muteppo-tokyo-nakano": {
+    "intro_zh": "无铁炮东京中野店曾是关西超浓厚豚骨名店进驻东京的据点，但官方已确认因2023年火灾停业闭店。其历史特色为仅用水与骨熬制的高黏度极浓豚骨拉面。",
+    "intro_ja": "無鉄砲 東京中野店は、関西の超濃厚豚骨の名店が東京へ進出した拠点でしたが、2023年の火災により休業・閉店したことが公式に確認されています。水と骨のみで炊き上げる高粘度の極濃豚骨ラーメンがかつての特徴でした。",
+    "intro_zh_tw": "無鐵炮東京中野店曾是關西超濃厚豚骨名店進駐東京的據點，但官方已確認因2023年火災停業閉館。其歷史特色為僅用水與骨熬製的高黏度極濃豚骨拉麵。",
+    "intro_ko": "무텟포 도쿄 나카노점은 간사이의 초농후 돈코츠 라멘 명점이 도쿄에 진출했던 거점이었으나, 2023년 화재로 인해 영업을 중단하고 폐점한 사실이 공식 확인되었습니다. 오직 물과 뼈로만 우려낸 고점도의 극농 돈코츠 라멘이 과거의 특징이었습니다.",
+    "intro_en": "Muteppo Tokyo Nakano was the Tokyo outpost of Kansai's renowned ultra-rich tonkotsu shop, but it has officially been confirmed permanently closed following a fire in 2023. Its historical signature was an ultra-thick, highly viscous tonkotsu ramen boiled using only water and pork bones.",
+    "history_status": "closed"
+  },
+  "keika-ramen-shinjuku-suehiro": {
+    "intro_zh": "1968年开业的熊本拉面老牌分店，以黑麻油豚骨汤底配生包菜与角煮的太肉面闻名，紧邻新宿三丁目站。",
+    "intro_ja": "1968年オープンの熊本ラーメンの老舗支店。黒マー油豚骨スープに生キャベツと角煮を合わせた太肉麺で知られ、新宿三丁目駅に近接しています。",
+    "intro_zh_tw": "1968年開業的熊本拉麵老牌分店，以黑麻油豚骨湯底搭配生高麗菜與角煮的太肉麵聞名，緊鄰新宿三丁目站。",
+    "intro_ko": "1968년에 문을 연 쿠마모토 라멘 노포 분점으로, 흑마유 돈코츠 육수에 생양배추와 가쿠니를 곁들인 타이로멘으로 유명하며 신주쿠산초메역 바로 인근에 위치해 있습니다.",
+    "intro_en": "A long-established Kumamoto ramen branch opened in 1968, famous for its signature Taro-men featuring black ma-yu tonkotsu broth topped with raw cabbage and braised pork belly kakuni, located adjacent to Shinjuku-sanchome Station.",
+    "history_status": ""
+  },
+  "hakata-ramen-shibaraku-nihonbashi": {
+    "intro_zh": "该店已因建筑物重建于2026年4月底停业。它自2002年起立足水天宫前，以温和醇厚的博多白浊豚骨汤头、直细面及经典配菜闻名。",
+    "intro_ja": "同店はビルの建て替えに伴い、2026年4月末をもって閉店しました。2002年より水天宮前に根を下ろし、マイルドでコクのある博多の白濁豚骨スープ、極細ストレート麺、定番の具材で親しまれていました。",
+    "intro_zh_tw": "該店已因建築物重建於2026年4月底停業。其自2002年起立足水天宮前，以溫和醇厚的博多白濁豚骨湯頭、細直麵及經典配料聞名。",
+    "intro_ko": "이 매장은 건물 재건축으로 인해 2026년 4월 말에 영업을 종료했습니다. 2002년부터 스이텐구마에에 자리 잡아 순하고 깊은 하카타식 백탁 돈코츠 육수, 얇은 스트레이트 면, 클래식한 고명으로 잘 알려져 있었습니다.",
+    "intro_en": "This shop closed at the end of April 2026 due to building reconstruction. Located in Suitengumae since 2002, it was known for its mild and mellow Hakata-style cloudy tonkotsu broth, straight thin noodles, and classic toppings.",
+    "history_status": "closed"
+  },
+  "hakata-tenjin-shinjuku-east-exit": {
+    "intro_zh": "博多天神新宿东口站前店主打平价快捷的博多豚骨拉面。汤头温润顺口，提供免费加面与丰富卓上调料，深受新宿夜间食客青睐。",
+    "intro_ja": "博多天神 新宿東口駅前店は、手頃な価格で素早く提供される博多豚骨ラーメンを主力としています。スープはまろやかで飲みやすく、無料の替え玉や豊富な卓上調味料も用意されており、新宿の深夜の客層から親しまれています。",
+    "intro_zh_tw": "博多天神新宿東口站前店主打平價快捷的博多豚骨拉麵。湯頭溫潤順口，提供免費加麵與豐富桌上調料，深受新宿夜間食客青睞。",
+    "intro_ko": "하카타 텐진 신주쿠 동쪽 출구 역전점은 저렴하고 빠른 하카타 돈코츠 라멘을 주력으로 합니다. 부드럽고 깔끔한 국물에 면 무료 추가 및 다양한 테이블 양념이 제공되어 신주쿠의 심야 손님들에게 인기가 높습니다.",
+    "intro_en": "Hakata Tenjin Shinjuku East Exit Station Front specializes in affordable, fast-served Hakata tonkotsu ramen. Featuring a smooth, mild broth, free noodle refills, and abundant tabletop condiments, it is a popular spot for late-night diners in Shinjuku.",
+    "history_status": ""
+  },
+  "hakata-furyu-akihabara-sohonten": {
+    "intro_zh": "博多风龙秋叶原总本店邻近末广町站与秋叶原站，主打平价豚骨拉面并以免费加面两球（替玉）闻名，店内支援多种电子支付与免费充电。",
+    "intro_ja": "博多風龍 秋葉原総本店は末広町駅や秋葉原駅の近くに位置し、リーズナブルな豚骨ラーメンと替玉2玉無料サービスで知られ、多彩な電子決済や無料充電にも対応しています。",
+    "intro_zh_tw": "博多風龍秋葉原總本店鄰近末廣町站與秋葉原站，主打平價豚骨拉麵並以免費加麵兩球（替玉）聞名，店內支援多種電子支付與免費充電。",
+    "intro_ko": "하카타 후류 아키하바라 총본점은 스에히로초역 및 아키하바라역 인근에 위치하며, 저렴한 돈코츠 라멘과 무료 면 리필 2회(가에다마)로 유명하고 다양한 전자결제와 무료 충전을 지원합니다.",
+    "intro_en": "Located near Suehirocho and Akihabara Stations, Hakata Furyu Akihabara Sohonten specializes in affordable tonkotsu ramen and is famous for offering two free noodle refills (kaedama), along with multiple electronic payment options and free charging.",
+    "history_status": ""
+  },
+  "hakata-ramen-debuchan-takadanobaba-honten": {
+    "intro_zh": "位于高田马场的博多豚骨拉面兼居酒屋，以微泡白浊的浓郁熟成豚骨汤底见长。店内全电子支付，支持在线预约。",
+    "intro_ja": "高田馬場にある博多豚骨ラーメン兼居酒屋。きめ細やかな泡が浮かぶ白濁した濃厚な熟成豚骨スープが特徴です。店内は完全キャッシュレス決済で、オンライン予約にも対応しています。",
+    "intro_zh_tw": "位於高田馬場的博多豚骨拉麵兼居酒屋，以微泡白濁的濃郁熟成豚骨湯底見長。店內全電子支付，支援線上預約。",
+    "intro_ko": "다카다노바바에 위치한 하카타 돈코츠 라멘 겸 이자카야로, 미세한 거품이 뜬 뽀얗고 진한 숙성 돈코츠 육수가 특징입니다. 매장 내부는 완전 무현금 결제이며, 온라인 예약도 지원합니다.",
+    "intro_en": "A Hakata tonkotsu ramen shop and izakaya in Takadanobaba, known for its rich, matured, cloudy tonkotsu broth topped with fine foam. The shop is completely cashless and supports online reservations.",
+    "history_status": ""
+  },
+  "hakata-ramen-barikote-higashi-koenji-honten": {
+    "intro_zh": "位于东高圆寺的正统博多豚骨拉面店，1997年创业于町田，后迁至现址。以带有豚骨独特香气、表面起泡的汤底配极细面著称，提供加面与半加面选项。",
+    "intro_ja": "東高円寺に位置する本格博多豚骨ラーメン店。1997年に町田で創業し、その後現在地へ移転。豚骨特有の香りと表面が泡立つスープに極細麺を合わせる一杯で知られ、替玉や半替玉の選択肢も用意されています。",
+    "intro_zh_tw": "位於東高圓寺的正統博多豚骨拉麵店，1997年創業於町田，後遷至現址。以帶有豚骨獨特香氣、表面起泡的湯底配極細麵著稱，提供加麵與半加麵選項。",
+    "intro_ko": "히가시고엔지에 위치한 정통 하카타 돈코츠 라멘 전문점으로, 1997년 마치다에서 창업 후 현 위치로 이전했습니다. 돈코츠 특유의 향과 표면에 거품이 일어난 육수에 극세면을 조합하는 것으로 유명하며, 면 추가(카에다마) 및 반 추가(한카에다마) 옵션을 제공합니다.",
+    "intro_en": "An authentic Hakata tonkotsu ramen shop in Higashi-Koenji, founded in Machida in 1997 and later relocated to its current address. Known for its foamy broth with a distinct tonkotsu aroma paired with ultra-thin noodles, with full and half kaedama noodle refill options available.",
+    "history_status": ""
+  },
+  "hakata-nagahama-ramen-botan-otsuka-honten": {
+    "intro_zh": "【已于2026年5月闭店】创于2004年的正统长浜豚骨拉面店，店主出身于名店田中商店。汤底浓郁醇厚且带本场特色的风味，搭配低加水极细直面。",
+    "intro_ja": "【2026年5月に閉店】2004年創業の正統派長浜豚骨ラーメン店。店主は名店「田中商店」出身。本場ならではの風味を備えた濃厚でとろみのあるスープに、低加水の極細ストレート麺を合わせる。",
+    "intro_zh_tw": "【已於2026年5月閉門歇業】創於2004年的正統長濱豚骨拉麵店，店主出身於名店田中商店。湯底濃郁醇厚且帶道地風味，搭配低加水極細直麵。",
+    "intro_ko": "【2026년 5월 폐업】 2004년에 개업한 정통 나가하마 돈코츠 라멘 전문점. 유명 점포 다나카 쇼텐 출신의 점주가 운영하며, 본고장의 풍미를 담은 진하고 걸쭉한 육수에 저가수 극세 스트레이트 면을 조합한다.",
+    "intro_en": "[Closed in May 2026] An authentic Nagahama tonkotsu ramen shop founded in 2004 by an owner trained at the renowned Tanaka Shoten. Features rich, full-bodied soup with regional character paired with low-hydration ultra-thin straight noodles.",
+    "history_status": "closed"
+  },
+  "kumamoto-ramen-higomonz-nishi-ogikubo": {
+    "intro_zh": "位于西荻洼站北口附近的熊本拉面店。店家主打仅用猪头骨连续熬煮的猪骨汤，搭配直面，营业至深夜且全年无休。",
+    "intro_ja": "西荻窪駅北口近くにある熊本ラーメン店。豚頭骨のみを継ぎ足し炊き出した豚骨スープにストレート麺を合わせ、深夜まで年中無休で営業しています。",
+    "intro_zh_tw": "位於西荻窪站北口附近的熊本拉麵店。店家主打僅以豬頭骨持續熬煮的豚骨湯，搭配直麵，營業至深夜且全年無休。",
+    "intro_ko": "니시오기쿠보역 북쪽 출구 근처에 위치한 구마모토 라멘 전문점. 돼지 머리뼈만을 지속적으로 우려낸 돈코츠 수프에 스트레이트 면을 조합하며, 심야까지 연중무휴로 영업합니다.",
+    "intro_en": "A Kumamoto ramen shop near the north exit of Nishi-Ogikubo Station. Featuring tonkotsu broth continuously simmered using only pork skull bones paired with straight noodles, it is open until late at night year-round.",
+    "history_status": ""
+  },
+  "mensho-taketora-roppongi": {
+    "intro_zh": "位于六本木的拉面与沾面店，门前立有虎像。店内设有多间2至8人包厢，营业至翌日清晨，提供从浓厚豚骨到清爽出汁的丰富面款与单品料理。",
+    "intro_ja": "六本木に位置し、店前に虎の像が佇むラーメン・つけ麺店。店内には2〜8名用の個室を複数備え、翌朝まで営業。濃厚な豚骨からあっさりとした出汁系まで、多彩な麺類や一品料理を提供しています。",
+    "intro_zh_tw": "位於六本木的拉麵與沾麵店，門前立有虎像。店內設有多間2至8人包廂，營業至翌日清晨，提供從濃厚豚骨到清爽出汁的豐富麵款與單品料理。",
+    "intro_ko": "롯폰기에 위치한 라멘 및 츠케멘 전문점으로 가게 앞에 호랑이 상이 서 있습니다. 내부에 2~8인용 개별 룸을 여러 개 갖추고 다음 날 아침까지 영업하며, 진한 돈코츠부터 깔끔한 다시 베이스까지 다양한 면 요리와 단품 요리를 선보입니다.",
+    "intro_en": "A ramen and tsukemen shop in Roppongi marked by a tiger statue at its entrance. Featuring multiple private rooms for 2 to 8 guests and operating until the following morning, it serves an extensive menu ranging from rich tonkotsu to light dashi-based noodles alongside side dishes.",
+    "history_status": ""
+  },
+  "hope-ken-sendagaya-honten": {
+    "intro_zh": "始于昭和35年路边摊的背脂豚骨酱油老店，坐落于外苑西通，以365天24小时无休与自制中粗面闻名。",
+    "intro_ja": "昭和35年の屋台発祥、外苑西通り沿いに位置する背脂豚骨醤油の老舗。年中無休・24時間営業と自家製中太麺で知られる。",
+    "intro_zh_tw": "始於昭和35年路邊攤的背脂豚骨醬油老店，座落於外苑西通，以365天24小時無休與自製中粗麵聞名。",
+    "intro_ko": "쇼와 35년 포장마차에서 시작된 세아부라 돈코츠 쇼유 노포. 가이엔니시도리변에 위치하며, 365일 24시간 연중무휴와 자가제 중태면으로 유명하다.",
+    "intro_en": "A long-established seabura tonkotsu shoyu ramen shop originating as a street stall in 1960, located along Gaien-Nishi-dori and renowned for its 24/7 year-round service and house-made medium-thick noodles.",
+    "history_status": ""
+  },
+  "ramen-benkei-asakusa-honten": {
+    "intro_zh": "东京代表性的背脂拉面老字号，以覆满细碎猪背脂的浓郁汤头与弹牙中粗缩面著称。店内设有两层座位，早间至深夜皆有营业。",
+    "intro_ja": "東京を代表する背脂ラーメンの老舗。細かな豚背脂がびっしりと覆う濃厚スープと、コシのある中太縮れ麺で知られる。店内は2フロア構成で、朝から深夜まで営業している。",
+    "intro_zh_tw": "東京代表性的背脂拉麵老字號，以覆滿細碎豬背脂的濃郁湯頭與彈牙中粗縮麵著稱。店內設有兩層座位，早間至深夜皆有營業。",
+    "intro_ko": "도쿄를 대표하는 유서 깊은 세아부라 라멘 전문점으로, 잘게 다진 돼지 등지방이 듬뿍 덮인 진한 육수와 쫄깃한 중간 굵기 꼬불면에 정평이 나 있다. 2층 규모의 좌석을 갖추고 있으며 이른 아침부터 심야까지 영업한다.",
+    "intro_en": "A long-established Tokyo establishment representing the seabura style, renowned for its rich broth blanketed in finely minced pork back fat and chewy, medium-thick curly noodles. It features seating across two floors and operates from morning until late night.",
+    "history_status": ""
+  },
+  "kotteri-ramen-naritake-ikebukuro": {
+    "intro_zh": "位于池袋站东口附近的名店，以浓郁的背脂Chaccha系（背脂チャッチャ系）拉面著称。招牌提供酱油与味噌风味，背脂量可自由调节，搭配口感扎实的中粗面与爽脆豆芽，深受重口味爱好者喜爱。",
+    "intro_ja": "池袋駅東口近くに位置し、濃厚な背脂チャッチャ系ラーメンで知られる名店。看板メニューとしてしょうゆとみその2種類が揃い、背脂の量を自由に調節可能。コシのある中太麺とシャキシャキのもやしが組み合わされ、こってり系愛好家から親しまれています。",
+    "intro_zh_tw": "位於池袋站東口附近的名店，以濃郁的背脂Chaccha系（背脂チャッチャ系）拉麵著稱。招牌提供醬油與味噌風味，背脂量可自由調節，搭配口感扎實的中粗麵與爽脆豆芽，深受重口味愛好者喜愛。",
+    "intro_ko": "이케부쿠로역 동쪽 출구 근처에 위치한 유명점으로, 농후한 세아부라 찻차계(背脂チャッチャ系) 라멘으로 잘 알려져 있습니다. 대표 메뉴로 간장(쇼유)과 된장(미소) 풍미를 제공하며, 세아부라(돼지 비계) 양을 자유롭게 조절할 수 있고 탄탄한 식감의 중간 굵기 면과 아삭한 숙주가 어우러져 진한 맛을 선호하는 이들에게 사랑받고 있습니다.",
+    "intro_en": "Located near the East Exit of Ikebukuro Station, this well-known shop is celebrated for its rich seabura-chaccha-style ramen. The menu features signature shoyu and miso varieties with customizable back fat levels, paired with firm medium-thick noodles and crisp bean sprouts—highly favored by lovers of robust, rich flavors.",
+    "history_status": ""
+  },
+  "kannana-tosakko-ramen": {
+    "intro_zh": "池袋的背脂系老字号，继承了20世纪八九十年代“环七拉面战争”风潮中的浓厚背脂豚骨酱油风格，并兼具中华料理店品类。",
+    "intro_ja": "1980〜1990年代の「環七ラーメン戦争」の濃厚背脂豚骨醤油スタイルを今に受け継ぎ、町中華のメニューも兼ね備えた池袋の背脂系の老舗。",
+    "intro_zh_tw": "池袋的背脂系老字號，繼承了20世紀八九十年代「環七拉麵戰爭」風潮中的濃厚背脂豚骨醬油風格，並兼具中華料理店品類。",
+    "intro_ko": "1980~1990년대 '칸나나 라멘 전쟁' 시기의 진한 세아부라 돈코츠 쇼유 스타일을 계승하고, 중화요리점 메뉴까지 두루 갖춘 이케부쿠로의 세아부라 계열 노포.",
+    "intro_en": "A long-established seabura ramen shop in Ikebukuro that carries on the rich seabura tonkotsu-shoyu style from the 1980s–1990s 'Kannana Ramen Wars,' complete with a Chinese diner menu.",
+    "history_status": ""
+  },
+  "nogata-hope-nogata-honten": {
+    "intro_zh": "野方Hope野方本店创立于1988年，是东京环七沿线背脂猪骨拉面的老铺代表，以温润的背脂汤底和深夜营业闻名。",
+    "intro_ja": "野方ホープ 野方本店は1988年創業、東京・環七沿いにおける背脂豚骨ラーメンの老舗代表格であり、まろやかな背脂スープと深夜営業で知られています。",
+    "intro_zh_tw": "野方Hope野方本店創立於1988年，是東京環七沿線背脂豚骨拉麵的老鋪代表，以溫潤的背脂湯底和深夜營業聞名。",
+    "intro_ko": "노가타 호프(野方Hope) 노가타 본점은 1988년에 창업한 도쿄 간나나 도로변 세아부라 돈코츠 라멘의 노포 대표 격으로, 부드러운 세아부라 국물과 심야 영업으로 잘 알려져 있습니다.",
+    "intro_en": "Founded in 1988, Nogata Hope Nogata Honten is a long-standing representative of seabura (back fat) tonkotsu ramen along Tokyo's Kannana Dori, known for its mild seabura broth and late-night hours.",
+    "history_status": ""
+  },
+  "hakata-ramen-kokumaro-futako-tamagawa": {
+    "intro_zh": "博多浓麻吕二子玉川店源自福冈，主打正统博多豚骨拉面。白浊豚骨汤底温和无腥味，搭配直细面，并附免费米饭与丰富卓上调料。",
+    "intro_ja": "福岡発祥の「博多濃麻呂 二子玉川店」は、正統派の博多豚骨ラーメンを看板とする。白濁した豚骨スープはまろやかで臭みがなく、ストレート細麺と好相性。無料のライスや豊富な卓上調味料も提供されている。",
+    "intro_zh_tw": "博多濃麻呂二子玉川店源自福岡，主打正統博多豚骨拉麵。白濁豚骨湯底溫和無腥味，搭配直細麵，並附免費米飯與豐富桌上調料。",
+    "intro_ko": "후쿠오카에서 시작된 하카타 코쿠마로 후타코타마가와점은 정통 하카타 돈코츠 라멘을 대표 메뉴로 선보인다. 뽀얗고 탁한 돈코츠 육수는 순하고 잡내가 없으며 스트레이트 얇은 면과 조화를 이루고, 무료 공깃밥과 다양한 테이블 양념이 제공된다.",
+    "intro_en": "Originating from Fukuoka, Hakata Kokumaro Futako-Tamagawa specializes in authentic Hakata tonkotsu ramen. The cloudy white pork-bone broth is mild and free of gaminess, paired with straight thin noodles, complimentary rice, and a wide array of tabletop condiments.",
+    "history_status": ""
+  },
+  "hakata-ramen-yoshimaru-shinagawa-konan": {
+    "intro_zh": "博多拉面由丸品川港南店位于品川站港南口附近大楼2层，主打温和少异味的博多豚骨拉面与居酒屋式酒水小食，适合快速用餐或小酌后收尾。",
+    "intro_ja": "博多らーめん 由丸 品川港南店は品川駅港南口近くのビル2階に位置し、癖が少なくマイルドな博多豚骨ラーメンや居酒屋メニューのお酒・おつまみを提供しており、手軽な食事や飲んだ後の締めに適しています。",
+    "intro_zh_tw": "博多拉麵由丸品川港南店位於品川站港南口附近大樓2樓，主打溫和少異味的博多豚骨拉麵與居酒屋式酒水小點，適合快速用餐或小酌後收尾。",
+    "intro_ko": "하카타 라멘 요시마루 시나가와 코난점은 시나가와역 고난구치 인근 건물 2층에 위치하며, 잡내가 적고 부드러운 하카타 돈코츠 라멘과 이자카야 메뉴의 주류 및 안주를 선보여 빠른 식사나 음주 후 마무리 자리에 적합합니다.",
+    "intro_en": "Located on the 2nd floor of a building near the Konan Exit of Shinagawa Station, Hakata Ramen Yoshimaru Shinagawa Konan serves mild, low-odor Hakata tonkotsu ramen alongside izakaya-style drinks and appetizers, making it ideal for a quick meal or a finishing dish after drinks.",
+    "history_status": ""
+  },
+  "tsukumo-ramen-ebisu-honten": {
+    "intro_zh": "1997年创业于惠比寿的豚骨拉面店，以堆叠如山的北海道高达起司「元祖○究起司拉面」闻名，融合浓醇豚骨与熟成起司风味。",
+    "intro_ja": "1997年に恵比寿で創業した豚骨ラーメン店。山盛りの北海道産ゴーダチーズが目を引く「元祖○究チーズラーメン」で知られ、濃厚な豚骨と熟成チーズの風味が融合している。",
+    "intro_zh_tw": "1997年創業於惠比壽的豚骨拉麵店，以堆疊如山的北海道高達起司「元祖○究起司拉麵」聞名，融合濃醇豚骨與熟成起司風味。",
+    "intro_ko": "1997년 에비스에서 창업한 돈코츠 라멘 전문점으로, 산처럼 쌓아 올린 홋카이도산 고다 치즈 '원조 ○큐 치즈 라멘'으로 잘 알려져 있으며, 진한 돈코츠와 숙성 치즈의 풍미가 어우러져 있다.",
+    "intro_en": "Founded in Ebisu in 1997, this tonkotsu ramen shop is known for its mountain-high mound of Hokkaido Gouda cheese on the \"Ganso Marukyu Cheese Ramen,\" combining rich tonkotsu broth with aged cheese flavors.",
+    "history_status": ""
+  },
+  "tokyo-tonkotsu-ramen-bankara-ikebukuro-honten": {
+    "intro_zh": "东京豚骨拉麺 ばんから 池袋本店位于南池袋，主打浓郁背脂与浓厚豚骨酱油汤底，招牌搭配入口即化的大块角煮。",
+    "intro_ja": "「東京豚骨拉麺 ばんから 池袋本店」は南池袋に位置し、たっぷりの背脂と濃厚な豚骨醤油スープを看板に、とろける大判の角煮を合わせた一杯を主力としています。",
+    "intro_zh_tw": "東京豚骨拉麵 ばんから 池袋本店位於南池袋，主打濃郁背脂與濃厚豚骨醬油湯底，招牌搭配入口即化的大塊角煮。",
+    "intro_ko": "도쿄 돈코츠 라멘 방카라 이케부쿠로 본점은 미나미이케부쿠로에 위치하며, 진한 세아부라(돼지 비계)와 진한 돈코츠 쇼유 육수, 그리고 입안에서 녹아내리는 큼직한 가쿠니(돼지고기 조림)의 조합을 대표로 선보입니다.",
+    "intro_en": "Located in Minami-Ikebukuro, Tokyo Tonkotsu Ramen Bankara Ikebukuro Honten specializes in rich back fat and a robust tonkotsu soy sauce broth, highlighted by melt-in-the-mouth large-cut kakuni.",
+    "history_status": ""
+  },
+  "mensoken-kurenai-fuchu-honten": {
+    "intro_zh": "位于府中车站商场“Le Signe”1楼的浓厚辛味噌拉面名店，以自家制7种粗细混合的乱切面和强火慢熬的动物系味噌汤底为招牌特色。",
+    "intro_ja": "府中駅の商業施設「ル・シーニュ」1階に位置する濃厚辛味噌ラーメンの名店。自家製の7種の太さを混ぜ合わせた乱切り麺と、強火でじっくり炊き上げた動物系味噌スープが看板の特徴。",
+    "intro_zh_tw": "位於府中車站商場「Le Signe」1樓的濃厚辛味噌拉麵名店，以自家製7種粗細混合的亂切麵和強火慢熬的動物系味噌湯底為招牌特色。",
+    "intro_ko": "후추역 쇼핑몰 '르 시뉴(Le Signe)' 1층에 위치한 농후 신미소 라멘 명점으로, 자가제 7가지 굵기가 혼합된 난기리면(난기리멘)과 강불로 푹 끓여낸 동물계 미소 육수가 간판 특징이다.",
+    "intro_en": "A renowned rich spicy miso ramen shop located on the 1st floor of the commercial complex \"Le Signe\" at Fuchu Station, featuring house-made random-cut noodles blending seven different thicknesses and an animal-based miso broth simmered over high heat.",
+    "history_status": ""
+  },
+  "chinchintei": {
+    "intro_zh": "珍々亭位于东京都武藏野市境，被普遍视作日本“油荞麦面（油そば）”的发祥老铺之一。店内以传统特制酱汁配猪油的干拌面著称，仅限白天营业。",
+    "intro_ja": "「珍々亭」は東京都武蔵野市境に位置し、日本の「油そば」発祥の老舗の一つとして広く知られています。伝統的な特製タレとラードを合わせた汁なし麺で知られ、昼間のみ営業しています。",
+    "intro_zh_tw": "珍珍亭位於東京都武藏野市境，被普遍視為日本「油蕎麥麵（油そば）」的發祥老店之一。店內以傳統特製醬汁搭配豬油的乾拌麵著稱，僅限白天營業。",
+    "intro_ko": "친친테이(珍々亭)는 도쿄도 무사시노시 사카이에 위치하며, 일본 '아부라소바(油そば)'의 발상 노포 중 하나로 널리 알려져 있습니다. 전통 특제 소스와 라드를 곁들인 비빔면으로 유명하며, 낮 시간에만 영업합니다.",
+    "intro_en": "Located in Sakai, Musashino City, Tokyo, Chinchintei is widely regarded as one of the founding shops of Japanese \"abura soba (油そば).\" Famous for its soupless noodles tossed in a traditional special sauce and lard, it operates exclusively during daytime hours.",
+    "history_status": ""
+  },
+  "abura-soba-bubuka-kichijoji-north-exit": {
+    "intro_zh": "「ぶぶか」创立于1995年，是吉祥寺极具代表性的油荞麦面（油そば）名店。店内主打浓厚浓郁的黑丸与清爽路线的白丸无汤面，搭配富有嚼劲的粗面与多种桌边调味料。",
+    "intro_ja": "1995年創業の「ぶぶか」は、吉祥寺を代表する油そばの名店です。濃厚でコクのある「黒丸」と、あっさり系の「白丸」の汁なし麺を主力とし、コシのある太麺と豊富な卓上調味料を取り揃えています。",
+    "intro_zh_tw": "「ぶぶか」創立於1995年，是吉祥寺極具代表性的油蕎麥麵（油そば）名店。店內主打濃郁厚實的黑丸與清爽路線的白丸無湯麵，搭配富有嚼勁的粗麵與多種桌邊調味料。",
+    "intro_ko": "1995년에 창립된 '부부카(ぶぶか)'는 기치조지를 대표하는 국물 없는 라멘(아부라소바, 油そば) 전문점입니다. 진하고 묵직한 '쿠로마루(黒丸)'와 깔끔한 스타일의 '시로마루(白丸)' 국물 없는 면을 메인으로 하며, 쫄깃한 굵은 면과 다양한 테이블 조미료를 갖추고 있습니다.",
+    "intro_en": "Founded in 1995, Bubuka is a quintessential abura soba (brothless ramen) shop in Kichijoji. Its lineup centers on brothless noodles in two distinct styles—the rich, robust Kuromaru and the lighter Shiromaru—served with chewy thick noodles and a variety of tabletop condiments.",
+    "history_status": ""
+  },
+  "tokyo-aburagumi-sohonten-ginza": {
+    "intro_zh": "位于GINZA SIX后方的油荞麦面专卖店，主打特制酱汁与香味油拌匀的无汤面条。面量从并盛至W盛均同价，桌上提供醋、辣油与免费洋葱碎供自由调味。",
+    "intro_ja": "GINZA SIXの裏手に位置する油そば専門店。特製ダレと香味油を絡めて食べるスープのない麺を主力としています。麺の量は並盛からW盛まで均一価格で、卓上にはお酢、ラー油、無料の刻み玉ねぎが用意されており、好みに合わせて味を調整できます。",
+    "intro_zh_tw": "位於GINZA SIX後方的油蕎麥麵專賣店，主打特製醬汁與香味油拌勻的無湯麵條。麵量從並盛至W盛均同價，桌上提供醋、辣油與免費洋蔥碎供自由調味。",
+    "intro_ko": "GINZA SIX 뒤편에 위치한 아부라소바 전문점으로, 특제 소스와 향미유를 비벼 먹는 국물 없는 면을 주로 선보입니다. 면 양은 보통(나미모리)부터 더블(W모리)까지 동일한 가격이며, 테이블에는 식초, 고추기름, 무료 다진 양파가 비치되어 취향에 맞게 간을 맞출 수 있습니다.",
+    "intro_en": "An abura soba specialty shop located behind GINZA SIX, featuring soupless noodles mixed with special sauce and aromatic oil. Noodle portions from regular (namimori) to double (W-mori) are offered at the same price, with vinegar, chili oil, and complimentary minced onions available on the counter for customization.",
+    "history_status": ""
+  },
+  "abura-soba-kasugatei-ikebukuro-honten": {
+    "intro_zh": "油そば 春日亭 池袋本店位于池袋站西口附近，主打浓厚风味的油荞麦面（无汤拌面），以耗时两天熬煮的“鸟豚油そば”为代表招牌。",
+    "intro_ja": "油そば 春日亭 池袋本店は池袋駅西口近くに位置し、濃厚な油そば（スープなしの和え麺）を看板に掲げ、2日間かけて煮込まれる「鳥豚油そば」を代表メニューとしています。",
+    "intro_zh_tw": "油そば 春日亭 池袋本店位於池袋站西口附近，主打濃厚風味的油蕎麥麵（無湯拌麵），以耗時兩天熬煮的「鳥豚油そば」為代表招牌。",
+    "intro_ko": "아부라소바 카스가테이 이케부쿠로 본점(油そば 春日亭 池袋本店)은 이케부쿠로역 서쪽 출구 근처에 위치하며, 농후한 풍미의 아부라소바(국물 없는 비빔면)를 전문으로 하고 이틀에 걸쳐 끓여낸 '토리톤 아부라소바(鳥豚油そば)'를 대표 시그니처 메뉴로 선보입니다.",
+    "intro_en": "Located near the West Exit of Ikebukuro Station, Abura Soba Kasugatei Ikebukuro Honten specializes in rich-flavored abura soba (soupless mixed noodles), featuring its two-day simmered 'Toriton Abura Soba' as its signature dish.",
+    "history_status": ""
+  },
+  "menya-hanabi-shinjuku": {
+    "intro_zh": "麺屋 はなび 新宿店已闭业。作为名古屋元祖台湾拌面名店的东京据点，曾以爱知县林制面全粒粉粗面、辛香肉馅及免费“追饭”闻名。",
+    "intro_ja": "「麺屋 はなび 新宿店」はすでに閉店しています。名古屋発祥の元祖台湾まぜそばの名店による東京拠点として、愛知県・林製麺所の全粒粉極太麺、スパイシーな台湾ミンチ、そして無料の「追い飯」で知られていました。",
+    "intro_zh_tw": "「麺屋 はなび 新宿店」已結束營業。作為名古屋元祖台灣拌麵名店的東京據點，曾以愛知縣林製麵全粒粉粗麵、辛香肉餡及免費「追飯」聞名。",
+    "intro_ko": "'멘야 하나비 신주쿠점(麺屋 はなび 新宿店)'은 폐업했습니다. 나고야 원조 타이완 마제소바 명점의 도쿄 거점으로서 아이치현 하야시 제면소의 통밀 굵은 면, 매콤한 민찌 고기, 무료 '오이메시(밥 추가)'로 잘 알려져 있었습니다.",
+    "intro_en": "Menya Hanabi Shinjuku is permanently closed. As the Tokyo location of the Nagoya-origin pioneer of Taiwan mazesoba, it was known for its whole-wheat thick noodles from Aichi Prefecture's Hayashi Seimen, spicy minced meat, and free \"oimeshi\" (rice added to leftover sauce).",
+    "history_status": "closed"
+  },
+  "menya-kokoro-ookayama-honten": {
+    "intro_zh": "坐落于东京都大田区南千束住宅区内的台湾拌面专门店，为品牌创始本店。主打浓郁酱汁与粗面、微辣肉碎及蛋黄交融的无汤拌面，提供免费加饭服务。",
+    "intro_ja": "東京都大田区南千束の住宅街に位置する台湾まぜそば専門店であり、ブランドの創業本店。濃厚なタレともちもちの太麺、ピリ辛の台湾ミンチや卵黄が絡み合うスープなしのまぜそばを主力とし、無料の追い飯サービスも提供している。",
+    "intro_zh_tw": "坐落於東京都大田區南千束住宅區內的台灣拌麵專門店，為品牌的創始本店。主打濃厚醬汁與粗麵、微辣肉碎及蛋黃交融的無湯拌麵，並提供免費加飯服務。",
+    "intro_ko": "도쿄도 오타구 미나미센조쿠 주택가에 자리한 타이완 마제소바 전문점으로, 브랜드의 창업 본점이다. 진한 타레와 굵은 면, 매콤한 다진 고기와 노른자가 어우러지는 국물 없는 마제소바를 주력으로 하며, 무료 오이메시(밥 추가) 서비스를 제공한다.",
+    "intro_en": "A Taiwan mazesoba specialty shop located in a residential area of Minamisenzoku, Ota Ward, Tokyo, serving as the brand's founding flagship location. It specializes in soupless noodles mixed with a rich sauce, thick chewy noodles, mildly spicy minced meat, and an egg yolk, complete with complimentary leftover-rice service.",
+    "history_status": ""
+  },
+  "gyukotsu-ramen-matador-honten": {
+    "intro_zh": "曾位于北千住的牛骨拉面名店，收录平台已标注“闭店”，切勿造访旧址。该店曾以牛骨、牛蹄筋等熬制的高汤与大片自制烤牛肉配料开创特色。",
+    "intro_ja": "かつて北千住にあった牛骨ラーメンの名店。掲載プラットフォーム上ではすでに「閉店」と表記されており、旧店舗跡を訪れないようご注意ください。同店はかつて牛骨や牛スジなどで煮出したスープと、大判の自家製ローストビーフのトッピングで人気を博しました。",
+    "intro_zh_tw": "曾位於北千住的牛骨拉麵名店，收錄平台已標註「閉店」，切勿造訪舊址。該店曾以牛骨、牛蹄筋等熬製的高湯與大片自製烤牛肉配料開創特色。",
+    "intro_ko": "기타센주에 위치했던 유명 소뼈 라멘 전문점으로, 등록 플랫폼에 '폐업'으로 표시되어 있으므로 옛 매장 위치를 방문하지 마십시오. 소뼈와 소스지 등으로 우려낸 육수와 큼직한 자가제 로스트 비프 토핑으로 독창적인 특징을 선보였던 곳입니다.",
+    "intro_en": "A former renowned beef bone ramen shop in Kita-Senju, now marked as \"Closed\" on directory platforms; do not visit the former location. It was known for its broth brewed with beef bones and beef tendons, topped with large slices of house-made roast beef.",
+    "history_status": "closed"
+  },
+  "taiyo-no-tomato-men-kinshicho-honten": {
+    "intro_zh": "位于锦糸町的番茄拉面专门店本店，以酸香轻盈的番茄汤底搭配细面见长，提供起司与滑蛋等经典搭配，亦具下町小酌酒场特色。",
+    "intro_ja": "錦糸町に位置するトマトラーメン専門店の本店。酸味と軽やかな風味が特徴のトマトスープに細麺を合わせ、チーズやかき玉などの定番の組み合わせを提供するほか、下町のちょい飲み酒場としての性格も持ち合わせている。",
+    "intro_zh_tw": "位於錦糸町的番茄拉麵專門店本店，以酸香輕盈的番茄湯底搭配細麵見長，提供起司與滑蛋等經典搭配，亦具下町小酌酒場特色。",
+    "intro_ko": "긴시초에 위치한 토마토 라멘 전문점의 본점으로, 새콤하고 가벼운 풍미의 토마토 육수에 얇은 면을 조합하는 것이 특징이며 치즈와 달걀 등 클래식한 토핑을 제공하고 시타마치 스타일의 가벼운 술자리 특성도 갖추고 있다.",
+    "intro_en": "The main location of a tomato ramen specialty shop in Kinshicho, featuring a light, tangy tomato broth with thin noodles, classic cheese and egg toppings, and the ambiance of a downtown casual drinking spot.",
+    "history_status": ""
+  },
+  "ginza-kagari-otemachi": {
+    "intro_zh": "位于大手町金融城Grand Cube地下的鸡白汤拉面名店分店，以浓郁鲜醇的鸡白汤搭配多彩时令蔬菜为特色，不支持预约。",
+    "intro_ja": "大手町フィナンシャルシティ グランキューブ地下に位置する鶏白湯ラーメンの名店の支店。濃厚で奥深い鶏白湯と彩り豊かな旬の野菜の組み合わせが特徴で、予約は不可。",
+    "intro_zh_tw": "位於大手町金融城Grand Cube地下的雞白湯拉麵名店分店，以濃郁鮮醇的雞白湯搭配多彩時令蔬菜為特色，不提供預約。",
+    "intro_ko": "오테마치 파이낸셜 시티 그랜드 큐브 지하에 위치한 토리파이탄(닭백탕) 라멘 명점의 지점으로, 진하고 깊은 토리파이탄과 다채로운 제철 채소의 조합이 특징이며 예약은 불가합니다.",
+    "intro_en": "A branch of the renowned tori paitan (cloudy chicken broth) ramen shop in the basement of Otemachi Financial City Grand Cube, featuring rich, velvety chicken broth paired with colorful seasonal vegetables; reservations are not accepted.",
+    "history_status": ""
+  },
+  "tori-paitan-men-kageyama-takadanobaba": {
+    "intro_zh": "由自由之丘中华名店荫山楼延伸的鸡白汤专门店，主打浓稠鸡白汤拉面搭配浅草开化楼中粗卷面，并附柠檬与收尾小白饭。",
+    "intro_ja": "自由が丘の中華の名店「蔭山樓」から派生した鶏白湯専門店。浅草開化楼の中太縮れ麺を合わせた濃厚な鶏白湯ラーメンを主力とし、レモンと締めのプチごはんが付く。",
+    "intro_zh_tw": "由自由之丘中華名店蔭山樓延伸的雞白湯專門店，主打濃稠雞白湯拉麵搭配淺草開化樓中粗捲麵，並附檸檬與收尾小白飯。",
+    "intro_ko": "지요도가오카의 중화요리 명점 카게야마로에서 파생된 토리파이탄 전문점으로, 아사쿠사 카이카로의 중간 굵기 꼬불면에 진한 닭백탕 라멘을 선보이며 레몬과 마무리용 작은 밥이 함께 제공된다.",
+    "intro_en": "A tori paitan specialty shop branched from the famed Jiyugaoka Chinese restaurant Kageyamaro, featuring rich, creamy chicken broth paired with Asakusa Kaikarou medium-thick curly noodles, served with lemon and a mini portion of rice.",
+    "history_status": ""
+  },
+  "noko-tori-soba-menya-takeichi-shinbashi-honten": {
+    "intro_zh": "「濃厚鶏そば 麺屋 武一 新橋本店」是由拉面与烧鸟业态融合打造的鸡白汤专营店，以大锅慢熬的浓稠鸡汤、特制鸡肉丸和低温慢煮大山鸡胸肉叉烧为招牌特色。",
+    "intro_ja": "「濃厚鶏そば 麺屋 武一 新橋本店」は、ラーメンと焼き鳥の業態を融合させて生まれた鶏白湯専門店であり、大寸胴でじっくり炊き出した濃厚な鶏白湯スープ、特製つくね、低温調理の大山鶏むね肉チャーシューを看板の特色としています。",
+    "intro_zh_tw": "「濃厚雞そば 麵屋 武一 新橋本店」是由拉麵與燒鳥業態融合打造的雞白湯專營店，以大鍋慢熬的濃稠雞湯、特製雞肉丸和低溫慢煮大山雞胸肉叉燒為招牌特色。",
+    "intro_ko": "'노코토리소바 멘야 타케이치 신바시 본점(濃厚鶏そば 麺屋 武一 新橋本店)'은 라멘과 야키토리 업태를 융합해 만든 토리파이탄 전문점으로, 대형 들통(순도)에서 푹 끓여낸 진한 닭 육수, 특제 츠쿠네, 저온 조리한 다이센닭 가슴살 차슈를 간판 특색으로 내세우고 있습니다.",
+    "intro_en": "\"Noko Tori Soba Menya Takeichi Shinbashi Honten\" is a tori paitan specialty shop created by fusing ramen and yakitori expertise, featuring thick chicken broth simmered in large stockpots, special chicken meatballs (tsukune), and low-temperature cooked Daisen chicken breast chashu as its signature highlights.",
+    "history_status": ""
+  },
+  "tori-pota-ramen-thank-ochanomizu": {
+    "intro_zh": "位于东京千代田区的鸡白汤浓汤拉面店，以鸡肉搭配多种蔬菜熬制浓汤，提供三种汤头浓度选择与鸡浓汤担担面。",
+    "intro_ja": "東京都千代田区にある鶏白湯ポタージュ系ラーメン店。鶏肉と多種類の野菜をじっくり炊き上げたポタージュスープを特徴とし、3段階のスープ濃度と「鶏ポタタンタン麺」を提供しています。",
+    "intro_zh_tw": "位於東京千代田區的雞白湯濃湯拉麵店，以雞肉搭配多種蔬菜熬製濃湯，提供三種湯頭濃度選擇與雞濃湯擔擔麵。",
+    "intro_ko": "도쿄 지요다구에 위치한 토리파이탄 포타주 라멘 전문점으로, 닭고기와 다양한 채소를 푹 끓여낸 포타주 수프를 사용하며 3가지 농도 선택지와 토리포타 탄탄멘을 제공합니다.",
+    "intro_en": "A tori-paitan potage ramen shop in Chiyoda, Tokyo, featuring soup slow-simmered with chicken and various vegetables, offering three broth thickness levels and tori-pota tantanmen.",
+    "history_status": ""
+  },
+  "menya-garyu": {
+    "intro_zh": "坐落于三轩茶屋的卧龙主打无化调鸡白汤拉面，汤底选用奥久慈军鸡骨与丸鸡搭配海鲜熬制，口感轻盈清爽。店内提供揉入莲藕的特色细面，另有辣油风味味噌沾面可供选择。",
+    "intro_ja": "三軒茶屋に位置する「臥龍」は、無化調の鶏白湯ラーメンを看板とする名店。奥久慈軍鶏のガラや丸鶏に魚介を合わせたスープは、軽やかですっきりとした口当たりが特徴です。蓮根を練り込んだ特製細麺のほか、ラー油風味の味噌つけ麺も提供しています。",
+    "intro_zh_tw": "坐落於三軒茶屋的臥龍主打無化調雞白湯拉麵，湯底選用奧久慈軍雞骨與丸雞搭配海鮮熬製，口感輕盈清爽。店內提供揉入蓮藕的特色細麵，另有辣油風味味噌沾麵可供選擇。",
+    "intro_ko": "산겐자야에 위치한 와류(臥龍)는 무화학조미료 토리파이탄(닭백탕) 라멘을 전문으로 하는 곳입니다. 오쿠쿠지 샤모의 닭뼈와 통닭에 해산물을 더해 우려낸 육수는 가볍고 깔끔한 맛을 자랑합니다. 연근을 넣어 반죽한 특색 있는 얇은 면을 제공하며, 고추기름 풍미의 미소 츠케멘도 즐길 수 있습니다.",
+    "intro_en": "Located in Sangenjaya, Garyu specializes in MSG-free tori paitan (chicken white broth) ramen. Its soup is brewed from Okukuji Shamo chicken bones and whole chickens combined with seafood, delivering a light and clean mouthfeel. The shop serves signature thin noodles kneaded with lotus root, as well as a chili oil-infused miso tsukemen.",
+    "history_status": ""
+  },
+  "ramen-taiyo": {
+    "intro_zh": "位于高圆寺纯情商店街周边的昭和风老牌拉面店，主打清澈浓郁的经典煮干酱油拉面与大份手工煎饺，风格质朴。",
+    "intro_ja": "高円寺純情商店街周辺に位置する昭和レトロな老舗ラーメン店。澄んだコク深い定番の煮干し醤油ラーメンと、大ぶりな手包み焼き餃子を看板とする素朴なスタイル。",
+    "intro_zh_tw": "位於高圓寺純情商店街周邊的昭和風老牌拉麵店，主打清澈濃郁的經典煮干醬油拉麵與大份手工煎餃，風格質樸。",
+    "intro_ko": "고엔지 순정 상점가(高円寺純情商店街) 인근에 위치한 쇼와풍 노포 라멘집. 맑고 깊은 맛의 클래식 니보시 간장 라멘과 큼직한 수제 군만두를 대표 메뉴로 하는 소박한 스타일의 가게.",
+    "intro_en": "A rustic, Showa-era ramen shop located near the Koenji Junjo Shopping Street, featuring clear yet rich classic niboshi soy sauce ramen and large handmade pan-fried gyoza.",
+    "history_status": ""
+  },
+  "menya-sou-takadanobaba-honten": {
+    "intro_zh": "麺屋宗高田马场本店邻近西早稻田站，以鸡骨清汤“金色盐拉面”闻名，同时供应蘸面与各类饭食，口味清爽柔和。",
+    "intro_ja": "「麺屋 宗 高田馬場本店」は西早稲田駅の近くに位置し、鶏清湯による「金色塩らぁめん」で知られています。つけ麺や各種ご飯ものも提供しており、すっきりと優しい味わいが特徴です。",
+    "intro_zh_tw": "麵屋宗高田馬場本店鄰近西早稻田站，以雞骨清湯「金色鹽拉麵」聞名，同時供應沾麵與各類飯食，口味清爽柔和。",
+    "intro_ko": "멘야 소우 다카다노바바 본점은 니시와세다역 인근에 위치하며, 닭 뼈 맑은 육수를 사용한 '킨이로 시오라멘(금빛 소금 라멘)'으로 유명합니다. 츠케멘과 다양한 밥 메뉴도 갖추고 있어 깔끔하고 부드러운 맛을 선보입니다.",
+    "intro_en": "Located near Nishi-Waseda Station, Menya Sou Takadanobaba Honten is known for its clear chicken broth \"Kin-iro Shio Ramen,\" alongside tsukemen and various rice bowls, offering a refreshing and mild flavor profile.",
+    "history_status": ""
+  },
+  "niboshisoba-ru": {
+    "intro_zh": "「煮干そば 流。」位于东京都北区十条站南口旁，主打平衡风味的煮干拉面与油荞麦面，店内设有制面区并提供中粗面条。",
+    "intro_ja": "「煮干そば 流。」は東京都北区の十条駅南口そばに位置し、バランスの良い煮干しラーメンと油そばを主力とし、店内に製麺スペースを備え中太麺を提供しています。",
+    "intro_zh_tw": "「煮干そば 流。」位於東京都北區十條站南口旁，主打平衡風味的煮干拉麵與油蕎麥麵，店內設有製麵區並提供中粗麵條。",
+    "intro_ko": "‘니보시소바 루(煮干そば 流。)’는 도쿄도 기타구 주조역 남쪽 출구 옆에 위치하며, 밸런스 좋은 니보시 라멘과 아부라소바를 주력으로 하고 매장 내에 제면 공간을 갖추어 중간 굵기 면을 제공합니다.",
+    "intro_en": "Located right by the South Exit of Jūjō Station in Kita Ward, Tokyo, Niboshi Soba Ru. specializes in well-balanced niboshi ramen and abura soba, featuring an in-shop noodle-making area that provides medium-thick noodles.",
+    "history_status": ""
+  },
+  "tori-soba-soruto": {
+    "intro_zh": "位于下北泽的“鸡盐专门”拉面店，主打清爽鸡清汤“鸡荞麦”与经搅拌打出细腻泡沫的浓郁“鸡白汤荞麦”，配自制面条。",
+    "intro_ja": "下北沢に位置する「鶏塩専門」ラーメン店。あっさりとした鶏清湯の「鶏そば」と、攪拌によりきめ細かく泡立てた濃厚な「鶏白湯そば」を看板に、自家製麺を合わせている。",
+    "intro_zh_tw": "位於下北澤的「雞鹽專門」拉麵店，主打清爽雞清湯「雞蕎麥」與經攪拌打出細膩泡沫的濃郁「雞白湯蕎麥」，配自家製麵條。",
+    "intro_ko": "시모키타자와에 위치한 '닭 소금(토리시오) 전문' 라멘집으로, 깔끔한 닭 청탕 '토리소바'와 거품기로 저어 섬세한 거품을 낸 진한 '토리파이탄소바', 그리고 자가제면을 주력으로 내세운다.",
+    "intro_en": "A \"chicken salt (tori-shio) specialty\" ramen shop in Shimokitazawa, featuring light chicken clear-broth \"Tori Soba\" and creamy, froth-whipped rich \"Tori Paitan Soba,\" served with house-made noodles.",
+    "history_status": ""
+  },
+  "ramen-mogi": {
+    "intro_zh": "「拉面 茂木」于1994年在三轩茶屋创业，属于四谷「支那荞麦屋 こうや」系谱。招牌为用料扎实的肉云吞面与软嫩煮豚叉烧，为当地老牌人气拉面店。",
+    "intro_ja": "「ラーメン茂木」は1994年に三軒茶屋で創業した、四ツ谷の「支那そば屋 こうや」系譜に連なる店。具材がぎっしり詰まった肉雲呑麺と柔らかい煮豚チャーシューが看板メニューの、地元で親しまれる老舗人気ラーメン店。",
+    "intro_zh_tw": "「拉麵 茂木」於1994年在三軒茶屋創業，屬於四谷「支那蕎麥屋 こうや」系譜。招牌為用料紮實的肉雲吞麵與軟嫩煮豚叉燒，為當地老牌人氣拉麵店。",
+    "intro_ko": "‘라멘 모기’는 1994년 산겐자야에서 창업한 곳으로, 요쓰야의 ‘시나소바야 코우야’ 계보에 속합니다. 속이 꽉 찬 고기 완탕면과 부드러운 조림 돼지고기 차슈가 대표 메뉴인 유서 깊은 현지 인기 라멘집입니다.",
+    "intro_en": "Founded in 1994 in Sangenjaya, Ramen Mogi traces its lineage to the famed Shinasobaya Kouya in Yotsuya. A long-standing local favorite, it is renowned for its generously filled meat wonton noodles and tender simmered chashu pork.",
+    "history_status": ""
+  },
+  "menya-warito": {
+    "intro_zh": "位于目黑区青叶台的蘸面专门店，以昼夜切换的浓厚汤底著称。白天主打猪骨鱼介，夜间则切换为鸡鱼介蘸汁，搭配村上朝日制面所的粗面与烧石服务。",
+    "intro_ja": "目黒区青葉台にあるつけ麺専門店。昼夜で切り替わる濃厚スープで知られる。昼は豚骨魚介、夜は鶏魚介のつけ汁を提供し、村上朝日製麺所の太麺と焼き石サービスを組み合わせている。",
+    "intro_zh_tw": "位於目黑區青葉台的沾麵專門店，以晝夜切換的濃厚湯底著稱。白天主打豚骨魚介，夜間則切換為雞魚介沾汁，搭配村上朝日製麵所的粗麵與燒石服務。",
+    "intro_ko": "메구로구 아오바다이에 위치한 츠케멘 전문점으로, 낮과 밤이 바뀌는 농후한 육수로 유명하다. 낮에는 돈골 어패류, 밤에는 닭 어패류 츠케지루로 전환되며, 무라카미 아사히 제면소의 굵은 면과 야키이시(달군 돌) 서비스를 곁들인다.",
+    "intro_en": "A tsukemen specialty shop located in Aobadai, Meguro Ward, known for switching its rich soup base between day and night. It serves a tonkotsu-gyokai dipping broth during the day and switches to chicken-gyokai at night, paired with thick noodles from Murakami Asahi Seimensho and a heated stone service.",
+    "history_status": ""
+  },
+  "tsukemen-tetsu-sendagi-honten": {
+    "intro_zh": "该店已于2023年6月18日正式闭店。作为知名沾面品牌 TETSU 创办于2005年的发源1号店，旧址曾以浓厚豚骨鸡鱼介沾汁与保温用的“烧石”服务而闻名。",
+    "intro_ja": "同店は2023年6月18日をもって正式に閉店しました。有名つけ麺ブランド「TETSU」が2005年に創業した発祥の地・1号店であり、かつての店舗は濃厚な豚骨鶏魚介つけ汁と保温用の「焼き石」サービスで知られていました。",
+    "intro_zh_tw": "該店已於2023年6月18日正式閉店。作為知名沾麵品牌 TETSU 創辦於2005年的發源1號店，舊址曾以濃厚豚骨雞魚介沾汁與保溫用的「燒石」服務而聞名。",
+    "intro_ko": "해당 매장은 2023년 6월 18일부로 정식 폐업했습니다. 유명 츠케멘 브랜드 TETSU가 2005년에 개업한 발상지이자 1호점으로, 이전 매장은 진한 돈골 닭 어패류 츠케지루와 보온용 '야키이시(불에 달군 돌)' 서비스로 이름을 알렸습니다.",
+    "intro_en": "This shop permanently closed on June 18, 2023. As the original first location founded in 2005 of the renowned tsukemen brand TETSU, its former premises were well known for rich pork, chicken, and seafood dipping broth and the heat-retaining \"yaki-ishi\" (hot stone) service.",
+    "history_status": "closed"
+  },
+  "takesue-tokyo-premium": {
+    "intro_zh": "竹末东京Premium源自栃木名店系谱，坐落于押上。店内以客前现场组装的「拉面演出」为特色，主打鲜度出众的国产鸡白汤与鸡清汤，帆立贝拉面亦是招牌。",
+    "intro_ja": "栃木の名店の系譜を引き、押上に店を構える「竹末東京Premium」。カウンター越しに一杯を仕上げる「ラーメンLIVE」が特徴で、鮮度抜群の国産鶏を用いた鶏白湯や鶏清湯を主軸とし、ホタテを取り入れたラーメンも看板メニューです。",
+    "intro_zh_tw": "竹末東京Premium源自栃木名店系譜，坐落於押上。店內以客前現場組裝的「拉麵演出」為特色，主打鮮度出眾的國產雞白湯與雞清湯，帆立貝拉麵亦是招牌。",
+    "intro_ko": "도치기 유명 라멘 전문점의 계보를 이어 오시아게에 자리 잡은 다케스에 도쿄 프리미엄(竹末東京Premium). 손님 앞에서 직접 그릇을 완성하는 '라멘 라이브'가 특징이며, 신선도가 뛰어난 일본산 닭을 활용한 토리파이탄(닭백탕)과 토리친탄(닭청탕), 가리비 라멘이 대표 메뉴입니다.",
+    "intro_en": "Hailing from a renowned Tochigi ramen lineage and located in Oshiage, Takesue Tokyo Premium is distinguished by its counter-side \"RAMEN LIVE\" plating. The shop focuses on exceptionally fresh domestic chicken in both rich paiton and clear chintan broths, with scallop ramen standing out as a signature.",
+    "history_status": ""
+  },
+  "mensho": {
+    "intro_zh": "MENSHO 位于文京区护国寺，是 MENSHO 集团的旗舰店。店内设有制面室，主打石臼现磨小麦制面与农场直送理念，提供酱油拉面、云吞面及多样限定创作。",
+    "intro_ja": "MENSHOは文京区護国寺に位置する、MENSHOグループの旗艦店です。店内に製麺室を備え、石臼挽きたて小麦による製麺とファーム直送の理念を掲げ、醤油らぁめん、雲呑麺、多彩な限定創作を提供しています。",
+    "intro_zh_tw": "MENSHO 位於文京區護國寺，是 MENSHO 集團的旗艦店。店內設有製麵室，主打石臼現磨小麥製麵與農場直送理念，提供醬油拉麵、雲吞麵及多樣限定創作。",
+    "intro_ko": "MENSHO는 분쿄구 고코쿠지에 위치한 MENSHO 그룹의 플래그십 스토어입니다. 매장 내에 제면실을 갖추고 맷돌로 갓 간 밀가루 제면과 팜 직송 이념을 내세워 간장 라멘, 완탕면 및 다양한 한정 창작 라멘을 선보입니다.",
+    "intro_en": "Located in Gokokuji, Bunkyo Ward, MENSHO is the flagship store of the MENSHO group. Featuring an on-site noodle-making room, it emphasizes stone-milled in-house noodles and a farm-to-bowl philosophy, serving shoyu ramen, wonton noodles, and various limited creative items.",
+    "history_status": ""
+  },
+  "mensho-tokyo": {
+    "intro_zh": "MENSHO TOKYO 位于东京文京区后乐园与春日站旁，是麺庄集团旗下以羊肉为核心的特色拉面店。店家主打将烤子羊骨与豚骨慢熬融合的浓厚汤头，提供独具风味的羊肉拉面与沾面。",
+    "intro_ja": "MENSHO TOKYOは東京・文京区の後楽園駅および春日駅のそばに位置する、麺庄グループ傘下の羊肉を主軸とした個性派ラーメン店です。ローストした仔羊骨と豚骨をじっくり炊き合わせた濃厚スープを看板に、独自の風味を持つ羊肉ラーメンやつけ麺を提供しています。",
+    "intro_zh_tw": "MENSHO TOKYO 位於東京文京區後樂園與春日站旁，是麵莊集團旗下以羊肉為核心的特色拉麵店。店家主打將烤子羊骨與豚骨慢熬融合的濃厚湯頭，提供獨具風味的羊肉拉麵與沾麵。",
+    "intro_ko": "MENSHO TOKYO는 도쿄 분쿄구 고라쿠엔역 및 가스가역 인근에 위치한 멘쇼(MENSHO) 그룹 산하의 양고기 중심 특색 라멘 전문점입니다. 구운 어린 양 뼈와 돈골을 천천히 우려내 블렌딩한 농후한 육수를 내세워, 독특한 풍미의 양고기 라멘과 쓰케멘을 제공합니다.",
+    "intro_en": "Located near Korakuen and Kasuga stations in Bunkyo Ward, Tokyo, MENSHO TOKYO is a lamb-focused specialty ramen shop under the Mensho Group. Featuring a rich broth crafted by slowly simmering roasted lamb bones together with tonkotsu, the shop offers uniquely flavored lamb ramen and tsukemen.",
+    "history_status": ""
+  },
+  "taishio-soba-toka-honten": {
+    "intro_zh": "原位于曙桥的“鲷盐荞麦 灯花 本店”已于2025年6月迁至四谷四丁目（原姐妹店灯花缭乱原址）整合重开。主打爱媛县宇和岛真鲷熬制的清澈黄金高汤盐味拉面，配细直面与鲷茶渍饭。",
+    "intro_ja": "かつて曙橋にあった「鯛塩そば 灯花 本店」は、2025年6月に四谷四丁目（旧姉妹店「灯花繚乱」跡地）へ移転・統合オープンしました。愛媛県宇和島産真鯛から煮出した澄んだ黄金出汁の塩ラーメンを主力とし、細ストレート麺や鯛茶漬けとともに提供しています。",
+    "intro_zh_tw": "原位於曙橋的「鯛鹽蕎麥 燈花 本店」已於2025年6月遷至四谷四丁目（原姐妹店燈花繚亂原址）整合重開。主打愛媛縣宇和島真鯛熬製的清澈黃金高湯鹽味拉麵，配細直麵與鯛茶漬飯。",
+    "intro_ko": "기존 아케보노바시에 있던 '타이시오소바 토카 본점'이 2025년 6월 요쓰야 4초메(기존 자매점 '토카료란' 자리)로 이전·통합 재오픈했습니다. 에히메현 우와지마산 참돔으로 우려낸 맑은 황금빛 육수의 시오라멘을 주력으로 하며, 얇은 스트레이트 면과 도미 오차즈케를 함께 선보입니다.",
+    "intro_en": "Formerly located in Akebonobashi, \"Taishio Soba Toka Honten\" relocated and reopened in June 2025 in Yotsuya 4-chome (at the former site of its sister shop Toka Ryoran) as a consolidated operation. It specializes in shio ramen featuring a clear golden broth simmered from Uwajima sea bream (Ehime Prefecture), served with straight thin noodles and sea bream chazuke.",
+    "history_status": ""
+  },
+  "tokyo-miso-ramen-uzura": {
+    "intro_zh": "位于武藏境的“东京味噌拉面 鹑”多次入选TRY味噌榜单。店主曾修业于“面屋 七彩”，以清爽不腻的牛蒡油复合味噌汤底，搭配手揉宽扁自家面闻名。",
+    "intro_ja": "武蔵境に位置する「東京味噌らーめん 鶉」は、TRY味噌部門に幾度も選出されている名店。「麺や 七彩」などで修業した店主による、すっきりとして重すぎない牛蒡油を効かせた重層的な味噌スープと、自家製の手もみ平打ち麺で知られる。",
+    "intro_zh_tw": "位於武藏境的「東京味噌拉麵 鶉」多次入選TRY味噌榜單。店主曾於「麵屋 七彩」等處修業，以清爽不膩的牛蒡油複合味噌湯底，搭配手揉寬扁自家製麵聞名。",
+    "intro_ko": "무사시사카이에 위치한 '도쿄 미소라멘 우즈라'는 TRY 미소 부문에 여러 차례 이름을 올린 곳이다. '멘야 시치사이' 등에서 수학한 점주가 선보이는, 우엉 기름을 더해 깔끔하면서도 깊이 있는 복합 미소 육수와 손으로 주물러 만든 납작한 자가제면으로 유명하다.",
+    "intro_en": "Located in Musashisakai, Tokyo Miso Ramen Uzura has frequently been featured on the TRY Miso rankings. Founded by an owner-chef trained at Menya Shichisai, the shop is renowned for its refreshing, non-greasy miso broth infused with burdock root oil and paired with house-made, hand-kneaded flat noodles.",
+    "history_status": ""
+  },
+  "menya-kaijin-shinjuku": {
+    "intro_zh": "位于新宿站东南口附近，以每日不同鲜鱼鱼骨炙烤熬制清澈盐味汤底闻名，招牌为配搭烤饭团的鲜鱼盐味拉面。",
+    "intro_ja": "新宿駅東南口近くに位置し、日替わりの鮮魚のアラを丹念に焼き上げて煮出す澄んだ塩スープで知られ、焼きおにぎりを添えた鮮魚塩らあめんが看板メニューです。",
+    "intro_zh_tw": "位於新宿站東南口附近，以每日不同鮮魚魚骨炙烤熬製清澈鹽味湯底聞名，招牌為搭配烤飯糰的鮮魚鹽味拉麵。",
+    "intro_ko": "신주쿠역 동남쪽 출구 부근에 위치하며, 매일 달라지는 생선 뼈를 구워 우려낸 맑은 소금(시오) 육수로 유명하며, 구운 주먹밥을 곁들이는 생선 시오 라멘이 대표 메뉴입니다.",
+    "intro_en": "Located near the Southeast Exit of Shinjuku Station, this shop is renowned for its clear salt-based broth brewed from daily-changing roasted fresh fish bones, featuring its signature fish-broth shio ramen paired with a grilled rice ball.",
+    "history_status": ""
+  },
+  "ramen-kurouzu": {
+    "intro_zh": "位于新宿三丁目的拉面店，作为知名拉面“Hayashida”的兄弟店于2019年开业。目前该店址已有更名为“うる寅商店”的记录。",
+    "intro_ja": "新宿三丁目に位置し、名店「はやし田」の系列店（兄弟店）として2019年にオープンしたラーメン店。現在、同店舗所在地には「うる寅商店」への名義変更が記録されている。",
+    "intro_zh_tw": "位於新宿三丁目的拉麵店，作為知名拉麵「Hayashida」的姊妹店於2019年開業。目前該店址已有更名為「うる寅商店」的記錄。",
+    "intro_ko": "신주쿠 3초메에 위치한 라멘집으로, 유명 라멘 전문점 '하야시다(Hayashida)'의 형제 점포로 2019년에 개업했다. 현재 해당 매장 위치에는 '우루토라 상점(うる寅商店)'으로 상호가 변경된 기록이 있다.",
+    "intro_en": "A ramen shop located in Shinjuku 3-chome that opened in 2019 as a sister shop to the well-known ramen brand Hayashida. Records indicate that the address is currently listed under the new name \"Urutora Shoten.\"",
+    "history_status": ""
+  },
+  "menya-musashi-shinjuku-sohonten": {
+    "intro_zh": "麺屋武蔵 新宿総本店（创始 麺屋武蔵）以豚骨搭配鱼介的双汤头（Wスープ）闻名，招牌为粗面搭配浓厚沾面与拉面，是东京拉面界极具代表性的老牌名店。",
+    "intro_ja": "「麺屋武蔵 新宿総本店」（創始 麺屋武蔵）は、豚骨と魚介を合わせたダブルスープ（Wスープ）で知られ、太麺に濃厚なつけ麺やラーメンを合わせた一杯が看板メニューの、東京のラーメン界を代表する老舗名店です。",
+    "intro_zh_tw": "麵屋武藏 新宿總本店（創始 麵屋武藏）以豚骨搭配魚介的雙湯頭（Wスープ）聞名，招牌為粗麵搭配濃厚沾麵與拉麵，是東京拉麵界極具代表性的老牌名店。",
+    "intro_ko": "멘야 무사시 신주쿠 총본점(창시 멘야 무사시)은 돈코츠에 어패류를 조합한 더블 수프(Wスープ)로 유명하며, 굵은 면에 농후한 츠케멘과 라멘을 곁들인 메뉴가 간판인 도쿄 라멘계의 대표적인 노포 명점입니다.",
+    "intro_en": "Menya Musashi Shinjuku Sohonten (also known as Soushi Menya Musashi) is famous for its double soup (W-soup) combining tonkotsu and seafood, with thick noodles served in rich tsukemen and ramen as its signatures, standing as a legendary pioneer in Tokyo's ramen scene.",
+    "history_status": ""
+  },
+  "yakiago-shio-ramen-takahashi-shinjuku-honten": {
+    "intro_zh": "位于新宿歌舞伎町，邻近西武新宿站。主打以烤飞鱼干（あご）高汤搭配猪骨汤底的拉面，店内设有13席并营业至深夜。",
+    "intro_ja": "西武新宿駅近くの歌舞伎町に位置。焼きあご出汁と豚骨スープを合わせたラーメンを看板とし、店内13席で深夜まで営業しています。",
+    "intro_zh_tw": "位於新宿歌舞伎町，鄰近西武新宿站。主打以烤飛魚乾（あご）高湯搭配豚骨湯底的拉麵，店內設有13席並營業至深夜。",
+    "intro_ko": "세이부신주쿠역 인근 신주쿠 가부키초에 위치. 구운 날치(아고) 육수와 돼지뼈 육수를 배합한 라멘을 대표 메뉴로 내세우며, 13석 규모로 심야까지 영업합니다.",
+    "intro_en": "Located in Kabukicho, Shinjuku, near Seibu-Shinjuku Station. Specializes in ramen combining grilled flying fish (ago) broth with a pork bone base, offering 13 counter seats and late-night hours.",
+    "history_status": ""
+  },
+  "ebisoba-ichigen-shinjuku": {
+    "intro_zh": "发源于北海道札幌的虾汤拉面名店新宿分店。主打以大量甜虾熬制的浓郁高汤，搭配特制虾粉与红生姜虾味天妇罗碎，风味辨识度极高。",
+    "intro_ja": "北海道札幌発祥の海老出汁ラーメンの名店による新宿分店。大量の甘エビをじっくり炊き出した濃厚なスープに、特製エビ粉と紅生姜風味のエビ揚げ玉を合わせ、極めて高い独自性を持つ一杯を提供しています。",
+    "intro_zh_tw": "發源於北海道札幌的蝦湯拉麵名店新宿分店。主打以大量甜蝦熬製的濃郁高湯，搭配特製蝦粉與紅生薑蝦味天婦羅碎，風味辨識度極高。",
+    "intro_ko": "홋카이도 삿포로에서 시작된 새우 육수 라멘 명점의 신주쿠 지점. 대량의 단새우를 끓여낸 진한 육수를 중심으로, 특제 새우 가루와 붉은 생강 풍미의 새우 튀김 부스러기(텐카스)를 곁들여 강렬한 개성을 자랑합니다.",
+    "intro_en": "The Shinjuku branch of a renowned shrimp-broth ramen shop originating in Sapporo, Hokkaido. It features a rich broth simmered from large quantities of sweet shrimp, paired with special shrimp powder and red ginger shrimp tempura flakes for an unmistakably distinct flavor.",
+    "history_status": ""
+  },
+  "onisoba-fujiya": {
+    "intro_zh": "鬼そば藤谷浅草店已于2025年3月10日停业并迁出东京。该店由艺人HEY!たくちゃん创立，曾以干贝出汁与浅草开化楼面条制作的“鬼盐拉面”闻名。",
+    "intro_ja": "「鬼そば藤谷」浅草店は2025年3月10日をもって閉店し、東京を離れ移転しました。芸人のHEY!たくちゃんが創業した店舗で、かつて干貝出汁と浅草開化楼の麺を用いた「鬼塩ラーメン」で知られていました。",
+    "intro_zh_tw": "鬼そば藤谷淺草店已於2025年3月10日結束營業並遷出東京。該店由藝人HEY!たくちゃん創立，曾以干貝出汁與淺草開化樓麵條製作的「鬼塩ラーメン」聞名。",
+    "intro_ko": "오니소바 후지야 아사쿠사점은 2025년 3월 10일 자로 영업을 종료하고 도쿄 외곽으로 이전했습니다. 방송인 HEY! 타쿠짱이 창업한 곳으로, 과거 가리비 관자 육수와 아사쿠사 카이카로의 면으로 만든 '오니시오 라멘(鬼塩ラーメン)'으로 잘 알려져 있었습니다.",
+    "intro_en": "Onisoba Fujiya Asakusa closed on March 10, 2025, and relocated out of Tokyo. Founded by entertainer HEY! Takuchan, the shop was formerly known for its \"Oni Shio Ramen\" made with dried scallop dashi and Asakusa Kaikarō noodles.",
+    "history_status": "relocated"
+  },
+  "kiraku": {
+    "intro_zh": "1952年创立于涩谷道玄坂百轩店的老字号中华面店，以焦香浓郁的炸葱酱油汤底和弹牙中粗面闻名，是东京极具代表性的怀旧风味拉面馆。",
+    "intro_ja": "1952年に渋谷・道玄坂の百軒店で創業した老舗中華麺店。香ばしくコクのある揚げネギ醤油スープともちもちとした中太麺で知られ、東京を代表するノスタルジックな味わいのラーメン店です。",
+    "intro_zh_tw": "1952年創立於澀谷道玄坂百軒店的老字號中華麵店，以焦香濃郁的炸蔥醬油湯底和彈牙中粗麵聞名，是東京極具代表性的懷舊風味拉麵館。",
+    "intro_ko": "1952년 시부야 도겐자카 햐쿠켄다나에서 창업한 유서 깊은 중화면 전문점으로, 고소하고 짙은 튀긴 파 간장 육수와 쫄깃한 중간 굵기 면으로 유명한 도쿄의 대표적인 노스탤직 라멘집입니다.",
+    "intro_en": "Founded in 1952 in Shibuya's Dogenzaka Hyakkendana, this long-standing Chinese noodle shop is renowned for its savory, aromatic fried-scallion soy sauce broth and chewy medium-thick noodles, representing a classic nostalgic ramen style in Tokyo.",
+    "history_status": ""
+  },
+  "men-no-bo-toride": {
+    "intro_zh": "位于涩谷神泉的老牌博多豚骨拉面店，以骨气浓郁、香气鲜明的豚骨汤底搭配自家制细直面与软嫩叉烧见长。",
+    "intro_ja": "渋谷・神泉に位置する老舗の博多豚骨ラーメン店。骨の旨味が濃厚で香り高い豚骨スープに、自家製の極細ストレート麺と柔らかいチャーシューを合わせることで知られる。",
+    "intro_zh_tw": "位於澀谷神泉的老牌博多豚骨拉麵店，以骨香濃郁、香氣鮮明的豚骨湯底搭配自家製細直麵與軟嫩叉燒見長。",
+    "intro_ko": "시부야 신센에 위치한 유서 깊은 하카타 돈코츠 라멘 전문점으로, 진하고 깊은 돼지뼈의 풍미와 향이 돋보이는 육수, 자가제 얇은 스트레이트 면, 부드러운 차슈가 특징이다.",
+    "intro_en": "A long-standing Hakata-style tonkotsu ramen shop in Shinsen, Shibuya, renowned for its rich and aromatic pork bone broth paired with house-made thin straight noodles and tender chashu.",
+    "history_status": ""
+  },
+  "chukasoba-suzuran": {
+    "intro_zh": "早期位于涩谷警察署后方，后迁至惠比寿久保大厦1层营业。主打高级中华面料理，单品定价偏高且常推昂贵限定款，店内仅设11席吧台位。",
+    "intro_ja": "かつて渋谷警察署裏手に位置し、のちに恵比寿の久保ビル1階へ移転して営業しています。高級中華麺料理を主力とし、単品価格は高めで高額な限定メニューも頻繁に提供されており、店内はカウンター11席のみとなっています。",
+    "intro_zh_tw": "早期位於澀谷警察署後方，後遷至惠比壽久保大廈1樓營業。主打高級中華麵料理，單品定價偏高且常推昂貴限定款，店內僅設11席吧檯位。",
+    "intro_ko": "초기에는 시부야 경찰서 뒤편에 위치했으나 이후 에비스의 구보 빌딩 1층으로 이전하여 영업 중입니다. 고급 중화면 요리를 중심으로 단품 가격이 다소 높고 고가의 한정 메뉴를 자주 선보이며, 내부는 카운터 11석으로만 구성되어 있습니다.",
+    "intro_en": "Originally located behind the Shibuya Police Station, it later relocated to the 1st floor of the Kubo Building in Ebisu. Specializing in high-end Chinese noodle cuisine, individual items are priced on the higher side with frequent expensive limited specials, and seating consists of just 11 counter seats.",
+    "history_status": ""
+  },
+  "ozeki-chukasobaten": {
+    "intro_zh": "おおぜき中华そば店位于东京惠比寿，于2012年开业。店内主打鸡汤风味清汤中华荞麦与风味浓烈的煮干荞麦，面条多配细面。",
+    "intro_ja": "おおぜき中華そば店は東京・恵比寿に位置し、2012年にオープンしました。鶏の旨味を活かした清湯の中華そばや、風味豊かな煮干そばを看板とし、麺は主に細麺が合わされています。",
+    "intro_zh_tw": "おおぜき中華そば店位於東京惠比壽，於2012年開業。店內主打雞湯風味清湯中華蕎麥與風味濃烈的煮干蕎麥，麵條多搭配細麵。",
+    "intro_ko": "오오제키 주카소바텐(おおぜき中華そば店)은 도쿄 에비스에 위치하며 2012년에 개업했습니다. 치킨 브로스 풍미의 맑은 칭탕 주카소바와 진한 풍미의 니보시소바를 주로 선보이며, 면은 주로 얇은 면을 곁들입니다.",
+    "intro_en": "Located in Ebisu, Tokyo, Ozeki Chukasobaten opened in 2012. The shop specializes in chicken-infused clear chuka soba and richly flavored niboshi soba, predominantly served with thin noodles.",
+    "history_status": ""
+  },
+  "ramen-tsunagi": {
+    "intro_zh": "东京惠比寿的味噌拉面名店，由名店「ど・みそ」出身的店主创立。以熟成黑味噌等6种味噌与豚骨高汤慢熬，搭配背脂与中粗面，并设有清晨拉面时段。",
+    "intro_ja": "有名店「ど・みそ」出身の店主が創業した、東京・恵比寿の味噌ラーメンの名店。熟成黒味噌など6種の味噌と豚骨スープをじっくり煮込み、背脂と中太麺を合わせた一杯を提供し、朝ラーメンの営業枠も設けている。",
+    "intro_zh_tw": "東京惠比壽的味噌拉麵名店，由名店「ど・みそ」出身的店主創立。以熟成黑味噌等6種味噌與豚骨高湯慢熬，搭配背脂與中粗麵，並設有清晨拉麵時段。",
+    "intro_ko": "유명 라멘집 '도미소(ど・みそ)' 출신 점주가 창업한 도쿄 에비스의 미소 라멘 명점. 숙성 흑미소 등 6종의 된장과 돼지뼈 육수를 진하게 우려내 세아부라와 중태면을 곁들이며, 아침 라멘 시간대도 운영한다.",
+    "intro_en": "A well-known miso ramen shop in Ebisu, Tokyo, founded by an owner trained at the famed Do Miso (ど・みそ). It slow-simmers pork bone broth with six types of miso, including aged black miso, served with pork back fat and medium-thick noodles, and also features a morning ramen service.",
+    "history_status": ""
+  },
+  "menya-hyottoko-kotsu-kaikan": {
+    "intro_zh": "位于有乐町东京交通会馆地下的7席和风拉面老店。主打鱼介干物与昆布熬制的高汤拉面及柚子风味款，配厚切叉烧，翻台较快。",
+    "intro_ja": "有楽町の東京交通会館地下に位置する、カウンター7席の和風ラーメンの老舗。煮干し・節類などの乾物と昆布から引いた出汁のラーメンや柚子風味のメニューを主力とし、厚切りチャーシューを合わせる。回転は比較的早い。",
+    "intro_zh_tw": "位於有樂町東京交通會館地下的7席和風拉麵老店。主打魚介乾物與昆布熬製的高湯拉麵及柚子風味款，配厚切叉燒，翻桌較快。",
+    "intro_ko": "유라쿠초 도쿄 교통회관 지하에 위치한 카운터 7석 규모의 노포 와풍 라멘집. 마른 생선 및 다시마로 우려낸 다시 국물 라멘과 유자 풍미 메뉴를 주력으로 하며, 두툼한 차슈를 곁들이고 회전율이 비교적 빠르다.",
+    "intro_en": "A long-standing 7-seat Japanese-style (wafū) ramen shop located in the basement of the Tokyo Kōtsū Kaikan in Yūrakuchō. It is known for its dashi-based broth made with dried seafood and kombu, alongside yuzu-flavored variations, paired with thick-cut chashu and relatively quick table turnover.",
+    "history_status": ""
+  },
+  "chukasoba-kyoraku": {
+    "intro_zh": "创立于1956年的银座老字号，由路边摊起家。店家以小鱼干酱油汤底搭配中细直面，提供中华面、馄饨面与竹笋面等传统风味。",
+    "intro_ja": "1956年創業、屋台から始まった銀座の老舗。煮干し醤油スープに中細ストレート麺を合わせ、中華そば、ワンタンメン、竹の子そばなどの伝統的な味わいを提供しています。",
+    "intro_zh_tw": "創立於1956年的銀座老字號，由路邊攤起家。店家以小魚乾醬油湯底搭配中細直麵，提供中華麵、餛飩麵與竹筍麵等傳統風味。",
+    "intro_ko": "1956년에 창업하여 포장마차(야타이)로 시작한 긴자의 노포. 멸치 간장 육수에 중간 굵기의 얇은 스트레이트 면을 조합하여 주카소바, 완탕면, 죽순 라멘 등 전통적인 맛을 선보입니다.",
+    "intro_en": "Established in 1956 as a street cart, this long-standing Ginza shop serves traditional styles such as chukasoba, wonton ramen, and bamboo shoot ramen, featuring a niboshi soy sauce broth paired with medium-thin straight noodles.",
+    "history_status": ""
+  },
+  "chukasoba-manpuku": {
+    "intro_zh": "「中華そば 萬福」是位于东银座一带的老牌中华料理店，起源于大正时代的屋台，以标志性的三角形薄煎蛋皮中华荞麦面闻名。",
+    "intro_ja": "「中華そば 萬福」は東銀座エリアに位置する老舗の中華料理店です。大正時代の屋台をルーツとし、象徴的な三角形の薄焼き卵が乗った中華そばで知られています。",
+    "intro_zh_tw": "「中華そば 萬福」是位於東銀座一帶的老牌中華料理店，起源於大正時代的屋台，以標誌性的三角形薄煎蛋皮中華蕎麥麵聞名。",
+    "intro_ko": "'주카소바 만푸쿠(中華そば 萬福)'는 히가시긴자 일대에 위치한 유서 깊은 중화요리점으로, 다이쇼 시대의 포장마차(야타이)에서 기원하여 상징적인 삼각형 지단이 올라간 주카소바로 잘 알려져 있습니다.",
+    "intro_en": "Chukasoba Manpuku is a long-standing Chinese eatery located in the Higashi-Ginza area, originating from a Taisho-era food cart and renowned for its chukasoba topped with an iconic triangular thin omelet.",
+    "history_status": ""
+  },
+  "ginza-kamosoba-kudaime-keisuke": {
+    "intro_zh": "位于东银座GINZA SIX后方的鸭汤拉面专营店，隶属于Keisuke旗下。主打浓郁醇厚的鸭白汤与清雅的鸭汤酱油拉面，亦有油荞麦与饭食可选。",
+    "intro_ja": "東銀座のGINZA SIX裏手に位置する、けいすけグループ傘下の鴨出汁ラーメン専門店。濃厚でまろやかな鴨白湯と上品な鴨出汁醤油ラーメンを主軸に、油そばやご飯ものも提供しています。",
+    "intro_zh_tw": "位於東銀座GINZA SIX後方的鴨湯拉麵專賣店，隸屬於Keisuke旗下。主打濃郁醇厚的鴨白湯與清雅的鴨湯醬油拉麵，亦有油蕎麥與飯食可選。",
+    "intro_ko": "히가시긴자 GINZA SIX 뒤편에 위치한 오리 육수 라멘 전문점으로, 게이스케(Keisuke) 계열 브랜드입니다. 진하고 부드러운 카모파이탄과 깔끔한 카모쇼유 라멘을 대표 메뉴로 선보이며, 아부라소바와 밥 메뉴도 갖추고 있습니다.",
+    "intro_en": "Located behind GINZA SIX in Higashi-Ginza, this duck-broth ramen specialty shop operates under the Keisuke brand. It focuses on rich, full-bodied kamo paitan and delicate duck-broth shoyu ramen, along with abura soba and rice dishes.",
+    "history_status": ""
+  },
+  "dotonbori-kamukura-shinjuku": {
+    "intro_zh": "发源自大阪的连锁拉面品牌东京首店，位于歌舞伎町。招牌“おいしいラーメン”以清爽微甜的酱油白菜汤底搭配中细直面，桌上备有辣韭菜可调节风味。",
+    "intro_ja": "大阪発祥のラーメンチェーンによる東京進出1号店で、歌舞伎町に位置する。看板メニュー「おいしいラーメン」は、あっさりとしてほんのり甘い白菜醤油スープに中細ストレート麺を合わせ、卓上の辛ニラで味の調整が可能。",
+    "intro_zh_tw": "發源自大阪的連鎖拉麵品牌東京首店，位於歌舞伎町。招牌「おいしいラーメン」以清爽微甜的醬油白菜湯底搭配中細直麵，桌上備有辣韭菜可調節風味。",
+    "intro_ko": "오사카에서 시작된 라멘 체인 브랜드의 도쿄 1호점으로 가부키초에 위치한다. 간판 메뉴인 '오이시이라멘(おいしいラーメン)'은 담백하고 은은하게 단맛이 도는 배추 간장 육수에 중간 굵기의 곧은 면을 조합하며, 테이블에 비치된 매운 부추로 맛을 조절할 수 있다.",
+    "intro_en": "The first Tokyo outpost of the Osaka-born ramen chain, located in Kabukicho. The signature 'Oishii Ramen' features a light, subtly sweet soy sauce and Chinese cabbage broth paired with medium-thin straight noodles, with seasoned spicy chives available on tables for flavor adjustment.",
+    "history_status": ""
+  },
+  "tokyo-station-ikaruga": {
+    "intro_zh": "位于东京站一番街拉面街的鱼介豚骨拉面店。汤底结合海鲜香气与浓郁豚骨，面条挂汤充分，交通便利且翻台迅速。",
+    "intro_ja": "東京駅一番街・東京ラーメンストリートに位置する魚介豚骨ラーメン店。魚介の風味と濃厚な豚骨を合わせたスープに麺がよく絡み、アクセス至便で回転も早い。",
+    "intro_zh_tw": "位於東京站一番街拉麵街的魚介豚骨拉麵店。湯底結合海鮮香氣與濃郁豚骨，麵條充分吸附湯汁，交通便利且翻台迅速。",
+    "intro_ko": "도쿄역 이치반가이 라멘 스트리트에 위치한 교카이 돈코츠 라멘 전문점. 해산물 풍미와 진한 돈코츠가 어우러진 육수가 면에 잘 묻어나며, 접근성이 뛰어나고 회전율이 빠르다.",
+    "intro_en": "A seafood-tonkotsu ramen shop located in Tokyo Ramen Street inside Tokyo Station First Avenue. Its soup blends seafood aroma with rich pork bone broth, coating the noodles well, complemented by convenient access and quick turnaround.",
+    "history_status": ""
+  },
+  "menya-honolu-ebisu": {
+    "intro_zh": "位于东京惠比寿的清真认证拉面店，以浓郁醇厚的鸡白汤为招牌，招牌特色包含辣味炸鸡面与特制鸡白汤面，深受国际食客欢迎。",
+    "intro_ja": "東京・恵比寿にあるハラール認証のラーメン店。濃厚でまろやかな鶏白湯を看板にし、スパイシー唐揚げ麺や特製鶏白湯麺が特徴で、外国人観光客をはじめとする国際的な客層から人気を集めています。",
+    "intro_zh_tw": "位於東京惠比壽的清真認證拉麵店，以濃郁醇厚的雞白湯為招牌，招牌特色包含辣味炸雞麵與特製雞白湯麵，深受國際食客歡迎。",
+    "intro_ko": "도쿄 에비스에 위치한 할랄 인증 라멘 전문점으로, 진하고 부드러운 토리파이탄(닭백탕)을 간판으로 내세우며, 스파이시 가라아게 라멘과 특제 토리파이탄 라멘이 대표적이어 해외 방문객들에게 인기가 높습니다.",
+    "intro_en": "A Halal-certified ramen shop in Ebisu, Tokyo, renowned for its rich and creamy tori paitan (chicken broth). Its signature offerings include spicy fried chicken ramen and special tori paitan ramen, which are widely popular with international diners.",
+    "history_status": ""
+  },
+  "menya-musashi-kanzan": {
+    "intro_zh": "麺屋武蔵 神山位于千代田区神田，以借鉴蒲烧鳗鱼工艺、烤至表皮焦脆的“蒲烧叉烧”为招牌，提供拉面及蘸面。",
+    "intro_ja": "千代田区神田に位置する「麺屋武蔵 神山」は、鰻の蒲焼きの技法を取り入れ、表面を香ばしくカリッと焼き上げた「蒲焼きチャーシュー」を看板に掲げ、ラーメンやつけ麺を提供しています。",
+    "intro_zh_tw": "麺屋武蔵 神山位於千代田區神田，以借鑑蒲燒鰻魚工藝、烤至表皮焦脆的「蒲燒叉燒」為招牌，提供拉麵及沾麵。",
+    "intro_ko": "지요다구 간다에 위치한 '멘야무사시 간잔(麺屋武蔵 神山)'은 장어 카바야키 조리법을 차용하여 겉을 바삭하게 구워낸 '카바야키 차슈'를 간판 메뉴로 내세우며, 라멘과 쓰케멘을 제공합니다.",
+    "intro_en": "Located in Kanda, Chiyoda Ward, Menya Musashi Kanzan specializes in ramen and tsukemen, featuring its signature \"kabayaki chashu,\" which draws inspiration from grilled eel preparation to achieve a crisp, seared exterior.",
+    "history_status": ""
+  },
+  "sengyo-ramen-gonokami-suisan": {
+    "intro_zh": "位于东京神田多町的鲜鱼拉面专门店，主打仅以烤银鳕鱼和水熬制的银鳕鱼浓汤拉面，以极具冲击力的鲜明鱼香为特色。",
+    "intro_ja": "東京・神田多町に位置する鮮魚ラーメン専門店。焼き銀だらと水のみで炊き上げた銀だら白湯ラーメンを看板とし、強いインパクトを放つ鮮明な魚の香りが特徴。",
+    "intro_zh_tw": "位於東京神田多町的鮮魚拉麵專門店，主打僅以烤銀鱈與水熬製的銀鱈濃湯拉麵，以極具衝擊力的鮮明魚香為特色。",
+    "intro_ko": "도쿄 간다타초에 위치한 생선 라멘 전문점으로, 구운 은대구와 물만으로 우려낸 은대구 농탕 라멘을 선보이며 임팩트 있고 선명한 생선 풍미가 특징입니다.",
+    "intro_en": "A fresh fish ramen specialty shop located in Kanda-Tacho, Tokyo, featuring a rich sablefish ramen brewed solely with grilled sablefish and water, known for its punchy, distinct fish aroma.",
+    "history_status": ""
+  },
+  "jinbocho-kai": {
+    "intro_zh": "由拉面顾问渡边树庵打造的东京神保町名店，以芳醇煮干中华荞麦与生姜酱油拉面为两大招牌，搭配烟熏叉烧与独具个性的面条。",
+    "intro_ja": "ラーメンコンサルタントの渡辺樹庵氏が手掛ける東京・神保町の名店。芳醇な煮干中華そばと生姜醤油ラーメンの2枚看板に、燻製チャーシューと個性豊かな麺を合わせる。",
+    "intro_zh_tw": "由拉麵顧問渡邊樹庵打造的東京神保町名店，以芳醇煮干中華蕎麥與生薑醬油拉麵為兩大招牌，搭配煙燻叉燒與獨具個性的麵條。",
+    "intro_ko": "라멘 컨설턴트 와타나베 주안이 기획한 도쿄 진보초의 명점으로, 향긋한 니보시 츄카소바와 생강 쇼유 라멘을 양대 간판으로 내세우며 훈제 차슈와 개성 넘치는 면을 선보인다.",
+    "intro_en": "A renowned Tokyo shop in Jimbocho created by ramen consultant Juan Watanabe, featuring fragrant niboshi chuka soba and ginger shoyu ramen alongside smoked chashu and distinctive noodles.",
+    "history_status": ""
+  },
+  "fukumen-tomo": {
+    "intro_zh": "覆麺 智是神保町的个性派拉面店，以高盐度、浓厚多变的出汁和会员制度著称。其汤底食材几乎每日及每月轮换，周三为完全会员制。",
+    "intro_ja": "覆麺 智は神保町にある個性派ラーメン店で、高い塩分濃度、濃厚で変化に富んだ出汁、そして会員制度で知られています。スープの食材はほぼ毎日および毎月入れ替わり、水曜日は完全会員制となっています。",
+    "intro_zh_tw": "覆麺 智是神保町的個性派拉麵店，以高鹽度、濃厚多變的高湯與會員制度著稱。其湯底食材幾乎每日及每月輪替，週三為完全會員制。",
+    "intro_ko": "후쿠멘 토모(覆麺 智)는 진보초에 위치한 개성파 라멘 전문점으로, 높은 염도, 진하고 다채로운 육수, 회원 제도로 잘 알려져 있습니다. 육수 재료가 거의 매일 및 매월 바뀌며, 수요일은 완전 회원제로 운영됩니다.",
+    "intro_en": "Fukumen Tomo is an unconventional ramen shop in Jimbocho, renowned for its high salinity, rich and ever-changing dashi broth, and membership system. Its soup ingredients rotate almost daily and monthly, with Wednesdays operating under a strict members-only policy.",
+    "history_status": ""
+  },
+  "ichijoryu-ganko-sohonke-bunke-yotsuya-arakicho": {
+    "intro_zh": "位于东京四谷三丁目的知名顽固派拉面店，现由后藤康浩接棒经营。招牌特色为不加传统酱汁、以牛骨和鱼介等纯出汁熬制的汤底，配上风味浓郁的恶魔肉。",
+    "intro_ja": "東京・四谷三丁目に位置する名門がんこ系のラーメン店で、現在は後藤康浩氏が引き継ぎ営業している。タレを使用せず牛骨や魚介などの純出汁のみで仕上げるスープと、風味豊かな「悪魔肉」が看板の特徴。",
+    "intro_zh_tw": "位於東京四谷三丁目的知名頑固派拉麵店，現由後藤康浩接棒經營。招牌特色為不加傳統醬汁、以牛骨和魚介等純出汁熬製的湯底，配上風味濃郁的惡魔肉。",
+    "intro_ko": "도쿄 요쓰야산초메에 위치한 유명 간코 계열 라멘집으로, 현재는 고토 야스히로가 이어받아 운영하고 있다. 전통 소스(카에시) 없이 소뼈와 해물 등의 순수 육수(다시)로 끓여낸 수프에 풍미가 진한 '악마육'을 얹어내는 것이 간판 특징이다.",
+    "intro_en": "A renowned Ganko-style ramen shop located in Yotsuya-sanchome, Tokyo, currently operated by successor Yasuhiro Goto. Its signature feature is a broth brewed purely from beef bones, seafood, and other ingredients without traditional tare sauce, topped with richly flavored \"devil meat\" (akuma-niku).",
+    "history_status": ""
+  },
+  "menya-suiren": {
+    "intro_zh": "「麺屋 睡莲」位于东京文京区汤岛，主打浓厚沾面与拉面。汤头融合乳化动物系与柴鱼等鱼介干物，搭配菅野制面所细面与特色西洋菜配料。",
+    "intro_ja": "「麺屋 睡蓮」は東京・文京区湯島に位置し、濃厚なつけ麺とラーメンを主軸とする店。乳化させた動物系と鰹節などの魚介乾物を合わせたスープに、菅野製麺所の細麺と特徴的なクレソンのトッピングを組み合わせている。",
+    "intro_zh_tw": "「麵屋 睡蓮」位於東京文京區湯島，主打濃厚沾麵與拉麵。湯頭融合乳化動物系與柴魚等魚介乾物，搭配菅野製麵所細麵與特色西洋菜配料。",
+    "intro_ko": "‘멘야 스이렌(麺屋 睡蓮)’은 도쿄 분쿄구 유시마에 위치하며, 농후한 츠케멘과 라멘을 대표 메뉴로 선보인다. 유화된 동물계 육수에 가쓰오부시 등 어패류 건물을 더한 국물에 칸노제면소의 얇은 면과 독특한 크레송 고명을 곁들인다.",
+    "intro_en": "Located in Yushima, Bunkyo Ward, Tokyo, Menya Suiren specializes in rich tsukemen and ramen. The broth combines emulsified animal stock with dried seafood such as katsuobushi, paired with thin noodles from Kanno Seimensho and a distinctive watercress topping.",
+    "history_status": ""
+  },
+  "ramen-ninja": {
+    "intro_zh": "らーめん 忍者是位于秋叶原站昭和通口附近的二郎风味拉面店，以大分量叉烧为特色。招牌忍者拉面搭配三款不同部位的猪肉，免费加料在递交食券时直接告知店员。",
+    "intro_ja": "「らーめん 忍者」は秋葉原駅昭和通り口近くにある二郎インスパイア系ラーメン店で、大盛りの豚肉チャーシューが特徴です。看板メニューの「忍者らーめん」には3種類の異なる部位の豚肉が盛り付けられ、無料トッピングは食券を渡す際に直接店員へ伝えます。",
+    "intro_zh_tw": "らーめん 忍者是位於秋葉原站昭和通口附近的二郎風味拉麵店，以大份量叉燒為特色。招牌忍者拉麵搭配三款不同部位的豬肉，免費加料在遞交食券時直接告知店員。",
+    "intro_ko": "‘라멘 닌자(らーめん 忍者)’는 아키하바라역 쇼와도리 출구 인근에 위치한 지로 인스파이어계 라멘 전문점으로, 푸짐한 양의 차슈가 특징입니다. 간판 메뉴인 닌자 라멘에는 각기 다른 부위의 돼지고기 3종이 올라가며, 무료 토핑은 식권을 전달할 때 점원에게 직접 요청합니다.",
+    "intro_en": "Ramen Ninja is a Jiro-inspired ramen shop located near the Showa-dori Exit of Akihabara Station, known for its generous portions of chashu pork. The signature Ninja Ramen comes topped with three different cuts of pork, and free toppings are requested directly when handing over the meal ticket.",
+    "history_status": ""
+  },
+  "mendokoro-hanada-ueno": {
+    "intro_zh": "池袋知名味噌拉面在上野开设的分店，主打浓厚豚骨味噌汤底。现炒蔬菜与粗面结合，并提供免费增量蔬菜与大蒜服务。",
+    "intro_ja": "池袋の有名味噌ラーメン店が上野に構える支店。濃厚な豚骨味噌スープを主軸に、炒めたて野菜と太麺を合わせ、野菜・にんにくの無料増量サービスも提供しています。",
+    "intro_zh_tw": "池袋知名味噌拉麵在上野開設的分店，主打濃厚豚骨味噌湯底。現炒蔬菜與粗麵結合，並提供免費增量蔬菜與大蒜服務。",
+    "intro_ko": "이케부쿠로의 유명 미소 라멘 전문점이 우에노에 오픈한 지점으로, 진한 돈골 미소 육수가 특징입니다. 갓 볶아낸 채소와 굵은 면의 조화, 무료 채소 및 마늘 증량 서비스를 제공합니다.",
+    "intro_en": "A Ueno branch of the well-known Ikebukuro miso ramen shop, specializing in a rich pork bone miso broth paired with freshly stir-fried vegetables and thick noodles, along with free extra vegetables and garlic.",
+    "history_status": ""
+  },
+  "asakusa-nadai-ramen-yoroiya": {
+    "intro_zh": "浅草名代らーめん 与ろゐ屋邻近浅草寺，主打清爽和风酱油拉面。汤底融合动物系与鱼介高汤并点缀柚子皮，配以卷曲中细面，适合偏好温润淡雅风味的食客。",
+    "intro_ja": "浅草寺近くに位置する「浅草名代らーめん 与ろゐ屋」は、すっきりとした和風醤油らーめんを看板メニューとする名店です。動物系と魚介系を合わせたスープに柚子皮を添え、縮れ中細麺を合わせており、優しく上品な味わいを好む方に適しています。",
+    "intro_zh_tw": "淺草名代らーめん 與ろゐ屋鄰近淺草寺，主打清爽和風醬油拉麵。湯底融合動物系與魚介高湯並點綴柚子皮，配以捲曲中細麵，適合偏好溫潤淡雅風味的食客。",
+    "intro_ko": "센소지 근처에 위치한 '아사쿠사 나다이 라멘 요로이야(浅草名代らーめん 与ろゐ屋)'는 깔끔한 일본식 쇼유 라멘을 대표 메뉴로 선보입니다. 동물계와 어패류 육수를 블렌딩하고 유자 껍질을 곁들인 수프에 중간 굵기의 꼬불꼬불한 면을 조합하여, 부드럽고 담백한 풍미를 선호하는 이들에게 적합합니다.",
+    "intro_en": "Located near Senso-ji, Asakusa Nadai Ramen Yoroiya specializes in refreshing Japanese-style shoyu ramen. Its broth blends animal and seafood stocks accented with yuzu peel, paired with medium-thin curly noodles, making it well-suited for diners who prefer gentle, delicate flavors.",
+    "history_status": ""
+  },
+  "kitakata-ramen-bannai-asakusa": {
+    "intro_zh": "喜多方拉面坂内浅草店邻近雷门，主打透明猪骨汤底、手揉扁平卷曲熟成高加水面与软嫩叉烧，是浅草观光途中品尝经典喜多方风味的便利之选。",
+    "intro_ja": "喜多方ラーメン坂内 浅草店は雷門の近くに位置し、透明な豚骨スープ、手揉みの平打ち縮れ熟成多加水麺、そして柔らかなチャーシューを看板とし、浅草観光の合間に定番の喜多方の味を楽しめる便利な選択肢です。",
+    "intro_zh_tw": "喜多方拉麵坂內淺草店鄰近雷門，主打透明豬骨湯底、手揉扁平捲曲熟成高加水麵與軟嫩叉燒，是淺草觀光途中品嚐經典喜多方風味的便利之選。",
+    "intro_ko": "기타카타 라멘 반나이 아사쿠사점은 가미나리몬 인근에 위치하며, 투명한 돼지뼈 육수, 손으로 주물러 굴곡을 준 납작하고 꼬불꼬불한 숙성 고가수면, 부드러운 차슈를 내세워 아사쿠사 관광 중 정통 기타카타의 맛을 즐길 수 있는 편리한 선택지입니다.",
+    "intro_en": "Located near Kaminarimon, Kitakata Ramen Bannai Asakusa serves clear pork broth, hand-kneaded flat curly aged high-hydration noodles, and tender chashu, making it a convenient stop for classic Kitakata flavors during Asakusa sightseeing.",
+    "history_status": ""
+  },
+  "chukasoba-tsushima": {
+    "intro_zh": "位于东京浅草的青森煮干风味拉面店，以澄澈浓郁的煮干高汤见长，曾推出限定的特浓“バリ煮干しそば”与盛夏冷制拉面。",
+    "intro_ja": "東京・浅草にある青森煮干しスタイルのラーメン店。澄んだコク深い煮干し出汁に定評があり、かつては限定の特濃「バリ煮干しそば」や盛夏の冷製ラーメンも提供していた。",
+    "intro_zh_tw": "位於東京淺草的青森煮干風味拉麵店，以澄澈濃郁的煮干高湯見長，曾推出限定的特濃「バリ煮干しそば」與盛夏冷製拉麵。",
+    "intro_ko": "도쿄 아사쿠사에 위치한 아오모리 니보시 스타일의 라멘집. 맑고 진한 니보시 육수가 강점이며, 한때 한정 메뉴인 특농 '바리니보시소바(バリ煮干しそば)'와 한여름 냉라멘을 선보이기도 했다.",
+    "intro_en": "An Aomori-style niboshi ramen shop located in Asakusa, Tokyo, noted for its clear yet rich dried sardine broth. It previously offered the limited extra-rich 'Bari Niboshi Soba' and midsummer chilled ramen.",
+    "history_status": ""
+  },
+  "kotteri-ramen-naritake-kinshicho": {
+    "intro_zh": "「なりたけ 錦糸町店」是以背脂拉面闻名的人气店，邻近锦糸町站。招牌酱油拉面铺满浓郁背脂，营业至深夜且仅设吧台席。",
+    "intro_ja": "「なりたけ 錦糸町店」は錦糸町駅近くにある、背脂らーめんで知られる人気店です。看板のしょうゆらーめんは濃厚な背脂が一面に広がり、深夜まで営業しており全席カウンター席となっています。",
+    "intro_zh_tw": "「なりたけ 錦糸町店」是以背脂拉麵聞名的人氣店，鄰近錦糸町站。招牌醬油拉麵鋪滿濃郁背脂，營業至深夜且僅設吧檯座。",
+    "intro_ko": "'나리타케 긴시초점(なりたけ 錦糸町店)'은 긴시초역 근처에 자리한 세아부라(돼지 비계) 라멘으로 유명한 인기점입니다. 간판 메뉴인 쇼유 라멘에는 진한 세아부라가 가득 덮여 있으며, 심야까지 영업하고 전석 카운터석으로만 이루어져 있습니다.",
+    "intro_en": "Kotteri Ramen Naritake Kinshicho is a popular shop near Kinshicho Station famous for its seabura (pork back fat) ramen. Its signature soy sauce ramen is covered with rich back fat, and the shop operates until late at night with counter seating only.",
+    "history_status": ""
+  },
+  "menya-oto-kitasenju-honten": {
+    "intro_zh": "位于北千住的人气拉面店，以浓郁煮干搭配鸡白汤闻名。招牌汤头醇厚却苦涩味少，中细直面挂汤力强，特制配料还包含少见的鱼丸与柚子皮解腻。",
+    "intro_ja": "北千住に位置する人気ラーメン店で、濃厚な煮干しと鶏白湯の組み合わせで知られる。看板スープは濃厚でありながら苦味やエグみが少なく、スープの絡みが良い中細ストレート麺を合わせる。特製トッピングには珍しいつみれや、後味をさっぱりさせる柚子皮も含まれる。",
+    "intro_zh_tw": "位於北千住的人氣拉麵店，以濃郁煮干搭配雞白湯聞名。招牌湯頭醇厚卻苦澀味少，中細直麵掛湯力強，特製配料還包含少見的魚丸與柚子皮解膩。",
+    "intro_ko": "기타센주에 위치한 인기 라멘 전문점으로, 진한 니보시(멸치)와 토리파이탄(닭백탕)의 조화로 잘 알려져 있다. 간판 수프는 진하면서도 떫고 쓴맛이 적으며, 국물이 잘 묻어나는 중세 스트레이트 면을 사용한다. 특제 토핑에는 흔치 않은 츠미레(생선완자)와 입가심용 유자 껍질이 포함된다.",
+    "intro_en": "A popular ramen shop in Kitasenju, known for its combination of rich niboshi (dried sardine) and tori paitan (white chicken broth). The signature soup is thick yet has minimal bitterness, paired with medium-thin straight noodles that hold the broth well. The special toppings include rare fish balls (tsumire) and yuzu peel for a refreshing finish.",
+    "history_status": ""
+  },
+  "menya-oto-bettei": {
+    "intro_zh": "位于北千住的“麺屋 音 别邸”现已闭店。该店由名店“麺屋 音”的周二限定品牌独立而来，曾主打浓郁生姜鸡白汤与平打粗面。",
+    "intro_ja": "北千住に位置していた「麺屋 音 別邸」は現在閉店しています。名店「麺屋 音」の火曜限定ブランドから独立した店舗で、かつては濃厚な生姜鶏白湯と平打ち太麺を主軸としていました。",
+    "intro_zh_tw": "位於北千住的「麵屋 音 別邸」現已閉店。該店由名店「麵屋 音」的週二限定品牌獨立而來，曾主打濃郁生薑雞白湯與平打粗麵。",
+    "intro_ko": "기타센주에 위치했던 '멘야 오토 벳테이(麺屋 音 別邸)'는 현재 폐점했습니다. 유명 라멘집 '멘야 오토'의 화요일 한정 브랜드에서 독립한 매장으로, 한때 농후한 생강 닭백탕과 납작한 굵은 면을 주력으로 선보였습니다.",
+    "intro_en": "Menya Oto Bettei in Kita-Senju is now permanently closed. Originally spun off from the Tuesday-only limited brand of the renowned Menya Oto, it previously featured a rich ginger chicken paitan ramen with flat, thick noodles.",
+    "history_status": "closed"
+  },
+  "ramen-jun-kamata": {
+    "intro_zh": "本店源自新潟燕三条，是主打背脂煮干拉面的东京名店。浓厚猪背脂覆盖醇厚煮干酱油汤底，搭配劲道极太面与岩海苔、洋葱碎，风味浓郁。",
+    "intro_ja": "新潟・燕三条発祥、背脂煮干しラーメンを掲げる東京の名店。芳醇な煮干し醤油スープを濃厚な豚背脂が覆い、コシの強い極太麺に岩のりや刻み玉ねぎが合わさる、力強い味わいの一杯です。",
+    "intro_zh_tw": "本店源自新潟燕三條，是主打背脂煮干拉麵的東京名店。濃厚豬背脂覆蓋醇厚煮干醬油湯底，搭配勁道極太麵與岩海苔、洋蔥碎，風味濃郁。",
+    "intro_ko": "니가타 츠바메산조에서 시작되어 세아부라(돼지 비계) 니보시 라멘을 선보이는 도쿄의 유명점입니다. 진한 세아부라가 깊은 니보시 간장 국물을 뒤덮고 있으며, 쫄깃한 극태면과 바위김, 다진 양파가 어우러져 진한 풍미를 냅니다.",
+    "intro_en": "Originating from Tsubame-Sanjo in Niigata, this renowned Tokyo shop specializes in seabura niboshi ramen. A thick layer of rich pork back fat covers a savory niboshi-soy sauce broth, paired with chewy extra-thick noodles, rock seaweed (iwanori), and diced onions for a deeply flavorful bowl.",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-shidaya": {
+    "intro_zh": "【已闭业】位于大田区蒲田的横滨家系拉面店，曾以桂家与武藏家系的浓厚猪骨酱油汤底著称，已于2024年1月停业闭店。",
+    "intro_ja": "【閉店】大田区蒲田に位置していた横浜家系ラーメン店。桂家と武蔵家系の濃厚豚骨醤油スープで知られていましたが、2024年1月に閉店しました。",
+    "intro_zh_tw": "【已閉業】位於大田區蒲田的橫濱家系拉麵店，曾以桂家與武藏家系的濃厚豚骨醬油湯底著稱，已於2024年1月停業閉店。",
+    "intro_ko": "【폐업】오타구 가마타에 위치했던 요코하마 이에케 라멘 전문점으로, 가쓰라야와 무사시야 계열의 농후한 돈코츠 쇼유 수프로 유명했으나 2024년 1월에 영업을 종료하고 폐업했습니다.",
+    "intro_en": "[Closed] A Yokohama Iekei ramen shop located in Kamata, Ota Ward, once known for its rich tonkotsu-shoyu broth rooted in the Katsuraya and Musashiya lineages; permanently closed in January 2024.",
+    "history_status": "closed"
+  },
+  "edomae-niboshi-chukasoba-kimihan-gotanda": {
+    "intro_zh": "【已闭店】曾位于品川区东五反田，是沾面名店 TETSU 旗下的煮干风味拉面店。招牌汤底汇集小鱼干与多种节类海鲜，配有中细卷面及炒饭。",
+    "intro_ja": "【閉店】かつて品川区東五反田に位置していた、つけめんの名店「TETSU」系列の煮干しラーメン店。煮干しや複数の節系海鮮を合わせた看板スープに、中細縮れ麺や炒飯を提供していた。",
+    "intro_zh_tw": "【已閉店】曾位於品川區東五反田，為沾麵名店 TETSU 旗下的煮干風味拉麵店。招牌湯底匯集小魚干與多種節類海鮮，配有中細捲麵及炒飯。",
+    "intro_ko": "【폐업】시나가와구 히가시고탄다에 위치했던 츠케멘 명점 TETSU 계열의 니보시 라멘 전문점. 멸치와 다양한 부시류 해산물을 우려낸 시그니처 육수에 중간 굵기 꼬불면과 볶음밥을 선보였다.",
+    "intro_en": "[Permanently Closed] Formerly located in Higashi-Gotanda, Shinagawa Ward, this niboshi ramen shop was a branch of renowned tsukemen brand TETSU. It served a signature broth of dried sardines and assorted dried fish flakes, paired with medium-thin curly noodles and fried rice.",
+    "history_status": "closed"
+  },
+  "koshu-ichiba-gotanda": {
+    "intro_zh": "広州市场五反田店邻近JR五反田站，是一家主打饱满云吞面的中华风拉面店，汤底多提供盐味与酱油选择，并搭配多种调味酱料。",
+    "intro_ja": "広州市場 五反田店はJR五反田駅の近くにあり、具がたっぷり詰まったわんたん麺を主軸とする中華風ラーメン店です。スープは塩味と醤油味から選べるものが多く、多彩な調味料も用意されています。",
+    "intro_zh_tw": "廣州市場五反田店鄰近JR五反田站，是一家主打飽滿雲吞麵的中華風拉麵店，湯底多提供鹽味與醬油選擇，並搭配多種調味醬料。",
+    "intro_ko": "고슈이치바 고탄다점(広州市場 五反田店)은 JR 고탄다역 인근에 위치하며 속이 꽉 찬 완탕면을 주력으로 하는 중화풍 라멘 전문점입니다. 국물은 소금(시오)과 간장(쇼유) 중 선택할 수 있는 경우가 많으며 다양한 양념 소스가 구비되어 있습니다.",
+    "intro_en": "Located near JR Gotanda Station, Koshu Ichiba Gotanda is a Chinese-style ramen shop specializing in generously filled wonton noodles, offering a choice of salt or soy sauce broth and an array of condiments.",
+    "history_status": ""
+  },
+  "afuri-nakameguro": {
+    "intro_zh": "AFURI 中目黒紧邻中目黒站，主打以神奈川阿夫利山天然水调配的清爽淡丽汤底。招牌柚子盐拉面搭配现炙叉烧，并提供免费更换魔芋面选项。",
+    "intro_ja": "AFURI 中目黒は中目黒駅のすぐ近くに位置し、神奈川・阿夫利山の天然水で仕込むすっきりとした淡麗スープを看板に掲げています。名物の柚子塩らーめんには炙りたてのチャーシューが添えられ、こんにゃく麺への無料変更オプションも提供しています。",
+    "intro_zh_tw": "AFURI 中目黑緊鄰中目黑站，主打以神奈川阿夫利山天然水調配的清爽淡麗湯底。招牌柚子鹽拉麵搭配現炙叉燒，並提供免費更換蒟蒻麵選項。",
+    "intro_ko": "AFURI 나카메구로는 나카메구로역 바로 인근에 위치하며, 가나가와현 아후리산 천연수로 우려낸 깔끔한 담려(淡麗) 육수를 선보입니다. 시그니처 유자시오라멘에는 갓 구운 차슈가 곁들여지며, 곤약면 무료 변경 옵션을 제공합니다.",
+    "intro_en": "Located right next to Nakameguro Station, AFURI Nakameguro features a refreshing tanrei (light) broth brewed with natural water from Mt. Afuri in Kanagawa. Its signature Yuzu Shio Ramen is paired with freshly seared chashu, and a free konjac noodle substitute is available.",
+    "history_status": ""
+  },
+  "mitsuyado-seimen-nakameguro": {
+    "intro_zh": "位于中目黑站南口旁，主打店内自制粗面与浓郁柚子风味鱼介豚骨沾面的面馆，提供宽敞桌席且营业至深夜。",
+    "intro_ja": "中目黒駅南口そばに位置し、自家製の太麺と濃厚な柚子風味の魚介豚骨つけ麺を主力とする麺処。広々としたテーブル席を備え、深夜まで営業している。",
+    "intro_zh_tw": "位於中目黑站南口旁，主打店內自製粗麵與濃郁柚子風味魚介豚骨沾麵的麵館，提供寬敞桌席且營業至深夜。",
+    "intro_ko": "나카메구로역 남쪽 출구 바로 옆에 위치하며, 매장에서 직접 뽑는 굵은 면과 진한 유자 풍미의 어패류 돈코츠 츠케멘을 선보이는 면 전문점. 넓은 테이블석을 갖추고 심야까지 영업한다.",
+    "intro_en": "Located right by the South Exit of Naka-Meguro Station, this noodle shop specializes in house-made thick noodles and rich yuzu-flavored seafood tonkotsu tsukemen, featuring spacious table seating and late-night hours.",
+    "history_status": ""
+  },
+  "ramen-riku-oyamadai": {
+    "intro_zh": "位于世田谷区环八通旁的二郎启发系拉面店。以浓郁醇厚的酱油豚骨汤、自家制扁平粗面与软嫩厚切叉烧为特色，大蒜置于桌上供自取。",
+    "intro_ja": "世田谷区の環八通り沿いに位置する二郎インスパイア系ラーメン店。濃厚でコクのある豚骨醤油スープ、自家製の平打ち太麺、そして柔らかく厚切りのチャーシューが特徴で、ニンニクは卓上に置かれセルフで自由に追加できるスタイルです。",
+    "intro_zh_tw": "位於世田谷區環八通旁的二郎啟發系拉麵店。以濃郁醇厚的醬油豚骨湯、自家製扁平粗麵與軟嫩厚切叉燒為特色，大蒜置於桌上供自取。",
+    "intro_ko": "세타가야구 칸파치도리 변에 위치한 지로 인스파이어계 라멘 전문점. 진하고 깊은 돈코츠 쇼유 수프, 자가제 납작한 극태면, 부드럽고 두툼한 차슈가 특징이며, 마늘은 테이블 위에 놓여 있어 직접 자유롭게 넣어 먹을 수 있습니다.",
+    "intro_en": "A Jiro-inspired ramen shop located along Kanpachi-dori in Setagaya Ward. It is known for its rich and savory tonkotsu-shoyu broth, flat house-made thick noodles, and tender thick-cut chashu, with garlic provided on the counter for self-service.",
+    "history_status": ""
+  },
+  "ramen-kuwajima": {
+    "intro_zh": "【注意：此下北泽旧址已迁址】曾主打鸡汤拉面与创意季节沾面，包括柚子盐拉面及草莓白味噌等个性面款。",
+    "intro_ja": "【注意：この下北沢の旧店舗は移転済みです】かつて鶏スープのラーメンや、柚子塩ラーメン、苺白味噌といった個性的な季節限定つけ麺を主軸としていました。",
+    "intro_zh_tw": "【注意：此下北澤舊址已遷址】曾主打雞湯拉麵與創意季節沾麵，包括柚子鹽拉麵及草莓白味噌等個性麵款。",
+    "intro_ko": "【주의: 이 시모키타자와 구 매장은 이전되었습니다】 한때 닭 육수 라멘과 유자 소금 라멘, 딸기 백된장 등 개성 넘치는 계절 한정 쓰케멘을 주력으로 선보였습니다.",
+    "intro_en": "[Notice: This former Shimokitazawa location has relocated] It previously specialized in chicken broth ramen and creative seasonal tsukemen, featuring distinctive bowls such as yuzu salt ramen and strawberry white miso tsukemen.",
+    "history_status": "relocated"
+  },
+  "bassanova": {
+    "intro_zh": "坐落于世田谷区新代田站附近的特色拉面店，以浓厚豚骨融合泰式绿咖哩、冬阴功等南洋风味闻名，亦提供经典日式豚骨拉面。",
+    "intro_ja": "世田谷区の新代田駅近くに位置する個性派ラーメン店。濃厚豚骨にタイのグリーンカレーやトムヤムクンなどのエスニックテイストを融合させた一杯で知られ、王道の和風豚骨ラーメンも提供している。",
+    "intro_zh_tw": "坐落於世田谷區新代田站附近的特色拉麵店，以濃厚豚骨融合泰式綠咖哩、冬陰功等南洋風味聞名，亦提供經典日式豚骨拉麵。",
+    "intro_ko": "세타가야구 신다이타역 근처에 자리한 개성파 라멘 전문점으로, 진한 돈코츠에 태국식 그린 카레와 똠얌꿍 등 동남아 풍미를 접목한 메뉴로 유명하며 정통 일본식 돈코츠 라멘도 선보인다.",
+    "intro_en": "A distinctive ramen shop located near Shindaita Station in Setagaya Ward, renowned for blending rich tonkotsu with Southeast Asian flavors such as Thai green curry and tom yum goong, alongside classic Japanese-style tonkotsu ramen.",
+    "history_status": ""
+  },
+  "chukasoba-futaba-kamiogi": {
+    "intro_zh": "位于荻洼站西口附近的拉面店，主打背脂煮干拉面与熟成中华荞麦面，搭配弹韧的平打多加水手揉粗面与厚切叉烧。",
+    "intro_ja": "荻窪駅西口近くに位置するラーメン店で、背脂煮干ラーメンと熟成中華そばを主軸に、コシのある平打ち多加水手揉み太麺と厚切りチャーシューを合わせる。",
+    "intro_zh_tw": "位於荻窪站西口附近的拉麵店，主打背脂煮干拉麵與熟成中華蕎麥麵，搭配彈韌的平打多加水手揉粗麵與厚切叉燒。",
+    "intro_ko": "오기쿠보역 서쪽 출구 근처에 위치한 라멘집으로, 세아부라 니보시 라멘과 숙성 츄카소바를 주력으로 하며 탄력 있는 히라우치 타카스이 테모미 굵은 면과 두툼하게 썬 차슈를 곁들인다.",
+    "intro_en": "A ramen shop located near the West Exit of Ogikubo Station, focusing on seabura niboshi ramen and aged chuka soba, paired with chewy, hand-massaged thick flat high-hydration noodles and thick-cut chashu.",
+    "history_status": ""
+  },
+  "hope-ken-honpo-kichijoji": {
+    "intro_zh": "位于吉祥寺站附近的东京背脂豚骨酱油老牌名店。主打浓郁却意外爽口的中华荞麦面，招牌吃法是途中加入特制香辛料“唐华”调味。",
+    "intro_ja": "吉祥寺駅近くに位置する、東京背脂豚骨醤油の老舗有名店。濃厚でありながら意外にもあっさりとした中華そばを主軸とし、途中で特製香辛料「唐華」を加えて味変するスタイルが名物。",
+    "intro_zh_tw": "位於吉祥寺站附近的東京背脂豚骨醬油老牌名店。主打濃郁卻意外爽口的中華蕎麥麵，招牌吃法是途中加入特製香辛料「唐華」調味。",
+    "intro_ko": "기치조지역 근처에 위치한 도쿄 세아부라 돈코츠 쇼유 노포 명점. 진하면서도 의외로 깔끔한 주카소바를 주력으로 하며, 도중에 특제 향신료 '도카(唐華)'를 넣어 맛에 변화를 주는 스타일이 대표적이다.",
+    "intro_en": "A long-established Tokyo seabura tonkotsu shoyu shop near Kichijoji Station. Known for its rich yet surprisingly refreshing chuka soba, best enjoyed midway by adding the house-special spice blend \"Toka.\"",
+    "history_status": ""
+  },
+  "ramen-ya-tombo": {
+    "intro_zh": "位于吉祥寺的清爽系拉面店，由名店“地雷源”出身的榎本直记创立。主打以土鸡、猪肉与海鲜交融的高汤，盐味与酱油风味层次细腻纯净。",
+    "intro_ja": "吉祥寺に位置するあっさり系ラーメン店。名店「地雷源」出身の榎本直記氏が創業。地鶏、豚肉、魚介が調和したスープを主軸に、塩味と醤油味の繊細で澄んだ重層感を打ち出している。",
+    "intro_zh_tw": "位於吉祥寺的清爽系拉麵店，由名店「地雷源」出身的榎本直記創立。主打以土雞、豬肉與海鮮交融的高湯，鹽味與醬油風味層次細膩純淨。",
+    "intro_ko": "기치조지에 위치한 담백한 계열의 라멘 전문점으로, 유명 점포 '지라이겐(地雷源)' 출신의 에노모토 나오키가 창업했다. 토종닭, 돼지고기, 해산물이 어우러진 육수를 바탕으로, 시오(소금)와 쇼유(간장) 맛의 섬세하고 맑은 층위를 선보인다.",
+    "intro_en": "A light-style ramen shop in Kichijoji founded by Naoki Enomoto, an alumnus of the renowned Jirsource (Jiraigen). It centers on a broth harmonizing local free-range chicken, pork, and seafood, presenting delicate, pure flavor profiles in both shio and shoyu.",
+    "history_status": ""
+  },
+  "mensobo-mutekiya": {
+    "intro_zh": "1994年创立于池袋的排队名店，主打浓厚浓郁的豚骨酱油拉面。营业至深夜且仅设17个吧台席，只收现金。",
+    "intro_ja": "1994年に池袋で創業した行列のできる名店。濃厚でコクのある豚骨醤油ラーメンが看板メニュー。深夜まで営業し、全17席のカウンター席のみ、支払いは現金のみ。",
+    "intro_zh_tw": "1994年創立於池袋的排隊名店，主打濃郁豚骨醬油拉麵。營業至深夜且僅設17個吧台席，只收現金。",
+    "intro_ko": "1994년 이케부쿠로에서 창업한 줄 서는 유명 라멘집으로, 진하고 깊은 맛의 돈코츠 쇼유 라멘을 선보입니다. 심야까지 영업하며 카운터 17석만 마련되어 있고, 현금 결제만 가능합니다.",
+    "intro_en": "Founded in 1994 in Ikebukuro, this popular queue-attracting shop specializes in rich and hearty tonkotsu soy sauce ramen. Open late into the night with only 17 counter seats; cash only.",
+    "history_status": ""
+  },
+  "karashibi-miso-ramen-kikanbo-ikebukuro": {
+    "intro_zh": "东京池袋的辣麻味噌拉面名店，以信州味噌搭配特制辣椒与花椒油闻名，辣度与麻度可独立客制，店内采先买食券再排队。",
+    "intro_ja": "信州味噌に特製唐辛子と花椒油を合わせた一杯で知られる、東京・池袋のカラシビ味噌らー麺の名店。辛さと痺れはそれぞれ個別に調整可能で、食券を購入してから列に並ぶシステムを採用している。",
+    "intro_zh_tw": "東京池袋的辣麻味噌拉麵名店，以信州味噌搭配特製辣椒與花椒油聞名，辣度與麻度可獨立客製，店內採先買食券再排隊。",
+    "intro_ko": "신슈 미소에 특제 고춧가루와 화조유를 조합한 한 그릇으로 유명한 도쿄 이케부쿠로의 매운 마라 미소라멘 명점. 매운맛과 얼얼함을 각각 개별 조절할 수 있으며, 식권을 먼저 구매한 뒤 줄을 서는 방식을 취한다.",
+    "intro_en": "A renowned spicy and numbing miso ramen shop in Ikebukuro, Tokyo, known for combining Shinshu miso with proprietary chili peppers and Sichuan pepper oil. Spice and numbness levels are customizable independently, and guests must buy tickets before queuing.",
+    "history_status": ""
+  },
+  "menya-hulu-lu": {
+    "intro_zh": "位于池袋的夏威夷风情拉面店，由名店“Chabu屋”出身的店主创立，主打温润平衡的鸡清汤酱油SOBA与午餐肉饭团。",
+    "intro_ja": "池袋にあるハワイアンテイストのラーメン店。名店「ちゃぶ屋」出身の店主が創業し、まろやかでバランスの取れた鶏清湯の醤油SOBAとスパムおにぎりを看板メニューとしています。",
+    "intro_zh_tw": "位於池袋的夏威夷風情拉麵店，由名店「Chabu屋」出身的店主創立，主打溫潤平衡的雞清湯醬油SOBA與午餐肉飯糰。",
+    "intro_ko": "이케부쿠로에 위치한 하와이풍 라멘집으로, 유명 라멘점 '차부야(ちゃぶ屋)' 출신 점주가 창업하여 부드럽고 균형 잡힌 닭 청탕 쇼유 SOBA와 스팸 주먹밥을 대표 메뉴로 선보입니다.",
+    "intro_en": "A Hawaiian-themed ramen shop in Ikebukuro founded by an owner trained at the renowned Chabuya, featuring a mellow and well-balanced clear chicken broth Shoyu SOBA paired with Spam onigiri.",
+    "history_status": ""
+  },
+  "kita-otsuka-ramen": {
+    "intro_zh": "北大冢拉面创立于2010年，位于大冢站北口附近。店内以铺满整碗、份量豪迈的软嫩叉烧肉而闻名，搭配浓郁酱油汤底与卷面。",
+    "intro_ja": "北大塚ラーメンは2010年創業、大塚駅北口付近に位置するラーメン店です。丼一面を覆い尽くす豪快で柔らかなチャーシューと、濃厚な醤油スープ、縮れ麺の組み合わせで知られています。",
+    "intro_zh_tw": "北大塚拉麵創立於2010年，位於大塚站北口附近。店內以鋪滿整碗、份量豪邁的軟嫩叉燒肉而聞名，搭配濃郁醬油湯底與捲麵。",
+    "intro_ko": "기타오츠카 라멘은 2010년에 창업하여 오츠카역 북쪽 출구 인근에 자리잡고 있습니다. 그릇 전체를 뒤덮는 푸짐하고 부드러운 차슈와 진한 간장 육수, 꼬불꼬불한 면의 조합으로 유명합니다.",
+    "intro_en": "Founded in 2010, Kita-Otsuka Ramen is located near the North Exit of Otsuka Station. It is renowned for its generous portions of tender chashu pork covering the entire bowl, served in a rich soy sauce broth with curly noodles.",
+    "history_status": ""
+  },
+  "papapapapine": {
+    "intro_zh": "パパパパパイン原位于西荻洼，2017年迁至町田Terminal Plaza。这是一家主打菠萝果汁融入冷泡鱼介昆布高汤的个性拉面店。",
+    "intro_ja": "パパパパパインはかつて西荻窪にあり、2017年に町田ターミナルプラザへ移転しました。パイナップル果汁を水出し魚介昆布出汁に合わせた個性派ラーメン店です。",
+    "intro_zh_tw": "パパパパパイン原址位於西荻窪，2017年遷至町田Terminal Plaza。這是一家主打將鳳梨果汁融入冷泡魚介昆布高湯的個性拉麵店。",
+    "intro_ko": "파파파파파인(パパパパパイン)은 원래 니시오기쿠보에 있었으나 2017년 마치다 터미널 플라자로 이전했습니다. 찬물로 우려낸 어패류 다시마 육수에 파인애플 과즙을 더한 개성 넘치는 라멘 전문점입니다.",
+    "intro_en": "Originally located in Nishi-Ogikubo, Papapapapine moved to Machida Terminal Plaza in 2017. It is a distinctive ramen shop known for combining cold-brewed seafood and kombu broth with pineapple juice.",
+    "history_status": ""
+  }
+}

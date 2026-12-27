@@ -1,0 +1,65 @@
+[
+  {
+    "page_url": "https://www.tablecheck.com/ja/shops/ramen-gokan/reserve",
+    "url": "/images/reading/gokan-booking.png",
+    "source_url": "https://cdn0.tablecheck.com/shops/6583a73f65fc1f0106280daa/tc_header_images/lg/065dd7aa.png?1704871125",
+    "width": 144,
+    "height": 100,
+    "checked_at": "2026-12-26",
+    "selection": "Shop-specific header image, largest available on reservation page"
+  },
+  {
+    "page_url": "https://www.instagram.com/japanese_ramen_gokan/",
+    "url": "/images/reading/gokan-instagram.jpg",
+    "source_url": "https://scontent-nrt1-1.cdninstagram.com/v/t51.2885-19/414483789_332111306373891_3798051558988806154_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GE2FtBgDO3GwDS4BAAp4JRzFY7U0bkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDAzLkMzIn0%3D&_nc_ohc=T5sPPuglUPYQ7kNvwEPPrDm&_nc_oc=AdrlaY47gjBWovdzcqvjQc9ZsNCc4j5tp1rBzTeArW6rcsUhUMFczExo-nCp9EXve-X-C7XvYWQ-yC5AOr2-dpX-&_nc_zt=24&_nc_ht=scontent-nrt1-1.cdninstagram.com&_nc_ss=7c789&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQUDxo-j9stDI9jgkCCOI3gsmvWI9cFSq10OFtQwcKszYA&oe=6B3590C8",
+    "width": 150,
+    "height": 150,
+    "checked_at": "2026-12-26",
+    "selection": "Public og:image, only shop profile image available"
+  },
+  {
+    "page_url": "https://x.com/RamenGokan",
+    "url": "/images/reading/gokan-x.jpg",
+    "source_url": "https://pbs.twimg.com/profile_banners/1643076133884432384/1746425484/1500x500",
+    "width": 1500,
+    "height": 500,
+    "checked_at": "2026-12-26",
+    "selection": "Public profile banner"
+  },
+  {
+    "page_url": "https://guide.michelin.com/jp/en/tokyo-region/tokyo/restaurant/japanese-ramen-gokan",
+    "url": "/images/reading/gokan-michelin.jpg",
+    "source_url": "https://prod-pics.guide.michelin.com/api/public/content/7e4ede975a204c11a782e5241c766c20.jpeg",
+    "width": 1000,
+    "height": 1000,
+    "checked_at": "2026-12-26",
+    "selection": "Original first main-dish gallery image"
+  },
+  {
+    "page_url": "https://tokyoramenoftheyear.com/ja/article/aoki-blog-005",
+    "url": "/images/reading/gokan-try.png",
+    "source_url": "https://tokyoramenoftheyear.com/app/uploads/2026/07/aoki-blog-005-eyecatch.png",
+    "width": 1200,
+    "height": 630,
+    "checked_at": "2026-12-26",
+    "selection": "Article or restaurant main cover"
+  },
+  {
+    "page_url": "https://note.com/meoto_ramen/n/n8cbb26031faf",
+    "url": "/images/reading/gokan-note.jpg",
+    "source_url": "https://assets.st-note.com/production/uploads/images/276538241/rectangle_large_type_2_d0e52deea26ce71f2d3350111236a7c8.jpg?fit=bounds&quality=85&width=1280",
+    "width": 1280,
+    "height": 670,
+    "checked_at": "2026-12-26",
+    "selection": "Article or restaurant main cover"
+  },
+  {
+    "page_url": "https://tabelog.com/tokyo/A1305/A130501/13284009/",
+    "url": "/images/reading/gokan-tabelog.jpg",
+    "source_url": "https://tblg.k-img.com/resize/640x640c/restaurant/images/Rvw/338663/133ccaae8195c90efc484ea143473c9d.jpg?token=07292ae&api=v2",
+    "width": 640,
+    "height": 640,
+    "checked_at": "2026-12-26",
+    "selection": "Article or restaurant main cover"
+  }
+]

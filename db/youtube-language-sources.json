@@ -1,0 +1,11 @@
+{
+  "UChjnN_zSXsSYiK_7_GY9ZiA": {
+    "name": "烈retsu",
+    "language": "zh",
+    "series_prefixes": ["【日本拉麵食評", "【日本拉麵特別篇"],
+    "caption_languages": ["zh", "zh-HK", "zh-Hant", "zh-TW"],
+    "review_basis": "Cantonese restaurant-review series. Recent episodes explicitly identify spoken Cantonese and/or expose original Chinese ASR metadata. Older episodes may supply only creator-authored zh-HK captions. The fallback requires both this reviewed series and a matching creator-authored caption track; channel identity alone is insufficient.",
+    "evidence_videos": ["Zw6cEKFE7QQ", "9BM4HFNRCic", "7nH6bsKZo2A", "4VKZsdUet08"],
+    "reviewed_at": "2026-12-26"
+  }
+}

@@ -1,0 +1,2950 @@
+{
+  "checked_at": "2026-12-25T14:45:29.570Z",
+  "source": "Geospatial Information Authority of Japan reverse geocoder",
+  "method": "Municipality at the stored map coordinate; historical shops use their stored historical location. This does not verify the accuracy of the existing shop coordinates.",
+  "shops": {
+    "ginza-hachigou": {
+      "lat": 35.6691,
+      "lng": 139.7705,
+      "previous_area": "銀座",
+      "municipality_code": "13102",
+      "locality": "築地一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6691&lon=139.7705",
+      "area": "中央区"
+    },
+    "soba-house-konjiki-hototogisu": {
+      "lat": 35.6894,
+      "lng": 139.7115,
+      "previous_area": "新宿",
+      "municipality_code": "13104",
+      "locality": "新宿一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6894&lon=139.7115",
+      "area": "新宿区"
+    },
+    "nakiryu": {
+      "lat": 35.7285,
+      "lng": 139.7295,
+      "previous_area": "大塚",
+      "municipality_code": "13116",
+      "locality": "南大塚二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7285&lon=139.7295",
+      "area": "豊島区"
+    },
+    "ramen-yamaguchi": {
+      "lat": 35.7092,
+      "lng": 139.7107,
+      "previous_area": "高田馬場",
+      "municipality_code": "13104",
+      "locality": "西早稲田二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7092&lon=139.7107",
+      "area": "新宿区"
+    },
+    "ramen-yamaguchi-ratshiki": {
+      "lat": 35.6688,
+      "lng": 139.8195,
+      "previous_area": "江東・江戸川",
+      "municipality_code": "13108",
+      "locality": "東陽二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6688&lon=139.8195",
+      "area": "江東区"
+    },
+    "menson-rage": {
+      "lat": 35.7029,
+      "lng": 139.5998,
+      "previous_area": "荻窪",
+      "municipality_code": "13115",
+      "locality": "松庵三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7029&lon=139.5998",
+      "area": "杉並区"
+    },
+    "chukasoba-shibata": {
+      "lat": 35.6352,
+      "lng": 139.5806,
+      "previous_area": "世田谷・狛江",
+      "municipality_code": "13219",
+      "locality": "岩戸北一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6352&lon=139.5806",
+      "area": "outside-23"
+    },
+    "motenashi-kuroki": {
+      "lat": 35.6986,
+      "lng": 139.7848,
+      "previous_area": "秋葉原",
+      "municipality_code": "13106",
+      "locality": "浅草橋一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6986&lon=139.7848",
+      "area": "台東区"
+    },
+    "homemade-ramen-muginae": {
+      "lat": 35.5865,
+      "lng": 139.734,
+      "previous_area": "品川・大森",
+      "municipality_code": "13111",
+      "locality": "大森北二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.5865&lon=139.734",
+      "area": "大田区"
+    },
+    "shinjiko-shijimi-chukasoba-kohaku": {
+      "lat": 35.5495,
+      "lng": 139.7135,
+      "previous_area": "蒲田",
+      "municipality_code": "13111",
+      "locality": "仲六郷二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.5495&lon=139.7135",
+      "area": "大田区"
+    },
+    "iruca-tokyo-roppongi": {
+      "lat": 35.6642,
+      "lng": 139.7302,
+      "previous_area": "六本木",
+      "municipality_code": "13103",
+      "locality": "六本木七丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6642&lon=139.7302",
+      "area": "港区"
+    },
+    "menya-shichisai": {
+      "lat": 35.6763,
+      "lng": 139.7765,
+      "previous_area": "東京駅・丸の内",
+      "municipality_code": "13102",
+      "locality": "八丁堀二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6763&lon=139.7765",
+      "area": "中央区"
+    },
+    "mugi-to-olive-ginza-honten": {
+      "lat": 35.669,
+      "lng": 139.7643,
+      "previous_area": "銀座",
+      "municipality_code": "13102",
+      "locality": "銀座六丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.669&lon=139.7643",
+      "area": "中央区"
+    },
+    "ginza-kagari-honten": {
+      "lat": 35.6713,
+      "lng": 139.7611,
+      "previous_area": "銀座",
+      "municipality_code": "13102",
+      "locality": "銀座六丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6713&lon=139.7611",
+      "area": "中央区"
+    },
+    "jikaseimen-ito-ginza": {
+      "lat": 35.6705,
+      "lng": 139.7645,
+      "previous_area": "銀座",
+      "municipality_code": "13102",
+      "locality": "銀座五丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6705&lon=139.7645",
+      "area": "中央区"
+    },
+    "mendokoro-bigiya": {
+      "lat": 35.6279,
+      "lng": 139.686,
+      "previous_area": "自由が丘・学芸大学",
+      "municipality_code": "13110",
+      "locality": "鷹番二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6279&lon=139.686",
+      "area": "目黒区"
+    },
+    "menya-ishin": {
+      "lat": 35.6352,
+      "lng": 139.7145,
+      "previous_area": "目黒",
+      "municipality_code": "13109",
+      "locality": "上大崎二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6352&lon=139.7145",
+      "area": "品川区"
+    },
+    "ramenya-toy-box": {
+      "lat": 35.7294,
+      "lng": 139.79,
+      "previous_area": "上野",
+      "municipality_code": "13106",
+      "locality": "根岸五丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7294&lon=139.79",
+      "area": "台東区"
+    },
+    "king-seimen": {
+      "lat": 35.7524,
+      "lng": 139.7366,
+      "previous_area": "王子・赤羽",
+      "municipality_code": "13117",
+      "locality": "王子一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7524&lon=139.7366",
+      "area": "北区"
+    },
+    "chukasoba-nishino": {
+      "lat": 35.7069,
+      "lng": 139.7615,
+      "previous_area": "本郷・水道橋",
+      "municipality_code": "13105",
+      "locality": "本郷三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7069&lon=139.7615",
+      "area": "文京区"
+    },
+    "tsukemen-kinryu": {
+      "lat": 35.6957,
+      "lng": 139.7662,
+      "previous_area": "神田",
+      "municipality_code": "13101",
+      "locality": "神田淡路町一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6957&lon=139.7662",
+      "area": "千代田区"
+    },
+    "ramen-koike": {
+      "lat": 35.6672,
+      "lng": 139.6228,
+      "previous_area": "世田谷・狛江",
+      "municipality_code": "13112",
+      "locality": "上北沢三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6672&lon=139.6228",
+      "area": "世田谷区"
+    },
+    "shinasoba-yakumo": {
+      "lat": 35.65,
+      "lng": 139.684,
+      "previous_area": "目黒",
+      "municipality_code": "13112",
+      "locality": "池尻二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.65&lon=139.684",
+      "area": "世田谷区"
+    },
+    "kazuya": {
+      "lat": 35.6331,
+      "lng": 139.7118,
+      "previous_area": "目黒",
+      "municipality_code": "13110",
+      "locality": "下目黒一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6331&lon=139.7118",
+      "area": "目黒区"
+    },
+    "chukasoba-tagano": {
+      "lat": 35.6104,
+      "lng": 139.7117,
+      "previous_area": "品川・大森",
+      "municipality_code": "13109",
+      "locality": "中延二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6104&lon=139.7117",
+      "area": "品川区"
+    },
+    "soranoiro-artisan-noodles": {
+      "lat": 35.6838,
+      "lng": 139.737,
+      "previous_area": "四谷・市ヶ谷",
+      "municipality_code": "13101",
+      "locality": "麴町四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6838&lon=139.737",
+      "area": "千代田区"
+    },
+    "mendokoro-honda-akihabara-honten": {
+      "lat": 35.6991,
+      "lng": 139.7738,
+      "previous_area": "秋葉原",
+      "municipality_code": "13101",
+      "locality": "神田花岡町",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6991&lon=139.7738",
+      "area": "千代田区"
+    },
+    "shio-shoga-ramen-mannish-awajicho-honten": {
+      "lat": 35.6945,
+      "lng": 139.7686,
+      "previous_area": "神田",
+      "municipality_code": "13101",
+      "locality": "神田多町二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6945&lon=139.7686",
+      "area": "千代田区"
+    },
+    "ramen-sukoyaka": {
+      "lat": 35.7037,
+      "lng": 139.5612,
+      "previous_area": "三鷹・国分寺",
+      "municipality_code": "13203",
+      "locality": "中町一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7037&lon=139.5612",
+      "area": "outside-23"
+    },
+    "harukiya-ogikubo-honten": {
+      "lat": 35.7052,
+      "lng": 139.6203,
+      "previous_area": "荻窪",
+      "municipality_code": "13115",
+      "locality": "上荻一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7052&lon=139.6203",
+      "area": "杉並区"
+    },
+    "chukasoba-mitaka": {
+      "lat": 35.7016,
+      "lng": 139.5608,
+      "previous_area": "三鷹・国分寺",
+      "municipality_code": "13204",
+      "locality": "下連雀三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7016&lon=139.5608",
+      "area": "outside-23"
+    },
+    "aoshima-shokudo-akihabara": {
+      "lat": 35.6975,
+      "lng": 139.7751,
+      "previous_area": "秋葉原",
+      "municipality_code": "13101",
+      "locality": "神田佐久間町一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6975&lon=139.7751",
+      "area": "千代田区"
+    },
+    "santora": {
+      "lat": 35.7102,
+      "lng": 139.7327,
+      "previous_area": "本郷・水道橋",
+      "municipality_code": "13105",
+      "locality": "関口一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7102&lon=139.7327",
+      "area": "文京区"
+    },
+    "ramen-oshima": {
+      "lat": 35.6826,
+      "lng": 139.8655,
+      "previous_area": "江東・江戸川",
+      "municipality_code": "13123",
+      "locality": "船堀三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6826&lon=139.8655",
+      "area": "江戸川区"
+    },
+    "hakodate-shio-ramen-goryokaku": {
+      "lat": 35.7042,
+      "lng": 139.6152,
+      "previous_area": "荻窪",
+      "municipality_code": "13115",
+      "locality": "南荻窪四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7042&lon=139.6152",
+      "area": "杉並区"
+    },
+    "junteuchi-men-to-mirai": {
+      "lat": 35.6626,
+      "lng": 139.6675,
+      "previous_area": "下北沢",
+      "municipality_code": "13112",
+      "locality": "北沢二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6626&lon=139.6675",
+      "area": "世田谷区"
+    },
+    "junteuchi-daruma": {
+      "lat": 35.6915,
+      "lng": 139.6672,
+      "previous_area": "中野",
+      "municipality_code": "13114",
+      "locality": "本町五丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6915&lon=139.6672",
+      "area": "中野区"
+    },
+    "ramen-break-beats": {
+      "lat": 35.6368,
+      "lng": 139.6922,
+      "previous_area": "自由が丘・学芸大学",
+      "municipality_code": "13110",
+      "locality": "祐天寺二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6368&lon=139.6922",
+      "area": "目黒区"
+    },
+    "haruchan-ramen": {
+      "lat": 35.6661,
+      "lng": 139.7591,
+      "previous_area": "新橋・浜松町",
+      "municipality_code": "13103",
+      "locality": "新橋二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6661&lon=139.7591",
+      "area": "港区"
+    },
+    "japanese-ramen-gokan": {
+      "lat": 35.7272,
+      "lng": 139.7198,
+      "previous_area": "池袋",
+      "municipality_code": "13116",
+      "locality": "東池袋四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7272&lon=139.7198",
+      "area": "豊島区"
+    },
+    "ramen-feel": {
+      "lat": 35.7873,
+      "lng": 139.2375,
+      "previous_area": "多摩エリア",
+      "municipality_code": "13205",
+      "locality": "日向和田二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7873&lon=139.2375",
+      "area": "outside-23"
+    },
+    "ramen-matsui": {
+      "lat": 35.6894,
+      "lng": 139.7215,
+      "previous_area": "四谷・市ヶ谷",
+      "municipality_code": "13104",
+      "locality": "舟町",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6894&lon=139.7215",
+      "area": "新宿区"
+    },
+    "there-is-ramen": {
+      "lat": 35.7061,
+      "lng": 139.6194,
+      "previous_area": "荻窪",
+      "municipality_code": "13115",
+      "locality": "天沼三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7061&lon=139.6194",
+      "area": "杉並区"
+    },
+    "e-chan-shokudo": {
+      "lat": 35.6251,
+      "lng": 139.7128,
+      "previous_area": "目黒",
+      "municipality_code": "13109",
+      "locality": "西五反田五丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6251&lon=139.7128",
+      "area": "品川区"
+    },
+    "ramen-kajiwara": {
+      "lat": 35.6691,
+      "lng": 139.6003,
+      "previous_area": "世田谷・狛江",
+      "municipality_code": "13112",
+      "locality": "南烏山六丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6691&lon=139.6003",
+      "area": "世田谷区"
+    },
+    "menya-sign": {
+      "lat": 35.6254,
+      "lng": 139.7222,
+      "previous_area": "五反田",
+      "municipality_code": "13109",
+      "locality": "西五反田一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6254&lon=139.7222",
+      "area": "品川区"
+    },
+    "chukasoba-waka-tokyo": {
+      "lat": 35.6229,
+      "lng": 139.7402,
+      "previous_area": "品川・大森",
+      "municipality_code": "13109",
+      "locality": "北品川一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6229&lon=139.7402",
+      "area": "品川区"
+    },
+    "mendokoro-haru": {
+      "lat": 35.7202,
+      "lng": 139.7844,
+      "previous_area": "上野",
+      "municipality_code": "13106",
+      "locality": "入谷一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7202&lon=139.7844",
+      "area": "台東区"
+    },
+    "ramen-kai": {
+      "lat": 35.7024,
+      "lng": 139.7905,
+      "previous_area": "浅草・蔵前",
+      "municipality_code": "13106",
+      "locality": "蔵前二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7024&lon=139.7905",
+      "area": "台東区"
+    },
+    "chukasoba-katsumoto": {
+      "lat": 35.7014,
+      "lng": 139.7545,
+      "previous_area": "本郷・水道橋",
+      "municipality_code": "13101",
+      "locality": "神田三崎町二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7014&lon=139.7545",
+      "area": "千代田区"
+    },
+    "kashiwagi": {
+      "lat": 35.7069,
+      "lng": 139.6852,
+      "previous_area": "中野",
+      "municipality_code": "13114",
+      "locality": "東中野四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7069&lon=139.6852",
+      "area": "中野区"
+    },
+    "menya-kintoki": {
+      "lat": 35.7367,
+      "lng": 139.6717,
+      "previous_area": "練馬・江古田",
+      "municipality_code": "13120",
+      "locality": "栄町",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7367&lon=139.6717",
+      "area": "練馬区"
+    },
+    "kanekitchen-noodle": {
+      "lat": 35.731,
+      "lng": 139.6825,
+      "previous_area": "池袋",
+      "municipality_code": "13116",
+      "locality": "長崎五丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.731&lon=139.6825",
+      "area": "豊島区"
+    },
+    "ramen-gottsu": {
+      "lat": 35.7385,
+      "lng": 139.654,
+      "previous_area": "練馬・江古田",
+      "municipality_code": "13120",
+      "locality": "練馬一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7385&lon=139.654",
+      "area": "練馬区"
+    },
+    "men-sakedokoro-burari": {
+      "lat": 35.7285,
+      "lng": 139.772,
+      "previous_area": "上野",
+      "municipality_code": "13118",
+      "locality": "西日暮里二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7285&lon=139.772",
+      "area": "荒川区"
+    },
+    "chukasoba-kotetsu": {
+      "lat": 35.6612,
+      "lng": 139.6656,
+      "previous_area": "下北沢",
+      "municipality_code": "13112",
+      "locality": "代田五丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6612&lon=139.6656",
+      "area": "世田谷区"
+    },
+    "chukasoba-chigonoki": {
+      "lat": 35.7102,
+      "lng": 139.687,
+      "previous_area": "中野",
+      "municipality_code": "13114",
+      "locality": "東中野四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7102&lon=139.687",
+      "area": "中野区"
+    },
+    "chukasoba-nishikawa": {
+      "lat": 35.6478,
+      "lng": 139.6228,
+      "previous_area": "世田谷・狛江",
+      "municipality_code": "13112",
+      "locality": "船橋一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6478&lon=139.6228",
+      "area": "世田谷区"
+    },
+    "do-miso-kyobashi-honten": {
+      "lat": 35.6761,
+      "lng": 139.7695,
+      "previous_area": "銀座",
+      "municipality_code": "13102",
+      "locality": "京橋三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6761&lon=139.7695",
+      "area": "中央区"
+    },
+    "due-italian-ichigaya-honten": {
+      "lat": 35.6922,
+      "lng": 139.7381,
+      "previous_area": "四谷・市ヶ谷",
+      "municipality_code": "13101",
+      "locality": "九段北四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6922&lon=139.7381",
+      "area": "千代田区"
+    },
+    "ramen-tenjinshita-daiki": {
+      "lat": 35.7061,
+      "lng": 139.777,
+      "previous_area": "上野",
+      "municipality_code": "13106",
+      "locality": "台東四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7061&lon=139.777",
+      "area": "台東区"
+    },
+    "menya-haruka": {
+      "lat": 35.7001,
+      "lng": 139.6962,
+      "previous_area": "新宿",
+      "municipality_code": "13104",
+      "locality": "百人町一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7001&lon=139.6962",
+      "area": "新宿区"
+    },
+    "chukasoba-horikawa": {
+      "lat": 35.6068,
+      "lng": 139.6695,
+      "previous_area": "自由が丘・学芸大学",
+      "municipality_code": "13112",
+      "locality": "奥沢五丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6068&lon=139.6695",
+      "area": "世田谷区"
+    },
+    "menya-sakamoto-01": {
+      "lat": 35.764,
+      "lng": 139.7365,
+      "previous_area": "王子・赤羽",
+      "municipality_code": "13117",
+      "locality": "王子五丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.764&lon=139.7365",
+      "area": "北区"
+    },
+    "homemade-ramen-aomugi": {
+      "lat": 35.5881,
+      "lng": 139.7268,
+      "previous_area": "品川・大森",
+      "municipality_code": "13111",
+      "locality": "山王二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.5881&lon=139.7268",
+      "area": "大田区"
+    },
+    "ramenya-shima": {
+      "lat": 35.6904,
+      "lng": 139.6848,
+      "previous_area": "新宿",
+      "municipality_code": "13104",
+      "locality": "西新宿五丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6904&lon=139.6848",
+      "area": "新宿区"
+    },
+    "japanese-soba-noodles-tsuta": {
+      "lat": 35.6696,
+      "lng": 139.679,
+      "previous_area": "渋谷",
+      "municipality_code": "13113",
+      "locality": "西原三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6696&lon=139.679",
+      "area": "渋谷区"
+    },
+    "ramen-hayashida-shinjuku-honten": {
+      "lat": 35.6915,
+      "lng": 139.7042,
+      "previous_area": "新宿",
+      "municipality_code": "13104",
+      "locality": "新宿三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6915&lon=139.7042",
+      "area": "新宿区"
+    },
+    "ramen-kamo-to-negi-ueno-okachimachi-honten": {
+      "lat": 35.7082,
+      "lng": 139.7745,
+      "previous_area": "上野",
+      "municipality_code": "13106",
+      "locality": "上野四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7082&lon=139.7745",
+      "area": "台東区"
+    },
+    "madai-ramen-mengyo-honten": {
+      "lat": 35.6948,
+      "lng": 139.8165,
+      "previous_area": "錦糸町・亀戸",
+      "municipality_code": "13107",
+      "locality": "江東橋四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6948&lon=139.8165",
+      "area": "墨田区"
+    },
+    "ramen-mankeiken": {
+      "lat": 35.6951,
+      "lng": 139.8162,
+      "previous_area": "錦糸町・亀戸",
+      "municipality_code": "13107",
+      "locality": "江東橋四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6951&lon=139.8162",
+      "area": "墨田区"
+    },
+    "chukasoba-hi-wa-mata-noboru": {
+      "lat": 35.7634,
+      "lng": 139.8258,
+      "previous_area": "北千住・亀有",
+      "municipality_code": "13121",
+      "locality": "綾瀬三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7634&lon=139.8258",
+      "area": "足立区"
+    },
+    "menya-sakurai": {
+      "lat": 35.7046,
+      "lng": 139.5618,
+      "previous_area": "三鷹・国分寺",
+      "municipality_code": "13203",
+      "locality": "中町一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7046&lon=139.5618",
+      "area": "outside-23"
+    },
+    "menya-sho-honten": {
+      "lat": 35.6958,
+      "lng": 139.6962,
+      "previous_area": "新宿",
+      "municipality_code": "13104",
+      "locality": "西新宿七丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6958&lon=139.6962",
+      "area": "新宿区"
+    },
+    "ramen-nagi-shinjuku-golden-gai-honkan": {
+      "lat": 35.6941,
+      "lng": 139.7047,
+      "previous_area": "新宿",
+      "municipality_code": "13104",
+      "locality": "歌舞伎町一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6941&lon=139.7047",
+      "area": "新宿区"
+    },
+    "afuri-ebisu": {
+      "lat": 35.6478,
+      "lng": 139.7115,
+      "previous_area": "恵比寿",
+      "municipality_code": "13113",
+      "locality": "恵比寿一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6478&lon=139.7115",
+      "area": "渋谷区"
+    },
+    "shiosoba-senmonten-kuwabara": {
+      "lat": 35.7298,
+      "lng": 139.7175,
+      "previous_area": "池袋",
+      "municipality_code": "13116",
+      "locality": "東池袋三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7298&lon=139.7175",
+      "area": "豊島区"
+    },
+    "jikaseimen-ito-akabane": {
+      "lat": 35.7782,
+      "lng": 139.7222,
+      "previous_area": "王子・赤羽",
+      "municipality_code": "13117",
+      "locality": "赤羽一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7782&lon=139.7222",
+      "area": "北区"
+    },
+    "eifukucho-taishoken": {
+      "lat": 35.6766,
+      "lng": 139.6435,
+      "previous_area": "荻窪",
+      "municipality_code": "13115",
+      "locality": "永福四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6766&lon=139.6435",
+      "area": "杉並区"
+    },
+    "chukasoba-benten": {
+      "lat": 35.7785,
+      "lng": 139.6331,
+      "previous_area": "板橋・成増",
+      "municipality_code": "13119",
+      "locality": "成増三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7785&lon=139.6331",
+      "area": "板橋区"
+    },
+    "ramen-horiuchi-shinjuku-honten": {
+      "lat": 35.6929,
+      "lng": 139.6982,
+      "previous_area": "新宿",
+      "municipality_code": "13104",
+      "locality": "西新宿一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6929&lon=139.6982",
+      "area": "新宿区"
+    },
+    "ramen-manrai": {
+      "lat": 35.6933,
+      "lng": 139.6987,
+      "previous_area": "新宿",
+      "municipality_code": "13104",
+      "locality": "西新宿一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6933&lon=139.6987",
+      "area": "新宿区"
+    },
+    "chukasoba-mutahiro-1st-shop": {
+      "lat": 35.6993,
+      "lng": 139.4806,
+      "previous_area": "三鷹・国分寺",
+      "municipality_code": "13214",
+      "locality": "南町三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6993&lon=139.4806",
+      "area": "outside-23"
+    },
+    "ramen-hosenka": {
+      "lat": 35.6943,
+      "lng": 139.7002,
+      "previous_area": "新宿",
+      "municipality_code": "13104",
+      "locality": "歌舞伎町一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6943&lon=139.7002",
+      "area": "新宿区"
+    },
+    "menya-kisso": {
+      "lat": 35.6675,
+      "lng": 139.8058,
+      "previous_area": "江東・江戸川",
+      "municipality_code": "13108",
+      "locality": "木場六丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6675&lon=139.8058",
+      "area": "江東区"
+    },
+    "niboshi-tsukemen-miyamoto": {
+      "lat": 35.5637,
+      "lng": 139.7138,
+      "previous_area": "蒲田",
+      "municipality_code": "13111",
+      "locality": "西蒲田七丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.5637&lon=139.7138",
+      "area": "大田区"
+    },
+    "shinasoba-tanaka": {
+      "lat": 35.7248,
+      "lng": 139.7265,
+      "previous_area": "大塚",
+      "municipality_code": "13105",
+      "locality": "大塚六丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7248&lon=139.7265",
+      "area": "文京区"
+    },
+    "tanaka-soba-ten-akihabara": {
+      "lat": 35.7014,
+      "lng": 139.7712,
+      "previous_area": "秋葉原",
+      "municipality_code": "13101",
+      "locality": "外神田三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7014&lon=139.7712",
+      "area": "千代田区"
+    },
+    "ecchan-ramen": {
+      "lat": 35.6945,
+      "lng": 139.7011,
+      "previous_area": "新宿",
+      "municipality_code": "13104",
+      "locality": "歌舞伎町一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6945&lon=139.7011",
+      "area": "新宿区"
+    },
+    "chiechan-ramen": {
+      "lat": 35.6922,
+      "lng": 139.7703,
+      "previous_area": "神田",
+      "municipality_code": "13101",
+      "locality": "内神田三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6922&lon=139.7703",
+      "area": "千代田区"
+    },
+    "nagichan-ramen-kabukicho": {
+      "lat": 35.6949,
+      "lng": 139.7024,
+      "previous_area": "新宿",
+      "municipality_code": "13104",
+      "locality": "歌舞伎町一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6949&lon=139.7024",
+      "area": "新宿区"
+    },
+    "setagaya-komazawa-honten": {
+      "lat": 35.6353,
+      "lng": 139.6602,
+      "previous_area": "三軒茶屋",
+      "municipality_code": "13112",
+      "locality": "上馬四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6353&lon=139.6602",
+      "area": "世田谷区"
+    },
+    "hirugao-komazawa-honten": {
+      "lat": 35.6353,
+      "lng": 139.6602,
+      "previous_area": "三軒茶屋",
+      "municipality_code": "13112",
+      "locality": "上馬四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6353&lon=139.6602",
+      "area": "世田谷区"
+    },
+    "chukasoba-izuru": {
+      "lat": 35.6562,
+      "lng": 139.7545,
+      "previous_area": "新橋・浜松町",
+      "municipality_code": "13103",
+      "locality": "芝大門二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6562&lon=139.7545",
+      "area": "港区"
+    },
+    "kanda-katsumoto": {
+      "lat": 35.6974,
+      "lng": 139.7568,
+      "previous_area": "神田",
+      "municipality_code": "13101",
+      "locality": "神田神保町二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6974&lon=139.7568",
+      "area": "千代田区"
+    },
+    "niboshi-iwashi-ramen-en": {
+      "lat": 35.6584,
+      "lng": 139.3385,
+      "previous_area": "町田・八王子",
+      "municipality_code": "13201",
+      "locality": "東町",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6584&lon=139.3385",
+      "area": "outside-23"
+    },
+    "minmin-ramen-honten": {
+      "lat": 35.6615,
+      "lng": 139.3145,
+      "previous_area": "町田・八王子",
+      "municipality_code": "13201",
+      "locality": "日吉町",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6615&lon=139.3145",
+      "area": "outside-23"
+    },
+    "goemon": {
+      "lat": 35.6562,
+      "lng": 139.3135,
+      "previous_area": "町田・八王子",
+      "municipality_code": "13201",
+      "locality": "台町四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6562&lon=139.3135",
+      "area": "outside-23"
+    },
+    "ichiban-ichiban": {
+      "lat": 35.5453,
+      "lng": 139.4426,
+      "previous_area": "町田・八王子",
+      "municipality_code": "13209",
+      "locality": "森野一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.5453&lon=139.4426",
+      "area": "outside-23"
+    },
+    "machida-jiruba-shio-ramen-shinka-machida-ekimae": {
+      "lat": 35.5432,
+      "lng": 139.4446,
+      "previous_area": "町田・八王子",
+      "municipality_code": "13209",
+      "locality": "原町田六丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.5432&lon=139.4446",
+      "area": "outside-23"
+    },
+    "menya-itto": {
+      "lat": 35.7186,
+      "lng": 139.8588,
+      "previous_area": "北千住・亀有",
+      "municipality_code": "13122",
+      "locality": "東新小岩一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7186&lon=139.8588",
+      "area": "葛飾区"
+    },
+    "tsukemen-michi": {
+      "lat": 35.7676,
+      "lng": 139.8473,
+      "previous_area": "北千住・亀有",
+      "municipality_code": "13122",
+      "locality": "亀有五丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7676&lon=139.8473",
+      "area": "葛飾区"
+    },
+    "fuunji-shinjuku-honten": {
+      "lat": 35.6873,
+      "lng": 139.6968,
+      "previous_area": "新宿",
+      "municipality_code": "13113",
+      "locality": "代々木二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6873&lon=139.6968",
+      "area": "渋谷区"
+    },
+    "rokurinsha-tokyo-ramen-street": {
+      "lat": 35.6805,
+      "lng": 139.7681,
+      "previous_area": "東京駅・丸の内",
+      "municipality_code": "13101",
+      "locality": "丸の内一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6805&lon=139.7681",
+      "area": "千代田区"
+    },
+    "higashi-ikebukuro-taishoken-honten": {
+      "lat": 35.7279,
+      "lng": 139.7191,
+      "previous_area": "池袋",
+      "municipality_code": "13116",
+      "locality": "東池袋四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7279&lon=139.7191",
+      "area": "豊島区"
+    },
+    "tsukemen-ya-yasubee-shibuya": {
+      "lat": 35.6572,
+      "lng": 139.7031,
+      "previous_area": "渋谷",
+      "municipality_code": "13113",
+      "locality": "渋谷三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6572&lon=139.7031",
+      "area": "渋谷区"
+    },
+    "mentoku-nidaime-tsujita-iidabashi": {
+      "lat": 35.7008,
+      "lng": 139.7445,
+      "previous_area": "本郷・水道橋",
+      "municipality_code": "13101",
+      "locality": "富士見二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7008&lon=139.7445",
+      "area": "千代田区"
+    },
+    "tsukemen-enji-kichijoji-sohonten": {
+      "lat": 35.7024,
+      "lng": 139.5803,
+      "previous_area": "吉祥寺",
+      "municipality_code": "13203",
+      "locality": "吉祥寺南町二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7024&lon=139.5803",
+      "area": "outside-23"
+    },
+    "jikasei-chukasoba-toshioka": {
+      "lat": 35.7081,
+      "lng": 139.7235,
+      "previous_area": "高田馬場",
+      "municipality_code": "13104",
+      "locality": "早稲田鶴巻町",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7081&lon=139.7235",
+      "area": "新宿区"
+    },
+    "menya-musashi-takatora": {
+      "lat": 35.7131,
+      "lng": 139.7042,
+      "previous_area": "高田馬場",
+      "municipality_code": "13104",
+      "locality": "高田馬場一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7131&lon=139.7042",
+      "area": "新宿区"
+    },
+    "menya-musashi-niten": {
+      "lat": 35.7301,
+      "lng": 139.7145,
+      "previous_area": "池袋",
+      "municipality_code": "13116",
+      "locality": "東池袋一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7301&lon=139.7145",
+      "area": "豊島区"
+    },
+    "ginza-oborozuki": {
+      "lat": 35.6708,
+      "lng": 139.7616,
+      "previous_area": "銀座",
+      "municipality_code": "13102",
+      "locality": "銀座六丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6708&lon=139.7616",
+      "area": "中央区"
+    },
+    "chukasoba-tsukemen-gyoku-tokyo-station": {
+      "lat": 35.6805,
+      "lng": 139.7682,
+      "previous_area": "東京駅・丸の内",
+      "municipality_code": "13101",
+      "locality": "丸の内一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6805&lon=139.7682",
+      "area": "千代田区"
+    },
+    "menkoidokoro-isoji": {
+      "lat": 35.6824,
+      "lng": 139.7006,
+      "previous_area": "新宿",
+      "municipality_code": "13113",
+      "locality": "代々木一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6824&lon=139.7006",
+      "area": "渋谷区"
+    },
+    "menya-suzuharu": {
+      "lat": 35.7058,
+      "lng": 139.7606,
+      "previous_area": "本郷・水道橋",
+      "municipality_code": "13105",
+      "locality": "本郷二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7058&lon=139.7606",
+      "area": "文京区"
+    },
+    "tsukemen-kazu-takenotsuka-honten": {
+      "lat": 35.7938,
+      "lng": 139.7916,
+      "previous_area": "北千住・亀有",
+      "municipality_code": "13121",
+      "locality": "竹の塚六丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7938&lon=139.7916",
+      "area": "足立区"
+    },
+    "mendokoro-inosho-shakujiikoen-honten": {
+      "lat": 35.7434,
+      "lng": 139.6075,
+      "previous_area": "練馬・江古田",
+      "municipality_code": "13120",
+      "locality": "石神井町三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7434&lon=139.6075",
+      "area": "練馬区"
+    },
+    "tsukemen-gonokami-seisakusho": {
+      "lat": 35.6869,
+      "lng": 139.7024,
+      "previous_area": "新宿",
+      "municipality_code": "13113",
+      "locality": "千駄ヶ谷五丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6869&lon=139.7024",
+      "area": "渋谷区"
+    },
+    "sharin-osaki": {
+      "lat": 35.6194,
+      "lng": 139.7279,
+      "previous_area": "品川・大森",
+      "municipality_code": "13109",
+      "locality": "大崎二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6194&lon=139.7279",
+      "area": "品川区"
+    },
+    "menya-musashi-kosho": {
+      "lat": 35.6631,
+      "lng": 139.7308,
+      "previous_area": "六本木",
+      "municipality_code": "13103",
+      "locality": "六本木七丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6631&lon=139.7308",
+      "area": "港区"
+    },
+    "menya-shono": {
+      "lat": 35.6918,
+      "lng": 139.7368,
+      "previous_area": "四谷・市ヶ谷",
+      "municipality_code": "13101",
+      "locality": "九段北四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6918&lon=139.7368",
+      "area": "千代田区"
+    },
+    "watanabe": {
+      "lat": 35.7107,
+      "lng": 139.7068,
+      "previous_area": "高田馬場",
+      "municipality_code": "13104",
+      "locality": "高田馬場一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7107&lon=139.7068",
+      "area": "新宿区"
+    },
+    "mita-seimenjo-mita-honten": {
+      "lat": 35.6476,
+      "lng": 139.7478,
+      "previous_area": "新橋・浜松町",
+      "municipality_code": "13103",
+      "locality": "芝五丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6476&lon=139.7478",
+      "area": "港区"
+    },
+    "menya-mugiwemon": {
+      "lat": 35.6939,
+      "lng": 139.698,
+      "previous_area": "新宿",
+      "municipality_code": "13104",
+      "locality": "西新宿七丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6939&lon=139.698",
+      "area": "新宿区"
+    },
+    "karashibi-miso-ramen-kikanbo-kanda-honten": {
+      "lat": 35.6931,
+      "lng": 139.7728,
+      "previous_area": "神田",
+      "municipality_code": "13101",
+      "locality": "神田富山町",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6931&lon=139.7728",
+      "area": "千代田区"
+    },
+    "miso-mendokoro-hanamichian-nogata-honten": {
+      "lat": 35.7204,
+      "lng": 139.6534,
+      "previous_area": "中野",
+      "municipality_code": "13114",
+      "locality": "野方六丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7204&lon=139.6534",
+      "area": "中野区"
+    },
+    "misokko-fukku": {
+      "lat": 35.7078,
+      "lng": 139.6215,
+      "previous_area": "荻窪",
+      "municipality_code": "13115",
+      "locality": "天沼三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7078&lon=139.6215",
+      "area": "杉並区"
+    },
+    "mouko-tanmen-nakamoto-kami-itabashi-honten": {
+      "lat": 35.7574,
+      "lng": 139.6758,
+      "previous_area": "板橋・成増",
+      "municipality_code": "13119",
+      "locality": "桜川一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7574&lon=139.6758",
+      "area": "板橋区"
+    },
+    "mouko-tanmen-nakamoto-shinjuku": {
+      "lat": 35.6936,
+      "lng": 139.6987,
+      "previous_area": "新宿",
+      "municipality_code": "13104",
+      "locality": "西新宿七丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6936&lon=139.6987",
+      "area": "新宿区"
+    },
+    "mendokoro-hanada-ikebukuro": {
+      "lat": 35.7294,
+      "lng": 139.7148,
+      "previous_area": "池袋",
+      "municipality_code": "13116",
+      "locality": "東池袋一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7294&lon=139.7148",
+      "area": "豊島区"
+    },
+    "sapporo-miso-ramen-asahi-chonaikai": {
+      "lat": 35.7515,
+      "lng": 139.7082,
+      "previous_area": "板橋・成増",
+      "municipality_code": "13119",
+      "locality": "氷川町",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7515&lon=139.7082",
+      "area": "板橋区"
+    },
+    "hokkaido-ramen-himuro-ueno": {
+      "lat": 35.7107,
+      "lng": 139.7745,
+      "previous_area": "上野",
+      "municipality_code": "13106",
+      "locality": "上野四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7107&lon=139.7745",
+      "area": "台東区"
+    },
+    "miso-ramen-manbaken-shinjuku-south-exit": {
+      "lat": 35.6879,
+      "lng": 139.7014,
+      "previous_area": "新宿",
+      "municipality_code": "13113",
+      "locality": "千駄ヶ谷五丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6879&lon=139.7014",
+      "area": "渋谷区"
+    },
+    "misoya-hachiro-shoten-shinjuku": {
+      "lat": 35.6942,
+      "lng": 139.6986,
+      "previous_area": "新宿",
+      "municipality_code": "13104",
+      "locality": "西新宿七丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6942&lon=139.6986",
+      "area": "新宿区"
+    },
+    "sichuan-tantanmen-aun-yushima-honten": {
+      "lat": 35.7083,
+      "lng": 139.7691,
+      "previous_area": "上野",
+      "municipality_code": "13105",
+      "locality": "湯島四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7083&lon=139.7691",
+      "area": "文京区"
+    },
+    "yunlinbo-akihabara": {
+      "lat": 35.6979,
+      "lng": 139.7711,
+      "previous_area": "秋葉原",
+      "municipality_code": "13101",
+      "locality": "外神田一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6979&lon=139.7711",
+      "area": "千代田区"
+    },
+    "shinamen-hashigo-honten": {
+      "lat": 35.6703,
+      "lng": 139.7609,
+      "previous_area": "銀座",
+      "municipality_code": "13102",
+      "locality": "銀座七丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6703&lon=139.7609",
+      "area": "中央区"
+    },
+    "tantanmen-hozuki": {
+      "lat": 35.7068,
+      "lng": 139.6648,
+      "previous_area": "中野",
+      "municipality_code": "13114",
+      "locality": "中野四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7068&lon=139.6648",
+      "area": "中野区"
+    },
+    "seito-shoso-tantanmen-tsujita": {
+      "lat": 35.6956,
+      "lng": 139.7664,
+      "previous_area": "神田",
+      "municipality_code": "13101",
+      "locality": "神田淡路町一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6956&lon=139.7664",
+      "area": "千代田区"
+    },
+    "soryu-togyokudo-roppongi": {
+      "lat": 35.6626,
+      "lng": 139.7302,
+      "previous_area": "六本木",
+      "municipality_code": "13103",
+      "locality": "六本木七丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6626&lon=139.7302",
+      "area": "港区"
+    },
+    "kingken-tokyo": {
+      "lat": 35.6542,
+      "lng": 139.7498,
+      "previous_area": "新橋・浜松町",
+      "municipality_code": "13103",
+      "locality": "芝公園四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6542&lon=139.7498",
+      "area": "港区"
+    },
+    "chugoku-ramen-yoshu-shonin-meguro-honten": {
+      "lat": 35.6328,
+      "lng": 139.7135,
+      "previous_area": "目黒",
+      "municipality_code": "13110",
+      "locality": "下目黒一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6328&lon=139.7135",
+      "area": "目黒区"
+    },
+    "t-s-tantan-tokyo-station-keiyo-street": {
+      "lat": 35.6808,
+      "lng": 139.7676,
+      "previous_area": "東京駅・丸の内",
+      "municipality_code": "13101",
+      "locality": "丸の内一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6808&lon=139.7676",
+      "area": "千代田区"
+    },
+    "t-s-tantan-ikebukuro": {
+      "lat": 35.7292,
+      "lng": 139.7114,
+      "previous_area": "池袋",
+      "municipality_code": "13116",
+      "locality": "南池袋一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7292&lon=139.7114",
+      "area": "豊島区"
+    },
+    "t-s-tantan-ecute-ueno": {
+      "lat": 35.7137,
+      "lng": 139.7771,
+      "previous_area": "上野",
+      "municipality_code": "13106",
+      "locality": "上野七丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7137&lon=139.7771",
+      "area": "台東区"
+    },
+    "t-s-restaurant": {
+      "lat": 35.6081,
+      "lng": 139.6691,
+      "previous_area": "自由が丘・学芸大学",
+      "municipality_code": "13110",
+      "locality": "自由が丘一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6081&lon=139.6691",
+      "area": "目黒区"
+    },
+    "vegan-bistro-jangara": {
+      "lat": 35.6695,
+      "lng": 139.7042,
+      "previous_area": "原宿・表参道",
+      "municipality_code": "13113",
+      "locality": "神宮前一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6695&lon=139.7042",
+      "area": "渋谷区"
+    },
+    "vegan-ramen-uzu-tokyo": {
+      "lat": 35.6491,
+      "lng": 139.7898,
+      "previous_area": "江東・江戸川",
+      "municipality_code": "13108",
+      "locality": "豊洲六丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6491&lon=139.7898",
+      "area": "江東区"
+    },
+    "soranoiro-nippon": {
+      "lat": 35.6804,
+      "lng": 139.7681,
+      "previous_area": "東京駅・丸の内",
+      "municipality_code": "13101",
+      "locality": "丸の内一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6804&lon=139.7681",
+      "area": "千代田区"
+    },
+    "shinjuku-gyoen-ramen-ouka": {
+      "lat": 35.6881,
+      "lng": 139.7098,
+      "previous_area": "新宿",
+      "municipality_code": "13104",
+      "locality": "新宿二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6881&lon=139.7098",
+      "area": "新宿区"
+    },
+    "ramen-jiro-mita-honten": {
+      "lat": 35.6481,
+      "lng": 139.7416,
+      "previous_area": "新橋・浜松町",
+      "municipality_code": "13103",
+      "locality": "三田二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6481&lon=139.7416",
+      "area": "港区"
+    },
+    "ramen-jiro-meguro": {
+      "lat": 35.6335,
+      "lng": 139.7072,
+      "previous_area": "目黒",
+      "municipality_code": "13110",
+      "locality": "目黒三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6335&lon=139.7072",
+      "area": "目黒区"
+    },
+    "ramen-jiro-kanda-jimbocho": {
+      "lat": 35.6968,
+      "lng": 139.7562,
+      "previous_area": "神田",
+      "municipality_code": "13101",
+      "locality": "神田神保町二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6968&lon=139.7562",
+      "area": "千代田区"
+    },
+    "ramen-jiro-hibarigaoka-ekimae": {
+      "lat": 35.7506,
+      "lng": 139.5462,
+      "previous_area": "多摩エリア",
+      "municipality_code": "13229",
+      "locality": "住吉町三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7506&lon=139.5462",
+      "area": "outside-23"
+    },
+    "ramen-jiro-kabukicho": {
+      "lat": 35.6962,
+      "lng": 139.7016,
+      "previous_area": "新宿",
+      "municipality_code": "13104",
+      "locality": "歌舞伎町二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6962&lon=139.7016",
+      "area": "新宿区"
+    },
+    "ramen-jiro-shinjuku-otakibashi-dori": {
+      "lat": 35.6956,
+      "lng": 139.6975,
+      "previous_area": "新宿",
+      "municipality_code": "13104",
+      "locality": "西新宿七丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6956&lon=139.6975",
+      "area": "新宿区"
+    },
+    "ramen-jiro-ikebukuro-higashiguchi": {
+      "lat": 35.7268,
+      "lng": 139.7124,
+      "previous_area": "池袋",
+      "municipality_code": "13116",
+      "locality": "南池袋二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7268&lon=139.7124",
+      "area": "豊島区"
+    },
+    "ramen-jiro-kameido": {
+      "lat": 35.7011,
+      "lng": 139.8261,
+      "previous_area": "錦糸町・亀戸",
+      "municipality_code": "13108",
+      "locality": "亀戸四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7011&lon=139.8261",
+      "area": "江東区"
+    },
+    "ramen-jiro-ogikubo": {
+      "lat": 35.7032,
+      "lng": 139.6176,
+      "previous_area": "荻窪",
+      "municipality_code": "13115",
+      "locality": "荻窪五丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7032&lon=139.6176",
+      "area": "杉並区"
+    },
+    "ramen-jiro-shinagawa": {
+      "lat": 35.6227,
+      "lng": 139.7418,
+      "previous_area": "品川・大森",
+      "municipality_code": "13109",
+      "locality": "北品川一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6227&lon=139.7418",
+      "area": "品川区"
+    },
+    "ramen-jiro-sakuradai-ekimae": {
+      "lat": 35.7385,
+      "lng": 139.6621,
+      "previous_area": "練馬・江古田",
+      "municipality_code": "13120",
+      "locality": "桜台一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7385&lon=139.6621",
+      "area": "練馬区"
+    },
+    "ramen-jiro-nishidai-ekimae": {
+      "lat": 35.7862,
+      "lng": 139.6749,
+      "previous_area": "板橋・成増",
+      "municipality_code": "13119",
+      "locality": "蓮根三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7862&lon=139.6749",
+      "area": "板橋区"
+    },
+    "ramen-jiro-sengawa": {
+      "lat": 35.6615,
+      "lng": 139.5844,
+      "previous_area": "世田谷・狛江",
+      "municipality_code": "13208",
+      "locality": "仙川町一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6615&lon=139.5844",
+      "area": "outside-23"
+    },
+    "ramen-jiro-koiwa": {
+      "lat": 35.7322,
+      "lng": 139.8828,
+      "previous_area": "江東・江戸川",
+      "municipality_code": "13123",
+      "locality": "南小岩七丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7322&lon=139.8828",
+      "area": "江戸川区"
+    },
+    "ramen-jiro-hachioji-yaenkaido-2": {
+      "lat": 35.6311,
+      "lng": 139.3941,
+      "previous_area": "町田・八王子",
+      "municipality_code": "13201",
+      "locality": "越野",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6311&lon=139.3941",
+      "area": "outside-23"
+    },
+    "ramen-jiro-tachikawa": {
+      "lat": 35.6962,
+      "lng": 139.4162,
+      "previous_area": "多摩エリア",
+      "municipality_code": "13202",
+      "locality": "錦町一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6962&lon=139.4162",
+      "area": "outside-23"
+    },
+    "ramen-jiro-fuchu": {
+      "lat": 35.6732,
+      "lng": 139.4792,
+      "previous_area": "多摩エリア",
+      "municipality_code": "13206",
+      "locality": "寿町一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6732&lon=139.4792",
+      "area": "outside-23"
+    },
+    "ramen-jiro-senju-ohashi-ekimae": {
+      "lat": 35.7415,
+      "lng": 139.7966,
+      "previous_area": "北千住・亀有",
+      "municipality_code": "13121",
+      "locality": "千住橋戸町",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7415&lon=139.7966",
+      "area": "足立区"
+    },
+    "senrigan": {
+      "lat": 35.6645,
+      "lng": 139.6748,
+      "previous_area": "下北沢",
+      "municipality_code": "13113",
+      "locality": "上原三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6645&lon=139.6748",
+      "area": "渋谷区"
+    },
+    "ramen-fujimaru-kamiya-honten": {
+      "lat": 35.7755,
+      "lng": 139.734,
+      "previous_area": "王子・赤羽",
+      "municipality_code": "13117",
+      "locality": "志茂三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7755&lon=139.734",
+      "area": "北区"
+    },
+    "ramen-riku-kamimachi-honten": {
+      "lat": 35.6435,
+      "lng": 139.6442,
+      "previous_area": "三軒茶屋",
+      "municipality_code": "13112",
+      "locality": "世田谷二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6435&lon=139.6442",
+      "area": "世田谷区"
+    },
+    "ramen-butayama-shibuya": {
+      "lat": 35.6574,
+      "lng": 139.7008,
+      "previous_area": "渋谷",
+      "municipality_code": "13113",
+      "locality": "道玄坂一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6574&lon=139.7008",
+      "area": "渋谷区"
+    },
+    "ramen-hasumi-shinmachi-1-chome": {
+      "lat": 35.6305,
+      "lng": 139.6542,
+      "previous_area": "三軒茶屋",
+      "municipality_code": "13112",
+      "locality": "駒沢三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6305&lon=139.6542",
+      "area": "世田谷区"
+    },
+    "kaminari-tokyo-honmaru": {
+      "lat": 35.6816,
+      "lng": 139.7668,
+      "previous_area": "東京駅・丸の内",
+      "municipality_code": "13101",
+      "locality": "丸の内一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6816&lon=139.7668",
+      "area": "千代田区"
+    },
+    "ramen-dai-horikiri": {
+      "lat": 35.7478,
+      "lng": 139.8266,
+      "previous_area": "北千住・亀有",
+      "municipality_code": "13122",
+      "locality": "堀切四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7478&lon=139.8266",
+      "area": "葛飾区"
+    },
+    "yokohama-iekei-ramen-musashiya-nakano-honten": {
+      "lat": 35.7047,
+      "lng": 139.6656,
+      "previous_area": "中野",
+      "municipality_code": "13114",
+      "locality": "中野二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7047&lon=139.6656",
+      "area": "中野区"
+    },
+    "yokohama-iekei-ramen-musashiya-shin-nakano-honten": {
+      "lat": 35.6976,
+      "lng": 139.6688,
+      "previous_area": "中野",
+      "municipality_code": "13114",
+      "locality": "中央四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6976&lon=139.6688",
+      "area": "中野区"
+    },
+    "yokohama-iekei-ramen-budoka-honten": {
+      "lat": 35.7104,
+      "lng": 139.7082,
+      "previous_area": "高田馬場",
+      "municipality_code": "13104",
+      "locality": "高田馬場一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7104&lon=139.7082",
+      "area": "新宿区"
+    },
+    "nidaime-budoka": {
+      "lat": 35.7058,
+      "lng": 139.6666,
+      "previous_area": "中野",
+      "municipality_code": "13114",
+      "locality": "中野五丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7058&lon=139.6666",
+      "area": "中野区"
+    },
+    "iekei-ramen-katsuraya": {
+      "lat": 35.6845,
+      "lng": 139.6572,
+      "previous_area": "中野",
+      "municipality_code": "13115",
+      "locality": "方南二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6845&lon=139.6572",
+      "area": "杉並区"
+    },
+    "yokohama-ramen-samurai-shibuya": {
+      "lat": 35.6567,
+      "lng": 139.7019,
+      "previous_area": "渋谷",
+      "municipality_code": "13113",
+      "locality": "桜丘町",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6567&lon=139.7019",
+      "area": "渋谷区"
+    },
+    "yokohama-iekei-ramen-machidaya-shinjuku-south-exit": {
+      "lat": 35.6881,
+      "lng": 139.7031,
+      "previous_area": "新宿",
+      "municipality_code": "13104",
+      "locality": "新宿四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6881&lon=139.7031",
+      "area": "新宿区"
+    },
+    "yokohama-iekei-ramen-taniseya": {
+      "lat": 35.6657,
+      "lng": 139.7568,
+      "previous_area": "新橋・浜松町",
+      "municipality_code": "13103",
+      "locality": "新橋三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6657&lon=139.7568",
+      "area": "港区"
+    },
+    "odoya-chokkei-iekei-tokyo": {
+      "lat": 35.7024,
+      "lng": 139.7716,
+      "previous_area": "秋葉原",
+      "municipality_code": "13101",
+      "locality": "外神田四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7024&lon=139.7716",
+      "area": "千代田区"
+    },
+    "yokohama-iekei-ramen-kidoya": {
+      "lat": 35.7192,
+      "lng": 139.6528,
+      "previous_area": "中野",
+      "municipality_code": "13114",
+      "locality": "野方五丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7192&lon=139.6528",
+      "area": "中野区"
+    },
+    "ramen-hiki": {
+      "lat": 35.5621,
+      "lng": 139.7176,
+      "previous_area": "蒲田",
+      "municipality_code": "13111",
+      "locality": "蒲田五丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.5621&lon=139.7176",
+      "area": "大田区"
+    },
+    "yokohama-iekei-ramen-rasta-yoyogi": {
+      "lat": 35.6836,
+      "lng": 139.7015,
+      "previous_area": "新宿",
+      "municipality_code": "13113",
+      "locality": "代々木一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6836&lon=139.7015",
+      "area": "渋谷区"
+    },
+    "yokohama-iekei-ramen-kizunaya-ikebukuro": {
+      "lat": 35.7308,
+      "lng": 139.7091,
+      "previous_area": "池袋",
+      "municipality_code": "13116",
+      "locality": "西池袋一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7308&lon=139.7091",
+      "area": "豊島区"
+    },
+    "yokohama-iekei-ramen-kichijoji-musashiya": {
+      "lat": 35.7016,
+      "lng": 139.5801,
+      "previous_area": "吉祥寺",
+      "municipality_code": "13203",
+      "locality": "吉祥寺南町一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7016&lon=139.5801",
+      "area": "outside-23"
+    },
+    "yokohama-iekei-ramen-dokutsuya": {
+      "lat": 35.7019,
+      "lng": 139.5784,
+      "previous_area": "吉祥寺",
+      "municipality_code": "13203",
+      "locality": "吉祥寺南町一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7019&lon=139.5784",
+      "area": "outside-23"
+    },
+    "yokohama-iekei-ramen-makotoya": {
+      "lat": 35.6114,
+      "lng": 139.7429,
+      "previous_area": "品川・大森",
+      "municipality_code": "13109",
+      "locality": "南品川二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6114&lon=139.7429",
+      "area": "品川区"
+    },
+    "yokohama-iekei-ramen-miuraya": {
+      "lat": 35.7704,
+      "lng": 139.8707,
+      "previous_area": "北千住・亀有",
+      "municipality_code": "13122",
+      "locality": "東金町一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7704&lon=139.8707",
+      "area": "葛飾区"
+    },
+    "yokohama-iekei-ramen-daikiya": {
+      "lat": 35.5614,
+      "lng": 139.7235,
+      "previous_area": "蒲田",
+      "municipality_code": "13111",
+      "locality": "蒲田四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.5614&lon=139.7235",
+      "area": "大田区"
+    },
+    "yokohama-iekei-ramen-ryu": {
+      "lat": 35.7055,
+      "lng": 139.6832,
+      "previous_area": "中野",
+      "municipality_code": "13114",
+      "locality": "東中野一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7055&lon=139.6832",
+      "area": "中野区"
+    },
+    "yokohama-iekei-ramen-toraibu-sohonten": {
+      "lat": 35.6079,
+      "lng": 139.6682,
+      "previous_area": "自由が丘・学芸大学",
+      "municipality_code": "13110",
+      "locality": "自由が丘二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6079&lon=139.6682",
+      "area": "目黒区"
+    },
+    "iekei-ramen-seiya-harajuku": {
+      "lat": 35.6708,
+      "lng": 139.7042,
+      "previous_area": "原宿・表参道",
+      "municipality_code": "13113",
+      "locality": "神宮前一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6708&lon=139.7042",
+      "area": "渋谷区"
+    },
+    "yokohama-iekei-ramen-gochome-house": {
+      "lat": 35.7049,
+      "lng": 139.6695,
+      "previous_area": "中野",
+      "municipality_code": "13114",
+      "locality": "中野二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7049&lon=139.6695",
+      "area": "中野区"
+    },
+    "yokohama-iekei-ramen-bushoya": {
+      "lat": 35.6991,
+      "lng": 139.7747,
+      "previous_area": "秋葉原",
+      "municipality_code": "13101",
+      "locality": "神田花岡町",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6991&lon=139.7747",
+      "area": "千代田区"
+    },
+    "kanda-ramen-waizu": {
+      "lat": 35.6929,
+      "lng": 139.7708,
+      "previous_area": "神田",
+      "municipality_code": "13101",
+      "locality": "内神田三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6929&lon=139.7708",
+      "area": "千代田区"
+    },
+    "menya-taisei": {
+      "lat": 35.6976,
+      "lng": 139.6819,
+      "previous_area": "中野",
+      "municipality_code": "13114",
+      "locality": "中央二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6976&lon=139.6819",
+      "area": "中野区"
+    },
+    "hakata-nagahama-ramen-tanaka-shoten-honten": {
+      "lat": 35.7834,
+      "lng": 139.8185,
+      "previous_area": "北千住・亀有",
+      "municipality_code": "13121",
+      "locality": "六町二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7834&lon=139.8185",
+      "area": "足立区"
+    },
+    "kyushu-jangara-akihabara-honten": {
+      "lat": 35.6998,
+      "lng": 139.7705,
+      "previous_area": "秋葉原",
+      "municipality_code": "13101",
+      "locality": "外神田三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6998&lon=139.7705",
+      "area": "千代田区"
+    },
+    "kyushu-jangara-harajuku": {
+      "lat": 35.6696,
+      "lng": 139.7041,
+      "previous_area": "原宿・表参道",
+      "municipality_code": "13113",
+      "locality": "神宮前一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6696&lon=139.7041",
+      "area": "渋谷区"
+    },
+    "ippudo-ebisu": {
+      "lat": 35.6491,
+      "lng": 139.7126,
+      "previous_area": "恵比寿",
+      "municipality_code": "13113",
+      "locality": "広尾一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6491&lon=139.7126",
+      "area": "渋谷区"
+    },
+    "ichiran-shibuya": {
+      "lat": 35.6611,
+      "lng": 139.7003,
+      "previous_area": "渋谷",
+      "municipality_code": "13113",
+      "locality": "宇田川町",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6611&lon=139.7003",
+      "area": "渋谷区"
+    },
+    "muteppo-tokyo-nakano": {
+      "lat": 35.7192,
+      "lng": 139.6631,
+      "previous_area": "中野",
+      "municipality_code": "13114",
+      "locality": "沼袋三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7192&lon=139.6631",
+      "area": "中野区"
+    },
+    "keika-ramen-shinjuku-suehiro": {
+      "lat": 35.6904,
+      "lng": 139.7037,
+      "previous_area": "新宿",
+      "municipality_code": "13104",
+      "locality": "新宿三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6904&lon=139.7037",
+      "area": "新宿区"
+    },
+    "hakata-ramen-shibaraku-nihonbashi": {
+      "lat": 35.6826,
+      "lng": 139.7848,
+      "previous_area": "東京駅・丸の内",
+      "municipality_code": "13102",
+      "locality": "日本橋蛎殻町一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6826&lon=139.7848",
+      "area": "中央区"
+    },
+    "hakata-tenjin-shinjuku-east-exit": {
+      "lat": 35.6918,
+      "lng": 139.7016,
+      "previous_area": "新宿",
+      "municipality_code": "13104",
+      "locality": "新宿三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6918&lon=139.7016",
+      "area": "新宿区"
+    },
+    "hakata-furyu-akihabara-sohonten": {
+      "lat": 35.6997,
+      "lng": 139.7711,
+      "previous_area": "秋葉原",
+      "municipality_code": "13101",
+      "locality": "外神田三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6997&lon=139.7711",
+      "area": "千代田区"
+    },
+    "hakata-ramen-debuchan-takadanobaba-honten": {
+      "lat": 35.7133,
+      "lng": 139.7062,
+      "previous_area": "高田馬場",
+      "municipality_code": "13104",
+      "locality": "高田馬場二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7133&lon=139.7062",
+      "area": "新宿区"
+    },
+    "hakata-ramen-barikote-higashi-koenji-honten": {
+      "lat": 35.6978,
+      "lng": 139.6584,
+      "previous_area": "中野",
+      "municipality_code": "13115",
+      "locality": "和田三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6978&lon=139.6584",
+      "area": "杉並区"
+    },
+    "hakata-nagahama-ramen-botan-otsuka-honten": {
+      "lat": 35.7322,
+      "lng": 139.7294,
+      "previous_area": "大塚",
+      "municipality_code": "13116",
+      "locality": "北大塚二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7322&lon=139.7294",
+      "area": "豊島区"
+    },
+    "kumamoto-ramen-higomonz-nishi-ogikubo": {
+      "lat": 35.7042,
+      "lng": 139.5991,
+      "previous_area": "荻窪",
+      "municipality_code": "13115",
+      "locality": "西荻北三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7042&lon=139.5991",
+      "area": "杉並区"
+    },
+    "mensho-taketora-roppongi": {
+      "lat": 35.6621,
+      "lng": 139.7305,
+      "previous_area": "六本木",
+      "municipality_code": "13103",
+      "locality": "六本木六丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6621&lon=139.7305",
+      "area": "港区"
+    },
+    "hope-ken-sendagaya-honten": {
+      "lat": 35.6766,
+      "lng": 139.7124,
+      "previous_area": "原宿・表参道",
+      "municipality_code": "13113",
+      "locality": "千駄ヶ谷二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6766&lon=139.7124",
+      "area": "渋谷区"
+    },
+    "ramen-benkei-asakusa-honten": {
+      "lat": 35.7145,
+      "lng": 139.8005,
+      "previous_area": "浅草・蔵前",
+      "municipality_code": "13106",
+      "locality": "花川戸二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7145&lon=139.8005",
+      "area": "台東区"
+    },
+    "kotteri-ramen-naritake-ikebukuro": {
+      "lat": 35.7302,
+      "lng": 139.7076,
+      "previous_area": "池袋",
+      "municipality_code": "13116",
+      "locality": "西池袋三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7302&lon=139.7076",
+      "area": "豊島区"
+    },
+    "kannana-tosakko-ramen": {
+      "lat": 35.7299,
+      "lng": 139.7094,
+      "previous_area": "池袋",
+      "municipality_code": "13116",
+      "locality": "西池袋一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7299&lon=139.7094",
+      "area": "豊島区"
+    },
+    "nogata-hope-nogata-honten": {
+      "lat": 35.7198,
+      "lng": 139.6542,
+      "previous_area": "中野",
+      "municipality_code": "13114",
+      "locality": "野方四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7198&lon=139.6542",
+      "area": "中野区"
+    },
+    "hakata-ramen-kokumaro-futako-tamagawa": {
+      "lat": 35.6122,
+      "lng": 139.6261,
+      "previous_area": "世田谷・狛江",
+      "municipality_code": "13112",
+      "locality": "玉川三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6122&lon=139.6261",
+      "area": "世田谷区"
+    },
+    "hakata-ramen-yoshimaru-shinagawa-konan": {
+      "lat": 35.6274,
+      "lng": 139.7422,
+      "previous_area": "品川・大森",
+      "municipality_code": "13103",
+      "locality": "港南二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6274&lon=139.7422",
+      "area": "港区"
+    },
+    "tsukumo-ramen-ebisu-honten": {
+      "lat": 35.6479,
+      "lng": 139.7138,
+      "previous_area": "恵比寿",
+      "municipality_code": "13113",
+      "locality": "恵比寿一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6479&lon=139.7138",
+      "area": "渋谷区"
+    },
+    "tokyo-tonkotsu-ramen-bankara-ikebukuro-honten": {
+      "lat": 35.7297,
+      "lng": 139.7141,
+      "previous_area": "池袋",
+      "municipality_code": "13116",
+      "locality": "東池袋一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7297&lon=139.7141",
+      "area": "豊島区"
+    },
+    "mensoken-kurenai-fuchu-honten": {
+      "lat": 35.6716,
+      "lng": 139.481,
+      "previous_area": "多摩エリア",
+      "municipality_code": "13206",
+      "locality": "宮町一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6716&lon=139.481",
+      "area": "outside-23"
+    },
+    "chinchintei": {
+      "lat": 35.7076,
+      "lng": 139.5418,
+      "previous_area": "三鷹・国分寺",
+      "municipality_code": "13203",
+      "locality": "境四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7076&lon=139.5418",
+      "area": "outside-23"
+    },
+    "abura-soba-bubuka-kichijoji-north-exit": {
+      "lat": 35.7042,
+      "lng": 139.5806,
+      "previous_area": "吉祥寺",
+      "municipality_code": "13203",
+      "locality": "吉祥寺本町一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7042&lon=139.5806",
+      "area": "outside-23"
+    },
+    "tokyo-aburagumi-sohonten-ginza": {
+      "lat": 35.6716,
+      "lng": 139.7662,
+      "previous_area": "銀座",
+      "municipality_code": "13102",
+      "locality": "銀座四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6716&lon=139.7662",
+      "area": "中央区"
+    },
+    "abura-soba-kasugatei-ikebukuro-honten": {
+      "lat": 35.7291,
+      "lng": 139.7135,
+      "previous_area": "池袋",
+      "municipality_code": "13116",
+      "locality": "南池袋一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7291&lon=139.7135",
+      "area": "豊島区"
+    },
+    "menya-hanabi-shinjuku": {
+      "lat": 35.6996,
+      "lng": 139.7042,
+      "previous_area": "新宿",
+      "municipality_code": "13104",
+      "locality": "大久保一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6996&lon=139.7042",
+      "area": "新宿区"
+    },
+    "menya-kokoro-ookayama-honten": {
+      "lat": 35.6079,
+      "lng": 139.6852,
+      "previous_area": "目黒",
+      "municipality_code": "13111",
+      "locality": "北千束一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6079&lon=139.6852",
+      "area": "大田区"
+    },
+    "gyukotsu-ramen-matador-honten": {
+      "lat": 35.7478,
+      "lng": 139.8068,
+      "previous_area": "北千住・亀有",
+      "municipality_code": "13121",
+      "locality": "千住旭町",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7478&lon=139.8068",
+      "area": "足立区"
+    },
+    "taiyo-no-tomato-men-kinshicho-honten": {
+      "lat": 35.6952,
+      "lng": 139.8141,
+      "previous_area": "錦糸町・亀戸",
+      "municipality_code": "13107",
+      "locality": "江東橋三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6952&lon=139.8141",
+      "area": "墨田区"
+    },
+    "ginza-kagari-otemachi": {
+      "lat": 35.6862,
+      "lng": 139.7652,
+      "previous_area": "東京駅・丸の内",
+      "municipality_code": "13101",
+      "locality": "大手町一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6862&lon=139.7652",
+      "area": "千代田区"
+    },
+    "tori-paitan-men-kageyama-takadanobaba": {
+      "lat": 35.7128,
+      "lng": 139.7082,
+      "previous_area": "高田馬場",
+      "municipality_code": "13104",
+      "locality": "高田馬場二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7128&lon=139.7082",
+      "area": "新宿区"
+    },
+    "noko-tori-soba-menya-takeichi-shinbashi-honten": {
+      "lat": 35.6673,
+      "lng": 139.7562,
+      "previous_area": "新橋・浜松町",
+      "municipality_code": "13103",
+      "locality": "新橋二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6673&lon=139.7562",
+      "area": "港区"
+    },
+    "tori-pota-ramen-thank-ochanomizu": {
+      "lat": 35.6975,
+      "lng": 139.7666,
+      "previous_area": "神田",
+      "municipality_code": "13101",
+      "locality": "神田淡路町二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6975&lon=139.7666",
+      "area": "千代田区"
+    },
+    "menya-garyu": {
+      "lat": 35.6431,
+      "lng": 139.6704,
+      "previous_area": "三軒茶屋",
+      "municipality_code": "13112",
+      "locality": "三軒茶屋二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6431&lon=139.6704",
+      "area": "世田谷区"
+    },
+    "ramen-taiyo": {
+      "lat": 35.7064,
+      "lng": 139.6502,
+      "previous_area": "中野",
+      "municipality_code": "13115",
+      "locality": "高円寺北二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7064&lon=139.6502",
+      "area": "杉並区"
+    },
+    "menya-sou-takadanobaba-honten": {
+      "lat": 35.7124,
+      "lng": 139.7076,
+      "previous_area": "高田馬場",
+      "municipality_code": "13104",
+      "locality": "高田馬場二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7124&lon=139.7076",
+      "area": "新宿区"
+    },
+    "niboshisoba-ru": {
+      "lat": 35.7604,
+      "lng": 139.7218,
+      "previous_area": "王子・赤羽",
+      "municipality_code": "13117",
+      "locality": "上十条二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7604&lon=139.7218",
+      "area": "北区"
+    },
+    "tori-soba-soruto": {
+      "lat": 35.6625,
+      "lng": 139.6664,
+      "previous_area": "下北沢",
+      "municipality_code": "13112",
+      "locality": "北沢二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6625&lon=139.6664",
+      "area": "世田谷区"
+    },
+    "ramen-mogi": {
+      "lat": 35.6438,
+      "lng": 139.6695,
+      "previous_area": "三軒茶屋",
+      "municipality_code": "13112",
+      "locality": "太子堂四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6438&lon=139.6695",
+      "area": "世田谷区"
+    },
+    "menya-warito": {
+      "lat": 35.6502,
+      "lng": 139.6852,
+      "previous_area": "目黒",
+      "municipality_code": "13110",
+      "locality": "東山三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6502&lon=139.6852",
+      "area": "目黒区"
+    },
+    "tsukemen-tetsu-sendagi-honten": {
+      "lat": 35.7248,
+      "lng": 139.7628,
+      "previous_area": "上野",
+      "municipality_code": "13105",
+      "locality": "千駄木二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7248&lon=139.7628",
+      "area": "文京区"
+    },
+    "takesue-tokyo-premium": {
+      "lat": 35.7109,
+      "lng": 139.8145,
+      "previous_area": "浅草・蔵前",
+      "municipality_code": "13107",
+      "locality": "押上一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7109&lon=139.8145",
+      "area": "墨田区"
+    },
+    "mensho": {
+      "lat": 35.7196,
+      "lng": 139.7268,
+      "previous_area": "本郷・水道橋",
+      "municipality_code": "13105",
+      "locality": "音羽二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7196&lon=139.7268",
+      "area": "文京区"
+    },
+    "mensho-tokyo": {
+      "lat": 35.7069,
+      "lng": 139.7524,
+      "previous_area": "本郷・水道橋",
+      "municipality_code": "13105",
+      "locality": "春日一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7069&lon=139.7524",
+      "area": "文京区"
+    },
+    "taishio-soba-toka-honten": {
+      "lat": 35.6876,
+      "lng": 139.7218,
+      "previous_area": "四谷・市ヶ谷",
+      "municipality_code": "13104",
+      "locality": "四谷三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6876&lon=139.7218",
+      "area": "新宿区"
+    },
+    "tokyo-miso-ramen-uzura": {
+      "lat": 35.7024,
+      "lng": 139.5442,
+      "previous_area": "三鷹・国分寺",
+      "municipality_code": "13203",
+      "locality": "境一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7024&lon=139.5442",
+      "area": "outside-23"
+    },
+    "menya-kaijin-shinjuku": {
+      "lat": 35.6894,
+      "lng": 139.7018,
+      "previous_area": "新宿",
+      "municipality_code": "13104",
+      "locality": "新宿三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6894&lon=139.7018",
+      "area": "新宿区"
+    },
+    "ramen-kurouzu": {
+      "lat": 35.6914,
+      "lng": 139.7046,
+      "previous_area": "新宿",
+      "municipality_code": "13104",
+      "locality": "新宿三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6914&lon=139.7046",
+      "area": "新宿区"
+    },
+    "menya-musashi-shinjuku-sohonten": {
+      "lat": 35.6941,
+      "lng": 139.6982,
+      "previous_area": "新宿",
+      "municipality_code": "13104",
+      "locality": "西新宿七丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6941&lon=139.6982",
+      "area": "新宿区"
+    },
+    "yakiago-shio-ramen-takahashi-shinjuku-honten": {
+      "lat": 35.6943,
+      "lng": 139.7008,
+      "previous_area": "新宿",
+      "municipality_code": "13104",
+      "locality": "歌舞伎町一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6943&lon=139.7008",
+      "area": "新宿区"
+    },
+    "ebisoba-ichigen-shinjuku": {
+      "lat": 35.6951,
+      "lng": 139.6976,
+      "previous_area": "新宿",
+      "municipality_code": "13104",
+      "locality": "西新宿七丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6951&lon=139.6976",
+      "area": "新宿区"
+    },
+    "onisoba-fujiya": {
+      "lat": 35.7136,
+      "lng": 139.7949,
+      "previous_area": "浅草・蔵前",
+      "municipality_code": "13106",
+      "locality": "浅草二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7136&lon=139.7949",
+      "area": "台東区"
+    },
+    "kiraku": {
+      "lat": 35.6587,
+      "lng": 139.6968,
+      "previous_area": "渋谷",
+      "municipality_code": "13113",
+      "locality": "道玄坂二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6587&lon=139.6968",
+      "area": "渋谷区"
+    },
+    "men-no-bo-toride": {
+      "lat": 35.6562,
+      "lng": 139.6931,
+      "previous_area": "渋谷",
+      "municipality_code": "13113",
+      "locality": "神泉町",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6562&lon=139.6931",
+      "area": "渋谷区"
+    },
+    "chukasoba-suzuran": {
+      "lat": 35.6476,
+      "lng": 139.7098,
+      "previous_area": "恵比寿",
+      "municipality_code": "13113",
+      "locality": "恵比寿四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6476&lon=139.7098",
+      "area": "渋谷区"
+    },
+    "ozeki-chukasobaten": {
+      "lat": 35.6472,
+      "lng": 139.7086,
+      "previous_area": "恵比寿",
+      "municipality_code": "13113",
+      "locality": "恵比寿西一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6472&lon=139.7086",
+      "area": "渋谷区"
+    },
+    "ramen-tsunagi": {
+      "lat": 35.6462,
+      "lng": 139.7112,
+      "previous_area": "恵比寿",
+      "municipality_code": "13113",
+      "locality": "恵比寿四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6462&lon=139.7112",
+      "area": "渋谷区"
+    },
+    "menya-hyottoko-kotsu-kaikan": {
+      "lat": 35.6752,
+      "lng": 139.7642,
+      "previous_area": "銀座",
+      "municipality_code": "13101",
+      "locality": "有楽町二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6752&lon=139.7642",
+      "area": "千代田区"
+    },
+    "chukasoba-kyoraku": {
+      "lat": 35.6727,
+      "lng": 139.7662,
+      "previous_area": "銀座",
+      "municipality_code": "13102",
+      "locality": "銀座三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6727&lon=139.7662",
+      "area": "中央区"
+    },
+    "chukasoba-manpuku": {
+      "lat": 35.6708,
+      "lng": 139.7675,
+      "previous_area": "銀座",
+      "municipality_code": "13102",
+      "locality": "銀座四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6708&lon=139.7675",
+      "area": "中央区"
+    },
+    "ginza-kamosoba-kudaime-keisuke": {
+      "lat": 35.6704,
+      "lng": 139.7652,
+      "previous_area": "銀座",
+      "municipality_code": "13102",
+      "locality": "銀座五丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6704&lon=139.7652",
+      "area": "中央区"
+    },
+    "dotonbori-kamukura-shinjuku": {
+      "lat": 35.6946,
+      "lng": 139.7019,
+      "previous_area": "新宿",
+      "municipality_code": "13104",
+      "locality": "歌舞伎町一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6946&lon=139.7019",
+      "area": "新宿区"
+    },
+    "tokyo-station-ikaruga": {
+      "lat": 35.6805,
+      "lng": 139.7681,
+      "previous_area": "東京駅・丸の内",
+      "municipality_code": "13101",
+      "locality": "丸の内一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6805&lon=139.7681",
+      "area": "千代田区"
+    },
+    "menya-honolu-ebisu": {
+      "lat": 35.6458,
+      "lng": 139.7108,
+      "previous_area": "恵比寿",
+      "municipality_code": "13113",
+      "locality": "恵比寿四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6458&lon=139.7108",
+      "area": "渋谷区"
+    },
+    "menya-musashi-kanzan": {
+      "lat": 35.6924,
+      "lng": 139.7699,
+      "previous_area": "神田",
+      "municipality_code": "13101",
+      "locality": "内神田三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6924&lon=139.7699",
+      "area": "千代田区"
+    },
+    "sengyo-ramen-gonokami-suisan": {
+      "lat": 35.6942,
+      "lng": 139.7688,
+      "previous_area": "神田",
+      "municipality_code": "13101",
+      "locality": "神田多町二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6942&lon=139.7688",
+      "area": "千代田区"
+    },
+    "jinbocho-kai": {
+      "lat": 35.6952,
+      "lng": 139.7582,
+      "previous_area": "神田",
+      "municipality_code": "13101",
+      "locality": "一ツ橋二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6952&lon=139.7582",
+      "area": "千代田区"
+    },
+    "fukumen-tomo": {
+      "lat": 35.6961,
+      "lng": 139.7571,
+      "previous_area": "神田",
+      "municipality_code": "13101",
+      "locality": "神田神保町二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6961&lon=139.7571",
+      "area": "千代田区"
+    },
+    "ichijoryu-ganko-sohonke-bunke-yotsuya-arakicho": {
+      "lat": 35.6894,
+      "lng": 139.7235,
+      "previous_area": "四谷・市ヶ谷",
+      "municipality_code": "13104",
+      "locality": "荒木町",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6894&lon=139.7235",
+      "area": "新宿区"
+    },
+    "menya-suiren": {
+      "lat": 35.6992,
+      "lng": 139.7678,
+      "previous_area": "神田",
+      "municipality_code": "13101",
+      "locality": "外神田二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6992&lon=139.7678",
+      "area": "千代田区"
+    },
+    "ramen-ninja": {
+      "lat": 35.6989,
+      "lng": 139.7755,
+      "previous_area": "秋葉原",
+      "municipality_code": "13101",
+      "locality": "神田和泉町",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6989&lon=139.7755",
+      "area": "千代田区"
+    },
+    "mendokoro-hanada-ueno": {
+      "lat": 35.7103,
+      "lng": 139.7751,
+      "previous_area": "上野",
+      "municipality_code": "13106",
+      "locality": "上野六丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7103&lon=139.7751",
+      "area": "台東区"
+    },
+    "asakusa-nadai-ramen-yoroiya": {
+      "lat": 35.7124,
+      "lng": 139.7966,
+      "previous_area": "浅草・蔵前",
+      "municipality_code": "13106",
+      "locality": "浅草一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7124&lon=139.7966",
+      "area": "台東区"
+    },
+    "kitakata-ramen-bannai-asakusa": {
+      "lat": 35.7122,
+      "lng": 139.7945,
+      "previous_area": "浅草・蔵前",
+      "municipality_code": "13106",
+      "locality": "浅草一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7122&lon=139.7945",
+      "area": "台東区"
+    },
+    "chukasoba-tsushima": {
+      "lat": 35.7128,
+      "lng": 139.7931,
+      "previous_area": "浅草・蔵前",
+      "municipality_code": "13106",
+      "locality": "浅草一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7128&lon=139.7931",
+      "area": "台東区"
+    },
+    "kotteri-ramen-naritake-kinshicho": {
+      "lat": 35.6962,
+      "lng": 139.8118,
+      "previous_area": "錦糸町・亀戸",
+      "municipality_code": "13107",
+      "locality": "江東橋二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6962&lon=139.8118",
+      "area": "墨田区"
+    },
+    "menya-oto-kitasenju-honten": {
+      "lat": 35.7484,
+      "lng": 139.8038,
+      "previous_area": "北千住・亀有",
+      "municipality_code": "13121",
+      "locality": "千住一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7484&lon=139.8038",
+      "area": "足立区"
+    },
+    "menya-oto-bettei": {
+      "lat": 35.7491,
+      "lng": 139.8031,
+      "previous_area": "北千住・亀有",
+      "municipality_code": "13121",
+      "locality": "千住二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7491&lon=139.8031",
+      "area": "足立区"
+    },
+    "ramen-jun-kamata": {
+      "lat": 35.5629,
+      "lng": 139.7171,
+      "previous_area": "蒲田",
+      "municipality_code": "13111",
+      "locality": "蒲田五丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.5629&lon=139.7171",
+      "area": "大田区"
+    },
+    "yokohama-iekei-ramen-shidaya": {
+      "lat": 35.5618,
+      "lng": 139.7145,
+      "previous_area": "蒲田",
+      "municipality_code": "13111",
+      "locality": "西蒲田七丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.5618&lon=139.7145",
+      "area": "大田区"
+    },
+    "edomae-niboshi-chukasoba-kimihan-gotanda": {
+      "lat": 35.6258,
+      "lng": 139.7239,
+      "previous_area": "五反田",
+      "municipality_code": "13109",
+      "locality": "東五反田一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6258&lon=139.7239",
+      "area": "品川区"
+    },
+    "koshu-ichiba-gotanda": {
+      "lat": 35.6261,
+      "lng": 139.7248,
+      "previous_area": "五反田",
+      "municipality_code": "13109",
+      "locality": "東五反田一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6261&lon=139.7248",
+      "area": "品川区"
+    },
+    "afuri-nakameguro": {
+      "lat": 35.6439,
+      "lng": 139.6996,
+      "previous_area": "目黒",
+      "municipality_code": "13110",
+      "locality": "上目黒二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6439&lon=139.6996",
+      "area": "目黒区"
+    },
+    "mitsuyado-seimen-nakameguro": {
+      "lat": 35.6448,
+      "lng": 139.6987,
+      "previous_area": "目黒",
+      "municipality_code": "13110",
+      "locality": "上目黒一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6448&lon=139.6987",
+      "area": "目黒区"
+    },
+    "ramen-riku-oyamadai": {
+      "lat": 35.6052,
+      "lng": 139.6534,
+      "previous_area": "自由が丘・学芸大学",
+      "municipality_code": "13112",
+      "locality": "尾山台三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6052&lon=139.6534",
+      "area": "世田谷区"
+    },
+    "ramen-kuwajima": {
+      "lat": 35.6619,
+      "lng": 139.6678,
+      "previous_area": "下北沢",
+      "municipality_code": "13112",
+      "locality": "北沢二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6619&lon=139.6678",
+      "area": "世田谷区"
+    },
+    "bassanova": {
+      "lat": 35.6641,
+      "lng": 139.6606,
+      "previous_area": "下北沢",
+      "municipality_code": "13112",
+      "locality": "羽根木一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.6641&lon=139.6606",
+      "area": "世田谷区"
+    },
+    "chukasoba-aoba-nakano-honten": {
+      "lat": 35.7066,
+      "lng": 139.6656,
+      "previous_area": "中野",
+      "municipality_code": "13114",
+      "locality": "中野五丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7066&lon=139.6656",
+      "area": "中野区"
+    },
+    "chukasoba-futaba-kamiogi": {
+      "lat": 35.7052,
+      "lng": 139.6184,
+      "previous_area": "荻窪",
+      "municipality_code": "13115",
+      "locality": "上荻一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7052&lon=139.6184",
+      "area": "杉並区"
+    },
+    "hope-ken-honpo-kichijoji": {
+      "lat": 35.7039,
+      "lng": 139.5794,
+      "previous_area": "吉祥寺",
+      "municipality_code": "13203",
+      "locality": "吉祥寺本町一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7039&lon=139.5794",
+      "area": "outside-23"
+    },
+    "ramen-ya-tombo": {
+      "lat": 35.7047,
+      "lng": 139.5742,
+      "previous_area": "吉祥寺",
+      "municipality_code": "13203",
+      "locality": "吉祥寺本町二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7047&lon=139.5742",
+      "area": "outside-23"
+    },
+    "mensobo-mutekiya": {
+      "lat": 35.7273,
+      "lng": 139.7124,
+      "previous_area": "池袋",
+      "municipality_code": "13116",
+      "locality": "南池袋一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7273&lon=139.7124",
+      "area": "豊島区"
+    },
+    "karashibi-miso-ramen-kikanbo-ikebukuro": {
+      "lat": 35.7296,
+      "lng": 139.7145,
+      "previous_area": "池袋",
+      "municipality_code": "13116",
+      "locality": "東池袋一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7296&lon=139.7145",
+      "area": "豊島区"
+    },
+    "menya-hulu-lu": {
+      "lat": 35.7318,
+      "lng": 139.7082,
+      "previous_area": "池袋",
+      "municipality_code": "13116",
+      "locality": "池袋二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7318&lon=139.7082",
+      "area": "豊島区"
+    },
+    "kita-otsuka-ramen": {
+      "lat": 35.7329,
+      "lng": 139.7282,
+      "previous_area": "大塚",
+      "municipality_code": "13116",
+      "locality": "北大塚二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7329&lon=139.7282",
+      "area": "豊島区"
+    },
+    "papapapapine": {
+      "lat": 35.5435,
+      "lng": 139.4465,
+      "previous_area": "町田・八王子",
+      "municipality_code": "13209",
+      "locality": "原町田六丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.5435&lon=139.4465",
+      "area": "outside-23"
+    },
+    "jiku": {
+      "lat": 35.689738,
+      "lng": 139.618974,
+      "previous_area": "高井戸",
+      "municipality_code": "13115",
+      "locality": "高井戸東四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.689738&lon=139.618974",
+      "area": "杉並区"
+    },
+    "sasaki": {
+      "lat": 35.708552,
+      "lng": 139.592358,
+      "previous_area": "西荻窪",
+      "municipality_code": "13115",
+      "locality": "西荻北四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.708552&lon=139.592358",
+      "area": "杉並区"
+    },
+    "asama": {
+      "lat": 35.64274,
+      "lng": 139.698022,
+      "previous_area": "目黒",
+      "municipality_code": "13110",
+      "locality": "上目黒二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.64274&lon=139.698022",
+      "area": "目黒区"
+    },
+    "haruchan": {
+      "lat": 35.67082,
+      "lng": 139.768831,
+      "previous_area": "銀座",
+      "municipality_code": "13102",
+      "locality": "銀座三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.67082&lon=139.768831",
+      "area": "中央区"
+    },
+    "seijo-seika": {
+      "lat": 35.671318,
+      "lng": 139.608947,
+      "previous_area": "世田谷・狛江",
+      "municipality_code": "13115",
+      "locality": "上高井戸一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.671318&lon=139.608947",
+      "area": "杉並区"
+    },
+    "soshigaya-nanachome-shokudo": {
+      "lat": 35.644169,
+      "lng": 139.609408,
+      "previous_area": "世田谷・狛江",
+      "municipality_code": "13112",
+      "locality": "祖師谷一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.644169&lon=139.609408",
+      "area": "世田谷区"
+    },
+    "ramen-nijubunnoichi": {
+      "lat": 35.744601,
+      "lng": 139.772938,
+      "previous_area": "上野",
+      "municipality_code": "13118",
+      "locality": "東尾久二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.744601&lon=139.772938",
+      "area": "荒川区"
+    },
+    "jinbocho-kurosu": {
+      "lat": 35.695511,
+      "lng": 139.754891,
+      "previous_area": "神田",
+      "municipality_code": "13101",
+      "locality": "神田神保町三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.695511&lon=139.754891",
+      "area": "千代田区"
+    },
+    "kissui-hananoren": {
+      "lat": 35.719605,
+      "lng": 139.734258,
+      "previous_area": "本郷・水道橋",
+      "municipality_code": "13105",
+      "locality": "大塚三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.719605&lon=139.734258",
+      "area": "文京区"
+    },
+    "nonokura": {
+      "lat": 35.764074,
+      "lng": 139.847575,
+      "previous_area": "北千住・亀有",
+      "municipality_code": "13122",
+      "locality": "亀有三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.764074&lon=139.847575",
+      "area": "葛飾区"
+    },
+    "chukasoba-sawa": {
+      "lat": 35.75635,
+      "lng": 139.695968,
+      "previous_area": "板橋・成増",
+      "municipality_code": "13119",
+      "locality": "中板橋",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.75635&lon=139.695968",
+      "area": "板橋区"
+    },
+    "neiroya": {
+      "lat": 35.707163,
+      "lng": 139.619786,
+      "previous_area": "荻窪",
+      "municipality_code": "13115",
+      "locality": "天沼三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.707163&lon=139.619786",
+      "area": "杉並区"
+    },
+    "chukasoba-mitsufuji": {
+      "lat": 35.610043,
+      "lng": 139.677528,
+      "previous_area": "自由が丘・学芸大学",
+      "municipality_code": "13110",
+      "locality": "緑が丘一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.610043&lon=139.677528",
+      "area": "目黒区"
+    },
+    "nishiogito": {
+      "lat": 35.70357,
+      "lng": 139.601362,
+      "previous_area": "西荻窪",
+      "municipality_code": "13115",
+      "locality": "西荻南三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.70357&lon=139.601362",
+      "area": "杉並区"
+    },
+    "ranchu": {
+      "lat": 35.688581,
+      "lng": 139.655064,
+      "previous_area": "荻窪",
+      "municipality_code": "13115",
+      "locality": "堀ノ内二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.688581&lon=139.655064",
+      "area": "杉並区"
+    },
+    "ramen-sugimoto": {
+      "lat": 35.7231,
+      "lng": 139.637661,
+      "previous_area": "中野",
+      "municipality_code": "13114",
+      "locality": "鷺宮四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.7231&lon=139.637661",
+      "area": "中野区"
+    },
+    "ramen-ichifuku": {
+      "lat": 35.683025,
+      "lng": 139.680875,
+      "previous_area": "渋谷",
+      "municipality_code": "13113",
+      "locality": "本町二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.683025&lon=139.680875",
+      "area": "渋谷区"
+    },
+    "men-mitsui": {
+      "lat": 35.709543,
+      "lng": 139.790331,
+      "previous_area": "浅草・蔵前",
+      "municipality_code": "13106",
+      "locality": "寿二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.709543&lon=139.790331",
+      "area": "台東区"
+    },
+    "mendokoro-kinari": {
+      "lat": 35.705663,
+      "lng": 139.686173,
+      "previous_area": "中野",
+      "municipality_code": "13114",
+      "locality": "東中野一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.705663&lon=139.686173",
+      "area": "中野区"
+    },
+    "mendokoro-shinohara": {
+      "lat": 35.73303,
+      "lng": 139.702208,
+      "previous_area": "池袋",
+      "municipality_code": "13116",
+      "locality": "池袋三丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.73303&lon=139.702208",
+      "area": "豊島区"
+    },
+    "chukasoba-shinagawa": {
+      "lat": 35.73032,
+      "lng": 139.698829,
+      "previous_area": "池袋",
+      "municipality_code": "13116",
+      "locality": "西池袋四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.73032&lon=139.698829",
+      "area": "豊島区"
+    },
+    "men-edoya": {
+      "lat": 35.731351,
+      "lng": 139.881169,
+      "previous_area": "江東・江戸川",
+      "municipality_code": "13123",
+      "locality": "南小岩六丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.731351&lon=139.881169",
+      "area": "江戸川区"
+    },
+    "kojitsu": {
+      "lat": 35.705339,
+      "lng": 139.684007,
+      "previous_area": "中野",
+      "municipality_code": "13114",
+      "locality": "東中野一丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.705339&lon=139.684007",
+      "area": "中野区"
+    },
+    "bum-bun-blau-cafe": {
+      "lat": 35.60597,
+      "lng": 139.70422,
+      "previous_area": "品川・大森",
+      "municipality_code": "13109",
+      "locality": "旗の台二丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.60597&lon=139.70422",
+      "area": "品川区"
+    },
+    "tsutanoha": {
+      "lat": 35.737385,
+      "lng": 139.733625,
+      "previous_area": "大塚",
+      "municipality_code": "13116",
+      "locality": "巣鴨四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.737385&lon=139.733625",
+      "area": "豊島区"
+    },
+    "harimazaka-morizumi": {
+      "lat": 35.716981,
+      "lng": 139.744084,
+      "previous_area": "本郷・水道橋",
+      "municipality_code": "13105",
+      "locality": "小石川四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.716981&lon=139.744084",
+      "area": "文京区"
+    },
+    "chukasobaya-ito": {
+      "lat": 35.763241,
+      "lng": 139.745959,
+      "previous_area": "王子・赤羽",
+      "municipality_code": "13117",
+      "locality": "豊島四丁目",
+      "source": "https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.763241&lon=139.745959",
+      "area": "北区"
+    }
+  }
+}

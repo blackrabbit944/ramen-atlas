@@ -1,0 +1,702 @@
+[
+  {
+    "id": "11301",
+    "name_ja": "JR 東海道線",
+    "name_zh": "JR 东海道线",
+    "name_zh_tw": "JR 東海道線",
+    "name_en": "JR Tokaido Line",
+    "color": "#F68B1E",
+    "group": "jr",
+    "source": "https://www.jreast.co.jp/map/"
+  },
+  {
+    "id": "11302",
+    "name_ja": "JR 山手線",
+    "name_zh": "JR 山手线",
+    "name_zh_tw": "JR 山手線",
+    "name_en": "JR Yamanote Line",
+    "color": "#9ACD32",
+    "group": "jr",
+    "source": "https://www.jreast.co.jp/map/"
+  },
+  {
+    "id": "11303",
+    "name_ja": "JR 南武線",
+    "name_zh": "JR 南武线",
+    "name_zh_tw": "JR 南武線",
+    "name_en": "JR Nambu Line",
+    "color": "#FFD400",
+    "group": "jr",
+    "source": "https://www.jreast.co.jp/map/"
+  },
+  {
+    "id": "11305",
+    "name_ja": "JR 武蔵野線",
+    "name_zh": "JR 武藏野线",
+    "name_zh_tw": "JR 武藏野線",
+    "name_en": "JR Musashino Line",
+    "color": "#F15A22",
+    "group": "jr",
+    "source": "https://www.jreast.co.jp/map/"
+  },
+  {
+    "id": "11306",
+    "name_ja": "JR 横浜線",
+    "name_zh": "JR 横滨线",
+    "name_zh_tw": "JR 横濱線",
+    "name_en": "JR Yokohama Line",
+    "color": "#9ACD32",
+    "group": "jr",
+    "source": "https://www.jreast.co.jp/map/"
+  },
+  {
+    "id": "11308",
+    "name_ja": "JR 横須賀線",
+    "name_zh": "JR 横須賀线",
+    "name_zh_tw": "JR 横須賀線",
+    "name_en": "JR Yokosuka Line",
+    "color": "#007AC0",
+    "group": "jr",
+    "source": "https://www.jreast.co.jp/map/"
+  },
+  {
+    "id": "11312",
+    "name_ja": "JR 中央線（快速）",
+    "name_zh": "JR 中央线（快速）",
+    "name_zh_tw": "JR 中央線（快速）",
+    "name_en": "JR Chuo Line (Rapid)",
+    "color": "#F15A22",
+    "group": "jr",
+    "source": "https://www.jreast.co.jp/map/"
+  },
+  {
+    "id": "11313",
+    "name_ja": "JR 中央・総武線（各駅停車）",
+    "name_zh": "JR 中央·总武线（各站停车）",
+    "name_zh_tw": "JR 中央·總武線（各站停車）",
+    "name_en": "JR Chuo–Sobu Line (Local)",
+    "color": "#FFD400",
+    "group": "jr",
+    "source": "https://www.jreast.co.jp/map/"
+  },
+  {
+    "id": "11314",
+    "name_ja": "JR 総武線（快速）",
+    "name_zh": "JR 总武线（快速）",
+    "name_zh_tw": "JR 總武線（快速）",
+    "name_en": "JR Sobu Line (Rapid)",
+    "color": "#007AC0",
+    "group": "jr",
+    "source": "https://www.jreast.co.jp/map/"
+  },
+  {
+    "id": "11315",
+    "name_ja": "JR 青梅線",
+    "name_zh": "JR 青梅线",
+    "name_zh_tw": "JR 青梅線",
+    "name_en": "JR Ome Line",
+    "color": "#F15A22",
+    "group": "jr",
+    "source": "https://www.jreast.co.jp/map/"
+  },
+  {
+    "id": "11317",
+    "name_ja": "JR 八高線",
+    "name_zh": "JR 八高线",
+    "name_zh_tw": "JR 八高線",
+    "name_en": "JR Hachiko Line",
+    "color": "#A8A39D",
+    "group": "jr",
+    "source": "https://www.jreast.co.jp/map/"
+  },
+  {
+    "id": "11319",
+    "name_ja": "JR 宇都宮線",
+    "name_zh": "JR 宇都宮线",
+    "name_zh_tw": "JR 宇都宮線",
+    "name_en": "JR Utsunomiya Line",
+    "color": "#F68B1E",
+    "group": "jr",
+    "source": "https://www.jreast.co.jp/map/"
+  },
+  {
+    "id": "11320",
+    "name_ja": "JR 常磐線",
+    "name_zh": "JR 常磐线",
+    "name_zh_tw": "JR 常磐線",
+    "name_en": "JR Joban Line",
+    "color": "#00B261",
+    "group": "jr",
+    "source": "https://www.jreast.co.jp/map/"
+  },
+  {
+    "id": "11321",
+    "name_ja": "JR 埼京線",
+    "name_zh": "JR 埼京线",
+    "name_zh_tw": "JR 埼京線",
+    "name_en": "JR Saikyo Line",
+    "color": "#00AC9A",
+    "group": "jr",
+    "source": "https://www.jreast.co.jp/map/"
+  },
+  {
+    "id": "11323",
+    "name_ja": "JR 高崎線",
+    "name_zh": "JR 高崎线",
+    "name_zh_tw": "JR 高崎線",
+    "name_en": "JR Takasaki Line",
+    "color": "#F68B1E",
+    "group": "jr",
+    "source": "https://www.jreast.co.jp/map/"
+  },
+  {
+    "id": "11326",
+    "name_ja": "JR 京葉線",
+    "name_zh": "JR 京葉线",
+    "name_zh_tw": "JR 京葉線",
+    "name_en": "JR Keiyo Line",
+    "color": "#C9252C",
+    "group": "jr",
+    "source": "https://www.jreast.co.jp/map/"
+  },
+  {
+    "id": "11332",
+    "name_ja": "JR 京浜東北線",
+    "name_zh": "JR 京滨东北线",
+    "name_zh_tw": "JR 京濱東北線",
+    "name_en": "JR Keihin–Tohoku Line",
+    "color": "#00B2E5",
+    "group": "jr",
+    "source": "https://www.jreast.co.jp/map/"
+  },
+  {
+    "id": "11333",
+    "name_ja": "JR 湘南新宿ライン",
+    "name_zh": "JR 湘南新宿线",
+    "name_zh_tw": "JR 湘南新宿線",
+    "name_en": "JR Shonan–Shinjuku Line",
+    "color": "#E21F26",
+    "group": "jr",
+    "source": "https://www.jreast.co.jp/map/"
+  },
+  {
+    "id": "11343",
+    "name_ja": "JR 上野東京ライン",
+    "name_zh": "JR 上野东京线",
+    "name_zh_tw": "JR 上野東京線",
+    "name_en": "JR Ueno–Tokyo Line",
+    "color": "#823F93",
+    "group": "jr",
+    "source": "https://www.jreast.co.jp/map/"
+  },
+  {
+    "id": "21001",
+    "name_ja": "東武東上線",
+    "name_zh": "东武东上线",
+    "name_zh_tw": "東武東上線",
+    "name_en": "Tobu Tojo Line",
+    "color": "#004098",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/21001.json"
+  },
+  {
+    "id": "21002",
+    "name_ja": "東武スカイツリーライン",
+    "name_zh": "东武晴空塔线",
+    "name_zh_tw": "東武晴空塔線",
+    "name_en": "Tobu Skytree Line",
+    "color": "#0F6CC3",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/21002.json"
+  },
+  {
+    "id": "21005",
+    "name_ja": "東武亀戸線",
+    "name_zh": "东武龟户线",
+    "name_zh_tw": "東武龜戶線",
+    "name_en": "Tobu Kameido Line",
+    "color": "#0F6CC3",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/21005.json"
+  },
+  {
+    "id": "22001",
+    "name_ja": "西武池袋線",
+    "name_zh": "西武池袋线",
+    "name_zh_tw": "西武池袋線",
+    "name_en": "Seibu Ikebukuro Line",
+    "color": "#EF810F",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/22001.json"
+  },
+  {
+    "id": "22003",
+    "name_ja": "西武有楽町線",
+    "name_zh": "西武有乐町线",
+    "name_zh_tw": "西武有樂町線",
+    "name_en": "Seibu Yurakucho Line",
+    "color": "#EF810F",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/22003.json"
+  },
+  {
+    "id": "22004",
+    "name_ja": "西武豊島線",
+    "name_zh": "西武丰島线",
+    "name_zh_tw": "西武豐島線",
+    "name_en": "Seibu Toshima Line",
+    "color": "#EF810F",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/22004.json"
+  },
+  {
+    "id": "22007",
+    "name_ja": "西武新宿線",
+    "name_zh": "西武新宿线",
+    "name_zh_tw": "西武新宿線",
+    "name_en": "Seibu Shinjuku Line",
+    "color": "#00A6BF",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/22007.json"
+  },
+  {
+    "id": "22010",
+    "name_ja": "西武国分寺線",
+    "name_zh": "西武国分寺线",
+    "name_zh_tw": "西武國分寺線",
+    "name_en": "Seibu Kokubunji Line",
+    "color": "#00A6BF",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/22010.json"
+  },
+  {
+    "id": "22011",
+    "name_ja": "西武多摩湖線",
+    "name_zh": "西武多摩湖线",
+    "name_zh_tw": "西武多摩湖線",
+    "name_en": "Seibu Tamako Line",
+    "color": "#F7BD00",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/22011.json"
+  },
+  {
+    "id": "22012",
+    "name_ja": "西武多摩川線",
+    "name_zh": "西武多摩川线",
+    "name_zh_tw": "西武多摩川線",
+    "name_en": "Seibu Tamagawa Line",
+    "color": "#F7BD00",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/22012.json"
+  },
+  {
+    "id": "23001",
+    "name_ja": "京成本線",
+    "name_zh": "京成本线",
+    "name_zh_tw": "京成本線",
+    "name_en": "Keisei Main Line",
+    "color": "#005AAA",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/23001.json"
+  },
+  {
+    "id": "23002",
+    "name_ja": "京成押上線",
+    "name_zh": "京成押上线",
+    "name_zh_tw": "京成押上線",
+    "name_en": "Keisei Oshiage Line",
+    "color": "#005AAA",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/23002.json"
+  },
+  {
+    "id": "23003",
+    "name_ja": "京成金町線",
+    "name_zh": "京成金町线",
+    "name_zh_tw": "京成金町線",
+    "name_en": "Keisei Kanamachi Line",
+    "color": "#005AAA",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/23003.json"
+  },
+  {
+    "id": "23006",
+    "name_ja": "成田スカイアクセス",
+    "name_zh": "成田机场线（Sky Access）",
+    "name_zh_tw": "成田機場線（Sky Access）",
+    "name_en": "Narita Sky Access",
+    "color": "#F58220",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/23006.json"
+  },
+  {
+    "id": "24001",
+    "name_ja": "京王線",
+    "name_zh": "京王线",
+    "name_zh_tw": "京王線",
+    "name_en": "Keio Line",
+    "color": "#DD0077",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/24001.json"
+  },
+  {
+    "id": "24004",
+    "name_ja": "京王競馬場線",
+    "name_zh": "京王竞马场线",
+    "name_zh_tw": "京王競馬場線",
+    "name_en": "Keio Keibajo Line",
+    "color": "#DD0077",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/24004.json"
+  },
+  {
+    "id": "24006",
+    "name_ja": "京王井の頭線",
+    "name_zh": "京王井の头线",
+    "name_zh_tw": "京王井の頭線",
+    "name_en": "Keio Inokashira Line",
+    "color": "#1B75BC",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/24006.json"
+  },
+  {
+    "id": "24007",
+    "name_ja": "京王新線",
+    "name_zh": "京王新线",
+    "name_zh_tw": "京王新線",
+    "name_en": "Keio New Line",
+    "color": "#DD0077",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/24007.json"
+  },
+  {
+    "id": "25001",
+    "name_ja": "小田急小田原線",
+    "name_zh": "小田急小田原线",
+    "name_zh_tw": "小田急小田原線",
+    "name_en": "Odakyu Odawara Line",
+    "color": "#2288CC",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/25001.json"
+  },
+  {
+    "id": "26001",
+    "name_ja": "東急東横線",
+    "name_zh": "东急东横线",
+    "name_zh_tw": "東急東横線",
+    "name_en": "Tokyu Toyoko Line",
+    "color": "#DA0442",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/26001.json"
+  },
+  {
+    "id": "26002",
+    "name_ja": "東急目黒線",
+    "name_zh": "东急目黒线",
+    "name_zh_tw": "東急目黒線",
+    "name_en": "Tokyu Meguro Line",
+    "color": "#009CD2",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/26002.json"
+  },
+  {
+    "id": "26003",
+    "name_ja": "東急田園都市線",
+    "name_zh": "东急田園都市线",
+    "name_zh_tw": "東急田園都市線",
+    "name_en": "Tokyu Den-en-toshi Line",
+    "color": "#20A288",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/26003.json"
+  },
+  {
+    "id": "26004",
+    "name_ja": "東急大井町線",
+    "name_zh": "东急大井町线",
+    "name_zh_tw": "東急大井町線",
+    "name_en": "Tokyu Oimachi Line",
+    "color": "#F18C43",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/26004.json"
+  },
+  {
+    "id": "26005",
+    "name_ja": "東急池上線",
+    "name_zh": "东急池上线",
+    "name_zh_tw": "東急池上線",
+    "name_en": "Tokyu Ikegami Line",
+    "color": "#EE86A7",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/26005.json"
+  },
+  {
+    "id": "26006",
+    "name_ja": "東急多摩川線",
+    "name_zh": "东急多摩川线",
+    "name_zh_tw": "東急多摩川線",
+    "name_en": "Tokyu Tamagawa Line",
+    "color": "#AE0378",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/26006.json"
+  },
+  {
+    "id": "26007",
+    "name_ja": "東急世田谷線",
+    "name_zh": "东急世田谷线",
+    "name_zh_tw": "東急世田谷線",
+    "name_en": "Tokyu Setagaya Line",
+    "color": "#FCC70D",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/26007.json"
+  },
+  {
+    "id": "27001",
+    "name_ja": "京急本線",
+    "name_zh": "京急本线",
+    "name_zh_tw": "京急本線",
+    "name_en": "Keikyu Main Line",
+    "color": "#00BFFF",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/27001.json"
+  },
+  {
+    "id": "27002",
+    "name_ja": "京急空港線",
+    "name_zh": "京急空港线",
+    "name_zh_tw": "京急空港線",
+    "name_en": "Keikyu Airport Line",
+    "color": "#00BFFF",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/27002.json"
+  },
+  {
+    "id": "28001",
+    "name_ja": "銀座線",
+    "name_zh": "銀座线",
+    "name_zh_tw": "銀座線",
+    "name_en": "Ginza Line",
+    "color": "#F39700",
+    "group": "metro",
+    "source": "https://www.tokyometro.jp/station/index.html"
+  },
+  {
+    "id": "28002",
+    "name_ja": "丸ノ内線",
+    "name_zh": "丸ノ内线",
+    "name_zh_tw": "丸ノ内線",
+    "name_en": "Marunouchi Line",
+    "color": "#E60012",
+    "group": "metro",
+    "source": "https://www.tokyometro.jp/station/index.html"
+  },
+  {
+    "id": "28003",
+    "name_ja": "日比谷線",
+    "name_zh": "日比谷线",
+    "name_zh_tw": "日比谷線",
+    "name_en": "Hibiya Line",
+    "color": "#9CAEB7",
+    "group": "metro",
+    "source": "https://www.tokyometro.jp/station/index.html"
+  },
+  {
+    "id": "28004",
+    "name_ja": "東西線",
+    "name_zh": "东西线",
+    "name_zh_tw": "東西線",
+    "name_en": "Tozai Line",
+    "color": "#00A7DB",
+    "group": "metro",
+    "source": "https://www.tokyometro.jp/station/index.html"
+  },
+  {
+    "id": "28005",
+    "name_ja": "千代田線",
+    "name_zh": "千代田线",
+    "name_zh_tw": "千代田線",
+    "name_en": "Chiyoda Line",
+    "color": "#009944",
+    "group": "metro",
+    "source": "https://www.tokyometro.jp/station/index.html"
+  },
+  {
+    "id": "28006",
+    "name_ja": "有楽町線",
+    "name_zh": "有乐町线",
+    "name_zh_tw": "有樂町線",
+    "name_en": "Yurakucho Line",
+    "color": "#D7C447",
+    "group": "metro",
+    "source": "https://www.tokyometro.jp/station/index.html"
+  },
+  {
+    "id": "28008",
+    "name_ja": "半蔵門線",
+    "name_zh": "半藏门线",
+    "name_zh_tw": "半藏門線",
+    "name_en": "Hanzomon Line",
+    "color": "#9B7CB6",
+    "group": "metro",
+    "source": "https://www.tokyometro.jp/station/index.html"
+  },
+  {
+    "id": "28009",
+    "name_ja": "南北線",
+    "name_zh": "南北线",
+    "name_zh_tw": "南北線",
+    "name_en": "Namboku Line",
+    "color": "#00ADA9",
+    "group": "metro",
+    "source": "https://www.tokyometro.jp/station/index.html"
+  },
+  {
+    "id": "28010",
+    "name_ja": "副都心線",
+    "name_zh": "副都心线",
+    "name_zh_tw": "副都心線",
+    "name_en": "Fukutoshin Line",
+    "color": "#BB641D",
+    "group": "metro",
+    "source": "https://www.tokyometro.jp/station/index.html"
+  },
+  {
+    "id": "29003",
+    "name_ja": "相鉄・JR直通線",
+    "name_zh": "相鉄・JR直通线",
+    "name_zh_tw": "相鉄・JR直通線",
+    "name_en": "Sotetsu–JR Link Line",
+    "color": "#0071BC",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/29003.json"
+  },
+  {
+    "id": "99301",
+    "name_ja": "都営大江戸線",
+    "name_zh": "都营大江户线",
+    "name_zh_tw": "都營大江戶線",
+    "name_en": "Toei Oedo Line",
+    "color": "#B6007A",
+    "group": "toei",
+    "source": "https://www.kotsu.metro.tokyo.jp/subway/line.pdf"
+  },
+  {
+    "id": "99302",
+    "name_ja": "都営浅草線",
+    "name_zh": "都营浅草线",
+    "name_zh_tw": "都營淺草線",
+    "name_en": "Toei Asakusa Line",
+    "color": "#E85298",
+    "group": "toei",
+    "source": "https://www.kotsu.metro.tokyo.jp/subway/line.pdf"
+  },
+  {
+    "id": "99303",
+    "name_ja": "都営三田線",
+    "name_zh": "都营三田线",
+    "name_zh_tw": "都營三田線",
+    "name_en": "Toei Mita Line",
+    "color": "#0079C2",
+    "group": "toei",
+    "source": "https://www.kotsu.metro.tokyo.jp/subway/line.pdf"
+  },
+  {
+    "id": "99304",
+    "name_ja": "都営新宿線",
+    "name_zh": "都营新宿线",
+    "name_zh_tw": "都營新宿線",
+    "name_en": "Toei Shinjuku Line",
+    "color": "#6CBB5A",
+    "group": "toei",
+    "source": "https://www.kotsu.metro.tokyo.jp/subway/line.pdf"
+  },
+  {
+    "id": "99305",
+    "name_ja": "東京さくらトラム（都電荒川線）",
+    "name_zh": "东京樱花电车（都电荒川线）",
+    "name_zh_tw": "東京櫻花電車（都電荒川線）",
+    "name_en": "Tokyo Sakura Tram",
+    "color": "#E6007E",
+    "group": "toei",
+    "source": "https://www.kotsu.metro.tokyo.jp/subway/line.pdf"
+  },
+  {
+    "id": "99307",
+    "name_ja": "埼玉高速鉄道線",
+    "name_zh": "埼玉高速鉄道线",
+    "name_zh_tw": "埼玉高速鉄道線",
+    "name_en": "Saitama Railway Line",
+    "color": "#345C91",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/99307.json"
+  },
+  {
+    "id": "99309",
+    "name_ja": "つくばエクスプレス",
+    "name_zh": "筑波快线",
+    "name_zh_tw": "筑波快線",
+    "name_en": "Tsukuba Express",
+    "color": "#000084",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/99309.json"
+  },
+  {
+    "id": "99311",
+    "name_ja": "ゆりかもめ",
+    "name_zh": "百合海鸥线",
+    "name_zh_tw": "百合海鷗線",
+    "name_en": "Yurikamome",
+    "color": "#00A7DB",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/99311.json"
+  },
+  {
+    "id": "99334",
+    "name_ja": "多摩モノレール",
+    "name_zh": "多摩单轨电车",
+    "name_zh_tw": "多摩單軌電車",
+    "name_en": "Tama Monorail",
+    "color": "#F36C21",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/99334.json"
+  },
+  {
+    "id": "99336",
+    "name_ja": "東京モノレール",
+    "name_zh": "东京单轨电车",
+    "name_zh_tw": "東京單軌電車",
+    "name_en": "Tokyo Monorail",
+    "color": "#0079C2",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/99336.json"
+  },
+  {
+    "id": "99337",
+    "name_ja": "りんかい線",
+    "name_zh": "临海线",
+    "name_zh_tw": "臨海線",
+    "name_en": "Rinkai Line",
+    "color": "#00418E",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/99337.json"
+  },
+  {
+    "id": "99342",
+    "name_ja": "日暮里・舎人ライナー",
+    "name_zh": "日暮里·舍人线",
+    "name_zh_tw": "日暮里·舍人線",
+    "name_en": "Nippori–Toneri Liner",
+    "color": "#FF69B4",
+    "group": "toei",
+    "source": "https://www.kotsu.metro.tokyo.jp/subway/line.pdf"
+  },
+  {
+    "id": "24002",
+    "name_ja": "京王相模原線",
+    "name_zh": "京王相模原线",
+    "name_zh_tw": "京王相模原線",
+    "name_en": "Keio Sagamihara Line",
+    "color": "#DD0077",
+    "group": "other",
+    "source": "https://train.teraren.com/lines/24002.json"
+  }
+]

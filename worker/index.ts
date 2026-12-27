@@ -1,4 +1,10 @@
 import { createAuth, type Env } from './auth';
+import { emailVerificationEnabled } from './email';
+import { stationAccess } from './transit';
+import { leaderboardSql } from './leaderboard';
+import { languageFromAcceptLanguage } from '../src/language-detection';
+import { railLineById, servesLine } from '../src/transit';
+import editorialPhotos from '../db/shop-editorial-photos.json';
 const soups = [
   'shoyu',
   'miso',
@@ -31,12 +37,28 @@ const latestRating = `NOT EXISTS (
 // Each diner contributes their latest rating; repeat visits remain in the check-in history.
 const shopSelect = `SELECT s.*, ${checkinPhoto},
   ROUND(AVG(c.rating),1) AS average_rating, COUNT(c.id) AS rating_count,
+  COUNT(c.id) AS eaten_count,
+  (SELECT COUNT(*) FROM wants interested WHERE interested.shop_id=s.id) AS want_count,
   (SELECT COUNT(*) FROM checkins total WHERE total.shop_id=s.id) AS checkin_count,
   EXISTS(SELECT 1 FROM wants w WHERE w.shop_id=s.id AND w.user_id=?) AS want,
   EXISTS(SELECT 1 FROM checkins mine WHERE mine.shop_id=s.id AND mine.user_id=?) AS eaten,
   (SELECT mine.rating FROM checkins mine WHERE mine.shop_id=s.id AND mine.user_id=? ORDER BY mine.created_at DESC,mine.id DESC LIMIT 1) AS my_rating
   FROM shops s LEFT JOIN checkins c ON c.shop_id=s.id AND ${latestRating}`;
 const viewerBindings = (userId: string | null) => [userId, userId, userId];
+const serializeShop = (shop: Record<string, unknown>) => ({
+  ...shop,
+  editorial_photo: editorialPhotos[String(shop.id) as keyof typeof editorialPhotos] ?? null,
+  access: stationAccess(shop),
+  michelin_years: JSON.parse(String(shop.michelin_years || '{"star":[],"bib_gourmand":[]}')),
+});
+function serializeCheckin(row: Record<string, unknown>) {
+  const { photo_urls_json, ...checkin } = row;
+  const photos = JSON.parse(String(photo_urls_json || '[]')) as string[];
+  return {
+    ...checkin,
+    photo_urls: photos.length ? photos : row.photo_url ? [String(row.photo_url)] : [],
+  };
+}
 async function publicMap(env: Env, username: string, viewer: string | null = null) {
   const user = await env.DB.prepare('SELECT username FROM users WHERE username=? COLLATE NOCASE')
     .bind(username)
@@ -50,7 +72,12 @@ async function publicMap(env: Env, username: string, viewer: string | null = nul
   const total = await env.DB.prepare('SELECT COUNT(*) AS count FROM shops').first<{
     count: number;
   }>();
-  return { user, shops, visited: shops.length, target: total?.count ?? 0 };
+  return {
+    user,
+    shops: shops.map(serializeShop),
+    visited: shops.length,
+    target: total?.count ?? 0,
+  };
 }
 async function cappedBody(request: Request, limit: number) {
   if (Number(request.headers.get('Content-Length')) > limit)
@@ -77,21 +104,67 @@ async function cappedBody(request: Request, limit: number) {
   }
   return bytes;
 }
+async function readImage(photo: File) {
+  if (photo.size > 5 * 1024 * 1024) throw new HttpError('PHOTO_TOO_LARGE', 413);
+  const image = new Uint8Array(await photo.arrayBuffer());
+  const png =
+    image[0] === 137 &&
+    image[1] === 80 &&
+    image[2] === 78 &&
+    image[3] === 71 &&
+    image[4] === 13 &&
+    image[5] === 10 &&
+    image[6] === 26 &&
+    image[7] === 10;
+  const jpg = image[0] === 255 && image[1] === 216 && image[2] === 255;
+  const webp =
+    new TextDecoder().decode(image.slice(0, 4)) === 'RIFF' &&
+    new TextDecoder().decode(image.slice(8, 12)) === 'WEBP';
+  const type = png ? 'image/png' : jpg ? 'image/jpeg' : webp ? 'image/webp' : null;
+  if (!type || photo.type !== type) throw new HttpError('INVALID_PHOTO');
+  return {
+    key: `${crypto.randomUUID()}.${png ? 'png' : jpg ? 'jpg' : 'webp'}`,
+    image,
+    type,
+  };
+}
 async function handle(request: Request, env: Env): Promise<Response> {
   const url = new URL(request.url);
   const path = url.pathname;
+  if (path === '/api/auth/error') {
+    const lang = languageFromAcceptLanguage(request.headers.get('Accept-Language'));
+    const destination = new URL(`/${lang}/login`, url.origin);
+    destination.searchParams.set('error', url.searchParams.get('error') || 'oauth_error');
+    return new Response(null, {
+      status: 302,
+      headers: { Location: destination.href, 'Cache-Control': 'no-store' },
+    });
+  }
   if (path.startsWith('/api/auth/')) return createAuth(env).handler(request);
   if (path === '/api/config')
     return json({
       sample: env.DATASET_STAGE !== 'production',
       google: Boolean(env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET),
+      emailVerification: emailVerificationEnabled(env),
     });
   if (path.startsWith('/api/') && !['GET', 'POST', 'DELETE'].includes(request.method))
     throw new HttpError('METHOD_NOT_ALLOWED', 405);
+  if (path === '/api/users/popular' && request.method === 'GET') {
+    const { results } = await env.DB.prepare(leaderboardSql).all<{
+      username: string;
+      image: string | null;
+      visited: number;
+    }>();
+    return json({
+      users: results.map((user, index) => ({ rank: index + 1, ...user })),
+    });
+  }
   if (path === '/api/shops' && request.method === 'GET') {
     const session = await createAuth(env).api.getSession({ headers: request.headers });
     const where: string[] = [];
     const values: string[] = [];
+    const line = url.searchParams.get('line') || '';
+    if (line && !railLineById.has(line)) throw new HttpError('INVALID_INPUT');
     for (const key of ['soup_type', 'area', 'michelin']) {
       const val = url.searchParams.get(key);
       if (val) {
@@ -110,7 +183,10 @@ async function handle(request: Request, env: Env): Promise<Response> {
       .bind(...viewerBindings(session?.user.id ?? null), ...values)
       .all();
     const areas = await env.DB.prepare('SELECT DISTINCT area FROM shops ORDER BY area').all();
-    return json({ shops: results, areas: areas.results.map((a) => a.area) });
+    return json({
+      shops: results.map(serializeShop).filter((shop) => servesLine(shop, line)),
+      areas: areas.results.map((a) => a.area),
+    });
   }
   const shopMatch = path.match(/^\/api\/shops\/([^/]+)$/);
   if (shopMatch && request.method === 'GET') {
@@ -124,13 +200,17 @@ async function handle(request: Request, env: Env): Promise<Response> {
       .first<{ youtube_json: string; [key: string]: unknown }>();
     let resources = null;
     if (resourceRow) {
-      const { youtube_json, shop_id: _shopId, ...referenceFields } = resourceRow;
-      resources = { ...referenceFields, videos: JSON.parse(youtube_json) };
+      const { youtube_json, guide_json, shop_id: _shopId, ...referenceFields } = resourceRow;
+      resources = {
+        ...referenceFields,
+        videos: JSON.parse(youtube_json),
+        guide: JSON.parse(String(guide_json || '{}')),
+      };
     }
     const rawOffset = Number(url.searchParams.get('offset') || 0);
     const offset = Number.isSafeInteger(rawOffset) && rawOffset >= 0 ? rawOffset : 0;
     const { results } = await env.DB.prepare(
-      `SELECT c.id,c.rating,c.comment,c.photo_url,c.visited_at,c.created_at,u.username FROM checkins c JOIN users u ON u.id=c.user_id WHERE c.shop_id=? AND ${latestRating} ORDER BY c.created_at DESC,c.id DESC LIMIT 30 OFFSET ?`,
+      `SELECT c.id,c.rating,c.comment,c.photo_url,c.photo_urls_json,c.visited_at,c.created_at,u.username FROM checkins c JOIN users u ON u.id=c.user_id WHERE c.shop_id=? AND ${latestRating} ORDER BY c.created_at DESC,c.id DESC LIMIT 30 OFFSET ?`,
     )
       .bind(shop.id, offset)
       .all();
@@ -143,21 +223,72 @@ async function handle(request: Request, env: Env): Promise<Response> {
     for (const row of distribution.results) rating_distribution[row.rating] = row.n;
     const my_review = session
       ? await env.DB.prepare(
-          'SELECT id,shop_id,rating,comment,photo_url,visited_at,created_at FROM checkins WHERE shop_id=? AND user_id=? ORDER BY created_at DESC,id DESC LIMIT 1',
+          'SELECT id,shop_id,rating,comment,photo_url,photo_urls_json,visited_at,created_at FROM checkins WHERE shop_id=? AND user_id=? ORDER BY created_at DESC,id DESC LIMIT 1',
         )
           .bind(shop.id, session.user.id)
           .first()
       : null;
     return json({
-      shop,
+      shop: serializeShop(shop),
       resources,
       avg: shop.average_rating,
       count: shop.rating_count,
       rating_distribution,
-      my_review,
-      checkins: results,
+      my_review: my_review ? serializeCheckin(my_review) : null,
+      checkins: results.map(serializeCheckin),
       nextOffset: results.length === 30 ? offset + 30 : null,
     });
+  }
+  if (path === '/api/me/profile' && request.method === 'POST') {
+    if (request.headers.get('Origin') !== new URL(env.BETTER_AUTH_URL).origin)
+      throw new HttpError('FORBIDDEN', 403);
+    const auth = createAuth(env);
+    const session = await auth.api.getSession({ headers: request.headers });
+    if (!session) throw new HttpError('UNAUTHORIZED', 401);
+    const contentType = request.headers.get('Content-Type') || '';
+    if (!contentType.startsWith('multipart/form-data')) throw new HttpError('INVALID_INPUT');
+    const bytes = await cappedBody(request, 6 * 1024 * 1024);
+    const form = await new Response(bytes, { headers: { 'Content-Type': contentType } }).formData();
+    const name = String(form.get('name') || '').trim();
+    const username = form.has('username')
+      ? String(form.get('username') || '')
+          .trim()
+          .toLowerCase()
+      : undefined;
+    if (
+      username !== undefined &&
+      (form.getAll('username').length !== 1 || !/^[a-z0-9_]{3,30}$/.test(username))
+    )
+      throw new HttpError('INVALID_USERNAME');
+    if (!name || name.length > 60 || form.getAll('avatar').length > 1)
+      throw new HttpError('INVALID_INPUT');
+    const file = form.get('avatar');
+    const upload = file instanceof File && file.size ? await readImage(file) : null;
+    const image = upload
+      ? `/photos/${upload.key}`
+      : form.get('remove_avatar') === 'true'
+        ? null
+        : undefined;
+    try {
+      if (upload)
+        await env.PHOTOS.put(upload.key, upload.image, {
+          httpMetadata: { contentType: upload.type },
+        });
+      const response = await auth.api.updateUser({
+        headers: request.headers,
+        body: {
+          name,
+          ...(username !== undefined ? { username } : {}),
+          ...(image !== undefined ? { image } : {}),
+        },
+        asResponse: true,
+      });
+      if (!response.ok && upload) await env.PHOTOS.delete(upload.key);
+      return response;
+    } catch (error) {
+      if (upload) await env.PHOTOS.delete(upload.key);
+      throw error;
+    }
   }
   if (path === '/api/me/wants' && request.method === 'GET') {
     const session = await createAuth(env).api.getSession({ headers: request.headers });
@@ -167,7 +298,7 @@ async function handle(request: Request, env: Env): Promise<Response> {
     )
       .bind(...viewerBindings(session.user.id), session.user.id)
       .all();
-    return json({ shops: results });
+    return json({ shops: results.map(serializeShop) });
   }
   if (path === '/api/wants' && ['POST', 'DELETE'].includes(request.method)) {
     if (request.headers.get('Origin') !== new URL(env.BETTER_AUTH_URL).origin)
@@ -206,7 +337,7 @@ async function handle(request: Request, env: Env): Promise<Response> {
       .bind(session.user.id)
       .all();
     const map = await publicMap(env, session.user.username!, session.user.id);
-    return json({ ...map, checkins: results });
+    return json({ ...map, checkins: results.map(serializeCheckin) });
   }
   const userMatch = path.match(/^\/api\/users\/([a-zA-Z0-9_]{3,30})\/map$/);
   if (userMatch && request.method === 'GET') {
@@ -225,16 +356,17 @@ async function handle(request: Request, env: Env): Promise<Response> {
       .first<{ n: number }>();
     if ((recent?.n || 0) >= 5) throw new HttpError('RATE_LIMITED', 429);
     const contentType = request.headers.get('Content-Type') || '';
-    const bytes = await cappedBody(request, 6 * 1024 * 1024);
+    const bytes = await cappedBody(request, 31 * 1024 * 1024);
     let data: Record<string, unknown>;
-    let photo: File | undefined;
+    let photos: File[] = [];
     if (contentType.startsWith('multipart/form-data')) {
       const form = await new Response(bytes, {
         headers: { 'Content-Type': contentType },
       }).formData();
       data = Object.fromEntries(form.entries());
-      const file = form.get('photo');
-      if (file instanceof File && file.size) photo = file;
+      photos = form
+        .getAll('photo')
+        .filter((file): file is File => file instanceof File && file.size > 0);
     } else if (contentType.startsWith('application/json')) {
       try {
         data = JSON.parse(new TextDecoder().decode(bytes));
@@ -243,7 +375,9 @@ async function handle(request: Request, env: Env): Promise<Response> {
       }
     } else throw new HttpError('INVALID_INPUT');
     if (!data || typeof data !== 'object') throw new HttpError('INVALID_INPUT');
-    const { shop_id, comment = '', visited_at } = data;
+    const { shop_id, comment = '' } = data;
+    const today = new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 10);
+    let visited_at = data.visited_at ?? today;
     const rating = Number(data.rating);
     if (
       typeof shop_id !== 'string' ||
@@ -257,48 +391,62 @@ async function handle(request: Request, env: Env): Promise<Response> {
       !Number.isFinite(Date.parse(visited_at)) ||
       new Date(visited_at).toISOString().slice(0, 10) !== visited_at ||
       visited_at > new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 10) ||
-      data.photo_url
+      data.photo_url ||
+      data.photo_urls ||
+      data.photo_urls_json
     )
       throw new HttpError('INVALID_INPUT');
     if (!(await env.DB.prepare('SELECT id FROM shops WHERE id=?').bind(shop_id).first()))
       throw new HttpError('NOT_FOUND', 404);
-    let key: string | null = null;
-    if (photo) {
-      if (photo.size > 5 * 1024 * 1024) throw new HttpError('PHOTO_TOO_LARGE', 413);
-      const image = new Uint8Array(await photo.arrayBuffer());
-      const png =
-        image[0] === 137 &&
-        image[1] === 80 &&
-        image[2] === 78 &&
-        image[3] === 71 &&
-        image[4] === 13 &&
-        image[5] === 10 &&
-        image[6] === 26 &&
-        image[7] === 10;
-      const jpg = image[0] === 255 && image[1] === 216 && image[2] === 255;
-      const webp =
-        new TextDecoder().decode(image.slice(0, 4)) === 'RIFF' &&
-        new TextDecoder().decode(image.slice(8, 12)) === 'WEBP';
-      const type = png ? 'image/png' : jpg ? 'image/jpeg' : webp ? 'image/webp' : null;
-      if (!type || photo.type !== type) throw new HttpError('INVALID_PHOTO');
-      key = `${crypto.randomUUID()}.${png ? 'png' : jpg ? 'jpg' : 'webp'}`;
-      await env.PHOTOS.put(key, image, { httpMetadata: { contentType: type } });
+    if (photos.length > 6) throw new HttpError('PHOTO_LIMIT');
+    const previous = await env.DB.prepare(
+      'SELECT photo_url,photo_urls_json,visited_at FROM checkins WHERE shop_id=? AND user_id=? ORDER BY created_at DESC,id DESC LIMIT 1',
+    )
+      .bind(shop_id, session.user.id)
+      .first();
+    const existing = previous ? serializeCheckin(previous).photo_urls : [];
+    let retained: string[] = [];
+    if (data.retained_photos !== undefined) {
+      try {
+        const selected =
+          typeof data.retained_photos === 'string'
+            ? JSON.parse(data.retained_photos)
+            : data.retained_photos;
+        if (
+          !Array.isArray(selected) ||
+          selected.some((url) => typeof url !== 'string' || !existing.includes(url)) ||
+          new Set(selected).size !== selected.length
+        )
+          throw new Error();
+        retained = selected;
+      } catch {
+        throw new HttpError('INVALID_INPUT');
+      }
+    } else if (!photos.length && (data.preserve_photo === 'true' || data.preserve_photo === true)) {
+      retained = existing;
+    }
+    if (retained.length + photos.length > 6) throw new HttpError('PHOTO_LIMIT');
+    if (
+      previous &&
+      data.visited_at === undefined &&
+      (data.retained_photos !== undefined || data.preserve_photo)
+    ) {
+      visited_at = String(previous.visited_at);
+    }
+    // Validate the complete selection before writing any objects.
+    const uploads: { key: string; image: Uint8Array; type: string }[] = [];
+    for (const photo of photos) {
+      uploads.push(await readImage(photo));
     }
     const id = crypto.randomUUID();
-    // Preserve only this diner's existing photo when editing without a new upload.
-    const previous =
-      !key && (data.preserve_photo === 'true' || data.preserve_photo === true)
-        ? await env.DB.prepare(
-            'SELECT photo_url FROM checkins WHERE shop_id=? AND user_id=? ORDER BY created_at DESC,id DESC LIMIT 1',
-          )
-            .bind(shop_id, session.user.id)
-            .first<{ photo_url: string | null }>()
-        : null;
-    const photo_url = key ? `/photos/${key}` : (previous?.photo_url ?? null);
+    const photo_urls = [...retained, ...uploads.map(({ key }) => `/photos/${key}`)];
+    const photo_url = photo_urls[0] ?? null;
     try {
+      for (const { key, image, type } of uploads)
+        await env.PHOTOS.put(key, image, { httpMetadata: { contentType: type } });
       await env.DB.batch([
         env.DB.prepare(
-          'INSERT INTO checkins (id,user_id,shop_id,rating,comment,photo_url,visited_at,created_at) VALUES (?,?,?,?,?,?,?,?)',
+          'INSERT INTO checkins (id,user_id,shop_id,rating,comment,photo_url,photo_urls_json,visited_at,created_at) VALUES (?,?,?,?,?,?,?,?,?)',
         ).bind(
           id,
           session.user.id,
@@ -306,6 +454,7 @@ async function handle(request: Request, env: Env): Promise<Response> {
           rating,
           comment,
           photo_url,
+          JSON.stringify(photo_urls),
           visited_at,
           new Date().toISOString(),
         ),
@@ -315,10 +464,10 @@ async function handle(request: Request, env: Env): Promise<Response> {
         ),
       ]);
     } catch (err) {
-      if (key) await env.PHOTOS.delete(key);
+      if (uploads.length) await env.PHOTOS.delete(uploads.map(({ key }) => key));
       throw err;
     }
-    return json({ id, photo_url }, 201);
+    return json({ id, photo_url, photo_urls }, 201);
   }
   if (path.startsWith('/api/')) throw new HttpError('NOT_FOUND', 404);
   if (path.startsWith('/photos/')) {
@@ -339,7 +488,19 @@ async function handle(request: Request, env: Env): Promise<Response> {
     headers.set('ETag', photo.httpEtag);
     return new Response(request.method === 'HEAD' ? null : photo.body, { headers });
   }
-  if (path === '/') return Response.redirect(new URL('/ja/', url), 302);
+  if (path === '/' || /^\/u\/[a-zA-Z0-9_]{3,30}\/?$/.test(path)) {
+    const locale = languageFromAcceptLanguage(request.headers.get('Accept-Language'));
+    const destination = new URL(url);
+    destination.pathname = path === '/' ? `/${locale}/` : `/${locale}${path}`;
+    return new Response(null, {
+      status: 302,
+      headers: {
+        Location: destination.href,
+        Vary: 'Accept-Language',
+        'Cache-Control': 'private, no-store',
+      },
+    });
+  }
   const shareMatch = path.match(/^\/(?:((?:ja|zh|zh-tw|ko|en))\/)?u\/([a-zA-Z0-9_]{3,30})\/?$/);
   if (shareMatch) {
     const locale = shareMatch[1] || 'ja';

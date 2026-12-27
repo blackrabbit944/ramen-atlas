@@ -4,7 +4,10 @@ dist/
 .dev.vars
 .env*
 !.env.example
+!.env.research.example
 playwright-report/
 test-results/
 .DS_Store
 __pycache__/
+db/research.sqlite*
+output/

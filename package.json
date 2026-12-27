@@ -6,30 +6,44 @@
   "scripts": {
     "dev": "npm run build && wrangler dev --ip 127.0.0.1 --port 8787 --infer-origin-from-routes=false",
     "build": "tsc --noEmit && vite build",
+    "deploy": "npm run build && node scripts/deploy.mjs",
+    "research": "node scripts/research.mjs",
+    "test:research": "node --test scripts/research/*.test.mjs",
     "db:migrate": "wrangler d1 migrations apply ramen-atlas --local",
     "db:seed": "node scripts/import-shops.mjs db/seed.json --local",
     "setup": "node scripts/setup.mjs && npm run db:migrate && npm run db:seed",
     "test": "playwright test",
     "check": "npm run build && npm test",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "setup:production": "node scripts/setup.mjs && npm run db:migrate && node scripts/import-shops.mjs db/seed-300.json --local && node scripts/import-michelin-history.mjs --local && node scripts/setup-resources.mjs",
+    "research:draft": "node scripts/research/prepare-draft.mjs"
   },
   "dependencies": {
+    "@dicebear/core": "^11.2.1",
+    "@dicebear/styles": "^11.2.1",
     "better-auth": "^1.7.32",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
     "drizzle-orm": "^0.45.4",
     "lucide-react": "^1.96.0",
     "maplibre-gl": "^6.23.1",
+    "radix-ui": "^1.9.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router-dom": "^7.18.8"
+    "react-router-dom": "^7.18.8",
+    "tailwind-merge": "^3.7.3",
+    "tw-animate-css": "^1.5.0"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261223.1",
     "@playwright/test": "^1.66.1",
+    "@tailwindcss/vite": "^4.3.5",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.4.0",
     "prettier": "^3.10.3",
+    "tailwindcss": "^4.3.5",
     "typescript": "^7.1.2",
     "vite": "^8.4.6",
     "wrangler": "^4.177.0"

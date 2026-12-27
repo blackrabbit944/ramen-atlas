@@ -1,0 +1,2668 @@
+{
+  "generated_at": "2026-12-26T15:44:01.684Z",
+  "phase": "first_pass_complete",
+  "stats": {
+    "shops": 327,
+    "shops_with_sources": 327,
+    "sources": 3674,
+    "captures": 5354,
+    "shops_with_page_text": 326,
+    "fetch_jobs": [
+      {
+        "status": "completed",
+        "n": 1155
+      },
+      {
+        "status": "failed",
+        "n": 185
+      }
+    ],
+    "priorities": [
+      {
+        "priority": 1,
+        "total": 4,
+        "with_sources": 4
+      },
+      {
+        "priority": 2,
+        "total": 65,
+        "with_sources": 65
+      },
+      {
+        "priority": 3,
+        "total": 258,
+        "with_sources": 258
+      }
+    ]
+  },
+  "page_count": 1187,
+  "image_files": 1068,
+  "images": [
+    {
+      "status": "downloaded",
+      "n": 1205
+    },
+    {
+      "status": "failed",
+      "n": 7
+    }
+  ],
+  "shops": [
+    {
+      "id": "ginza-hachigou",
+      "name_ja": "銀座 八五",
+      "priority": 1,
+      "source_count": 18,
+      "page_count": 5,
+      "failed_pages": 1
+    },
+    {
+      "id": "japanese-soba-noodles-tsuta",
+      "name_ja": "Japanese Soba Noodles 蔦",
+      "priority": 1,
+      "source_count": 16,
+      "page_count": 6,
+      "failed_pages": 1
+    },
+    {
+      "id": "nakiryu",
+      "name_ja": "創作麺工房 鳴龍",
+      "priority": 1,
+      "source_count": 16,
+      "page_count": 4,
+      "failed_pages": 1
+    },
+    {
+      "id": "soba-house-konjiki-hototogisu",
+      "name_ja": "SOBAHOUSE 金色不如帰",
+      "priority": 1,
+      "source_count": 16,
+      "page_count": 4,
+      "failed_pages": 2
+    },
+    {
+      "id": "asama",
+      "name_ja": "手打ち あさま",
+      "priority": 2,
+      "source_count": 9,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "bum-bun-blau-cafe",
+      "name_ja": "ブンブン ブラウ カフェ",
+      "priority": 2,
+      "source_count": 20,
+      "page_count": 5,
+      "failed_pages": 6
+    },
+    {
+      "id": "chukasoba-aoba-nakano-honten",
+      "name_ja": "中華そば 青葉 中野本店",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "chukasoba-horikawa",
+      "name_ja": "中華そば 堀川",
+      "priority": 2,
+      "source_count": 11,
+      "page_count": 2,
+      "failed_pages": 2
+    },
+    {
+      "id": "chukasoba-kotetsu",
+      "name_ja": "中華そば こてつ",
+      "priority": 2,
+      "source_count": 10,
+      "page_count": 2,
+      "failed_pages": 2
+    },
+    {
+      "id": "chukasoba-mitsufuji",
+      "name_ja": "中華蕎麦 三藤",
+      "priority": 2,
+      "source_count": 11,
+      "page_count": 2,
+      "failed_pages": 3
+    },
+    {
+      "id": "chukasoba-nishino",
+      "name_ja": "中華蕎麦 にし乃",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 2,
+      "failed_pages": 2
+    },
+    {
+      "id": "chukasoba-sawa",
+      "name_ja": "中華そば さわ",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 1
+    },
+    {
+      "id": "chukasoba-shinagawa",
+      "name_ja": "中華そば しながわ",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "chukasoba-tagano",
+      "name_ja": "中華そば 多賀野",
+      "priority": 2,
+      "source_count": 10,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "chukasobaya-ito",
+      "name_ja": "中華そば屋 伊藤",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "due-italian-ichigaya-honten",
+      "name_ja": "Due Italian 市ヶ谷本店",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 2,
+      "failed_pages": 2
+    },
+    {
+      "id": "ginza-kagari-honten",
+      "name_ja": "銀座 篝 本店",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 2,
+      "failed_pages": 2
+    },
+    {
+      "id": "hakodate-shio-ramen-goryokaku",
+      "name_ja": "函館塩ラーメン 五稜郭",
+      "priority": 2,
+      "source_count": 13,
+      "page_count": 4,
+      "failed_pages": 1
+    },
+    {
+      "id": "harimazaka-morizumi",
+      "name_ja": "播磨坂 もりずみ",
+      "priority": 2,
+      "source_count": 10,
+      "page_count": 3,
+      "failed_pages": 2
+    },
+    {
+      "id": "haruchan",
+      "name_ja": "銀座はるちゃんラーメン",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 2,
+      "failed_pages": 2
+    },
+    {
+      "id": "haruchan-ramen",
+      "name_ja": "はるちゃんラーメン",
+      "priority": 2,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "homemade-ramen-muginae",
+      "name_ja": "Homemade Ramen 麦苗",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 2,
+      "failed_pages": 2
+    },
+    {
+      "id": "iruca-tokyo-roppongi",
+      "name_ja": "入鹿TOKYO 六本木",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "japanese-ramen-gokan",
+      "name_ja": "Japanese Ramen 五感",
+      "priority": 2,
+      "source_count": 7,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "jikaseimen-ito-ginza",
+      "name_ja": "自家製麺 伊藤 銀座店",
+      "priority": 2,
+      "source_count": 10,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "jiku",
+      "name_ja": "塩そば 時空",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 2,
+      "failed_pages": 2
+    },
+    {
+      "id": "jinbocho-kurosu",
+      "name_ja": "神保町黒須",
+      "priority": 2,
+      "source_count": 11,
+      "page_count": 2,
+      "failed_pages": 2
+    },
+    {
+      "id": "junteuchi-men-to-mirai",
+      "name_ja": "純手打ち 麺と未来",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 2,
+      "failed_pages": 3
+    },
+    {
+      "id": "kanekitchen-noodle",
+      "name_ja": "カネキッチン ヌードル",
+      "priority": 2,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "king-seimen",
+      "name_ja": "キング製麺",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 2
+    },
+    {
+      "id": "kissui-hananoren",
+      "name_ja": "生粋 花のれん",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 1
+    },
+    {
+      "id": "kojitsu",
+      "name_ja": "好日",
+      "priority": 2,
+      "source_count": 11,
+      "page_count": 5,
+      "failed_pages": 0
+    },
+    {
+      "id": "men-edoya",
+      "name_ja": "麺 えどや",
+      "priority": 2,
+      "source_count": 9,
+      "page_count": 2,
+      "failed_pages": 2
+    },
+    {
+      "id": "men-mitsui",
+      "name_ja": "麺 みつヰ",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "men-sakedokoro-burari",
+      "name_ja": "麺・酒処 ぶらり",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 2,
+      "failed_pages": 2
+    },
+    {
+      "id": "mendokoro-bigiya",
+      "name_ja": "麺処 びぎ屋",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 2,
+      "failed_pages": 3
+    },
+    {
+      "id": "mendokoro-kinari",
+      "name_ja": "メンドコロ キナリ",
+      "priority": 2,
+      "source_count": 11,
+      "page_count": 2,
+      "failed_pages": 3
+    },
+    {
+      "id": "mendokoro-shinohara",
+      "name_ja": "麺処 篠はら",
+      "priority": 2,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "menson-rage",
+      "name_ja": "麺尊 RAGE",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "menya-ishin",
+      "name_ja": "麺や 維新",
+      "priority": 2,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "menya-kintoki",
+      "name_ja": "麺や 金時",
+      "priority": 2,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "menya-sakamoto-01",
+      "name_ja": "麺屋 坂本01",
+      "priority": 2,
+      "source_count": 16,
+      "page_count": 5,
+      "failed_pages": 3
+    },
+    {
+      "id": "menya-shichisai",
+      "name_ja": "麺や 七彩",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "menya-sign",
+      "name_ja": "麺屋 彩音",
+      "priority": 2,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "miso-mendokoro-hanamichian-nogata-honten",
+      "name_ja": "味噌麺処 花道庵 野方本店",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "motenashi-kuroki",
+      "name_ja": "饗 くろ㐂",
+      "priority": 2,
+      "source_count": 13,
+      "page_count": 3,
+      "failed_pages": 2
+    },
+    {
+      "id": "mugi-to-olive-ginza-honten",
+      "name_ja": "むぎとオリーブ 銀座本店",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "neiroya",
+      "name_ja": "ねいろ屋",
+      "priority": 2,
+      "source_count": 13,
+      "page_count": 4,
+      "failed_pages": 1
+    },
+    {
+      "id": "nishiogito",
+      "name_ja": "西荻燈",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 6,
+      "failed_pages": 1
+    },
+    {
+      "id": "nonokura",
+      "name_ja": "手打ち式超多加水麺 ののくら",
+      "priority": 2,
+      "source_count": 9,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "ramen-break-beats",
+      "name_ja": "Ramen Break Beats",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-gottsu",
+      "name_ja": "RAMEN GOTTSU",
+      "priority": 2,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "ramen-ichifuku",
+      "name_ja": "らぁめん 一福",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 2
+    },
+    {
+      "id": "ramen-koike",
+      "name_ja": "らぁめん 小池",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "ramen-matsui",
+      "name_ja": "RAMEN MATSUI",
+      "priority": 2,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 1
+    },
+    {
+      "id": "ramen-nijubunnoichi",
+      "name_ja": "RAMEN にじゅうぶんのいち",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 2,
+      "failed_pages": 2
+    },
+    {
+      "id": "ramen-sugimoto",
+      "name_ja": "らぁ麺 すぎ本",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 1
+    },
+    {
+      "id": "ramen-yamaguchi",
+      "name_ja": "らぁ麺 やまぐち",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-yamaguchi-ratshiki",
+      "name_ja": "らぁ麺 やまぐち 辣式",
+      "priority": 2,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramenya-toy-box",
+      "name_ja": "ラーメン屋 トイ・ボックス",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "ranchu",
+      "name_ja": "中華蕎麦 蘭鋳",
+      "priority": 2,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "sasaki",
+      "name_ja": "佐々木製麺所",
+      "priority": 2,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "seijo-seika",
+      "name_ja": "成城青果",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 2,
+      "failed_pages": 2
+    },
+    {
+      "id": "shinasoba-yakumo",
+      "name_ja": "支那そば 八雲",
+      "priority": 2,
+      "source_count": 10,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "shinjiko-shijimi-chukasoba-kohaku",
+      "name_ja": "宍道湖しじみ中華蕎麦 琥珀",
+      "priority": 2,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "soranoiro-artisan-noodles",
+      "name_ja": "ソラノイロ ARTISAN NOODLES",
+      "priority": 2,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "soshigaya-nanachome-shokudo",
+      "name_ja": "世田谷中華そば 祖師谷七丁目食堂",
+      "priority": 2,
+      "source_count": 9,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "there-is-ramen",
+      "name_ja": "There is ramen",
+      "priority": 2,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "tsutanoha",
+      "name_ja": "蔦の葉",
+      "priority": 2,
+      "source_count": 13,
+      "page_count": 2,
+      "failed_pages": 2
+    },
+    {
+      "id": "abura-soba-bubuka-kichijoji-north-exit",
+      "name_ja": "油そば ぶぶか 吉祥寺北口店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "abura-soba-kasugatei-ikebukuro-honten",
+      "name_ja": "油そば 春日亭 池袋本店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 2,
+      "failed_pages": 2
+    },
+    {
+      "id": "afuri-ebisu",
+      "name_ja": "AFURI 恵比寿",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "afuri-nakameguro",
+      "name_ja": "AFURI 中目黒",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "aoshima-shokudo-akihabara",
+      "name_ja": "青島食堂 秋葉原店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "asakusa-nadai-ramen-yoroiya",
+      "name_ja": "浅草名代らーめん 与ろゐ屋",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 5,
+      "failed_pages": 0
+    },
+    {
+      "id": "bassanova",
+      "name_ja": "バサノバ",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "chiechan-ramen",
+      "name_ja": "ちえちゃんラーメン",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "chinchintei",
+      "name_ja": "珍々亭",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "chugoku-ramen-yoshu-shonin-meguro-honten",
+      "name_ja": "中国ラーメン 揚州商人 目黒本店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "chukasoba-benten",
+      "name_ja": "中華そば べんてん",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "chukasoba-chigonoki",
+      "name_ja": "中華そば 児ノ木",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "chukasoba-futaba-kamiogi",
+      "name_ja": "中華そば 二葉 上荻店",
+      "priority": 3,
+      "source_count": 8,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "chukasoba-hi-wa-mata-noboru",
+      "name_ja": "中華そば 陽はまたのぼる",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "chukasoba-izuru",
+      "name_ja": "中華そば いづる",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "chukasoba-katsumoto",
+      "name_ja": "中華そば 勝本",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 1
+    },
+    {
+      "id": "chukasoba-kyoraku",
+      "name_ja": "中華そば 共楽",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "chukasoba-manpuku",
+      "name_ja": "中華そば 萬福",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "chukasoba-mitaka",
+      "name_ja": "中華そば みたか",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "chukasoba-mutahiro-1st-shop",
+      "name_ja": "中華そば ムタヒロ 1号店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "chukasoba-nishikawa",
+      "name_ja": "中華そば 西川",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "chukasoba-shibata",
+      "name_ja": "中華そば しば田",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "chukasoba-suzuran",
+      "name_ja": "中華そば すずらん",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "chukasoba-tsukemen-gyoku-tokyo-station",
+      "name_ja": "中華そば つけ麺 玉 東京駅店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "chukasoba-tsushima",
+      "name_ja": "中華そば つし馬",
+      "priority": 3,
+      "source_count": 8,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "chukasoba-waka-tokyo",
+      "name_ja": "中華そば 和渦 TOKYO",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "do-miso-kyobashi-honten",
+      "name_ja": "ど・みそ 京橋本店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "dotonbori-kamukura-shinjuku",
+      "name_ja": "どうとんぼり神座 新宿店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "e-chan-shokudo",
+      "name_ja": "えーちゃん食堂",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ebisoba-ichigen-shinjuku",
+      "name_ja": "えびそば一幻 新宿店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ecchan-ramen",
+      "name_ja": "えっちゃんラーメン。",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "edomae-niboshi-chukasoba-kimihan-gotanda",
+      "name_ja": "江戸前煮干中華そば きみはん 五反田店",
+      "priority": 3,
+      "source_count": 13,
+      "page_count": 6,
+      "failed_pages": 0
+    },
+    {
+      "id": "eifukucho-taishoken",
+      "name_ja": "永福町大勝軒",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "fukumen-tomo",
+      "name_ja": "覆麺 智",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "fuunji-shinjuku-honten",
+      "name_ja": "風雲児 新宿本店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ginza-kagari-otemachi",
+      "name_ja": "銀座 篝 大手町店",
+      "priority": 3,
+      "source_count": 21,
+      "page_count": 3,
+      "failed_pages": 2
+    },
+    {
+      "id": "ginza-kamosoba-kudaime-keisuke",
+      "name_ja": "銀座 鴨そば 九代目けいすけ",
+      "priority": 3,
+      "source_count": 18,
+      "page_count": 5,
+      "failed_pages": 0
+    },
+    {
+      "id": "ginza-oborozuki",
+      "name_ja": "銀座 朧月",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "goemon",
+      "name_ja": "吾衛門",
+      "priority": 3,
+      "source_count": 14,
+      "page_count": 3,
+      "failed_pages": 0
+    },
+    {
+      "id": "gyukotsu-ramen-matador-honten",
+      "name_ja": "牛骨らぁ麺 マタドール 本店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 2
+    },
+    {
+      "id": "hakata-furyu-akihabara-sohonten",
+      "name_ja": "博多風龍 秋葉原総本店",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "hakata-nagahama-ramen-botan-otsuka-honten",
+      "name_ja": "博多長浜らーめん ぼたん 大塚本店",
+      "priority": 3,
+      "source_count": 9,
+      "page_count": 5,
+      "failed_pages": 0
+    },
+    {
+      "id": "hakata-nagahama-ramen-tanaka-shoten-honten",
+      "name_ja": "博多長浜らーめん 田中商店 本店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "hakata-ramen-barikote-higashi-koenji-honten",
+      "name_ja": "博多ラーメン ばりこて 東高円寺本店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "hakata-ramen-debuchan-takadanobaba-honten",
+      "name_ja": "博多ラーメン でぶちゃん 高田馬場本店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "hakata-ramen-kokumaro-futako-tamagawa",
+      "name_ja": "博多らーめん 濃麻呂 二子玉川店",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "hakata-ramen-shibaraku-nihonbashi",
+      "name_ja": "博多ラーメン しばらく 日本橋店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "hakata-ramen-yoshimaru-shinagawa-konan",
+      "name_ja": "博多らーめん 由丸 品川港南店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "hakata-tenjin-shinjuku-east-exit",
+      "name_ja": "博多天神 新宿東口駅前店",
+      "priority": 3,
+      "source_count": 9,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "harukiya-ogikubo-honten",
+      "name_ja": "春木屋 荻窪本店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "higashi-ikebukuro-taishoken-honten",
+      "name_ja": "東池袋 大勝軒 本店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 5,
+      "failed_pages": 0
+    },
+    {
+      "id": "hirugao-komazawa-honten",
+      "name_ja": "ひるがお 駒沢本店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 5,
+      "failed_pages": 0
+    },
+    {
+      "id": "hokkaido-ramen-himuro-ueno",
+      "name_ja": "北海道らーめん ひむろ 上野店",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "homemade-ramen-aomugi",
+      "name_ja": "Homemade Ramen 青麦",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "hope-ken-honpo-kichijoji",
+      "name_ja": "ホープ軒本舗 吉祥寺店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 5,
+      "failed_pages": 0
+    },
+    {
+      "id": "hope-ken-sendagaya-honten",
+      "name_ja": "ホープ軒 千駄ヶ谷本店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ichiban-ichiban",
+      "name_ja": "一番いちばん",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ichijoryu-ganko-sohonke-bunke-yotsuya-arakicho",
+      "name_ja": "一条流がんこ総本家分家四谷荒木町",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ichiran-shibuya",
+      "name_ja": "一蘭 渋谷店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "iekei-ramen-katsuraya",
+      "name_ja": "家系ラーメン 桂家",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 5,
+      "failed_pages": 0
+    },
+    {
+      "id": "iekei-ramen-seiya-harajuku",
+      "name_ja": "家系ラーメン せい家 原宿店",
+      "priority": 3,
+      "source_count": 15,
+      "page_count": 5,
+      "failed_pages": 2
+    },
+    {
+      "id": "ippudo-ebisu",
+      "name_ja": "一風堂 恵比寿店",
+      "priority": 3,
+      "source_count": 9,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "jikasei-chukasoba-toshioka",
+      "name_ja": "自家製中華そば としおか",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "jikaseimen-ito-akabane",
+      "name_ja": "自家製麺 伊藤 赤羽店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 2
+    },
+    {
+      "id": "jinbocho-kai",
+      "name_ja": "神保町 可以",
+      "priority": 3,
+      "source_count": 13,
+      "page_count": 6,
+      "failed_pages": 0
+    },
+    {
+      "id": "junteuchi-daruma",
+      "name_ja": "純手打ち だるま",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "kaminari-tokyo-honmaru",
+      "name_ja": "雷 東京本丸店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 5,
+      "failed_pages": 0
+    },
+    {
+      "id": "kanda-katsumoto",
+      "name_ja": "神田 勝本",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 1
+    },
+    {
+      "id": "kanda-ramen-waizu",
+      "name_ja": "神田ラーメン わいず",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 5,
+      "failed_pages": 0
+    },
+    {
+      "id": "kannana-tosakko-ramen",
+      "name_ja": "環七土佐っ子ラーメン",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "karashibi-miso-ramen-kikanbo-ikebukuro",
+      "name_ja": "カラシビ味噌らー麺 鬼金棒 池袋店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "karashibi-miso-ramen-kikanbo-kanda-honten",
+      "name_ja": "カラシビ味噌らー麺 鬼金棒 神田本店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "kashiwagi",
+      "name_ja": "かしわぎ",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "kazuya",
+      "name_ja": "かづ屋",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "keika-ramen-shinjuku-suehiro",
+      "name_ja": "桂花ラーメン 新宿末広店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "kingken-tokyo",
+      "name_ja": "キング軒 東京店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "kiraku",
+      "name_ja": "喜楽",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "kita-otsuka-ramen",
+      "name_ja": "北大塚ラーメン",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 6,
+      "failed_pages": 0
+    },
+    {
+      "id": "kitakata-ramen-bannai-asakusa",
+      "name_ja": "喜多方ラーメン 坂内 浅草店",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "koshu-ichiba-gotanda",
+      "name_ja": "広州市場 五反田店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "kotteri-ramen-naritake-ikebukuro",
+      "name_ja": "こってりらーめん なりたけ 池袋店",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "kotteri-ramen-naritake-kinshicho",
+      "name_ja": "こってりらーめん なりたけ 錦糸町店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 2
+    },
+    {
+      "id": "kumamoto-ramen-higomonz-nishi-ogikubo",
+      "name_ja": "熊本らーめん ひごもんず 西荻窪本店",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "kyushu-jangara-akihabara-honten",
+      "name_ja": "九州じゃんがら 秋葉原本店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "kyushu-jangara-harajuku",
+      "name_ja": "九州じゃんがら 原宿店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "machida-jiruba-shio-ramen-shinka-machida-ekimae",
+      "name_ja": "町田汁場 しおらーめん進化 町田駅前店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "madai-ramen-mengyo-honten",
+      "name_ja": "真鯛らーめん 麺魚 本店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "men-no-bo-toride",
+      "name_ja": "麺の坊 砦",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "mendokoro-hanada-ikebukuro",
+      "name_ja": "麺処 花田 池袋店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "mendokoro-hanada-ueno",
+      "name_ja": "麺処 花田 上野店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "mendokoro-haru",
+      "name_ja": "麺処 晴",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "mendokoro-honda-akihabara-honten",
+      "name_ja": "麺処 ほん田 秋葉原本店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "mendokoro-inosho-shakujiikoen-honten",
+      "name_ja": "麺処 井の庄 石神井公園本店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "menkoidokoro-isoji",
+      "name_ja": "麺恋処 いそじ",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 2,
+      "failed_pages": 2
+    },
+    {
+      "id": "mensho",
+      "name_ja": "MENSHO",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 5,
+      "failed_pages": 0
+    },
+    {
+      "id": "mensho-taketora-roppongi",
+      "name_ja": "麺匠 竹虎 六本木店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "mensho-tokyo",
+      "name_ja": "MENSHO TOKYO",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "mensobo-mutekiya",
+      "name_ja": "麺創房 無敵家",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 5,
+      "failed_pages": 1
+    },
+    {
+      "id": "mensoken-kurenai-fuchu-honten",
+      "name_ja": "麺創研 紅 府中本店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 5,
+      "failed_pages": 0
+    },
+    {
+      "id": "mentoku-nidaime-tsujita-iidabashi",
+      "name_ja": "めん徳 二代目 つじ田 飯田橋店",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "menya-garyu",
+      "name_ja": "麺屋 臥龍",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "menya-hanabi-shinjuku",
+      "name_ja": "麺屋 はなび 新宿店",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "menya-haruka",
+      "name_ja": "麺屋 悠",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "menya-honolu-ebisu",
+      "name_ja": "麺屋 帆のる 恵比寿店",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "menya-hulu-lu",
+      "name_ja": "麺屋 Hulu-lu",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "menya-hyottoko-kotsu-kaikan",
+      "name_ja": "麺屋 ひょっとこ 交通会館店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "menya-itto",
+      "name_ja": "麺屋 一燈",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "menya-kaijin-shinjuku",
+      "name_ja": "麺屋 海神 新宿店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "menya-kisso",
+      "name_ja": "麺屋 吉左右",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "menya-kokoro-ookayama-honten",
+      "name_ja": "麺屋 こころ 大岡山本店",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 4,
+      "failed_pages": 1
+    },
+    {
+      "id": "menya-mugiwemon",
+      "name_ja": "麺や 麦ゑ紋",
+      "priority": 3,
+      "source_count": 9,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "menya-musashi-kanzan",
+      "name_ja": "麺屋 武蔵 神山",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 1
+    },
+    {
+      "id": "menya-musashi-kosho",
+      "name_ja": "麺屋 武蔵 虎嘯",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "menya-musashi-niten",
+      "name_ja": "麺屋 武蔵 二天",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "menya-musashi-shinjuku-sohonten",
+      "name_ja": "麺屋 武蔵 新宿総本店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "menya-musashi-takatora",
+      "name_ja": "麺屋 武蔵 鷹虎",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 2,
+      "failed_pages": 2
+    },
+    {
+      "id": "menya-oto-bettei",
+      "name_ja": "麺屋 音 別邸",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "menya-oto-kitasenju-honten",
+      "name_ja": "麺屋 音 北千住本店",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "menya-sakurai",
+      "name_ja": "麺屋 さくら井",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "menya-sho-honten",
+      "name_ja": "麺屋 翔 本店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "menya-shono",
+      "name_ja": "麺や 庄の",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "menya-sou-takadanobaba-honten",
+      "name_ja": "麺屋 宗 高田馬場本店",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "menya-suiren",
+      "name_ja": "麺屋 睡蓮",
+      "priority": 3,
+      "source_count": 15,
+      "page_count": 3,
+      "failed_pages": 3
+    },
+    {
+      "id": "menya-suzuharu",
+      "name_ja": "麺屋 鈴春",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 5,
+      "failed_pages": 0
+    },
+    {
+      "id": "menya-taisei",
+      "name_ja": "麺家 たいせい",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "menya-warito",
+      "name_ja": "麺屋 和利道",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 2,
+      "failed_pages": 2
+    },
+    {
+      "id": "minmin-ramen-honten",
+      "name_ja": "みんみんラーメン 本店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 5,
+      "failed_pages": 0
+    },
+    {
+      "id": "miso-ramen-manbaken-shinjuku-south-exit",
+      "name_ja": "味噌らーめん 萬馬軒 新宿南口店",
+      "priority": 3,
+      "source_count": 9,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "misokko-fukku",
+      "name_ja": "味噌っ子 ふっく",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "misoya-hachiro-shoten-shinjuku",
+      "name_ja": "味噌屋 八郎商店 新宿店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 2,
+      "failed_pages": 2
+    },
+    {
+      "id": "mita-seimenjo-mita-honten",
+      "name_ja": "三田製麺所 三田本店",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "mitsuyado-seimen-nakameguro",
+      "name_ja": "三ツ矢堂製麺 中目黒店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 5,
+      "failed_pages": 0
+    },
+    {
+      "id": "mouko-tanmen-nakamoto-kami-itabashi-honten",
+      "name_ja": "蒙古タンメン中本 上板橋本店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "mouko-tanmen-nakamoto-shinjuku",
+      "name_ja": "蒙古タンメン中本 新宿店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "muteppo-tokyo-nakano",
+      "name_ja": "無鉄砲 東京中野店",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 5,
+      "failed_pages": 0
+    },
+    {
+      "id": "nagichan-ramen-kabukicho",
+      "name_ja": "なぎちゃんラーメン 歌舞伎町店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "niboshi-iwashi-ramen-en",
+      "name_ja": "煮干鰮らーめん 圓",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "niboshi-tsukemen-miyamoto",
+      "name_ja": "煮干しつけ麺 宮元",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "niboshisoba-ru",
+      "name_ja": "煮干そば 流。",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "nidaime-budoka",
+      "name_ja": "二代目 武道家",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "nogata-hope-nogata-honten",
+      "name_ja": "野方ホープ 野方本店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 5,
+      "failed_pages": 0
+    },
+    {
+      "id": "noko-tori-soba-menya-takeichi-shinbashi-honten",
+      "name_ja": "濃厚鶏そば 麺屋 武一 新橋本店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "odoya-chokkei-iekei-tokyo",
+      "name_ja": "王道家直系 IEKEI TOKYO",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "onisoba-fujiya",
+      "name_ja": "鬼そば藤谷",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ozeki-chukasobaten",
+      "name_ja": "おおぜき中華そば店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "papapapapine",
+      "name_ja": "パパパパパイン",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-benkei-asakusa-honten",
+      "name_ja": "らーめん弁慶 浅草本店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-butayama-shibuya",
+      "name_ja": "ラーメン 豚山 渋谷店",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-dai-horikiri",
+      "name_ja": "らーめん 大 堀切店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 5,
+      "failed_pages": 1
+    },
+    {
+      "id": "ramen-feel",
+      "name_ja": "Ramen FeeL",
+      "priority": 3,
+      "source_count": 13,
+      "page_count": 5,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-fujimaru-kamiya-honten",
+      "name_ja": "ラーメン富士丸 神谷本店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-hasumi-shinmachi-1-chome",
+      "name_ja": "ラーメン 蓮爾 新町一丁目店",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-hayashida-shinjuku-honten",
+      "name_ja": "らぁ麺 はやし田 新宿本店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-hiki",
+      "name_ja": "らーめん 飛粋",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-horiuchi-shinjuku-honten",
+      "name_ja": "らーめん ほりうち 新宿本店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-hosenka",
+      "name_ja": "らぁ麺 鳳仙花",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-jiro-fuchu",
+      "name_ja": "ラーメン二郎 府中店",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "ramen-jiro-hachioji-yaenkaido-2",
+      "name_ja": "ラーメン二郎 八王子野猿街道店2",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 1
+    },
+    {
+      "id": "ramen-jiro-hibarigaoka-ekimae",
+      "name_ja": "ラーメン二郎 ひばりヶ丘駅前店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-jiro-ikebukuro-higashiguchi",
+      "name_ja": "ラーメン二郎 池袋東口店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-jiro-kabukicho",
+      "name_ja": "ラーメン二郎 歌舞伎町店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 5,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-jiro-kameido",
+      "name_ja": "ラーメン二郎 亀戸店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 2,
+      "failed_pages": 2
+    },
+    {
+      "id": "ramen-jiro-kanda-jimbocho",
+      "name_ja": "ラーメン二郎 神田神保町店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-jiro-koiwa",
+      "name_ja": "ラーメン二郎 小岩店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "ramen-jiro-meguro",
+      "name_ja": "ラーメン二郎 目黒店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-jiro-mita-honten",
+      "name_ja": "ラーメン二郎 三田本店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-jiro-nishidai-ekimae",
+      "name_ja": "ラーメン二郎 西台駅前店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-jiro-ogikubo",
+      "name_ja": "ラーメン二郎 荻窪店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-jiro-sakuradai-ekimae",
+      "name_ja": "ラーメン二郎 桜台駅前店",
+      "priority": 3,
+      "source_count": 9,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-jiro-sengawa",
+      "name_ja": "ラーメン二郎 仙川店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-jiro-senju-ohashi-ekimae",
+      "name_ja": "ラーメン二郎 千住大橋駅前店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-jiro-shinagawa",
+      "name_ja": "ラーメン二郎 品川店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-jiro-shinjuku-otakibashi-dori",
+      "name_ja": "ラーメン二郎 新宿小滝橋通り店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-jiro-tachikawa",
+      "name_ja": "ラーメン二郎 立川店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-jun-kamata",
+      "name_ja": "らーめん 潤 蒲田店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-kai",
+      "name_ja": "らーめん 改",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "ramen-kajiwara",
+      "name_ja": "らーめん 梶原",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-kamo-to-negi-ueno-okachimachi-honten",
+      "name_ja": "らーめん 鴨to葱 上野御徒町本店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-kurouzu",
+      "name_ja": "らぁ麺 くろ渦",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 2,
+      "failed_pages": 2
+    },
+    {
+      "id": "ramen-kuwajima",
+      "name_ja": "らーめん 桑嶋",
+      "priority": 3,
+      "source_count": 9,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-mankeiken",
+      "name_ja": "らぁめん 満鶏軒",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "ramen-manrai",
+      "name_ja": "らぁめん 満来",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-mogi",
+      "name_ja": "らーめん 茂木",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "ramen-nagi-shinjuku-golden-gai-honkan",
+      "name_ja": "すごい煮干ラーメン凪 新宿ゴールデン街店本館",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 5,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-ninja",
+      "name_ja": "らーめん 忍者",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-oshima",
+      "name_ja": "ラーメン 大島",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-riku-kamimachi-honten",
+      "name_ja": "らーめん 陸 上町本店",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "ramen-riku-oyamadai",
+      "name_ja": "らーめん 陸 尾山台店",
+      "priority": 3,
+      "source_count": 8,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-sukoyaka",
+      "name_ja": "ラーメン 健やか",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-taiyo",
+      "name_ja": "らーめん 太陽",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 2,
+      "failed_pages": 2
+    },
+    {
+      "id": "ramen-tenjinshita-daiki",
+      "name_ja": "らーめん 天神下 大喜",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-tsunagi",
+      "name_ja": "つなぎ",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramen-ya-tombo",
+      "name_ja": "ラーメン屋 TOMBO",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "ramenya-shima",
+      "name_ja": "らぁ麺や 嶋",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "rokurinsha-tokyo-ramen-street",
+      "name_ja": "六厘舎 東京ラーメンストリート店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "santora",
+      "name_ja": "三ん寅",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "sapporo-miso-ramen-asahi-chonaikai",
+      "name_ja": "札幌味噌ラーメン あさひ町内会",
+      "priority": 3,
+      "source_count": 9,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "seito-shoso-tantanmen-tsujita",
+      "name_ja": "成都正宗担々麺 つじ田",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "sengyo-ramen-gonokami-suisan",
+      "name_ja": "鮮魚らーめん 五ノ神水産",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "senrigan",
+      "name_ja": "千里眼",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "setagaya-komazawa-honten",
+      "name_ja": "せたが屋 駒沢本店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "sharin-osaki",
+      "name_ja": "舎鈴 大崎店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "shinamen-hashigo-honten",
+      "name_ja": "支那麺 はしご 本店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "shinasoba-tanaka",
+      "name_ja": "志奈そば 田なか",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "shinjuku-gyoen-ramen-ouka",
+      "name_ja": "新宿御苑らーめん 桜花",
+      "priority": 3,
+      "source_count": 9,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "shio-shoga-ramen-mannish-awajicho-honten",
+      "name_ja": "塩生姜らー麺専門店 MANNISH 淡路町本店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "shiosoba-senmonten-kuwabara",
+      "name_ja": "塩そば専門店 桑ばら",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "sichuan-tantanmen-aun-yushima-honten",
+      "name_ja": "四川担担麺 阿吽 湯島本店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "soranoiro-nippon",
+      "name_ja": "ソラノイロ NIPPON",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "soryu-togyokudo-roppongi",
+      "name_ja": "蒼龍唐玉堂 六本木店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "t-s-restaurant",
+      "name_ja": "T'sレストラン",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "t-s-tantan-ecute-ueno",
+      "name_ja": "T'sたんたん エキュート上野店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "t-s-tantan-ikebukuro",
+      "name_ja": "T'sたんたん 池袋店",
+      "priority": 3,
+      "source_count": 9,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "t-s-tantan-tokyo-station-keiyo-street",
+      "name_ja": "T'sたんたん 東京駅京葉ストリート店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 2,
+      "failed_pages": 2
+    },
+    {
+      "id": "taishio-soba-toka-honten",
+      "name_ja": "鯛塩そば 灯花 本店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "taiyo-no-tomato-men-kinshicho-honten",
+      "name_ja": "太陽のトマト麺 錦糸町本店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "takesue-tokyo-premium",
+      "name_ja": "竹末東京プレミアム",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 1
+    },
+    {
+      "id": "tanaka-soba-ten-akihabara",
+      "name_ja": "中華そば専門 田中そば店 秋葉原店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "tantanmen-hozuki",
+      "name_ja": "担々麺 ほおずき",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "tokyo-aburagumi-sohonten-ginza",
+      "name_ja": "東京油組総本店 銀座組",
+      "priority": 3,
+      "source_count": 8,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "tokyo-miso-ramen-uzura",
+      "name_ja": "東京味噌らーめん 鶉",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "tokyo-station-ikaruga",
+      "name_ja": "東京駅 斑鳩",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "tokyo-tonkotsu-ramen-bankara-ikebukuro-honten",
+      "name_ja": "東京豚骨拉麺 ばんから 池袋本店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "tori-paitan-men-kageyama-takadanobaba",
+      "name_ja": "鶏白湯麺 蔭山 高田馬場店",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 2,
+      "failed_pages": 2
+    },
+    {
+      "id": "tori-pota-ramen-thank-ochanomizu",
+      "name_ja": "鶏ポタラーメン THANK お茶の水店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "tori-soba-soruto",
+      "name_ja": "鶏そば そると",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 5,
+      "failed_pages": 0
+    },
+    {
+      "id": "tsukemen-enji-kichijoji-sohonten",
+      "name_ja": "つけ麺 えん寺 吉祥寺総本店",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 4,
+      "failed_pages": 1
+    },
+    {
+      "id": "tsukemen-gonokami-seisakusho",
+      "name_ja": "つけ麺 五ノ神製作所",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "tsukemen-kazu-takenotsuka-honten",
+      "name_ja": "つけ麺 和 竹ノ塚本店",
+      "priority": 3,
+      "source_count": 9,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "tsukemen-kinryu",
+      "name_ja": "つけめん 金龍",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "tsukemen-michi",
+      "name_ja": "つけ麺 道",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "tsukemen-tetsu-sendagi-honten",
+      "name_ja": "つけめん TETSU 千駄木本店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 6,
+      "failed_pages": 0
+    },
+    {
+      "id": "tsukemen-ya-yasubee-shibuya",
+      "name_ja": "つけ麺屋 やすべえ 渋谷店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "tsukumo-ramen-ebisu-honten",
+      "name_ja": "九十九ラーメン 恵比寿本店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "vegan-bistro-jangara",
+      "name_ja": "Vegan Bistro Jangara",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "vegan-ramen-uzu-tokyo",
+      "name_ja": "Vegan Ramen UZU Tokyo",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "watanabe",
+      "name_ja": "渡なべ",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "yakiago-shio-ramen-takahashi-shinjuku-honten",
+      "name_ja": "焼きあご塩らー麺 たかはし 新宿本店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 2,
+      "failed_pages": 2
+    },
+    {
+      "id": "yokohama-iekei-ramen-budoka-honten",
+      "name_ja": "横浜家系らーめん 武道家 本店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "yokohama-iekei-ramen-bushoya",
+      "name_ja": "横浜家系ラーメン 武将家",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "yokohama-iekei-ramen-daikiya",
+      "name_ja": "横浜家系ラーメン 大輝家",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 5,
+      "failed_pages": 0
+    },
+    {
+      "id": "yokohama-iekei-ramen-dokutsuya",
+      "name_ja": "横浜家系ラーメン 洞くつ家",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "yokohama-iekei-ramen-gochome-house",
+      "name_ja": "横浜家系ラーメン 五丁目ハウス",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "yokohama-iekei-ramen-kichijoji-musashiya",
+      "name_ja": "横浜家系ラーメン 吉祥寺 武蔵家",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "yokohama-iekei-ramen-kidoya",
+      "name_ja": "横浜家系ラーメン 輝道家",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "yokohama-iekei-ramen-kizunaya-ikebukuro",
+      "name_ja": "横浜家系ラーメン 皇綱家 池袋店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 2
+    },
+    {
+      "id": "yokohama-iekei-ramen-machidaya-shinjuku-south-exit",
+      "name_ja": "横濱家系ラーメン 町田家 新宿南口店",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "yokohama-iekei-ramen-makotoya",
+      "name_ja": "横浜家系ラーメン まこと家",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "yokohama-iekei-ramen-miuraya",
+      "name_ja": "横浜家系ラーメン 三浦家",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "yokohama-iekei-ramen-musashiya-nakano-honten",
+      "name_ja": "横浜家系ラーメン 武蔵家 中野本店",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 3,
+      "failed_pages": 2
+    },
+    {
+      "id": "yokohama-iekei-ramen-musashiya-shin-nakano-honten",
+      "name_ja": "横浜家系らーめん 武蔵家 新中野本店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 5,
+      "failed_pages": 2
+    },
+    {
+      "id": "yokohama-iekei-ramen-rasta-yoyogi",
+      "name_ja": "横浜家系ラーメン らすた 代々木店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "yokohama-iekei-ramen-ryu",
+      "name_ja": "横浜家系ラーメン 龍",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 0,
+      "failed_pages": 1
+    },
+    {
+      "id": "yokohama-iekei-ramen-shidaya",
+      "name_ja": "横浜家系ラーメン 志田家",
+      "priority": 3,
+      "source_count": 10,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "yokohama-iekei-ramen-taniseya",
+      "name_ja": "横浜家系ラーメン 谷瀬家",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 3,
+      "failed_pages": 1
+    },
+    {
+      "id": "yokohama-iekei-ramen-toraibu-sohonten",
+      "name_ja": "横浜家系ラーメン 渡来武 総本店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "yokohama-ramen-samurai-shibuya",
+      "name_ja": "横浜らーめん 侍 渋谷店",
+      "priority": 3,
+      "source_count": 11,
+      "page_count": 4,
+      "failed_pages": 0
+    },
+    {
+      "id": "yunlinbo-akihabara",
+      "name_ja": "雲林坊 秋葉原店",
+      "priority": 3,
+      "source_count": 12,
+      "page_count": 4,
+      "failed_pages": 0
+    }
+  ]
+}
