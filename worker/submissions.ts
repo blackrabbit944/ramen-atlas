@@ -1,4 +1,6 @@
 import { createAuth, type Env } from './auth';
+import { sourceTitle } from '../src/shop-guide';
+import type { ShopGuide } from '../src/types';
 import { Buffer } from 'node:buffer';
 import { invalidateShopCache } from './shop-cache';
 import { researchSubmission, ResearchFailure, type ResearchResult } from './submission-research';
@@ -309,14 +311,15 @@ async function publish(env: Env, row: SubmissionRow, result: ResearchResult) {
     candidate.official_source_index === null
       ? ''
       : selected.find((s) => s === result.sources[candidate.official_source_index!])?.url || '';
-  const guide = {
+  const guide: ShopGuide = {
     address: candidate.address,
     checked_at: tokyoDay(),
     location_precision: location.precision,
     location_source: location.source_url,
     links: selected.map((s) => ({
       url: s.url,
-      title: s.title,
+      title: sourceTitle(s.title),
+      language: '',
       publisher: new URL(s.url).hostname,
       kind: s.url === official ? 'official' : 'guide',
       description: {

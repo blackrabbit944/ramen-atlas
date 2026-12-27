@@ -1,5 +1,6 @@
 import { community, cleanRemovedMedia, unsafePost } from './ios-community';
 import { iosGoogle } from './ios-google';
+import { normalizeShopGuide } from '../src/shop-guide';
 import { createAuth, type Env } from './auth';
 import { emailVerificationEnabled } from './email';
 import { submissionEnabled } from './submission-types';
@@ -269,7 +270,7 @@ async function handle(request: Request, env: Env): Promise<Response> {
       resources = {
         ...referenceFields,
         videos: JSON.parse(youtube_json),
-        guide: JSON.parse(String(guide_json || '{}')),
+        guide: normalizeShopGuide(JSON.parse(String(guide_json || '{}'))),
       };
     }
     const rawOffset = Number(url.searchParams.get('offset') || 0);

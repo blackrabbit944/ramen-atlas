@@ -3,6 +3,7 @@ import { ExternalLink, MapPin } from 'lucide-react';
 import { useState } from 'react';
 import type { Lang } from '../i18n';
 import type { Shop, ShopGuide } from '../types';
+import { normalizeShopGuide } from '../shop-guide';
 import { Button } from './ui/button';
 import './shop-guide.css';
 
@@ -158,7 +159,7 @@ function ReadingImage({ image }: { image?: NonNullable<ShopGuide['links']>[numbe
 }
 
 export function ShopReadingLinks({ guide, lang }: { guide?: ShopGuide; lang: Lang }) {
-  const links = guide?.links?.filter((link) => safeUrl(link.url)) || [];
+  const links = normalizeShopGuide(guide || {}).links?.filter((link) => safeUrl(link.url)) || [];
   if (!links.length) return null;
   const c = copy[lang];
   return (
@@ -171,7 +172,8 @@ export function ShopReadingLinks({ guide, lang }: { guide?: ShopGuide; lang: Lan
               <span className="reading-copy">
                 <span className="reading-meta">
                   <span>{c[link.kind]}</span>
-                  {link.publisher} · {link.language.toUpperCase()}
+                  {link.publisher}
+                  {link.language && ` · ${link.language.toUpperCase()}`}
                 </span>
                 <span className="reading-title">{link.title[lang] || link.title.en}</span>
                 <span className="reading-description">
