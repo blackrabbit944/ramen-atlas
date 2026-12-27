@@ -98,7 +98,11 @@ test('all twelve Bib editions synchronize pins and list in five languages; year 
         ).toEqual(expected.map((s: any) => s.name_ja).sort());
       }
       const map = await page.locator('#explore .map').boundingBox();
-      expect(map!.y).toBeLessThan(440);
+      const filters = await page.locator('.refinement-panel').boundingBox();
+      // Search and wrapped filters change the map's viewport position. Check
+      // its place in the page flow, independently of browser scroll restoration.
+      expect(map!.y - (filters!.y + filters!.height)).toBeGreaterThanOrEqual(0);
+      expect(map!.y - (filters!.y + filters!.height)).toBeLessThanOrEqual(32);
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(
         true,
       );
