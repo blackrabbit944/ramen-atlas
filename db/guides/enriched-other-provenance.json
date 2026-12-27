@@ -1,0 +1,4947 @@
+{
+  "chukasoba-shibata": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "6c10d21c7bd8eec381b4258c55dbdc10750018387a0748db11c684bb705778a2",
+      "130c1ab19cbbd70d3d3afaacfdd9fc4e7f0b116303e11406e68a14fb11009a12",
+      "48656a6337adcafbb2f34cb5cd47b378ba13189880ff0461fdacfe4e110feefc"
+    ],
+    "audit": {
+      "shop_id": "chukasoba-shibata",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "tsukemen-kinryu": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "96fcb004d74f99a1f6e6d54b4cac51e317ff6e7af04c4fcc016747bf19cee2cc",
+      "b7da55f8aace1fda9e207528761d1504bdb2a4a30362c19718fd7507ad7c950c"
+    ],
+    "audit": {
+      "shop_id": "tsukemen-kinryu",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "kazuya": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "fa695842f4baecd6e48e40f91f37f534d4afe653a6ade04b1ae845d3e4678f3a",
+      "1509519e8863b36580bbdf33bb08b3adb894c67c4d81171092da9cf763bdf7a2",
+      "0e87a3ff78c372f4f7e2037f037d55f964099c4197b6111c9a9484f74fa4205b",
+      "33225a36dba099a684ecbafd7f85b480143dadcda4dd61c560525bb3a3edb6bc"
+    ],
+    "audit": {
+      "shop_id": "kazuya",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "mendokoro-honda-akihabara-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "cde7c6125cbad16c09359a28154bf64f418afab0716d3e8da82cceec735bc5a5",
+      "bf7e486abe109294aa6c39a2a1ecbbaa4f0c278f2c64f5cf9da5938b1fcf95f1",
+      "5d3ea7dc785bc57fe8af2ee8dfbeb6639ea453bb6673ab6872a0eb3c35525015"
+    ],
+    "audit": {
+      "shop_id": "mendokoro-honda-akihabara-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "shio-shoga-ramen-mannish-awajicho-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "af60b48380563afa727ceb0a7779180ea63951f99933dbab6eae7d728a13c1cb",
+      "bbff77820979d41a6f4129422b6850d0f509ac14b2969ffef1445d1a140a9cc1",
+      "268a3335b60b38ea6c1e2606b6b36b02dddc199c75f2d7f5422c50de60553392",
+      "e981262e650725b84b0f6fa6a6bf744d0c736c98f1839963f8fa965104f688f3"
+    ],
+    "audit": {
+      "shop_id": "shio-shoga-ramen-mannish-awajicho-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-sukoyaka": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "d84bc05533afd11fd1d0a642bed6bdcbf6cdce93c14e8fee0f1b3533eaee6be4",
+      "0eb064f7b670cf9e85f014dc082d149815234b0ddbc092f68ee4f6a8c0490fef",
+      "18a2ef301006ee1e5da9afa853cf510c0fc5bd8bdfb5f31067f063cea65251bf",
+      "b6066d7045e2c477419ff33b4da220b00d655d91f5f5c2b35269a3e1ca1ef50d"
+    ],
+    "audit": {
+      "shop_id": "ramen-sukoyaka",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "harukiya-ogikubo-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "637c98ed4a31e90460aaad1015c6f8d4af7e5b5043b8c31407e7ce4513e5a94b",
+      "2d7d40478f11e3b183d5fd5e1953b6f341622f6de8871875d3c92b4a5ba89d26",
+      "da1c8361450ba92461b97d81727916360e6a2d79b9dac06bf26553534b3c546b"
+    ],
+    "audit": {
+      "shop_id": "harukiya-ogikubo-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "chukasoba-mitaka": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "77ee7970c6b42e52b9517ab1551351180443bed0fe55fa05a37f838737f97022",
+      "5c237b9153c536abe826a615be531863cd71d916cd5efac258b5bbf0d007f918",
+      "96a77f417e648396ed757c821cf023a298c190b6d9509380acc49fe42f7f7eb8"
+    ],
+    "audit": {
+      "shop_id": "chukasoba-mitaka",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "aoshima-shokudo-akihabara": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "b405f669b7e2bd75b0f14d983178b0bbce55fab192ff0f25127f5a2cec7249b6",
+      "32256ef6615d2a7c530ae0747e5918a8d3ebe607ee53af026458c4acc9023a9a",
+      "d836ed565a7eaffb0890821b7f9332bafbe596dfe606cab2ef0c08829c92b283"
+    ],
+    "audit": {
+      "shop_id": "aoshima-shokudo-akihabara",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "santora": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S4",
+    "capture_ids": [
+      "5528c3559aa7f1ccd46a6e0f1b40c4aca0c0dde9583cf1c248a915cc02d64204",
+      "251c0de93d1fa1002d130c7193118654bab7e69b2c7a1ac6f1dee65f3c382edc",
+      "5d0171817a9ce88b554a907e147c74272827e1740c6790e11b2b24a337516dae",
+      "d8f732129caa11119aa9149e0843130c5139f7e8bded739d17c74c4857a1f511"
+    ],
+    "audit": {
+      "shop_id": "santora",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-oshima": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "65f1e7d2e7a526611eb38f84e603226943fe2f826c5b620a218da6518c7eceac",
+      "0a32fa16ae2774fa36667d54345a4a9d88b1217b3c7e7a298f9c897428f6cb33",
+      "bd0c58395ec361cd835c84d1a558707c23f50af7dd8cdce781d1d2332355e7c9"
+    ],
+    "audit": {
+      "shop_id": "ramen-oshima",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "junteuchi-daruma": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "99f45312d80dc345aa725b70525e2254c4b7c1936bdb41691d5ccd97e0dedba2",
+      "7839e52925c91ecf8a79ac3947b4e18549de92be659d839966a18cd548b56452",
+      "e5a2537927ca48ce44a675f4cfe1746a1c83b529e83109cde1aa235d132e86c5"
+    ],
+    "audit": {
+      "shop_id": "junteuchi-daruma",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-feel": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "1206e399ca49d00a5701e86229b2e97865e5438ceb708527f238bae32ad4aff1",
+      "726c21c685734df0c5f242a3272a89843fd6646a0a83921c0e9bfab95ae258c4",
+      "ea06703af6997aec830514dad8f888f814ab9a1ca161b44d2fb6215f76abda8b",
+      "5849e044e6405fffdc6a118891b2a0a68251206bac7ca6b6c1f5740a7446b47c",
+      "8fac62ddc2b68829889898cdd147a476761af5977dfb51cd813516b5056bda3a"
+    ],
+    "audit": {
+      "shop_id": "ramen-feel",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "closed"
+  },
+  "e-chan-shokudo": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "89774c361a661de824ce0baaa501cb230abe80e72791418cc8ef749d4523f889",
+      "9d2adb9b2feade021a49039890db83f3f07fb69795a6f0101ac6cb8df33101ff",
+      "a8b82cbfae198da99f8944080673a05acbcbaf2757c8c5da820533cf671a47f2"
+    ],
+    "audit": {
+      "shop_id": "e-chan-shokudo",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-kajiwara": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "abf77705556da19fecbedbc8c5f78b687577a4af62801fdd385986107fb8c0b7",
+      "bb650876c3eb03f9f819c58f19f1cea39e9042e16dd15cee459c9efc9d51f2c3",
+      "698a3c22fd2fea30f6c41491319e4ba22893aa343e6aa53a78db724fd2867b99",
+      "4e6ebe11a943ea9d84da3d1a8d7f0e5afe36377a520a7fcd9b6228ab828675d7"
+    ],
+    "audit": {
+      "shop_id": "ramen-kajiwara",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "chukasoba-waka-tokyo": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "502adf91808e9d73618b202cf033182fe33a18155c6d29f85793b4d2857dcf7e",
+      "ad163b006d16f7a76166d0ab4496b36af29edc90c9a8eb599fc29fc08b57cea8",
+      "cd48083f8e43330e45dea8ab1f80f5305e844ff97f9230d9792c5eed1cf08540",
+      "e0761d83fe8949f3eaa3cd94812ece8270f54935a86cca718e2a4cec9b3ae5e3"
+    ],
+    "audit": {
+      "shop_id": "chukasoba-waka-tokyo",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "mendokoro-haru": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "aee57c398930980232aeb8bdb489a4e9a14d3aa8a594daeef2449248e14e8557",
+      "7794447c466b7311479d9fa0ede073866d0dce504e0d36113542ba42cce142bf",
+      "5e970b02f1e49dfb379b1caa110eaadd8ede33ac12103401b0e08deaa3ae1fc1"
+    ],
+    "audit": {
+      "shop_id": "mendokoro-haru",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-kai": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "f43fc63fa0baaa7e87255f01ffb95dae0f87bc2425c90f7a61b0a69eaf49ea97",
+      "12475baccc9ca1c69af9d3400b3541e944b4b875ca444d67f5917f11364e8d05",
+      "82b0e2f6ac858ee32fd58bb90e5d2c83204d66cc402047365b94cfea54f41fcf"
+    ],
+    "audit": {
+      "shop_id": "ramen-kai",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "chukasoba-katsumoto": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "ecc15baec5a787dd73b4cce0b5554e45cd63ed191bb357b4f218f09cd05d2f6c",
+      "95f5968534ded925b1aece5c4e3df545091e6648e3b43935d633f8898614a244",
+      "00d661514b7e49b9be73c490694893cdef07c534a86d45b22c7e8e5c7d4af2bc",
+      "dde36667f1c7dad65683e8de62db29e465ae098666ce48751410f5412574038a"
+    ],
+    "audit": {
+      "shop_id": "chukasoba-katsumoto",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "kashiwagi": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "eead5b58941d6b8406b93b24909082779ea2b522b37a29fc3dda9989a83ab5f0",
+      "f5f42447dfc9b39d00f03c7fbad2f42d8e77ad4d9165953060b1af4e1a3aaf0b",
+      "22afc920ff04d254d66d0bcafe579d26773a509745580549a9d5e7d7c33d1050",
+      "8c4babbfe94e79c1917747b8ec0cd9196de9d7e37c31d30e5ad8dec51c3f0730"
+    ],
+    "audit": {
+      "shop_id": "kashiwagi",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "chukasoba-chigonoki": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "f4cb1ea511ae94ca1a847e18ca04d5c2174c364fe0db3fdc3cbaad84768cb244",
+      "8886f5f4d9c94535fc941454f93f9f2854e57b7e54a10b8c66ecbcc3615cc247",
+      "ab68da8cc986f366311cc40b0f6750d943a2fcedcaee1c43a30ddf480f4a075f",
+      "415106fccdd7bd1d8619b46dcc8990d806a43c9a3ea8eecf5721e08d73213e3b"
+    ],
+    "audit": {
+      "shop_id": "chukasoba-chigonoki",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "chukasoba-nishikawa": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "87cbb06a90ec4d09edffa5049432394612190ba70240676c159cc2a0cc84a52c",
+      "145083ee6a7748068f2118a2db762d38962b91c1bb2436e393df7a909b7bffe8",
+      "41f3f781b97b121b09bfaaf9aae23f49a3f3466c4df8fbcbbc85dddee7350ac7",
+      "b44347ac6fa3921de730ba2e62993ed3ef5e118cdd29748aa835986b4b12bae5"
+    ],
+    "audit": {
+      "shop_id": "chukasoba-nishikawa",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "do-miso-kyobashi-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "3332bd9d788366a08e8fc9cf72e6373fc0ec6535506761517af1445107374c54",
+      "cef3bc60aeb649469023b363721a5cd7f76f15de9d02bf6d935d311a9745e043",
+      "dc06b02b62af78411a2b07b78eee8175fafe8b88e5a2361edaf76d6f95451584",
+      "4a096bffe0113b655149e36930a463802e0422c174b86b3cde23a00addc16c70"
+    ],
+    "audit": {
+      "shop_id": "do-miso-kyobashi-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-tenjinshita-daiki": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S4",
+    "capture_ids": [
+      "62eaf0030d5b52d9953a18322a1fc82cd37950044595a3228372a9b3fcc3000d",
+      "4e9c2f31ee7677aff46c9606e4070bb65b2c42fb22b8cd46c309e325de097ef3",
+      "821827e301c1ba106ac4c3b0390145c47e71ad01ba6adda5e27c3cdbdecd37db",
+      "a6df3f174c4ea46ab62a1eeb1906211f29743ff62ac2f8b53111848f1c8d5d16"
+    ],
+    "audit": {
+      "shop_id": "ramen-tenjinshita-daiki",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-haruka": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "a01a93e240c15a81b38f74ee80f114e9925508faae2d8b3a490ff97b41cb6711",
+      "04525fcfe1fc655385580b71e0a34f1e62a91d135667fc153293de0698f9507a",
+      "e86dd47813176f032f2bea66ece6435faa29fd5ba90b04419071c54bcbfbcdb3"
+    ],
+    "audit": {
+      "shop_id": "menya-haruka",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "homemade-ramen-aomugi": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "ea20b40a65d8ad58c3b0fe6798d8fd24c0781fa0e7b43348d613323d7585b602",
+      "4ca87c39793a141783f4a1ea3f0060b4a8dd1f6e9c4181d18aba9c8a7cdb5bb5",
+      "c85808dbe793293a29297483e10cbff8cfc6d8cf66ec390371186cdfd46b1ff5"
+    ],
+    "audit": {
+      "shop_id": "homemade-ramen-aomugi",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "closed"
+  },
+  "ramenya-shima": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S4",
+    "capture_ids": [
+      "ed50a672b490984c267ee788f9c1076afb310e02a1c21c42f23c93016b20c0dd",
+      "7e442a55b8cb892238b318eb11762944114eeb9ef29584b4aa01eb0ada083106",
+      "849ceaeb05b5760bece06ee5a51e1bc7ff124e4216bf6a25924d19c1eeb61cbb",
+      "bee6a453c8a50057dd92eeb328f8b4e3457bd5206a7c91e04b38cab4db3c5e1c"
+    ],
+    "audit": {
+      "shop_id": "ramenya-shima",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-hayashida-shinjuku-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "14f03948e961e92ad10100df77cc4aa0ffa6783035107a92d1a9f7c604884d4d",
+      "e11a6be114a8b1ad64b51a3e147c8400db95c621634847120e8c44d068dd6853",
+      "01ccaa51176e45c4e83b92678a47b7b3037049fd3553234ff256c8450ae85ca9",
+      "6699f7b7359e4832eee295573a491ad4b68fd9fc6628f6e352bdfdf2138f54fd"
+    ],
+    "audit": {
+      "shop_id": "ramen-hayashida-shinjuku-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-kamo-to-negi-ueno-okachimachi-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "c3f677bfc70d5a8e2faf59dfafbea148ed1194a6998988048818da303f3e152a",
+      "7146c687a4700cb2ebedc4d220ee24cae3dc6a5d0f73c3ae1245258247e8a454",
+      "c4a1db68e6c23c752dc9aeded5ee67b27dfc3365d0ed1848404e9ed9f9c126eb"
+    ],
+    "audit": {
+      "shop_id": "ramen-kamo-to-negi-ueno-okachimachi-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "madai-ramen-mengyo-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "27d2c2fdaefa364bbd2bb12fcc12eb4a8ed5f0806277623e78a719cfbd88fec9",
+      "f31cf3845c387b65eac922bf65357395ef3496ccd1ea75697f2baad661bd1398",
+      "99f04633e13d9a22e49972046bba5aff7088c2e09c6c1a4a707318e3afffe567",
+      "fae09658217ab1cde76d2025a0597b54acaa40d8ebdec6f4c3f5c64a806718c5"
+    ],
+    "audit": {
+      "shop_id": "madai-ramen-mengyo-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-mankeiken": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "1082595e12af01b8f7d7d305020b776c83114b8d26699610a1096399a0466e68",
+      "b2034f77727c9f970b740f2d29d46c0ee4f854f0c02769b740cf09fac92d3243",
+      "9c67c9bff54b7521be68dfbc1a5bcc320424e6c913f94fbb7125d4be4218f50b"
+    ],
+    "audit": {
+      "shop_id": "ramen-mankeiken",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "chukasoba-hi-wa-mata-noboru": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "b02b5b9fbdcd3859b86a60b1bf18d184e5a84883fcc1d9a4e2bd06271f7e3a71",
+      "f7d5cca334e20e99783469bb5ccd83eb3171a313581367a2698b46d117fc299e"
+    ],
+    "audit": {
+      "shop_id": "chukasoba-hi-wa-mata-noboru",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-sakurai": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S4",
+    "capture_ids": [
+      "47aa9f373bd7514a6bf981ff7c47bd4e7243ff24083ab68fb78d4e4c50f70f57",
+      "d81ff6487def852716aa753cd91c0f77e0b4b600e99737569b89422feccfc8b0",
+      "8e870d7951124fa5fa0a7c596184261ca82b1280e2622c980ebb9b701ea14403"
+    ],
+    "audit": {
+      "shop_id": "menya-sakurai",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-sho-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "76fc39c5b692be298a31f3a2c8781b815b68fa1c3bcbda1e0236529a1dd3edb9",
+      "68c321a814bf883483de116f31edcf23bd3eb201e454fc5b90a380015994b763",
+      "141f81e609f73f74190bdda21caf369e962ec076688ff4df672979299bc7ed7b"
+    ],
+    "audit": {
+      "shop_id": "menya-sho-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-nagi-shinjuku-golden-gai-honkan": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "16189ffb960676f7a607c7f288d338e9410943b37311008163a0a7ba83cede2c",
+      "78467468bd32422313e49da37569f21538acbc2bec2cd513efa9cd757d388d35",
+      "47fc58a283ddf76b54bb92c95e0bfa5c835fdee204ec208ba1689649aed3f4c9",
+      "fdb572552d11785995d65a602525e8357524d04d9c377a137237a7737f28c321"
+    ],
+    "audit": {
+      "shop_id": "ramen-nagi-shinjuku-golden-gai-honkan",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "afuri-ebisu": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "66155fe9140ee63bea4fc1a37c794509b763b812d6537af65f8ee2ac9f5532e5",
+      "387e8261ccb5a5020c081e727a3c0940cd28df93eda265c0a56ae0c99eddc86a",
+      "e6ef335e22e621800923ada6556d1839cb7c04e5da6000edd61a7e61f612d456",
+      "02186078bac7c5285f9a896f37b9b175de966e330349c10ea1b3f9e7eb76703f"
+    ],
+    "audit": {
+      "shop_id": "afuri-ebisu",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "shiosoba-senmonten-kuwabara": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "714effc0061f999d80d43dc2dade95c976f99f59e56045c6545ed1bd47717313",
+      "6901a976ca21bd2fcf8122b0a0edb6acd7d1f83635844a8cf920630439328f89",
+      "fde52d442f6ed3c9ff85cafd591b443bd4e09a5eb7f7dac8ef60cc4b1ba9b19f"
+    ],
+    "audit": {
+      "shop_id": "shiosoba-senmonten-kuwabara",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "jikaseimen-ito-akabane": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "8e2d5c0c6896c74831a6721eac60252114bd6e086efd925ab36ba5c0a38306f8",
+      "59c072daf3f3e5c39e5130f85747a06c86ea5fdacfb473cf19434954ff6fa2ea",
+      "36485fc70fcc22e400df4367f81d4cd062fd37b86330be2faaeaca535b171f83"
+    ],
+    "audit": {
+      "shop_id": "jikaseimen-ito-akabane",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "eifukucho-taishoken": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "5ecefb67c0018f07fba3194e925122ee3223c064e81aa418b7a576f929d36ba7",
+      "0ae46ef21469394a4f24ec3ef7549832008d20ca871595cfd9fcbf7f6175fdc2",
+      "b2e4f6a224b70e3284eefa60f2d32038fe59755e9190bfdd335af631192220b4",
+      "a5fc47d10c78b9160ce6fe7b3ce641a2ba91a0c011e37453714094f653797120"
+    ],
+    "audit": {
+      "shop_id": "eifukucho-taishoken",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "chukasoba-benten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "e2d2e2d540d7d83db882061d9b3ca392a3a5906777a378cc546a5974d29befeb",
+      "af3594af09f4ee4767bff1b93b682d92a0494bc3c4ea878ae9d00588973007f5",
+      "e6b5cbe5bbc9925276475dea84dd3e227d34785e067dc4a8dca047ce168331ce",
+      "92a131549d6d5b93901a4a5a3501822a13f4d0100aec4fa10288ec1105c65ba6"
+    ],
+    "audit": {
+      "shop_id": "chukasoba-benten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-horiuchi-shinjuku-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "ee1739f83c8de2c5f19b6154212b765333a1e59c83ef9f9b51af8830d8924947",
+      "92ae53840de40d4c4a2af9501fb986cb762df18b33dae8b72abbe57c047b0c67",
+      "305f690fc7470ca5f800c4f41b714bb2781885875dcb06bbbd60e70cb12ba750",
+      "f3d6a02f9d7da62cdbb196e6b3e4107a4aaf9362e35e841fb0813e980f464093"
+    ],
+    "audit": {
+      "shop_id": "ramen-horiuchi-shinjuku-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-manrai": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "e778a9b8b3d7fa6b15d67b85188c0ddf30944b6890b55373ce6495157546cbb1",
+      "bedcc75918c4182f710740ca724b725e51f2a724668b59cbed6b69a6fbca8b5a",
+      "b61a2f6d131387b8139cf91297b7fe4610781550c3079a60953f91b08d0170ec",
+      "ab1484b9f4e62db5d3f1e631381984b798897693cf68525668113e7c11986b6c"
+    ],
+    "audit": {
+      "shop_id": "ramen-manrai",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "chukasoba-mutahiro-1st-shop": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "edb9729ec3d486995cf58859380707e31db5b98296a203153cfb22f0e585fd83",
+      "5933fe56b3544bbaf5a7329c662dac015d3a69128e50a6821819ef7153768200",
+      "754c8e25be193d308bce3dad08cd2620e06740123359c764671379099e4a54cc"
+    ],
+    "audit": {
+      "shop_id": "chukasoba-mutahiro-1st-shop",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-hosenka": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "63ad8601b8a99ee778c8bd2a2b23fe538f46ec8b36692de0d1b7e89525695fef",
+      "b4d9cafc15d089ec72447fb36e169b35d78f32f926f382f19605443715295719",
+      "c0387a0262f9d34351125ee5bcd7e5be0e090e22140fa77984baa93747042dd7",
+      "4f8bd6f02154ea0df78d73a353cb4049f0e4b1287135f5d9d500e369e1b65d19"
+    ],
+    "audit": {
+      "shop_id": "ramen-hosenka",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-kisso": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "cea1cc64c558e3eefeb6efd16fa37af15eea0c2a5b1d47b8e5e4e6be276488c5",
+      "e2f5b16ace35b5a073b4e979e9e0279b10f95939ea309225e50c46c476ecd9d6",
+      "e18800528feba8132ab4754a5767471794aba5309477b114bfb48ace49df69f5",
+      "44fe4ca08be2c948bd2c86ecd91c486f629736ff0d939319028be36c803da282"
+    ],
+    "audit": {
+      "shop_id": "menya-kisso",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "niboshi-tsukemen-miyamoto": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "667ca9e804c144388666575d1483ada6097f0101d2f3b836036df8ef1edcde71",
+      "07c32786b5d45f73e02b8eaa9b1213231311d42bbb5bfc8fe7d5b15e172e849b",
+      "135e83949bf3d98c7381dd0e59c9cad98435435220dee454788934c8fbbddbf7",
+      "f543660afdb7e33ba534f2b52ad4e99ac2a71df260cd7d336162e31512d64712"
+    ],
+    "audit": {
+      "shop_id": "niboshi-tsukemen-miyamoto",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "shinasoba-tanaka": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "4c2791ef94519136f19abd9d58d268e26390154ea67f70862029026f09863142",
+      "e492912e4f900632308fdd932e4bcf3dc098b1a16e7b8b0ed3b980ff2e205b9f"
+    ],
+    "audit": {
+      "shop_id": "shinasoba-tanaka",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "tanaka-soba-ten-akihabara": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S4",
+    "capture_ids": [
+      "8d40324710e22ffe98f1bba6bfd9576294bc9d5506ca9d872ac85d6789073259",
+      "43f98a1533c7d5974061dc7cded20986ce4e94357e1d1adb539a95bab6eeb175",
+      "3021b0fcce11a87845bb75317938b0fa4900e7108f1df9d9d7101e1232deed86",
+      "763550e1ba1cb3a0c898619f224b0cb8487a74df9b2dd2dac4559f8b234a6ecb"
+    ],
+    "audit": {
+      "shop_id": "tanaka-soba-ten-akihabara",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ecchan-ramen": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "cda07a7fa24032c8f1cae133aa1ff0df2edc86cd9f1dfdf1fb85cefbb30f2459",
+      "8f0e9562bc9f9c51b1538d6a6f5b22401f798fe2a233e44f6ee4c911ccdded6e",
+      "dc4a951798218fd8261e5e214429ed8b4c46552551ae0412dff2a8460703eaf8",
+      "b29537e3710c35899f39bf71d236b934e4f635c52ece0ded6d4cac38b32ec4db"
+    ],
+    "audit": {
+      "shop_id": "ecchan-ramen",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "chiechan-ramen": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "07525e9fd0f6ed9113e0e8ed86e28b9488a79bbd9d8ee11dfbb6b197cdd07257",
+      "6e33dc1fcdaa769ac56042ab4a8a32325915ce66436ae84f9eaea102718d3cfc",
+      "56c4cc591f3a3e84eb96929eb6833792843ace3bb2fc867a41c1f00dfbab5f7f",
+      "8a30dba88dc0dd9aa2d2381b63f49d426607d466eca9d1ff4bc03f9e6b6f3ad1"
+    ],
+    "audit": {
+      "shop_id": "chiechan-ramen",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "nagichan-ramen-kabukicho": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "f77e6e31874ba61c0d95c2775e73339a8134d32f08be654bd6c8de1fbfabdffa",
+      "5e69f038cd655ff09c11ff0e7f3e333bf141da554612c4579966aaedd10cb779",
+      "6407cb99e154b2e38a245ef5c4b7a63c3e60b6faf37ccfcb5ae8e313068017bf"
+    ],
+    "audit": {
+      "shop_id": "nagichan-ramen-kabukicho",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "setagaya-komazawa-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "c138827b4f1b6d789c9cc1b5e582661a27743c2152e3a3f8fd8625dacded12b7",
+      "81889c44f0fad1697138d312fcf088b511f5a171f4d7f1a2796263b2948fee83",
+      "8b5803fd809097332360aec8d9937f3f126614726325141a253432d9ed03818e"
+    ],
+    "audit": {
+      "shop_id": "setagaya-komazawa-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "hirugao-komazawa-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "425a0f4d2f1e9db7689f314de524b287e72e8198015a305856ec3cd86a8d06c0",
+      "95102adf333ff7a83984b74a169d12eb8012fb6ce25cb8e047589b4e567e1657",
+      "8aaae12308432c2e195579a864496c2f592bd61ce0c6897f4bf886329c3fe71d"
+    ],
+    "audit": {
+      "shop_id": "hirugao-komazawa-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "chukasoba-izuru": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "46435dccb7aa0a483847408b2b71a1615dd24036b792266de71feac69f919d53",
+      "fa660d88306ea94af96b7cdb5c964d7f6237221db41f7fc3c5b6a437bea55e95",
+      "d971eff065feaee04366a7ef2dc720529d5965c6315ce4c525d3a9e739f7313d"
+    ],
+    "audit": {
+      "shop_id": "chukasoba-izuru",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "kanda-katsumoto": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "95f5968534ded925b1aece5c4e3df545091e6648e3b43935d633f8898614a244",
+      "b79a97fa9fb6c0c08954aaaebaa9f59743f5ece2fadfe4c8c5430219bb3a02ad",
+      "e6734dc549b7906d5ea000c6450eca78a2d9ded9d3b595fa6bb5662f42fd5ce7"
+    ],
+    "audit": {
+      "shop_id": "kanda-katsumoto",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "niboshi-iwashi-ramen-en": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "c4557e24e36e8302ef6dcb43cd69341d248a93dfea9709da8db4adee99f9a261",
+      "0c660a1a807ce808a69eb4ea3e7a87cba32cdd6c7a309cccf13e82d80bd0a682",
+      "4c21c94e887f17f71e70bf1f751b5a36602c623ac81c9c1620f895e470eae5d1"
+    ],
+    "audit": {
+      "shop_id": "niboshi-iwashi-ramen-en",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "minmin-ramen-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "986521eeb00c98331b69e876ab40fcacaef47c34e0f35c2f65e910aafbf6608c",
+      "6ca04c9dfd375853cc6f2e4062221d3c2b5ca54484ea7e8fb05364ea02045677",
+      "c941806839182531d05d190937d4b333db40116cd580d128d9ac1dc8977606f1"
+    ],
+    "audit": {
+      "shop_id": "minmin-ramen-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "goemon": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S5",
+    "capture_ids": [
+      "6ca04c9dfd375853cc6f2e4062221d3c2b5ca54484ea7e8fb05364ea02045677",
+      "c84c08d2f95ef65eac6dda71e27e3a1858f3c8302583244d707f4faa82c0371d",
+      "854a506204d95d3406910c338d7f99895b87280c6f7f4420ce1a950823c1b0fc"
+    ],
+    "audit": {
+      "shop_id": "goemon",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ichiban-ichiban": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "f9301997e3d447087988eefd49faa974853225b6b1dd832c02b2c80e028964c0",
+      "814939c91730b0099433145167050a0e69f931d8abeb9ae4ed8a6268012ec1d2",
+      "78354a0582ad8e672123a56e9bb9e661fc93f76f41e0d9ffcb096a26df4597f6"
+    ],
+    "audit": {
+      "shop_id": "ichiban-ichiban",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "machida-jiruba-shio-ramen-shinka-machida-ekimae": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "18e6c9c3726c1e029d2558540fc3a86f3683009702aaa07ba898c487e11c398c",
+      "987d9c2289e3399053a1fec3e010aa3a1f85c903517ce3f3d152524127b030ba",
+      "acd1d5c42d824f69851a6868ece9185f049343c1117e2bee9d4f2c00753b27f7",
+      "548db6534f460d01220c873314e95ba8be91e06808d73d0ee0a15bb86e7721b9"
+    ],
+    "audit": {
+      "shop_id": "machida-jiruba-shio-ramen-shinka-machida-ekimae",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-itto": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "f5e093c561f9ed0eac4f2176e81693ec70433bfc73d907c1ee2b527323b3da3f",
+      "57cd7bc3c4a5b8900fc88ee3d44778d7af6a3873be3c061837ab59d94dc26ef0",
+      "87b02b82b4566ff027677b2a8653dad2f99ebe5efbc2887a93c484d29c60b467"
+    ],
+    "audit": {
+      "shop_id": "menya-itto",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "tsukemen-michi": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "341fd82a864466f12d9720ec58da3641ee9c5ffe8f2edb0ddf3dc4e9061575de",
+      "26bb3abf50fcaa4864324677c5b68130fc8946b216fd14e0cdf389506ca14360",
+      "703ad38bd793b9f025089e2b11c896bbac71f4443dbe59e9d7e98e3ba86d6e97"
+    ],
+    "audit": {
+      "shop_id": "tsukemen-michi",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "fuunji-shinjuku-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "016207ffd7b71786ee7a96570998de8bb7b64ea7de43f96ac735f8afb96df541",
+      "feb093b7803292865392aea19817a87cbcce69ee9e043e5b635fcd8cd70c2890",
+      "2504589b29eb629e098e2cfbd6bdda092273ab5304aa2f07e9cffae57094ca11",
+      "c540a2de6bceecdb80f4685cc6bd55c537700e726a0601c73d4f1461d4ffe146"
+    ],
+    "audit": {
+      "shop_id": "fuunji-shinjuku-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "rokurinsha-tokyo-ramen-street": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "f1a60f081dcb7b3a99084a7f2913db54c9b92cad7d52033008ff7d1627a75d26",
+      "13761fb0d10acba3f37f498a0cee8540cb6621017f16595e0873dacfbbf0aac6",
+      "90498d8c35004b7608b3b40776ae1ed60da01a0abc892804ced4751f96d2d8f8"
+    ],
+    "audit": {
+      "shop_id": "rokurinsha-tokyo-ramen-street",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "higashi-ikebukuro-taishoken-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "eafdd63a7dfaaca1e3a00a848217fdce15e5a0f88a1cea5de3aea507f94038bf",
+      "f5d624b5d35ca2df4f533f807b4b1feb0ad02f3c43c32feb290d079c48b23d76",
+      "1ddd4c99be55dbb7893c2b356221fe7dc79f39e46236b0aec1a33e8b38199d96",
+      "cbfc41b67347f80d440ee068c8a1d93a6d8c4b95b10da6bea5bd46bdd48da9af"
+    ],
+    "audit": {
+      "shop_id": "higashi-ikebukuro-taishoken-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "tsukemen-ya-yasubee-shibuya": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "55ecb1615bc2cdb5bbffeec560cccbdde37e451fe7d63bcb153cef0968217662",
+      "82c805f049cc9e74d351432e448fe0aed00b506ae38f64bf868e7a5f0e3cfe5c",
+      "f34f2d26d3b9f62be8eac6179d822cc28261d0d5394ed5f4851566706fd9694f"
+    ],
+    "audit": {
+      "shop_id": "tsukemen-ya-yasubee-shibuya",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "mentoku-nidaime-tsujita-iidabashi": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "279cf3ebaf9774420364b869f439cd1a6dd478bd6bc4af6c13b6849b766f8164",
+      "7eade36dab7f7fba0277dff274240430168cbbfb6e18b14dff2efd24215ab1ea",
+      "83de6e2ea1f925b863b468d300958211324727796c6d53ef1687dcede4b5790b"
+    ],
+    "audit": {
+      "shop_id": "mentoku-nidaime-tsujita-iidabashi",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "tsukemen-enji-kichijoji-sohonten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "958643baf8e3d80ec3d6ff025c9238e47e6c097d116c8c60f4dea76c1ead38ea",
+      "40fcc957fe19ae23e3269eebf2e2d7338bc728e0be75f3fa6a2c85e374508c30",
+      "0018a920f46dee9f042260c23e2ade1ea37dc344199f934edeab7af7a8cd08c9",
+      "b30b38ec0ffaefa9da24b91173688b2aaf53404602105842074711284b9c9c05"
+    ],
+    "audit": {
+      "shop_id": "tsukemen-enji-kichijoji-sohonten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "jikasei-chukasoba-toshioka": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "28e44dc3ad8ce8b9c0a82f56acd56c416f88332aec1e8ec7e543b911d01b7f48",
+      "5a9c3d374aeaddfb43c83ca0341ce311637d4facaaa77ffe262896f0a8eab287",
+      "492dd1e9d956b349852e77fa1575df85258ed1637ba4696049c2271f305f537b",
+      "3d8a9daf6ac9a7b22bb8c44057cf597b741fb590f39b866c22381f013a4b7882"
+    ],
+    "audit": {
+      "shop_id": "jikasei-chukasoba-toshioka",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-musashi-takatora": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "5315bd6020eb3034b49a48e68e8b60cf2685f8ec0684ce784d4234841a1c34b5",
+      "110236dc37d75e9baade9e0a3a48bf82aaa590e1760b8579aee053a9a6f4752e"
+    ],
+    "audit": {
+      "shop_id": "menya-musashi-takatora",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-musashi-niten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S4",
+    "capture_ids": [
+      "ac446b6a1743a3906ccf86d87e8a7e5a145ab943d6b7062f7382a2b961d82dd8",
+      "81f7199997cfb5a83ba9b91f99e453a4c6606ccf4777dd103993a707470dae4a",
+      "c47547455dcf59cf76e0804acad2ec9107fa23464d7326454542b5de050c93d2",
+      "d2c859f80efb71c32ac6429f7c1a06e2191b5951e2665691b39154b6040b22c3"
+    ],
+    "audit": {
+      "shop_id": "menya-musashi-niten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ginza-oborozuki": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "12af85b35b62994522987a6874503cf72d6e0b88db78d41cce6e74ea89e52cbd",
+      "6a16768ad210c1be5204c988df57adce599dff1d4a7ef6f37242dd4f9431daa0",
+      "2c4a1c15bb70e6caef86ce2a43141b9cc18c056ad2cd7623847c9fab99f22f07"
+    ],
+    "audit": {
+      "shop_id": "ginza-oborozuki",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "chukasoba-tsukemen-gyoku-tokyo-station": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "763ee09dee606bb0330f4d23b5a3e3702157ee29a5500ac8accf651ac04a0cb5",
+      "66b4aa3b7e120d1b061676658495a50be0767392d4675cd813adaf0a266c5b69",
+      "1a8de3d6e7c9278fcb2570cc2cf830db4cc3a4a9b6ca35fe34769d7e899a0a02"
+    ],
+    "audit": {
+      "shop_id": "chukasoba-tsukemen-gyoku-tokyo-station",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menkoidokoro-isoji": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "ef28a40982f97234b0227c97ce391c30dd1d6d649d2b680cf69d9be3aee28a3b",
+      "9cef51e8180ca2d4b5e295217801779832e2534e337332f1b8e722569321c5a5"
+    ],
+    "audit": {
+      "shop_id": "menkoidokoro-isoji",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-suzuharu": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "e9cf096acc1c9bde9401dc3045704b19ba730aa6c43e337262b288559f794246",
+      "d9c2fe85c250da09a82f9061122210525772698dac74e00b2c0d16aa7577487c",
+      "212b2d7a6db50ce2f1d31f8a197dd3e33e33c7a70f62a90d1f84338028ea1cf3",
+      "9328cd8651d1d95cf4cef0477db4652dfc873d74427ec32f8b6a37d9c3aaa115"
+    ],
+    "audit": {
+      "shop_id": "menya-suzuharu",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "tsukemen-kazu-takenotsuka-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S4",
+    "capture_ids": [
+      "f713dc1c748c880eedbf6abc6508a3fb900f684a1814298947c12d2e97e55f45",
+      "5c857e133f07eadd6f81cb0fc8ccd763979a24e7e7c3ef200e562cc95ae36782",
+      "8e5c71e7eb2cf2fd91dcdbdb2d5c6ff9375a78cc96c4331c2a7904e410f34016"
+    ],
+    "audit": {
+      "shop_id": "tsukemen-kazu-takenotsuka-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "mendokoro-inosho-shakujiikoen-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "100f807d3837df477cc4b18c8b6d2f463f12f4ec601952ad1d0d3237be73dd7d",
+      "70ab72a76fad684d5e093fcd4d5908864857dc9432fb47b156a71c179fb7478b",
+      "580bc8e14074530e4e74671d09d88ad1aff5e4084433099eb0154d1b0c223a94",
+      "140d26d8033987c861710a2d9e9846c9934a5083857be3436377a2f2461194c5"
+    ],
+    "audit": {
+      "shop_id": "mendokoro-inosho-shakujiikoen-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "tsukemen-gonokami-seisakusho": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "de9858d3a913a81b969541063f6ffe2704e966d3852b4a02f418ec469142a84f",
+      "61c6ac63d40f40227393ef816aca6cdac5eb4df1bf5520737b4ca321d9b621c9",
+      "1e7ee89ac9392cdfdd7790c8b9b76c714b76fb429c482d611023cbda053f43d0"
+    ],
+    "audit": {
+      "shop_id": "tsukemen-gonokami-seisakusho",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "sharin-osaki": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "7d358b0dc587163775aa850040129c4d5cd3e913d8d717feaacfe164ef620e20",
+      "3196ca10ed7e8290cadfd3e0b010e014efa9d4f2ab171fe9611d6f05b7e9724e"
+    ],
+    "audit": {
+      "shop_id": "sharin-osaki",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-musashi-kosho": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "dacb289f6e9fba27eeb514aee49a0837e8eda0b0feb24a5b8603260b0f7221a1",
+      "6ffffd24d17f45fc61811aaca9f8987ef23bb7011dbdfc7bada8b4db2a4cd370",
+      "56ccf2395d898c65b214080188d794fe2ce1a3f2dd9857f76bf13da803f0c9c1"
+    ],
+    "audit": {
+      "shop_id": "menya-musashi-kosho",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-shono": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "4cfd89153c6a0715a4efee3e4fac63a79b7304ba3a47e7ef55c01f34ac1ecdfb",
+      "0f4bc6653300f353b16694c90dd400876413c3aac2bc2e21840e3853ca7b269b",
+      "d3d72765315db5dd428b380f271c614e584f7c07dfa291fabde23e85fa96b554"
+    ],
+    "audit": {
+      "shop_id": "menya-shono",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "watanabe": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "a43bcf8f90c80ef8ec03351f3e68c4d9265494a948ea9f819276372a359faa92",
+      "e0b1a0be882bece4f3a3d8da13ba8466209df00c09b2621b2b87c51179dc56d2",
+      "5e8721f8415c35313d7edf30744d62a62db072a065185783338259a73f144fa9"
+    ],
+    "audit": {
+      "shop_id": "watanabe",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "mita-seimenjo-mita-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "1c9d6533aac665da397e1b5e5b6eaf6b4e695110410413fb8f780c94753ce755",
+      "d2be50df3109013b4e8ee4ecd8ae31aabf306c0dbb593911b87699904ae50348",
+      "299620f7eb2fd0c5972b5dcbda3910d3453d34c14704d3027bce3591eae19ba0"
+    ],
+    "audit": {
+      "shop_id": "mita-seimenjo-mita-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-mugiwemon": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "f73eb332c190b74b0488d5b21955db4dc4103572164f67ee0bb2607128d8783a",
+      "d41c096cc891c144b836daaa0e89a24f0819335123eaa5e6a697dce8da4f7e18",
+      "b69f6838c8e407301be82b7e4bcff79e0fa1cdb6361789f7e89ae12955278f2e"
+    ],
+    "audit": {
+      "shop_id": "menya-mugiwemon",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "closed"
+  },
+  "karashibi-miso-ramen-kikanbo-kanda-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "08a2288b38fdffead7bb7c4c41f4077c87d406a60be1835fce3f7edc66ad7c41",
+      "bfd1e9116ae0e53e406ba92e8b730086f131c8e4898a4a18732785e988f598a0",
+      "3ae8777ff15b70eb94f41bfaeddbd55f2ff89461f8d9f7e3707beed745983044"
+    ],
+    "audit": {
+      "shop_id": "karashibi-miso-ramen-kikanbo-kanda-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "misokko-fukku": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S4",
+    "capture_ids": [
+      "6061b1f02f124bed7b94694b7815630b6c63220dc25f667e1c62301ea2c0005b",
+      "636e7c8c803ff897c2ba7b380494efb17b0c2897597db184b9d5ab03d458a41e",
+      "5ee0cb038b187bba643b806ba26edf5e3b77c8bb17ed399140f70519dd6e683d"
+    ],
+    "audit": {
+      "shop_id": "misokko-fukku",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "mouko-tanmen-nakamoto-kami-itabashi-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "98b02cfe92cdda2a328b66e81f7a58fd9f125a7156a2bc4abe832b0adf4312c8",
+      "e69f81da2236f8af2b389aeb32e0a0b277151db4a4e2cb4082d3510aa134ac9d"
+    ],
+    "audit": {
+      "shop_id": "mouko-tanmen-nakamoto-kami-itabashi-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "mouko-tanmen-nakamoto-shinjuku": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "145749ff9aa2c94231f6622ba77826b53dd0a3e330007db310c7353a5c66e2a1",
+      "81f945af1ea4f0b0b72b5a92a5254ed671181eaffc3258a1f6f276abcd76a32b",
+      "9371fc6a1ef26f61beb364e6db306f1ef4e2e94fd1322098af76214cf34a44d0"
+    ],
+    "audit": {
+      "shop_id": "mouko-tanmen-nakamoto-shinjuku",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "mendokoro-hanada-ikebukuro": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "b201fd33d6cc84f2d4656193108e23870379899944a14a263e950350e0f6d832",
+      "3eb1d52272d1d4b1bad01ac482abfc5c3ab058298e84bf43d84ec10bde94d315",
+      "2520a8807350313a8bcab35d691fc5ab6ae203972e7cdd4ce3b70132144d610f"
+    ],
+    "audit": {
+      "shop_id": "mendokoro-hanada-ikebukuro",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "sapporo-miso-ramen-asahi-chonaikai": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "43295652e083ee06cf80eb6f89f265b004aacc9cfa0ce71c1270503bfe99de12",
+      "0fcdee7bd78cd96ab2273508d7018281084bdb9466f8686885ed6dad9c0fa421",
+      "039f12a576c6f94a994034273671fb8a944d8ceb652dfd048dfde2500ac5ab4f",
+      "27aee33d231af2ca81cdb43a75732e8a0c27a2a3ffd50679613440c31f9b6a24"
+    ],
+    "audit": {
+      "shop_id": "sapporo-miso-ramen-asahi-chonaikai",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "hokkaido-ramen-himuro-ueno": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "79421e45ff3ef9ca8009f8a7f66bdd14490dd426494682a76ba483c61eb8a209",
+      "cc9ad4ba7fc6a716240a1a21676d39d799cda724d7e0dc238fe79b75cda08cc3",
+      "3fb9bcd107a82090c0d3196b35c9b0e2f506a438fa250e8eaada2082af6cd22f"
+    ],
+    "audit": {
+      "shop_id": "hokkaido-ramen-himuro-ueno",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "miso-ramen-manbaken-shinjuku-south-exit": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "fb89b9f7dece171c4cedfd8130f10386da978f0b2318f19714f791d8d39b5b74",
+      "9bbc3fd2c476db8a60d34d60481fd6b2b960e8225a201f2e6fc74e066a3f9e6c",
+      "d9837f533c9e5cfe7305c2c632ad71462cd67a980c3ece13eb3c0593abddd421"
+    ],
+    "audit": {
+      "shop_id": "miso-ramen-manbaken-shinjuku-south-exit",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "misoya-hachiro-shoten-shinjuku": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "7997eb149b2c32a20d2a3fd08c0cbc51b7b18a546aab7ec3acb445fe21338868",
+      "0d0bd396104350ecf46ec6c72e65984a9fb1ee49f599166eca2d643bbfd5bfba"
+    ],
+    "audit": {
+      "shop_id": "misoya-hachiro-shoten-shinjuku",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "sichuan-tantanmen-aun-yushima-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "2bd3a31475235c4c49ad279f42c17d636285c70def7dd0195203a8700575c1ba",
+      "d551ee9c834cb1a652084a14c4e50d85c15b8ba145f409a96394c4dc0eab6c55",
+      "e134b349dd2b53ca6507da1360f20cd1dfbb76481e3d0a4152c6d3602952f328"
+    ],
+    "audit": {
+      "shop_id": "sichuan-tantanmen-aun-yushima-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "yunlinbo-akihabara": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "e1300de947c430e44ac41180a217b4efd32c11a6199bb876caa20bf2badecf19",
+      "9b321773f1c994899b37a7f777ca5a9f1c86f2e30d5a47bbfd1c019ee396cb33",
+      "0ec0f67587bd1cb2bd09bb83b5f90267a9744c3016babfc2476f3fec0e5e3354"
+    ],
+    "audit": {
+      "shop_id": "yunlinbo-akihabara",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "shinamen-hashigo-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "cd31c239e341b0828c26e2a2cdb4fde3d365d13d3ff4970f55fae5a394748060",
+      "f8263b56a754e8af7d4ce3c0ef7d1e6a32490d301ce558649104692bdf7c2efc",
+      "263625ee3e1cee459750b4c0a5e8a4cc9f677fa250b321de75b85c4434a5249b"
+    ],
+    "audit": {
+      "shop_id": "shinamen-hashigo-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "tantanmen-hozuki": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "3239d01c7cff3e2244d3f773f75cc6bf30af46efadedbaa30d9a31cb1084fb12",
+      "98354deb76828f6bbfdfa0c7783e890fab2247b0cfed912c67054e52610a799f",
+      "406342cbc83f940d4e1a336ad570a2556dbb01dfe34e4604646afd7ab0adca11"
+    ],
+    "audit": {
+      "shop_id": "tantanmen-hozuki",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "seito-shoso-tantanmen-tsujita": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "e42ac3799b10f01a4284eece3313615914092e2cf51049a70fa7f0f64c8cf0d2",
+      "7a7fbcd6fccd51e66473ee394284797fc8cd4e117f9f6527bd0c9b2099128cb4",
+      "9552d061825c31ab595ea91eaa49c666b259d3907950adcdd879882099b67227"
+    ],
+    "audit": {
+      "shop_id": "seito-shoso-tantanmen-tsujita",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "soryu-togyokudo-roppongi": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "ce6c876b71d0ef39e9ba3a455f1f07fbdf43b2a3eccf5219665d3836fc4e1160",
+      "a4c14235f8f5f16a07197cd443139ed96f030bbe029b7d87abc232a2a7bbae32",
+      "49fb1ece42259d0473223797f5d9116a7b70aa11adfebe4aed532986ff0ee9f4"
+    ],
+    "audit": {
+      "shop_id": "soryu-togyokudo-roppongi",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "kingken-tokyo": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "52b767e6f7a2e1926e9929689c8bfb939b3145c468bd67fd0a6bd3396e447e96",
+      "9ec14893db845055469f218c45e9219153abb132df6d8690b4466804e7c29f3f",
+      "8ee437e00ad5aa059708e75675ab799793e1e5def834a77532a6d17cd4b19e79",
+      "409bcda57a1425bdba10dbef6736147a05c922aa4e960c7484da52c28b582815"
+    ],
+    "audit": {
+      "shop_id": "kingken-tokyo",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "chugoku-ramen-yoshu-shonin-meguro-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "d31d1f1efc902a1f1db5795bf717067ba4dc6933b753eda89ff24558a1488367",
+      "15f133d3a2bec02aaafca15c05c8e568af6212e93c20714ddac10d38fb3fddec"
+    ],
+    "audit": {
+      "shop_id": "chugoku-ramen-yoshu-shonin-meguro-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "t-s-tantan-tokyo-station-keiyo-street": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "56c12e6dc5ca3f79fea1583e8f362f18606211d38e9ac051057a60209886ef4f",
+      "46de5e5ba308c418dadc0ad10eb89960aecf445d7bc0d78f13f391741c44c6d5"
+    ],
+    "audit": {
+      "shop_id": "t-s-tantan-tokyo-station-keiyo-street",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "t-s-tantan-ikebukuro": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "7acbbb435b87e2800f160e1bf1072c408553b81083717594adc9f6119566a806",
+      "cabd2e226a2809c128c07d98f14d60de864ea13363e32ea50646ea66d730d9df",
+      "96ddfa42c023b5d12590702f2ead5c312d7807fac9b845f35c27a97ced3d6e12",
+      "97a1d24c014a1dabb487231c36b67ec7ed2974d3b4a19dfee416e7072e8f7f6d"
+    ],
+    "audit": {
+      "shop_id": "t-s-tantan-ikebukuro",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "t-s-tantan-ecute-ueno": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "b738b242e4315a15aa12b3d74dde7f0a2464392f837f3a7ac7bd57cfd9a9e74e",
+      "5dc30ff60818590133e953d2dd5e1610930354f08a6f8a6bee215dcfb83c8185",
+      "aa2c946588825ecfbc3082c16a21ab2628fe8413203912c1b578bab753d44c00"
+    ],
+    "audit": {
+      "shop_id": "t-s-tantan-ecute-ueno",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "t-s-restaurant": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "498abb308f9608e7dab4044e785a35c0ebed854cb9a9d26090bedeb76749d516",
+      "1b145aae1c4ad229c022b8c5faa83bb10f1e16d81c3056e6daeb634b09882896",
+      "015ecafa8bcf48e9e82bdd5a252569c96f6a296aa726ed4b0790bd8d5f8e66d1"
+    ],
+    "audit": {
+      "shop_id": "t-s-restaurant",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "vegan-bistro-jangara": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "112b571615cb3ef4fcd3f8a6a89e4d46961f6e0a92b18c191afd543fc57db5a3",
+      "ec3454f3b9ec784f7c4e167a5d5f02e1c045d7284c0b6416ea571f15a964fd0d",
+      "ebf25aa6f3aee25747ac6e163747b016ba9eb9aee1f191690015f3687c4ef7c3",
+      "dfff3ee4931489aeb50767ebcfe5628dc79f7b7626a2e36443db1c9ba3203f19"
+    ],
+    "audit": {
+      "shop_id": "vegan-bistro-jangara",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "vegan-ramen-uzu-tokyo": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "9a69f1c843fef12625a0833d1d8c9fcef4888dee76a44980935f0d67f01e40f1",
+      "8adf25bdedb2e6c9086da36a9e6ebf3a5e29e98d75b1aec64900e03da436419d",
+      "66036b2dd41cb7bca71008af4410cae9c45ed0bda410a873de66f7a3bb346002",
+      "187c984b70e0b7edd00a13237e4f0c87e8fe8f842e5c50c78eecff0104d9b31f"
+    ],
+    "audit": {
+      "shop_id": "vegan-ramen-uzu-tokyo",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "soranoiro-nippon": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "7195ddd9f18f07f4659d9ed71601a2306a77d8ef9bc13cd15f430c3f0b916f21",
+      "dece4803dbc5e185781d89d39f56949b80c8a63ef0da033e34363cf679b145b7",
+      "36d37f450a7afff5c3aec53c2b4c0c8ed38c3d6947a04d513855ed6744678dfd",
+      "81c1bdc8a7d74b5f458f1db177c684add8786c49950986dede1a06c9c1280461"
+    ],
+    "audit": {
+      "shop_id": "soranoiro-nippon",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "shinjuku-gyoen-ramen-ouka": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "920a292029e50f86271a8f42f02c6d8d70d29bf98536f6b4e7b93baba01a1c2e",
+      "9f179a4f1c9ab6fcecb4f4ed57031e5ea50b8a0d1e70fb35776643a41ced05f1",
+      "c72f6f41023f410f257e03ed4dd70a2f886909ce89b6a3b828b9afbe9bcab2b6"
+    ],
+    "audit": {
+      "shop_id": "shinjuku-gyoen-ramen-ouka",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-jiro-mita-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "d14a6b3a5784c6da91bdfed72ba1bbe5a7f7dcb2b8cfcbe56cbb178c3018b9a5",
+      "e14e74bcb2273d35f2902f70938d9b6fc734b6dab26be04974cbc942f8a17d7f",
+      "a6c50fcecc456c1e3263d755aca126235fac20074a490b763225f8685a6ea1b3",
+      "457e97072449979e63ccb278e2bd5e89bd7b1cebcaf77150db2fb933d8271449"
+    ],
+    "audit": {
+      "shop_id": "ramen-jiro-mita-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-jiro-meguro": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S4",
+    "capture_ids": [
+      "13c0fefe2420794028670e61ef42fad6eb58a57da2292e435a60c28d3f9d2dde",
+      "382772b5b5e453e1f75bfcbf2786129f9aca1a333cfbcc258d62eb11f572c2bd",
+      "d1711ca8eade94c6f85cf522a94d1ef28cb856f50c814f5875e681dd5992b7ec",
+      "b954d6cde5a5af67b76d458e40caddc1cced3ec9d652e553a0ce5c7fa96e6a3f"
+    ],
+    "audit": {
+      "shop_id": "ramen-jiro-meguro",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-jiro-kanda-jimbocho": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "8f5aac7912c5796b4aabafbfb05fc83f989c52db9bd4ec27f254ca3cb132962b",
+      "260e70d8ff19b430455388ca71c701100c84b2c6e66d6ed265c6229173d4ccb5",
+      "bc962f80bac18d08fc9ec83de2fa41b92b2d30a9dd51eea4fe74aef1c54f1ca7",
+      "1343fbe70b0c76ccc3f0acf8596afb0b3d400ae83ad6346cdffd7aee851880b3"
+    ],
+    "audit": {
+      "shop_id": "ramen-jiro-kanda-jimbocho",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-jiro-hibarigaoka-ekimae": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "e198148adefb47fc8c2e591b6e699422509389271f313245ac2e3770f4cfd8f7",
+      "4b01c987692cec4c28acf250aeacd473ceabe6f4fbc64ebc844da8c6998e837a",
+      "ee023e02c439d6a77811970d10cdc6c45eda30030e112088ebe389b547537c68"
+    ],
+    "audit": {
+      "shop_id": "ramen-jiro-hibarigaoka-ekimae",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-jiro-kabukicho": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "84e1f000d4ada5258a9e0f47bc524ac83e422494fd4cd15098a918addd17314c",
+      "9f54277e36248c9165172bcb9d58f9986666f76f17aa2315742bb9212b14c2c8",
+      "64d76aae4b2dd9381a503e7b45cb546f127f0447d0a6dd7c7afb3de91edb6ee3",
+      "3175e3c826b3fbbc107ed35c7c19d69d5e427baf070b1e4281109cb29e5280e3"
+    ],
+    "audit": {
+      "shop_id": "ramen-jiro-kabukicho",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-jiro-shinjuku-otakibashi-dori": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "64d76aae4b2dd9381a503e7b45cb546f127f0447d0a6dd7c7afb3de91edb6ee3",
+      "c57d03a75e7a690674f66015cb736948efbc1ea612ee6089ca190b51b29ca279",
+      "a98d10ebfec4e0965c4a56923ca867e698f7a8b1b3b5f9105f0afadb89ef2474",
+      "772dec898cb998b3be5d4a84849c21364efe17f03bed1040f4b3144c0551d740"
+    ],
+    "audit": {
+      "shop_id": "ramen-jiro-shinjuku-otakibashi-dori",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-jiro-ikebukuro-higashiguchi": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "5a3be403c708a12c156d23353f862bcc7e2ab0f14ac6f3f5461984271634c349",
+      "8daf3022f01904ae490013b8f81565d1d27ed42ae76ab44e0e0337b4f79eae3e",
+      "139f6886efc76506531c972b5924bdb0618f2d0e78101daf0cc1189e22be954d"
+    ],
+    "audit": {
+      "shop_id": "ramen-jiro-ikebukuro-higashiguchi",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-jiro-kameido": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "738c15e688a0ea2a5afdb668bdf43e5eb5ace3085bb2460fa3b758d1ae0f7f3e",
+      "72ba22a4e31a62fc494ce7efddc4d364b6e1a309da8fcb688f8df9b1ba55afd9"
+    ],
+    "audit": {
+      "shop_id": "ramen-jiro-kameido",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-jiro-ogikubo": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "0e1a2115094dafde4c59155a79961cba03305a5613e0d89006cd3f8039b1a005",
+      "a50ceabc1046536a33447f0706fa7952bbe4c2614780b605fdcd4f117de276da",
+      "5ffece3ba5e5b96b951a72de52e66b1eb762deed38dc6dd3c9ba7eeef122e8b2",
+      "4bc08044e8ec14104f9b4e91e4b466e71232f797b951ec6d1ce19f290a5fed58"
+    ],
+    "audit": {
+      "shop_id": "ramen-jiro-ogikubo",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-jiro-shinagawa": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "d6455df36c643055908bb8d64a5d4cb15becfd01cc48dfe29a3bb6774b6daca9",
+      "42d176a1ace170918f8d5c9b2a2cc2c5e1287aa8b28e226a88ebb6b209ac2772",
+      "1d4a54e096ebb0e51f11a4d588f2effc530ced92c693b6622cbbfffb589a2203",
+      "288854885e0b576a0fd1c5f3e855e212a1e8966af1fddbb8601adacd00956612"
+    ],
+    "audit": {
+      "shop_id": "ramen-jiro-shinagawa",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-jiro-sakuradai-ekimae": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "d088099495cc8d0b9a91e1e00012ecade17dc29cad393604b315a6207db0899a",
+      "8ea9c86449cda68f5484e69f12cb0fb911f8fec256818550caa6ba66173727f5",
+      "a2828da4c0075d0db7f585ae386b4b76cb0140f2295082b680ebd55606b2e22a"
+    ],
+    "audit": {
+      "shop_id": "ramen-jiro-sakuradai-ekimae",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-jiro-nishidai-ekimae": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "495817281e1e729d1f84cccfa773ef28bb5d87b05e73d9686b7f064d59ecc24c",
+      "81320dcddaae013e9aaabd9bce1dcbb58b9b5d96ed458c7fd6423c659642f610",
+      "b8bd74e6bf787f0f6daf4478ebe27d8f2556a6a342a61a1b228d5206600daeb1",
+      "042f4a63dd4ee03d654162a1b0e55e3914448d0e4c2ca01631f70dd84d47c181"
+    ],
+    "audit": {
+      "shop_id": "ramen-jiro-nishidai-ekimae",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-jiro-sengawa": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "71ec74534510caa1c0b82b68a9af306874164064bc6e3ac466b175198dc25374",
+      "cb18ed321f847a8aa4ab522d1ec3f474a2488654375da77d9adca625d3b97f2e",
+      "b38138b4c9f914f822f7b42472f4c5d480386c8e0776a052f9d6016130d49eb4"
+    ],
+    "audit": {
+      "shop_id": "ramen-jiro-sengawa",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-jiro-koiwa": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "daebdd71c3b89a78bc597436eddd9dcf62fa9610639ab1593a6806e2a4644253",
+      "1157401e822b3c6e74c733afecbe3461a0e1ee8abda5df41d56bd1f7430ae00b",
+      "e5414a85b7db6e81c1dd788209d453e1fc80fa2a0160bda00855230c6973ea46"
+    ],
+    "audit": {
+      "shop_id": "ramen-jiro-koiwa",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-jiro-hachioji-yaenkaido-2": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "14c3e317b1dce68c0752086e34040bc0a12f0e68b5492814de1b4a8b09aea834",
+      "fb08edfde93daed017e5aaa11bb14fd1e37fc1e613f1ecb8870f0d797e593451",
+      "6c1a3b4be51fb1888f03f3c932699eb972cf67fcd8acec128b39369c84eee535",
+      "8ea9c86449cda68f5484e69f12cb0fb911f8fec256818550caa6ba66173727f5"
+    ],
+    "audit": {
+      "shop_id": "ramen-jiro-hachioji-yaenkaido-2",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-jiro-tachikawa": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "1b2151140bbd6ef9604609ea7af93fd8064553ad4f2e986f3c690a1a18a9be95",
+      "a55b32c7c24a5d2176a45626213bf346e0c522f8121789e5bfe19e83fa804e15",
+      "eaa586bc33259f8abd4688c17bb5ff1a53c644360e5ab4e5e57e596dda70f4bc",
+      "6b70beb5bcf4072b98521e0937eb406c2d32b96138a254a3c4ef6a6d2246d386"
+    ],
+    "audit": {
+      "shop_id": "ramen-jiro-tachikawa",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-jiro-fuchu": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "92a84d8abc1efa1c2c58ff9e32112d51dd13323de7ae8c11a9a3546c5e1a9154",
+      "288140acf9eaf9b7d6a244fefbfd395841b280f8c44def70e4ef7795a81930c2",
+      "616a1ee549c104d3498ac63c14cafc450e2512cc7ab96d13029875425c7ea4cc"
+    ],
+    "audit": {
+      "shop_id": "ramen-jiro-fuchu",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-jiro-senju-ohashi-ekimae": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "ddff1dab41c8c560cbac18c02576633d6ffe00891cf2f362997da4eaa97c0783",
+      "b2a9cb44d4cebbdf2ce3ab8525c940af3b0fc756ed5d43420075b6ea6fa47732",
+      "b10504b6d36a742e1870f6067d67d1a65719e0a479b591e42c9d948db83ba56e"
+    ],
+    "audit": {
+      "shop_id": "ramen-jiro-senju-ohashi-ekimae",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "senrigan": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "b854e2efed7377996fb57f00545fa424a2f292b4e9fb0b663a0ce6a329498a35",
+      "fce3f116cae7272e469177a6088f75377811364fd4acbfae923562475ed7f2ed",
+      "97cb059d7450935abcd648f6a31c1e4ca58412ad3d0536cdd2dafe7732f759bb"
+    ],
+    "audit": {
+      "shop_id": "senrigan",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-fujimaru-kamiya-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "8fb06d9afc23facd1c63788d2b68dce15053d6d05fe6ba13454f0d20b767a446",
+      "e584212e13ce3b3c540fcb6de20b75fffde9327467777ad6689e5d310e83c672",
+      "c4f70be81a6715f5dd671268cd717623ac5ff9d5d9341f45404f6092270ae20f",
+      "b70f6b9fff9de9aa7ae2acdad8233082da61ca1d42a8ac25dd911553a4ea7427"
+    ],
+    "audit": {
+      "shop_id": "ramen-fujimaru-kamiya-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-riku-kamimachi-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "5a1fdc04d61eee97a98c70eb670e77f0c92ed0d31b3faffbc72c8c8e618318ef",
+      "8881258db50f59a39ba03b54cdc2922ffe1cbcbe8777394fb907766934a74a3a",
+      "fad61a5ffba78806ae77c236c12df290df0218ffa469da30030b0088fc36490d"
+    ],
+    "audit": {
+      "shop_id": "ramen-riku-kamimachi-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-butayama-shibuya": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "43a4aeacf9cee74668e0f025ab69959e2e8cf98b4e33585d1f80bc15733812ac",
+      "8fb4cb18d9158a054abf10db7350a81d44e2a035a7bd2a3300a8eb850bd3a9cc",
+      "d5d8325da2c7bb7e20f1d59045f6362aa3c512e760c223f96b0d0fbfa7830677"
+    ],
+    "audit": {
+      "shop_id": "ramen-butayama-shibuya",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-hasumi-shinmachi-1-chome": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "84d0259d27106dd355d63d4da7aff56286aa212d56f6fe00a4c3660242dec521",
+      "baef62fca881bd7897f271820b7316028abd0c74abb774f3b486441a74337b51",
+      "8fd299afd0800c85c52242bf8cfd82040f269dc8ec3c143e8d28c014ea7975d7",
+      "981382fa191d48687929cb3d55d11d378a9f8a7bcdd3a8bfd539b95bc5d5f0bb"
+    ],
+    "audit": {
+      "shop_id": "ramen-hasumi-shinmachi-1-chome",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "kaminari-tokyo-honmaru": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "3fdd06ec138369dddc78430f46ccc4430a4f525daebcc2604e28134259c02cc7",
+      "1a7c499eabacb3c344e4f3b5d74a01d6b1aa46fa0ad6beaa6ce92a6f7dd32502",
+      "bef1c5fa81442b6a7821a8ec6733fb0008959a301d4c92ee8fb33a497de0932d"
+    ],
+    "audit": {
+      "shop_id": "kaminari-tokyo-honmaru",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-dai-horikiri": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "09a73852007801a2380dc20fcc12716c7d4f8b6c3ed4ae50f8a8fb69d33f7193",
+      "77ec6064e60d3d54151d14a24dd81d136458bdddafbe23a3bdff0549410dfb3c",
+      "ae9d155891ee8b145878388d0de1e39d0c2bfc865bf1f1a8dff1fb24b97c21bd",
+      "aa8659f2968fd664868432bb9f882b51a32c832896da49e3610ea3b312cf7e32",
+      "09dcc38b6e334617791d3068862d8c8ca24958d3d918ebed9a53317eba44970d"
+    ],
+    "audit": {
+      "shop_id": "ramen-dai-horikiri",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-musashiya-nakano-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "123de95675a20e0ff3fc95543c0efb92fbcb7fba4945c8316239b3094ff66ee9",
+      "44eb12871bf1c8d622715030ed968f348635d3c4195a2161e1e6a9f80315adb5",
+      "1e05b8ef6bd1dd9225312ce808aa81519a2da02681ee340a40e29d145dfd42ad"
+    ],
+    "audit": {
+      "shop_id": "yokohama-iekei-ramen-musashiya-nakano-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-musashiya-shin-nakano-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "123de95675a20e0ff3fc95543c0efb92fbcb7fba4945c8316239b3094ff66ee9",
+      "dcd8784fdf0dbea11749de5683d132e6155a6b14e0a058a8052553915e4b4e9f",
+      "44eb12871bf1c8d622715030ed968f348635d3c4195a2161e1e6a9f80315adb5",
+      "1e05b8ef6bd1dd9225312ce808aa81519a2da02681ee340a40e29d145dfd42ad"
+    ],
+    "audit": {
+      "shop_id": "yokohama-iekei-ramen-musashiya-shin-nakano-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-budoka-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "c93439985d7dfbeecc2ad9d620d8d711b6ec9c9657b8d6f5040840f2a38e7c60",
+      "fbab01c9cbfc4e79c31916ec03b1624e17df9b38ac71abb9f78dc11f000517aa"
+    ],
+    "audit": {
+      "shop_id": "yokohama-iekei-ramen-budoka-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "nidaime-budoka": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "73b3c521bb7afaf6d6003ffafa67d01bfef9c5ac0609c4e56472cdc7cd9765f1",
+      "ea88c820d1dc4066332e19b3f11e4dbe22336b007711ae54fe861df64ef26f31",
+      "db652d9569be6c279ac82e34635e993a7dc57f95151d541ebd04bd161e192bc7",
+      "d88ee70ae0656d40fe199350fd60ab69c5076e8741f3709b7271ef73313fa162"
+    ],
+    "audit": {
+      "shop_id": "nidaime-budoka",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "iekei-ramen-katsuraya": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S5",
+    "capture_ids": [
+      "96ee3423eb4fee99adb9e2785554a96627ea3974a8db221d19e7dc0e691f39fc",
+      "7218b2af97d9a41411aee737d9c2e50999a9b81e487092d738fdba36b94e9369",
+      "189603161e8be552baa9bc1e18ed96cb1eea9e38489ff03ab5f4f89710cd6904"
+    ],
+    "audit": {
+      "shop_id": "iekei-ramen-katsuraya",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "closed"
+  },
+  "yokohama-ramen-samurai-shibuya": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "9c23f949e0f24ab37ecb9d9d0a4bc4b0af971f6ae38d381e0022a52501b5de07",
+      "faa2dc2bfe416aac4c6c503b2868677c201d238896cbad77d6dab5bca4664b02",
+      "c689fcda521a57d5f9d3ac27e6905c099a35ef9d1860cecd09949235d810e0db",
+      "ea858ac4ed26ddceef076c4614dd0077d8623061561e2b24ef3d945356dc1f17"
+    ],
+    "audit": {
+      "shop_id": "yokohama-ramen-samurai-shibuya",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-machidaya-shinjuku-south-exit": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "004db01570380382731b832fa7e66c997e577e3160fb98b6b088f90255e580f9",
+      "6ddbf04572c26606fd9c783f39c2ddd46643cc27df76d9a38cfea333047aac69",
+      "3e5c96c72e05550da0b1b5eabee8f0f9f67cf71621f3689151d5f0763a5b46cf",
+      "b60209d135783fa1b306263a717de381e14c3043c66856603a2301365752b89c"
+    ],
+    "audit": {
+      "shop_id": "yokohama-iekei-ramen-machidaya-shinjuku-south-exit",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-taniseya": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "3828d4f06cd44faed3aaadb575d9b2aadb53ad8532f48e851d51d28ede2fc155",
+      "87a2943a11224b845aa177701ea78e2359c6f7f31ae4068216c0445b2e29b1c5",
+      "05f73c0215fc8e2fe7f60745a16ceaa0f8838b519245af8ddfcde0dbdcf774f0"
+    ],
+    "audit": {
+      "shop_id": "yokohama-iekei-ramen-taniseya",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "odoya-chokkei-iekei-tokyo": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "042d2dc6ba51446df2b4cfbf7932500ee52eeb2496d2329512997a98c82988d7",
+      "b141f2909fdc0c63fe8d8306a34567d40330a5e4d561138c7113ee70eed63eed",
+      "c3ca6d790688b7efa880e5f2233b36ea8c8c48a650fd7bb3960a902b5274568b",
+      "b8a6057079ccfa1cd47a147400a370b6238c13e153478605ee02f198b50913f7"
+    ],
+    "audit": {
+      "shop_id": "odoya-chokkei-iekei-tokyo",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-kidoya": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S4",
+    "capture_ids": [
+      "bc865f449da7a4ea9c0adfe2806a8c83da7f643ca92a3e622d9f14d4fbadb7fd",
+      "2bba0a1849433e9a0db39f013e02a243af55d214331784d25a2389fccf88a51b",
+      "96ad3294347370ca9e10f69d78527c070258c5ac96f31c31131f175d53b27bae",
+      "2eb66f3fab14afe57b8a3d0e9028c3a43fccc6c98fcf1554fe82202a73fa6c54"
+    ],
+    "audit": {
+      "shop_id": "yokohama-iekei-ramen-kidoya",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-hiki": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "98416202877be38221b627ebaaeda924488b366853989cbf7ebbfc66e664997a",
+      "212ec5689bc914d2e1d21cca28fc6943081058b2ea39ef6ed321b98fc3a0001e",
+      "f124465317dbc593d99f0c98da8e6c22aded005c8bd1845b0b097a7c61093c49"
+    ],
+    "audit": {
+      "shop_id": "ramen-hiki",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-rasta-yoyogi": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "598a54dc936df0b55a95c09a99f7ae2d6b7111fbd0b60d3dc79db99bf75a2275",
+      "95c10fd6b109bdc2bd61fa86ef61b0cfe7f0832ae41f462e8d4ab62f0b439d5d",
+      "b19ab1285bb728711ce5c1c5d4e8bbdfcc0fcf978dff51952f973249a381f11d",
+      "197d6548f2acd22c35abfc043ccfe9ffed600d95e4dc056e228ec902a0951020"
+    ],
+    "audit": {
+      "shop_id": "yokohama-iekei-ramen-rasta-yoyogi",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-kizunaya-ikebukuro": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "f0c078fc9b3ec02b83ad79652cd72f909077bf9659872c0abb1ea81c77948cd5",
+      "ea17e640a9d97a1b0b6f3ee8ee11a3a62ac3c180d964497841765917a4546bf6",
+      "7152fd634305165d5654861aeac3d631393bb52e96cdfd6f5a910d6639ed231e"
+    ],
+    "audit": {
+      "shop_id": "yokohama-iekei-ramen-kizunaya-ikebukuro",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-kichijoji-musashiya": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "f20fc2b392ecbc78bba341c1541b7a7e582cb62c887771a54fc6f07e5c17c1d0",
+      "f2bc2c3fdb3c581a37101423c534dacac9b29edbad9f1589182b2c20c35b5be8"
+    ],
+    "audit": {
+      "shop_id": "yokohama-iekei-ramen-kichijoji-musashiya",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-dokutsuya": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "7dba9ebeb4313ff1ebe316a607470107521aa1995a500c05790044bd392ba3f0",
+      "f81f9607d3305fea243e5de3333780613baa93f3fab59cf4b3c92bb7f3b6e7a0",
+      "19e745943ae62db66f70c8fd36c6138e24e3b1b0311f647956169367aff1183b"
+    ],
+    "audit": {
+      "shop_id": "yokohama-iekei-ramen-dokutsuya",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-makotoya": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "ac4cfec450a64c38de8772e8801d142801ec39a6c5dac6041e459e70364f0538",
+      "36e05959f4e83732a48f7fb79940031cafc56d86e121ac4ea184f26e33b898bf",
+      "3c67a85280847330edc015ad6fcc5107b290cc0659feb7d0419418f28f9dc507"
+    ],
+    "audit": {
+      "shop_id": "yokohama-iekei-ramen-makotoya",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-miuraya": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "94cd24273c849b4ee7741aa129a4fc7da33bc1ce0820cf651cb160cfa77cd6fc",
+      "5cffb92fc6ca14e2ba1d2689131a700a83cf096e0162efe57d2baa5ce5fb1290",
+      "68d9367ab4fc90dd08e8b8227d95cb3234374d849918f1aca441d8b4ca0c7eb3",
+      "3d26178dc098e86f3fb3cd1c42616957471ad4b2a9f6c49cb2866eb7a71c5812"
+    ],
+    "audit": {
+      "shop_id": "yokohama-iekei-ramen-miuraya",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-daikiya": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "e94cbef9102443b707c6f92cafea6d4047f583693cba0517f82028e93623b909",
+      "5c446fe32be60adfa6f40f769b297067c19000fe8b9cfbe4e7552f1c39e3db99",
+      "d76108108225f30cdc61e398f692d938dbf2d3655ab6f7a10404a00349836f2a",
+      "38683ea90353b04baedd1d8f9bb62a54c588dd4be5f36f204d03e3d95a0c1f56"
+    ],
+    "audit": {
+      "shop_id": "yokohama-iekei-ramen-daikiya",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-toraibu-sohonten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "989a936c799cbcd23d91e91da1cc7e8bbfb802c1d0be9c8b4b0792bc0bb9cdaa",
+      "940915b3ce9ffd59f2bade56719ae11897c498d7647f2dd9bf172365f59fe88a",
+      "e469f3809ac0e0644e64236f257946261950108e7c864f126b133ef9edc852c2"
+    ],
+    "audit": {
+      "shop_id": "yokohama-iekei-ramen-toraibu-sohonten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "iekei-ramen-seiya-harajuku": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "36c78a3be112f1d8a02b77cc97acd3407f54c09642c155a3d347a781445559a0",
+      "c18c074b4dac5952081a5e1ea2ef1260bd21a8a5a951800217848da653633180",
+      "354f11aada94e356a4ff2cfc12cfa4d75e4d4276e6cf9fabed94512088226ab8"
+    ],
+    "audit": {
+      "shop_id": "iekei-ramen-seiya-harajuku",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-gochome-house": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "1c869e45ce6e737500bb2d1e4f0d3a0ed3ff0c85dcb18fd21fa78de9d3104a3b",
+      "f5fec6b85c049ce999cc14bf342d4f88d5c7dca2180f3a392ea08892fe89a0bb",
+      "18af83230e486f99a57ea5d6604d8e141349f71f3c02f5c78998bbd88aa0b1f2",
+      "9d1e48eadff76f1a97ae37d6106cd5c3a54ef6d0f5b35fbf2c522ced68cef26c"
+    ],
+    "audit": {
+      "shop_id": "yokohama-iekei-ramen-gochome-house",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-bushoya": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S4",
+    "capture_ids": [
+      "4d067c64cd31297fc34c70a968c0846781fcc78bb9f5e3ee9bb76d6fa5bb52c0",
+      "73363f042f95df628ec3163dbcfa8b7742073d464a08374c8fe1d3081b302173"
+    ],
+    "audit": {
+      "shop_id": "yokohama-iekei-ramen-bushoya",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "kanda-ramen-waizu": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S4",
+    "capture_ids": [
+      "ae9f0002d20ff942dd325716e2b41f641c81ab6029c225bf6b2eed6507b69a38",
+      "1a4e21113bcdb6a04686b7c828c34553a43c14f5a43e1bf27023c65efd19ae0c",
+      "8067f9f1c6cecb350bd31b251c57eec62171ceaf5c00d974ff8e170fa5bd9eb0",
+      "761be1d484dd5b26c85ed2f495229b4c0597ddb275d00d1e96cae8d85c19b301"
+    ],
+    "audit": {
+      "shop_id": "kanda-ramen-waizu",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-taisei": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "ae786fc88ed4a4f78e40b7829611a2e681e1805f516ad8fabb54e7dece3d931b",
+      "d1dbf7c1d518de75fb518702a665bcb02edc83b3cbe7bd8b1ba608acbdbbbe44",
+      "9b36a3f3a811533dc7d50e2132c0daeb3deb6d6f1dacce5956e89a3d0ba7bacb"
+    ],
+    "audit": {
+      "shop_id": "menya-taisei",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "hakata-nagahama-ramen-tanaka-shoten-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "a98ddea82baa0bede2fe07a5dc910f511683f5bf31c95253963d2cdc920eb322",
+      "700f6a2b3017daa92edd025f2cd7ce6409aaf35acf2a9de39b2a8dc9aec67c0b",
+      "d18ecd9fca7e763922df960de28877fa583dee40969150b94aa6197e3c4c7dfb"
+    ],
+    "audit": {
+      "shop_id": "hakata-nagahama-ramen-tanaka-shoten-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "kyushu-jangara-akihabara-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "ef80064dbf21e495600599301a1b674d219631b9ee32054e61e24886a70f3738",
+      "daa2247386abfad701fa14af72009c72411b0c0ccc37529ce58d0ee207c5da46",
+      "c5489617c3ab20d019143711ba784cc7e979becdf24b57ab01c5a87b84b57e42",
+      "830867696e17fc61c8929d4c4cd467da26c6b8f5394b629a6b653c1bae279379"
+    ],
+    "audit": {
+      "shop_id": "kyushu-jangara-akihabara-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "kyushu-jangara-harajuku": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "126ba3c64c7538711528aea5ada895707c6ad7a2ce1482e9c260fd30f172523c",
+      "683eef1a0f9baadaf4bab92651863d68dfdab35a24a3a3e5f6ec30bb04589a2a",
+      "120bfff11c5ca34f0c6f4b2db9f8e2bae131848e9acc2ec8d043821d6cc93695"
+    ],
+    "audit": {
+      "shop_id": "kyushu-jangara-harajuku",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ippudo-ebisu": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "71da6e79acb06f65d1552cb04dcf4b4daa42fd753014aa1249ec97bd07b2acad",
+      "ee4aea2e45dc39be2f6ae13d7ba5931d59dddb30f67f2c2cfc3ffedb92a90626",
+      "a1cf6a429cda9be3ca55c613e9870a13790f9c3e529fb55a044ed10e9b054afc",
+      "cb5f612cc3e47963edeb7f0f08e86ff818cffc7c2ac3ddc5d6a301ea726f1a1f"
+    ],
+    "audit": {
+      "shop_id": "ippudo-ebisu",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ichiran-shibuya": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "c394e0c2ec9226656642fe3cb56d723de00ed57a9883c09286281147a5ec1f65",
+      "c2c8e461bbbe855b72154ffab5a8f05d399b444edf2d79b38bdfea7053bd3777",
+      "1ea9615e057d26d1625f36bc2b2df86c2eeeded099cedebd09887326452aae23"
+    ],
+    "audit": {
+      "shop_id": "ichiran-shibuya",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "muteppo-tokyo-nakano": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "db273dc18f4e097401db2efd5f24f1959fbdd9cb3424b6ba21185cfeb9585310",
+      "8cf30958008d7c2ac70fb9505b4cec58dcab6c1b63675c98c014e6d62248ebca",
+      "bf84d839842f65332807af1a6b2349e3661075ad6cbbf8af194dc3e7ff1689ca"
+    ],
+    "audit": {
+      "shop_id": "muteppo-tokyo-nakano",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "closed"
+  },
+  "keika-ramen-shinjuku-suehiro": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "48ce9fd9bae16b81cbee2f10bff1a32e87a855edba115f5cf48ca58f9835b9a9",
+      "c83de38ac19865f777ea96ab1a70977698ad97e2e92ecf038022dfbbbf1311db",
+      "24eb224b62fe286594b0ca1dd8453ff67d79fa1d56a67c7345fff46b908e8516"
+    ],
+    "audit": {
+      "shop_id": "keika-ramen-shinjuku-suehiro",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "hakata-ramen-shibaraku-nihonbashi": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "3e55988c2d57f9569e3c5ed85707612d7497ab8b4a5e8593d248f488d49c4b29",
+      "0dd90ebbdfa6b0839dca4a8b0020344f5c576a79209dc05ac79a5d77af61a881",
+      "0095ba5a0e16c59776b5067312aa3c6191f16a8cf5bdca6d9aedb432a9606f20"
+    ],
+    "audit": {
+      "shop_id": "hakata-ramen-shibaraku-nihonbashi",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "closed"
+  },
+  "hakata-tenjin-shinjuku-east-exit": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "56c88eb29eaad4cee590eb85ed89385b473991f3052cea22a690190e575385e8",
+      "949fef34f9fa4fbf2c0fc79c71d3eee540b2c54e45284e695ec6acb6da176bfc",
+      "5d9d1dcbab8d950e65f071b18101ebfec00d0cd9763b1dc6bc6ca27383509350"
+    ],
+    "audit": {
+      "shop_id": "hakata-tenjin-shinjuku-east-exit",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "hakata-furyu-akihabara-sohonten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "c6b950861f5c56d03ae5117aef06e492450e598193d8558713add168f8a77379",
+      "d6449caf1bf0650efe128c0b8f522cef9ac86cd9aef11c57823844eb73c2be2c",
+      "a18405dd4da694bdd4843aacf7769b4e324fc7b0f8a804175f33f2ad73417956",
+      "8852113b692bee3666d5b04ea31b67181a8d01d5d7d3263816b8b59ba48dd191"
+    ],
+    "audit": {
+      "shop_id": "hakata-furyu-akihabara-sohonten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "hakata-ramen-debuchan-takadanobaba-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "c3e34ca4d9c823ee7ef37b7af60a85e160b79ab86f5b597d8691b44dc4fb34cb",
+      "9bfea9eb5f42867952746562d6aa522043fbc1017a74dee42bf5146341bb2402",
+      "15059634fa7dedf9addee3764cf88648b814b6f3224f5fa2bcbcf9549e4a3b0a",
+      "c8f4981ed5beaee71ce70d9f12c6ede2fc54c84dd6dd44b4635b2c6ca9474101"
+    ],
+    "audit": {
+      "shop_id": "hakata-ramen-debuchan-takadanobaba-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "hakata-ramen-barikote-higashi-koenji-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "05d28d3986674b695a94ee58488a95cf9a8d72746078ab17007bff281a399e64",
+      "3b8231b8f46c2d5aa15e38e3ccd9742bd7cbd4925152cf6687a96806433ca9eb",
+      "41f0f7e6c10f32a7a5a59be0f29dc38b74fff7d93ed8b6bfdfd940482b2a26d9"
+    ],
+    "audit": {
+      "shop_id": "hakata-ramen-barikote-higashi-koenji-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "hakata-nagahama-ramen-botan-otsuka-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "8f493470a6fc6904d7dffc829c123b8cab92c42031349affc31b4db240a6773f",
+      "9e671c1982b6b3c08d738e66662834e52bbc1cc82f087c68e5ad3635d5e29306",
+      "767e22f7bd02f9937cbdba972801020980ebc9d1ad1b718216dddf22ec5194a3",
+      "22eb3690b3a29de6a7e2bac81fb39092059ee0b63b147ba05bc9d14a1d89e354"
+    ],
+    "audit": {
+      "shop_id": "hakata-nagahama-ramen-botan-otsuka-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "closed"
+  },
+  "kumamoto-ramen-higomonz-nishi-ogikubo": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "a757d822998aa62df9e9f6e4bee6024993096fb9f322eff1ddb719911b2140f1",
+      "0dab55ec9aef525490a20502232e62bd839338d882a9beae9c5f5e4dc4cef22f",
+      "b49a932afc455edb90bfb21aecd1319bb1d09ad69e8aa316d714dce152157268",
+      "68c07c2f2986a743953e33cfa8e8780e1a7bb3e51baf9bdc426b8337cdf44a4c"
+    ],
+    "audit": {
+      "shop_id": "kumamoto-ramen-higomonz-nishi-ogikubo",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "mensho-taketora-roppongi": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "9de4104f1cb4d764af8cd222030d0274b55200537d46b4f4e2301809fc9a1059",
+      "e9a0151b744a48eca47c1d1bf21f8f6d8d9ad5671eb4383ba8c4db72bd4c538e",
+      "c94278427eb521fa91a44a01b3aba5c36584e30d13458f728dddd5a5b99ca386",
+      "4b5180042e0188bfec178819f806db584f00010c2484278dbcad7c79c828c701"
+    ],
+    "audit": {
+      "shop_id": "mensho-taketora-roppongi",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "hope-ken-sendagaya-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "c4139bd48a9e7844b59f0b8ba981f957de447687cfca4c52d5f2af711cd160b4",
+      "90fa64142fd5ac25b2204520f908ab220830cae14cf6b1728016b59e23a087c5"
+    ],
+    "audit": {
+      "shop_id": "hope-ken-sendagaya-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-benkei-asakusa-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "655f233fec6126ed765f7004457577dab48c4f01b9d4b7ae94ecdeef8102497b",
+      "7209da4f59b2310702a8fc36a5f44e57859455da7e6e4f03d1b0ead743a76a2c",
+      "411169c0d728fb9edbe2c6ffbe9744ce4183c77d52411d13b7f02f8f546fdcb8"
+    ],
+    "audit": {
+      "shop_id": "ramen-benkei-asakusa-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "kotteri-ramen-naritake-ikebukuro": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S4",
+    "capture_ids": [
+      "ea860cc68b12f53f76a568f402bc6594ff6ad7d555dfed2d6254257b73a95340",
+      "3d2e311aded7ed4fc556299759e637892fba00e5b4e3162d67d4d29ef4b649d7",
+      "1744e21f6643f6ec3948a6e826bf0c41da78829618a2deb3dde6c6bdeeede778",
+      "accced595e8952bb2a5ee18baa18802fd279b5d36bb417176dcfe287a3605ef8"
+    ],
+    "audit": {
+      "shop_id": "kotteri-ramen-naritake-ikebukuro",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "kannana-tosakko-ramen": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "132e37f1fa6c16968c46189a91c1210de53a69e9379c4b930a7d507899faa980",
+      "c7748f53e484bea4da616c05f20aeb6e936e6e8d60e37b60445bad3958dc82af",
+      "6e9da83f836b6f3a1175bfcfba6c98b140d6223b8108ec93eb337fa5aa1b7c22",
+      "2780353a81fd30f41266cc0c4a5aff11703de0eb8d416a21dbe0a983a5e3491a"
+    ],
+    "audit": {
+      "shop_id": "kannana-tosakko-ramen",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "nogata-hope-nogata-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "ce81df9e7f64a089408c4edd78799e6e5766a5f4ba0dbea6ee14522f6a81a146",
+      "e70354b4beaf539f4fe9abe2acbf8190504f9e25d120433e72e172d43cc37f41",
+      "8339015e0ac98f00be7b236735ca776b3d5756fe64a6f7a93aa59a8472db5747"
+    ],
+    "audit": {
+      "shop_id": "nogata-hope-nogata-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "hakata-ramen-kokumaro-futako-tamagawa": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "4423684d6fef95dbf104eacbf3ad48fe28f87038108db86d2c93c192766b145a",
+      "685b582039054daf31d8fa90651e32aaaa3d41fe2a29d8197689aecf9607d418"
+    ],
+    "audit": {
+      "shop_id": "hakata-ramen-kokumaro-futako-tamagawa",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "hakata-ramen-yoshimaru-shinagawa-konan": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "5cf19086999059a63c172d585bea02eb243304a18df1f73adc43be35566c7bef",
+      "c881365c9084df1d4042ad8708466a2eaa5e2f78f66cd05e043f7b7cc3cc4556",
+      "a7a03251973608dde7ccf4058c85503db482f2cbc3245cd01228bf22ec9d85d1"
+    ],
+    "audit": {
+      "shop_id": "hakata-ramen-yoshimaru-shinagawa-konan",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "tsukumo-ramen-ebisu-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "6065ea82255f576ec9c41ef3a044fbd14e863335175148efb62456c01b12e361",
+      "39d275e2c59f20847b2aeba92a1129e4f37a8c17ab867cc2e0ecdfdad99a714c",
+      "1cac43b8b377b91a03198c2fc216018910518597c35f1b98778268ba95628e9c"
+    ],
+    "audit": {
+      "shop_id": "tsukumo-ramen-ebisu-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "tokyo-tonkotsu-ramen-bankara-ikebukuro-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "76c857f2ac629b836a4398c7ee781f9ddfc29419a586e2e13f13ef8bfc3f9645",
+      "504fef8d3c016b9f7ee8b5b09bb964df3df499c89330638993f5c99bf947ba05"
+    ],
+    "audit": {
+      "shop_id": "tokyo-tonkotsu-ramen-bankara-ikebukuro-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "mensoken-kurenai-fuchu-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "5adf10bf722de8ef09e11b4c927a62a6af634883897785afcfd472f72ca4f0a6",
+      "7fd5e72540b7178c220a1561f6ad7301f8025855ee47704e239a2e6498573d96",
+      "572a7032a5122846a6ab1bb4525e3c65dc2473c642d2f3211bea78205da08025"
+    ],
+    "audit": {
+      "shop_id": "mensoken-kurenai-fuchu-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "chinchintei": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "1edf2d16994f354f92e51755b47fbeb0b6a8344db0b54b805efcbbdfa4ce357c",
+      "1b6aa80319aff83488e412c6ce7c006e28c534a3efbab3810caedcd7ca0df052",
+      "ca570b9b67ab05703fe263692881c81236e819d6b048588d191b78561a266fdf"
+    ],
+    "audit": {
+      "shop_id": "chinchintei",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "abura-soba-bubuka-kichijoji-north-exit": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "6a00fd2d78a8153dfb2d394075abca772f6d8ee6611686cd1f934905688158d5",
+      "ef18be38f869a5e1751cbce490bce33d2f9083e091bd985dae7498dadbe019c0",
+      "75245fb266770d15722ad41f1e92b1d8513586ef3f33c9aa505b37eebb5faa3c"
+    ],
+    "audit": {
+      "shop_id": "abura-soba-bubuka-kichijoji-north-exit",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "tokyo-aburagumi-sohonten-ginza": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "300ea5524badd0c897a177d0edfe16452e0cc6432d8693b91395c98d13117b0c",
+      "7d6babcff32815a1f169f9d167b5369dad1cd097ad47f1f68f7a17f9f3b88a6b",
+      "22d59bbe966078fc863714308cb8f356b7b8348391d4e4655dd052d0b1960034"
+    ],
+    "audit": {
+      "shop_id": "tokyo-aburagumi-sohonten-ginza",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "abura-soba-kasugatei-ikebukuro-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "7b594facb18ebb0d3121fe6369ae79c3655d015518f65cdb4c1f6bae69d14a7d",
+      "a76557bec2dace778fd62133583a8a1427b4acb79a4888c5877d2ec5f5771dd2"
+    ],
+    "audit": {
+      "shop_id": "abura-soba-kasugatei-ikebukuro-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-hanabi-shinjuku": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "fff5da273bdd21755349392d72a6096a5fc900c4c939d4657328400680c6c503",
+      "75b05f4288d4d74f6c88697147865047342cae948b927838dd44ab628cdc0e18",
+      "d23e8bca99f748d5c7921c7078898150b69d735c1046b9916d20a9fb37fca29c"
+    ],
+    "audit": {
+      "shop_id": "menya-hanabi-shinjuku",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "closed"
+  },
+  "menya-kokoro-ookayama-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "751c84dc6225ec9620eb07261d154dd9fbae69cf6687f50d9cdb91ed8928f592",
+      "3bca60daf5f3f585bba8383d318e0a0ac54bdcc68ecea1719d2f88362f49048f",
+      "35bd5ca7e4dc809213bf88a07fca367309b068502c750957e29270bf3856adab",
+      "d557bb9690115f23b8f6a5a5984b25cf90ac9031eda65407d687cdc8a4e5e8c0"
+    ],
+    "audit": {
+      "shop_id": "menya-kokoro-ookayama-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "gyukotsu-ramen-matador-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "3de72d3789f93f4a6468660f84068e09ecc39aa6e44e3cdddc3cbb6004c679a9",
+      "a6f4d50fb2f1d6312c6f0fd9df0ca0c73cf22c3e0ec0a3ce93c7e805b759c634",
+      "65be44cb4dff967d3cac505555e9657d047efc39430d1d2257343a73063fa694"
+    ],
+    "audit": {
+      "shop_id": "gyukotsu-ramen-matador-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "closed"
+  },
+  "taiyo-no-tomato-men-kinshicho-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "2b372cf9ce3959b517dd9668077b5ba54f3c77f36244351b194300489e4bbd42",
+      "11c20c9ef20fc06ca588b7aa6fe8dd29268f254f0174b73d031d0ac7c87404d5",
+      "a00fe4078a23a4503ab9680a2cb696c61baa83a13be7f38c3fe7279acced6928"
+    ],
+    "audit": {
+      "shop_id": "taiyo-no-tomato-men-kinshicho-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ginza-kagari-otemachi": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "f50c7f27b4b14bdc47b21450dd9d8c04b4c0a1f1151676859d8b00ae1cd80a6b",
+      "2c1ad39872f805078c51069b19c52cd78c4f02e2a80b1246f483e0cd5d35e4c9",
+      "4fd36a9581e7afd71aa77ae2828e15affce086b5bd1c54cebe88842a69b65bfb"
+    ],
+    "audit": {
+      "shop_id": "ginza-kagari-otemachi",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "tori-paitan-men-kageyama-takadanobaba": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "e9df90e3e93f31045899fb052dc4e1adc694fee50aa06cd859e4ab26b220abe4",
+      "90bbc7d3f428272ae6f862d0a546ae9b4fbeff95efb117d34a360d9adf16cbfd"
+    ],
+    "audit": {
+      "shop_id": "tori-paitan-men-kageyama-takadanobaba",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "noko-tori-soba-menya-takeichi-shinbashi-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "598b6839dbfc8dea99601493d7c03acbbd5a886369648c6f923ac138d66af9ea",
+      "79e4874b139e3172481dfb6081dba6b26bed13d85328f50b1d55424bd359cf9a",
+      "3f671bf7c072c88380bacfa8d455f9a5bb94cd1ca78f1ef83ebf27f7f5c1e3fd"
+    ],
+    "audit": {
+      "shop_id": "noko-tori-soba-menya-takeichi-shinbashi-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "tori-pota-ramen-thank-ochanomizu": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "d8ac78462864104f8de1397dc40c3eeab4dc0ed7bad6c7a17178c7bf5fc6f176",
+      "c9e23c22ecc362860bc394a8df60bd91fe69f3d2a04e1fb37e02eba29062c083",
+      "410c49add53cc2c84ab63993985e172b0ffaebd2a8ae9e07481dbf7d49ddb180"
+    ],
+    "audit": {
+      "shop_id": "tori-pota-ramen-thank-ochanomizu",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-garyu": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "cda5f33ed016365188ed47a21579d94fa88fb25bb183ba2340139f76e127226d",
+      "ae4ccb9cf7c254558a217e5fb5ca62728650bc827c3f7b840f3a473dba0cc4f8",
+      "167fab17ab23de1323e27c7e14423f4b920d1c79341921924e189fa677df03e1",
+      "bef3697a5894d32b5377d9955de9cdd3af0cb91e937c0b74f190ed755c7c996b"
+    ],
+    "audit": {
+      "shop_id": "menya-garyu",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-taiyo": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "5127e2778080b856cad827ce5b940c834390f12683f8f6e86bc51eb370f4f90c",
+      "d336282072126b5e1692899a6c8590c8ce2547f261836bc696bbd7f50bfb6bbe"
+    ],
+    "audit": {
+      "shop_id": "ramen-taiyo",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-sou-takadanobaba-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "fa7874850929976bda5cf2df6a8df61fa508ea8b8483ac8b0a85b8ce488d5920",
+      "fdeb6ac5f983785bc2561e49ba622434baee96495bd0558740caa6cab736940d",
+      "24315830e97ce00ba1725c83417d8a17dee4807f8b2129fbd4ce205e7c1621dd"
+    ],
+    "audit": {
+      "shop_id": "menya-sou-takadanobaba-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "niboshisoba-ru": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "40ecd9fb329499ed452262816cae989999fbaefa0a2cb85bb3d7adc6f81afdad",
+      "48d0792b5e6688b88773127037d60cd537db410650921e87d6d0fd253514c213",
+      "3ba87ae0b6efbff51761dabd2f3c93767eaa987aa9149a9912eba1c5bf092f22"
+    ],
+    "audit": {
+      "shop_id": "niboshisoba-ru",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "tori-soba-soruto": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "22981a4ee63ea3e164f94684e7bdf907b8b9f91e43c3aa28b1f38bf877c42f0c",
+      "bba91ef34508e469a526a4b2462f48822d5a90025544f1ddd05e0c19f38dd725",
+      "48415ad88933f19c663e85cf297e3c3e8f1d1591cc49bb4fc8557fcac81b1d45",
+      "f2c3ff9f74bfe96bc234f314f2c562f7d3e39f1611041ef603d67210efaf31e0"
+    ],
+    "audit": {
+      "shop_id": "tori-soba-soruto",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-mogi": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "4bac0636a642e0cbc434112503c9d4e62490f4ffb1eddd2fb8c7c71053617029",
+      "765539c50d94c349153e0685ab9d42532f54b7b9f191a39b5263f3c785b8f918",
+      "910460b1201345d959d398331f7bd08fbb5e28b253802fefda0033abe714e0ce"
+    ],
+    "audit": {
+      "shop_id": "ramen-mogi",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-warito": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "dd1f3cc8de5f48d495daac7be31eda4ca7670ca60f89095d6e50f64116708c06",
+      "c10ed34904a666b84eb734553544a24c621f4bf6383dba249ef093bb7a8b9d1c"
+    ],
+    "audit": {
+      "shop_id": "menya-warito",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "tsukemen-tetsu-sendagi-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S5",
+    "capture_ids": [
+      "ff28cc1f29512b2dab64cc4abdc72bbc127864d6337ef228f9b740146dff70e6",
+      "1edeec7b195297fc11e22ba6b75f504b46b5768814d7c854e364ce84011c2c09",
+      "f73b1778eb1e1336fb2a949300f1f6d821228f326fe8e94db2d7881c68bd39d0"
+    ],
+    "audit": {
+      "shop_id": "tsukemen-tetsu-sendagi-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "closed"
+  },
+  "takesue-tokyo-premium": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S4",
+    "capture_ids": [
+      "fa065683e8a9f604151ce22e41145b112316dc6f5530340b5bd247e3f27b673c",
+      "37969c1179c712c8ddf53f369b94389109b7916198e6df714f38b6e99541331b",
+      "e0807aa6c545652618491820ab6f94d613230b7922b4ee193109bf0d9c4ae5a8",
+      "58a6a71476804a55b51ff7bc7b7ee786b7b400f3a8bb24114764ba3d035bf19f"
+    ],
+    "audit": {
+      "shop_id": "takesue-tokyo-premium",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "mensho": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "a69a75864887438a955bb6fb4760fe59d013535eaad2c528210141954dfbb784",
+      "fbcc58c96f6facdda905885d8be9c6fc18bd1f6964dbfd9a7682c84234ed99ab",
+      "56cb61bdb500d07cf46df94980e311c2ea3ba39f003f4bd8e92c0e8cd3419a19",
+      "62f074ff383235065f7ee53920aa124cba305bcb8b465f19daa7ff69077e4204"
+    ],
+    "audit": {
+      "shop_id": "mensho",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "mensho-tokyo": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "c903d6ee157d3fddd8ed01471cc9e568a8cf244757f6cff5797f21ea1984ee15",
+      "7d221deff566dd0aca1ca2ed9e9f1c5259d126c9a4501023d70dec8321263c89"
+    ],
+    "audit": {
+      "shop_id": "mensho-tokyo",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "taishio-soba-toka-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "b097e7e3c25d318423f5461b264d7429f0be1d0468e072da59ffe0f50a1427c5",
+      "df29dcc94f94d3ecd5b6477a17eac1d13d3aaed4129c542d7352ee86e2589884",
+      "42bd04ad5e852a4f58481add32b45870dc89801696d2e89763f9d724849078a4",
+      "8fce71d2f86029d0b43aafa019d840ad68c93e2bb946f13aae793fdefb3917fe"
+    ],
+    "audit": {
+      "shop_id": "taishio-soba-toka-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "tokyo-miso-ramen-uzura": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "e7fa81ac01c0abed4a9c7a7a736f439716b22878291b72e36c0c3ed629cabb73",
+      "dba95efc5398f5affe880313e74301b102b1585357efca3c8e1c1024a7d6058b",
+      "7d0be5b275f13e048c014d127352fa0f9b31c6c69f2ec7decd68113d2358c081",
+      "79688db67168730f84772d0c3805a3046700fca8db6722753772d181da0fda87"
+    ],
+    "audit": {
+      "shop_id": "tokyo-miso-ramen-uzura",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-kaijin-shinjuku": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "81c4eaa1cfaa7a3a71dd328872b288a1cbbd64239763976dc9790a3385b999df",
+      "3f0228cb99fd3177fd9ce0f09b780f57d695834ca95dfce50ef8fe1b8fc26325",
+      "f2e1966eb6d6586e83f6e4038163e3f4c74a30a915d5c84bd7ebf371e32ddff1"
+    ],
+    "audit": {
+      "shop_id": "menya-kaijin-shinjuku",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-kurouzu": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "3253ca0288572b8bdf52897497409b7ff53014344f2f5cea790cec78a923c456",
+      "6d42fbd41c398a525d24046cadc5376d934804ab165ad054a68348dae8daf339"
+    ],
+    "audit": {
+      "shop_id": "ramen-kurouzu",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-musashi-shinjuku-sohonten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "c5770a628070f05ba0389ac6bed11ce4dc712daecf284d188be6f5f8049cf197",
+      "08a87d8cead0d93b918e7a8122fe1f445ae19c1fdb5bd95c177320d976f9dded",
+      "635cb3ae6e62d1bf217eca8a9de3780c58483df79ee4a0b44bf4020c66f5d413"
+    ],
+    "audit": {
+      "shop_id": "menya-musashi-shinjuku-sohonten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "yakiago-shio-ramen-takahashi-shinjuku-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "cbf571029caf521eca0604203a5502f993066f062fdcfa19c1b2d6b903480fe0",
+      "8fc0732cf9dac4ce82e0e471f1e33898b23e785b5720d9cc284a27a8c91be9c6"
+    ],
+    "audit": {
+      "shop_id": "yakiago-shio-ramen-takahashi-shinjuku-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ebisoba-ichigen-shinjuku": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "95cd74562a216a3b15eb7a36fcbbab53b11644af369039eddc41b19cff4c6048",
+      "81ac7117d4cc509f8854a29bb710731cc35f4a7e9e1cdbd8012e34b9edffb2d6",
+      "0ebb681976e196ade2a61c380648f506cd547cf310601bab5560950b81291eb1"
+    ],
+    "audit": {
+      "shop_id": "ebisoba-ichigen-shinjuku",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "onisoba-fujiya": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S4",
+    "capture_ids": [
+      "9d6cda5661a4e9b1e2da184bdd586f13252f811718b86f684a47b2c8f49bd310",
+      "c79cc8a099e4ebb57005d0d8e70c78b2974250ff4ae5899140ef07c3938fb1c7",
+      "86158c454d0e38300a8b863d8930dce9eaafa0e837aaeb21602ab03a90ae9b41",
+      "31f0ddc491a5f684045abb12a3cadac4351a680cc58f654cfb447ae75862b0c7"
+    ],
+    "audit": {
+      "shop_id": "onisoba-fujiya",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "relocated"
+  },
+  "kiraku": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "6670115a1ccc63037978df79e82ca8d00325f3faf32ffbb4d7821308aa8fadbe",
+      "932627050094c3e10a816ccb79bb127f1d170c2f5542cf67b7d4af2c4a3ddf26",
+      "d17c06a342376b3711de32194908bc5dd3e722d2ef53216b5838355934dc9f3b"
+    ],
+    "audit": {
+      "shop_id": "kiraku",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "men-no-bo-toride": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "04dc8e91f41638b338e55d911479741dd84bc2bf0d310a2b315234277f0a5ac4",
+      "f10953c37d180a5eea28bfdcd489c46e1126e600d6a6b30302be45e973ac5ad2"
+    ],
+    "audit": {
+      "shop_id": "men-no-bo-toride",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "chukasoba-suzuran": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "d19b6a67a6162242de42bab65def8eb37bd8b64eb3ac96f5beb1d31537e6e84e",
+      "e399d040ea9ea607d9b921d62fd1e52dc2b3badfbee6b75239a590435d026b1e",
+      "1fdb8f145062a32ce952bb0815c9f1b8a7bd5ed0948d1e35adb196de28d4d49b"
+    ],
+    "audit": {
+      "shop_id": "chukasoba-suzuran",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ozeki-chukasobaten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "117c47094ff364b66dcc0b69bac09c26506eff10a261204d7d45481a6896f287",
+      "d6039e90f3282128ed9a04117ec3b49b86511b07c49f0bf2da084edf4ca197cf",
+      "78625d4a713a509eb0ae153d2923ab5eb27373a05b5ec4ea4d72572c41b90b55",
+      "df1080ffcc91dae49b89af24828360bb0f4e4c969d066954d2740a7c0f4dc470"
+    ],
+    "audit": {
+      "shop_id": "ozeki-chukasobaten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-tsunagi": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "0d35558788aa859f6ec0fcb5aa8ca040999fad54625757cb61b4b0daeb668cfd",
+      "8b3a24927908ce43b2d6d32a27f1231b39a7289a3c752de068c92d7fa048c2de",
+      "c734074ddcdca4ed0af848ee786c0fbd05b07b1db4abcde972710299f359c7b3"
+    ],
+    "audit": {
+      "shop_id": "ramen-tsunagi",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-hyottoko-kotsu-kaikan": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "343d00324829a3b3c4ac316178844f71befa5e528531cf654a70e881e18b2e92",
+      "b3b86c152703e613f3d6d3eb16be402bac4660f78bc75c349c5fec903a6999c0",
+      "2cf7fe53311c1674270027a739d20e1f2f655957bc2850adda0fef0e803a52e9"
+    ],
+    "audit": {
+      "shop_id": "menya-hyottoko-kotsu-kaikan",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "chukasoba-kyoraku": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "2343482af01672b845ec815fd559f64d254b81b3971ca749106d252e38bc1eb8",
+      "e0cfcb49c6e99d83f039cafb7814b78ceb7b6e61f5972f5bb2b6736e94dc6d5e",
+      "e73d0d9487b7d216156a53dab964f70f61fb7221ee75b5798b92bf6a5522a6fc"
+    ],
+    "audit": {
+      "shop_id": "chukasoba-kyoraku",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "chukasoba-manpuku": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "5fbb75b53ccbd3e390145e8d17717d52a57905584f15e6bd516f7d081b3d8d44",
+      "8a272abf2a596528ccdc8d81534bf3947a7eb0e8c7c5eac1e7e2d870c6d590ef"
+    ],
+    "audit": {
+      "shop_id": "chukasoba-manpuku",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ginza-kamosoba-kudaime-keisuke": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S4",
+    "capture_ids": [
+      "13c3c6aaf5413d9f21f30f8e96e4e1a35a9872d479de660fe9dda04d1209fd8a",
+      "cd4ea6d531e0b16fcdcda00a80d2b82361b75dd8a1a532efcb4edbea844a32e0",
+      "d4e2b96699ceb10b112aabcb240dd4b1f52d601387a74850face6ed93f6fafc8"
+    ],
+    "audit": {
+      "shop_id": "ginza-kamosoba-kudaime-keisuke",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "dotonbori-kamukura-shinjuku": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "48e7e35437b044189dfde6d64a86a865f4088dd2fc90358a9ab48e7c54b8dfd2",
+      "16b5ca031ce70140dbb306d9ca87d50b9f8618374b159674ac95996f46a1eacb",
+      "8ab9b1f29a1abeeb870f5ed9c0a373977933114751b20aed362c6297f5f0a8c3"
+    ],
+    "audit": {
+      "shop_id": "dotonbori-kamukura-shinjuku",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "tokyo-station-ikaruga": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "39144032be910e811eb2a387c50d50b0175c9de3636d4ccd96542d555c459d04",
+      "635ddd79644100016212e5202faa4203983d3d820aace4805941be3e5c4325a0",
+      "c20cf63fc6c7e4547b624fe4d0fd8d8112803f9bf0431d77ba754e9c385895b4",
+      "dbcc88e519464b491bcff3703b2c6f6449da996daa466063b22903ada55a4ec7"
+    ],
+    "audit": {
+      "shop_id": "tokyo-station-ikaruga",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-honolu-ebisu": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "5e7c5d6583f2b15fb7eb0d92c8f318386963099acbb0a31fe5041e7a8e13d96c",
+      "fa3fcb8e589fa95d0d071241cc7e554c4a92d7bab1d1472aa1af74bc14346f58",
+      "b3b5905ecd34534219bf14e15a6745f87b1157bc86832b8d6221c0459b04dd97"
+    ],
+    "audit": {
+      "shop_id": "menya-honolu-ebisu",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-musashi-kanzan": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "267e86100fc10fab239704691d918b1de23b0f90101465c1c1dd8e729a2d7592",
+      "3bf8a3e93e890294322ad5d5318209bb4db6c0e871665c6b80157666aa827b63",
+      "7869b5de922055ddc4a4774f99e00352e8c513e1f05b27f44a0160b4dc1762a1"
+    ],
+    "audit": {
+      "shop_id": "menya-musashi-kanzan",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "sengyo-ramen-gonokami-suisan": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "94712500b55a767c5846cfb4a4eeaee9b24206f2af9cb7dce266d5fe85ffd098",
+      "e38c2262cfd9474cf8f7a1a532cbd4bcb803e691dd4f08b93aff9221a3bd42d8",
+      "2f73a92c874c34b9c1d5f7c8dcc84dc311fb496dab918c637a599783aecc0419"
+    ],
+    "audit": {
+      "shop_id": "sengyo-ramen-gonokami-suisan",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "jinbocho-kai": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S5",
+    "capture_ids": [
+      "d060532143ca0c1d3aedbb54b03aecb9515712ca184bb376f10dd601d93ed45b",
+      "2dd98946d31759f56540ea339fc54c79e0618e9f9dfdac758f1f9f5608a98dbe"
+    ],
+    "audit": {
+      "shop_id": "jinbocho-kai",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "fukumen-tomo": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "83aabbe9bbfe44590c952e604633d4d42f0ad64d223c9aaf7a4cc73caa08e5e4",
+      "161b593b47cad00ee6972f8fddbcf55d6be4a9b772e8bdb4cdbea7afabcbe0d7",
+      "3cc1dff124b3908649c0d620a414110691361e5714a76f0cb3e437f21d7ae2dd"
+    ],
+    "audit": {
+      "shop_id": "fukumen-tomo",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ichijoryu-ganko-sohonke-bunke-yotsuya-arakicho": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "69e96793f5856c9a4355a44fe5e051ee150f92dca77f0047996252a25c20fe7a",
+      "d6b511cccd34523ebff02e1d0c8c18ae77148c2c10c2fda2e900aa2a3be412d1",
+      "82b93a84a3ac7696acf9dd90ebca46c07f403bd5da8c0487ac1f4a690598de9c"
+    ],
+    "audit": {
+      "shop_id": "ichijoryu-ganko-sohonke-bunke-yotsuya-arakicho",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-suiren": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "9a36a0b1b6690af879d356cd72aee6fbc537a6944649ad930d3bdb62fb35ae09",
+      "a641ff19f9e8c1d8d88c2750903f738357d9cbad9df9a9f2a568b5e27f0c9268"
+    ],
+    "audit": {
+      "shop_id": "menya-suiren",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-ninja": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S4",
+    "capture_ids": [
+      "8958f1bc9b3f0862ebed6f2bbddfb627567956cb8f714db6606ab55008709adc",
+      "b0afcfef6c8d54b1ecef1e3b73754e4ab21b57d0a56f2dc80b5669609534c718",
+      "710069adddbff99f684437965b179b2fba3fb975c35e3223f8838b28a9094eb7",
+      "c691e8e00af16243aa07188d79de41917c03ab11f9ce2ebb82987fb7e14186ec"
+    ],
+    "audit": {
+      "shop_id": "ramen-ninja",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "mendokoro-hanada-ueno": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "6d2e0cede13a702a01775b89f9dbc3cabd0ee93077319dba36a3ebdd405ea676",
+      "6cb7cb6ac68146a676da0ad7882db234797958207c6e4d5bf56379cdbb58caa2",
+      "203902dcfbef14a10e73e52c5358883429fbd9fc74bce6f128a9c5036848cff9"
+    ],
+    "audit": {
+      "shop_id": "mendokoro-hanada-ueno",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "asakusa-nadai-ramen-yoroiya": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "2cc82b55cab97a4088ede2b56fc1a4862130a2e64b51aba0bd32ec7e4d4e2dfd",
+      "c303c20865435284872375361057df661aca8af56cf4d8b3bd701a52dfa76f68",
+      "80bd0f7934c89f391cbc1c52c60a087acd473dd1ce061dbdbb9d5219dfc123ca",
+      "f09d17c903f0646f936fe89a807890d23ca7647294e192c439c621a822046d04"
+    ],
+    "audit": {
+      "shop_id": "asakusa-nadai-ramen-yoroiya",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "kitakata-ramen-bannai-asakusa": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "5aae481b17e73f5c87a81aeacc5ece68942aba46813a9ddd8d98877eaac9de4b",
+      "ecb11468da8c960f0a4a68808b29c1efb5f5afb6c1a9bbb6b09f7eddf25cae44",
+      "9b883f4e7a0445912aced3e2da20540c58fb7450b6cb3741a09334c259b54e3e"
+    ],
+    "audit": {
+      "shop_id": "kitakata-ramen-bannai-asakusa",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "chukasoba-tsushima": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "cc3e1bdc778db0c453b9634bd899acf9ab504edf74aa1dbbef3eb1fc15e38ff8",
+      "12e201afeb0357a38b5dbcd48af043acbe97a923159c4091c8aa783817de4caa"
+    ],
+    "audit": {
+      "shop_id": "chukasoba-tsushima",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "kotteri-ramen-naritake-kinshicho": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "ee8253bf93b8951782ec202e7c19b0524f1d3009e788367db797e276841b4ab4",
+      "ea860cc68b12f53f76a568f402bc6594ff6ad7d555dfed2d6254257b73a95340",
+      "ae93c67c127d643fafcf56701add538f047b8a1f8af83c3c1fcafa47aa10553a"
+    ],
+    "audit": {
+      "shop_id": "kotteri-ramen-naritake-kinshicho",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-oto-kitasenju-honten": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "6ffcb6173e9b0a008a47836a99d6583673dc4db23c123e18db011032e47ca798",
+      "c7536cb99b1b4d2939cecc94eb05df5fa9dc88e950db34e230d9a492415f7161"
+    ],
+    "audit": {
+      "shop_id": "menya-oto-kitasenju-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-oto-bettei": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "3e644f55036d7ff8dc61dac3808be2ac7eba9650052dcc00f46dac3bfa0ac564",
+      "c61997b300a59b7161b187a732bdcdf6b1d3c65399d0fd293fde6cc0d0714b6b",
+      "511240907644c05fb63e7fdc7c223a96b5bf025cbfc4a190961a42fbe372aa3d"
+    ],
+    "audit": {
+      "shop_id": "menya-oto-bettei",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "closed"
+  },
+  "ramen-jun-kamata": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "27807ab408e391b727d4c05a6db617a9774da7a5d05085c4c749495fcd173c77",
+      "d05bfc6786357684e7d2110f49e64bc26ec3cb8d7570c63bfa46659a887d86e8",
+      "bdb9eec14a926a00af97891d80b1c13ae9ae3af15b9223874c948827c0c279c8",
+      "3e7c1a1f2c87579201830e7681b3208130095075fa85bbc213db58293cb60b2e"
+    ],
+    "audit": {
+      "shop_id": "ramen-jun-kamata",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "yokohama-iekei-ramen-shidaya": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "9ab00e513093f1d1fbb85effea66b7d52c7ed211c704c1dc02b0ebf9b69b7501",
+      "739965af92f140a3d604b646e65ef3953247c56fff303235b61607a6345c9eab"
+    ],
+    "audit": {
+      "shop_id": "yokohama-iekei-ramen-shidaya",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "closed"
+  },
+  "edomae-niboshi-chukasoba-kimihan-gotanda": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S5",
+    "capture_ids": [
+      "e0d2796e50154b1b8bef56b3373fe3bba8627faae4b40c262d566fa806daed17",
+      "a56f556ff0b787e2cb4ec86f81fec80a15897c05ffe1af88d26494ce821f004e",
+      "ca3ed7eec57517c585d046b85f2c22a8e330686c844ba13a2bae3d9dbbe616a3"
+    ],
+    "audit": {
+      "shop_id": "edomae-niboshi-chukasoba-kimihan-gotanda",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "closed"
+  },
+  "koshu-ichiba-gotanda": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S4",
+    "capture_ids": [
+      "6937ef1576158f00ebd6ad7c0c1b5775d3e5cb7cc1e86d366c49ec6d48a4d41f",
+      "010ce5fa7df2b3171fc56ee35ce8e5968cc33963e56307c1ac68d6de7b6a86fb",
+      "e2588843208172149fb1110d5660ba7beb8d2dd9798c50483404d28baa73741d"
+    ],
+    "audit": {
+      "shop_id": "koshu-ichiba-gotanda",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "afuri-nakameguro": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "34d8900c05e6efd6fef1e45afed3ba64cbf950ee9a0f720680e268085bf99299",
+      "ebe50155dfc7cc2faa09df62f8101475fe70e5be22899535b641b9a6ff36a4f5",
+      "3938f8e28ce14bd66565b7a9a9904e804540ba462593192aa472a21e0dd24b07"
+    ],
+    "audit": {
+      "shop_id": "afuri-nakameguro",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "mitsuyado-seimen-nakameguro": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "a3a8f0318b5209f2100c36f348c57262af3646029cad52a5cf7defbf57b240e7",
+      "acd9456d4c7f0a50bc65b1eda7f35bbaf77974d50f8b1dbec836538911b6970b",
+      "1b3e9708571ff49342fd2b38afb9140269cab11edbb5ddb3940a374be9ad939c"
+    ],
+    "audit": {
+      "shop_id": "mitsuyado-seimen-nakameguro",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-riku-oyamadai": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "6f15616037823f4c8e884e4c4a5e465416d1d8189a8d710defe6ef3eb56ef86f",
+      "9b0d5efa92a2fa29566168edfcf7ff06e15d73d8597039a6227f9dc152e1c8a6",
+      "b8c8e27bb3c03241cb653f784eb5c023f33beea8fac56d0c4a9772bb629ce12f"
+    ],
+    "audit": {
+      "shop_id": "ramen-riku-oyamadai",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-kuwajima": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "3e17939efa09b0d827ba0aa20578a246840271950bc46953e2902f5707cf0e4e",
+      "23f90fa7f79882f4af107e3278dd644882ea1aaaeada6f3f4954f292da2b11d8"
+    ],
+    "audit": {
+      "shop_id": "ramen-kuwajima",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "relocated"
+  },
+  "bassanova": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "cdf73b2828d2020ff6c6e87e9467f38be0b9c27bf2ff72d9e4625b231d36c41b",
+      "57f8197eaa28aa5f0aa89c1edccdfe6da3d01cc1662845c2d4e4cb3bf341d707",
+      "7a9de7e3b6b8b6eead0021565aa600cd183afc4fabfa4e23c7410fdb6f342de6",
+      "726a3ca9b4b5a4cfd0a3b9f3c8fa8a2e7c187e83dd221a79d6abbe16bbb52555"
+    ],
+    "audit": {
+      "shop_id": "bassanova",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "chukasoba-futaba-kamiogi": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "b2ba84aec81bda73ab92d89bc58aab9f738f5cf719c219de33e611989a902e42",
+      "4d5e4fe593b1aa609c27b1500ccea38121a21f4e02ab05d4e2c6968df471600d",
+      "546e15ab6a291e782e96c272278b4ac7710f6dbe7126b7c16976b77406fcbad9"
+    ],
+    "audit": {
+      "shop_id": "chukasoba-futaba-kamiogi",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "hope-ken-honpo-kichijoji": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "32c2f9837b5169700efb8fc5c9adb629cd30234385dcd193f50b2bf0a7a57d41",
+      "ccf5a8e67fe5556c31c9b1cc1b4bebcd385bb80a79a123bb15a4d033b4a8454c",
+      "993db8ea912d3f56310a8f177f61d0ff7c10d656abdec051e0d3130a527bef06",
+      "f20fc2b392ecbc78bba341c1541b7a7e582cb62c887771a54fc6f07e5c17c1d0"
+    ],
+    "audit": {
+      "shop_id": "hope-ken-honpo-kichijoji",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-ya-tombo": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "c2f33fa1746b1422b7c28e420f04d206411a1c3fce0b4af71837ec08f215395f",
+      "483546a93abd340293f24f00dd6903a14946b909a548a89867bd1c5052d3b8d8",
+      "793ecb7efb57ae39447a28776ab354c230a248460389bcad4473e5b52abc059c"
+    ],
+    "audit": {
+      "shop_id": "ramen-ya-tombo",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "mensobo-mutekiya": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "aac375f5691aa19dc07aa93fe9ce1618e21dfd1325523b1f03ef7677499b4717",
+      "eafdd63a7dfaaca1e3a00a848217fdce15e5a0f88a1cea5de3aea507f94038bf",
+      "364bfe50e7a929def9521cdab2e264ba87b82b90f01ec872e9f60f1460c0bd1e",
+      "2d16150999ff84350e0f8b31d0e0f11c9133221bcc0984395a18a7c0ae4fb46b"
+    ],
+    "audit": {
+      "shop_id": "mensobo-mutekiya",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "karashibi-miso-ramen-kikanbo-ikebukuro": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "badf31d8b02a954bf55e2830610e4deaadecbb8ad8f38d694e55431a6be28698",
+      "e3b3e3870135eefe804273636dfe492b63c368c7fe66d1f64593baee9ff0261b",
+      "13ecea59741520e42fe4bae1f5b9a652a21efa5e6bbfb140298793daaddf19b1",
+      "5590f885009c70453554a37b75f7b978760221abbca2c16640043d69f2eb922e"
+    ],
+    "audit": {
+      "shop_id": "karashibi-miso-ramen-kikanbo-ikebukuro",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-hulu-lu": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "eafa238252f48b20a0f2721889a525273340d58bfdfd7778cb29a992e5d775c8",
+      "bde0c3f090652c34755e3ca98ea75505ab8609b5011c40fb06498d9c7e66d794",
+      "a92ee2df37f4bab17916a57ebbd99a7fbacceaabfb7dc77494bde7c2b07f58fb",
+      "54ca826f5562e18ffc3f95a8e50286193527b49115c903a17368037f7a4b2a2f"
+    ],
+    "audit": {
+      "shop_id": "menya-hulu-lu",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "kita-otsuka-ramen": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "a0dc1024b8061c39d0a3a9fb484d0a11a504cae2ae725dbd5ad1516636be9200",
+      "767e22f7bd02f9937cbdba972801020980ebc9d1ad1b718216dddf22ec5194a3",
+      "490a74aa3974cf82f5512d5d1dd29fcacc564c7f390f9d7a664f0b543faca1f8"
+    ],
+    "audit": {
+      "shop_id": "kita-otsuka-ramen",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "papapapapine": {
+    "author": "Gemini 3.8 Flash",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "987d9c2289e3399053a1fec3e010aa3a1f85c903517ce3f3d152524127b030ba",
+      "c22f29c8c64ae1285e06933f3c58ee86e63a821777213006e97b3ad6ba71fd42"
+    ],
+    "audit": {
+      "shop_id": "papapapapine",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  }
+}

@@ -1,4 +1,5 @@
-import { useState } from 'react';
+import { Button } from './components/ui/button';
+import { useState, type ReactNode } from 'react';
 import { ExternalLink, Play } from 'lucide-react';
 import { t, type Lang } from './i18n';
 import type { Shop, ShopResources, ShopVideo } from './types';
@@ -16,55 +17,72 @@ function safeLink(value?: string) {
 }
 
 export function OnlineIntroduction({
-  shop,
   resources,
   lang,
+  summary,
+  children,
 }: {
-  shop: Shop;
   resources?: ShopResources | null;
   lang: Lang;
+  summary?: string;
+  children?: ReactNode;
 }) {
   const localKey = `long_${lang.replace('-', '_')}` as keyof ShopResources;
   const fallback = ['ja', 'zh', 'en', 'zh_tw', 'ko'].find(
     (locale) => resources?.[`long_${locale}` as keyof ShopResources],
   );
-  const textLang = resources?.[localKey] ? lang : fallback?.replace('_', '-');
+  const textLang = resources?.[localKey] || !fallback ? lang : fallback.replace('_', '-');
   const introduction =
-    resources?.[localKey] || (fallback && resources?.[`long_${fallback}` as keyof ShopResources]);
-  const query = encodeURIComponent(shop.name_ja);
-  const links = [
-    { label: t(lang, 'officialWebsite'), href: safeLink(resources?.official_url) },
-    { label: t(lang, 'michelinWebsite'), href: safeLink(resources?.michelin_url) },
-    {
-      label: t(lang, 'xiaohongshuSearch'),
-      href: `https://www.xiaohongshu.com/search_result?keyword=${query}&source=web_explore_feed`,
-    },
-    { label: t(lang, 'tabelogSearch'), href: `https://tabelog.com/rstLst/?sk=${query}` },
-  ];
+    resources?.[localKey] ||
+    (fallback && resources?.[`long_${fallback}` as keyof ShopResources]) ||
+    summary;
+  const links = (
+    resources?.guide?.links?.length
+      ? []
+      : [
+          { label: t(lang, 'officialWebsite'), href: safeLink(resources?.official_url) },
+          { label: t(lang, 'michelinWebsite'), href: safeLink(resources?.michelin_url) },
+        ]
+  ).filter((link) => link.href);
+  if (!introduction && !links.length) return null;
   return (
     <section className="online-introduction panel" aria-labelledby="online-introduction-title">
-      <h2 id="online-introduction-title">{t(lang, 'onlineIntroduction')}</h2>
-      {typeof introduction === 'string' && introduction && (
-        <p className="long-introduction" lang={textLang}>
-          {introduction}
-        </p>
-      )}
-      <div className="reference-links">
-        {links
-          .filter((link) => link.href)
-          .map((link) => (
-            <a
-              key={link.label}
-              className="button secondary"
-              href={link.href}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {link.label}
-              <ExternalLink size={15} aria-hidden="true" />
-            </a>
-          ))}
+      <h2 id="online-introduction-title">
+        {summary || resources?.guide?.checked_at
+          ? {
+              zh: '店铺与拉面',
+              'zh-tw': '店舖與拉麵',
+              ja: 'お店とラーメン',
+              en: 'The shop & ramen',
+              ko: '가게와 라멘',
+            }[lang]
+          : t(lang, 'onlineIntroduction')}
+      </h2>
+      <div className="introduction-content">
+        {typeof introduction === 'string' && introduction && (
+          <p className="long-introduction" lang={textLang}>
+            {introduction}
+          </p>
+        )}
+        {children}
       </div>
+      {links.length > 0 && (
+        <div className="reference-links">
+          {links.map((link) => (
+            <Button key={link.label} asChild variant="outline">
+              <a
+                className="button secondary"
+                href={link.href}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {link.label}
+                <ExternalLink size={15} aria-hidden="true" />
+              </a>
+            </Button>
+          ))}
+        </div>
+      )}
     </section>
   );
 }
@@ -92,7 +110,9 @@ function LiteVideo({
             allowFullScreen
           />
         ) : (
-          <button
+          <Button
+            variant="ghost"
+            size="auto"
             className="video-preview"
             type="button"
             onClick={onPlay}
@@ -109,7 +129,7 @@ function LiteVideo({
               <Play size={27} fill="currentColor" aria-hidden="true" />
             </span>
             <span className="video-brand">YouTube</span>
-          </button>
+          </Button>
         )}
       </div>
       <h3>{video.title}</h3>
@@ -126,14 +146,32 @@ function LiteVideo({
   );
 }
 
-export function RelatedVideos({ videos, lang }: { videos?: ShopVideo[]; lang: Lang }) {
+export function RelatedVideos({
+  videos,
+  lang,
+  shop,
+}: {
+  videos?: ShopVideo[];
+  lang: Lang;
+  shop: Shop;
+}) {
   const [active, setActive] = useState<string | null>(null);
+  const language = lang === 'zh-tw' ? 'zh' : lang;
+  const searchTerms = {
+    ja: '東京 ラーメン',
+    zh: '東京 拉麵 中文 食評',
+    ko: '도쿄 라멘 한국어',
+    en: 'Tokyo ramen English review',
+  };
+  const searchUrl = `https://www.youtube.com/results?${new URLSearchParams({ search_query: `${shop.name_ja} ${searchTerms[language]}`, hl: lang === 'zh' ? 'zh-CN' : lang === 'zh-tw' ? 'zh-TW' : lang })}`;
   const valid =
-    videos?.filter((video) => /^[A-Za-z0-9_-]{11}$/.test(video.video_id)).slice(0, 3) || [];
-  if (!valid.length) return null;
+    videos
+      ?.filter((video) => video.language === language && /^[A-Za-z0-9_-]{11}$/.test(video.video_id))
+      .slice(0, 8) || [];
   return (
     <section className="related-videos" aria-labelledby="related-videos-title">
       <h2 id="related-videos-title">{t(lang, 'relatedVideos')}</h2>
+      {!valid.length && <p className="empty-language-videos">{t(lang, 'noLanguageVideos')}</p>}
       <div className="video-grid">
         {valid.map((video) => (
           <LiteVideo
@@ -145,6 +183,14 @@ export function RelatedVideos({ videos, lang }: { videos?: ShopVideo[]; lang: La
           />
         ))}
       </div>
+      {valid.length < 8 && (
+        <Button asChild variant="outline" className="video-search-link">
+          <a href={searchUrl} target="_blank" rel="noopener noreferrer">
+            {t(lang, 'searchShopVideos')}
+            <ExternalLink size={15} aria-hidden="true" />
+          </a>
+        </Button>
+      )}
     </section>
   );
 }

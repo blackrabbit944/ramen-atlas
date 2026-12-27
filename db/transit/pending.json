@@ -1,0 +1,7 @@
+{
+  "ramen-feel": {
+    "reviewed_at": "2026-12-26",
+    "reason": "Seed coordinate is almost on Miyanohira station, conflicting with the listed Hinatawada access and Baigo address. The former location is also reported closed; do not calculate walking time or add nearby stations until location/status is reviewed.",
+    "source": "https://tabelog.com/tokyo/A1330/A133003/13254631/"
+  }
+}

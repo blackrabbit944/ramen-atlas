@@ -1,0 +1,125 @@
+{
+  "shop_id": "ginza-hachigou",
+  "status": "reviewed",
+  "author": "ChatGPT",
+  "checked_at": "2026-12-26",
+  "names": {
+    "ja": "銀座 八五",
+    "zh": "银座 八五",
+    "zh-tw": "銀座 八五",
+    "ko": "긴자 하치고",
+    "en": "Ginza Hachigou"
+  },
+  "intro": {
+    "zh": "银座八五以法式清汤技法制作拉面：鸭、鸡与贝柱熬汤，生火腿调出盐味，搭配浅草開化楼特制细面。"
+  },
+  "long": {
+    "zh": "银座八五把法餐的清汤技法带入拉面。汤底以鸭、鸡为基础，加入贝柱与香菇，再用生火腿调出盐味，不另加通常用于拉面的调味底汁。面条由浅草開化楼专门制作，采用细面，强调弹性与利落的口感。\n\n初次到访可从「中華そば」认识汤与面的搭配；希望配料更丰富，可选带味玉和叉烧的「特製中華そば」。另有每日限量的「ラビオリグルマンディーズ中華そば」，加入鹅肝、松露馅的意式饺子；预约座位并不保证能点到限量款。\n\n截至 2026 年 12 月 26 日，官方安排为 11:00 起按现场排队顺序入店，12:00–16:00 接待预约客人。预约仅通过 TableCheck，每周六 9:00 开放下一周周二至周日的时段；具体营业日和到店规则请在出发前再次核对。"
+  },
+  "links": [
+    {
+      "source_id": "S1",
+      "url": "https://katsumoto-japan.com/ginza_hachigou.html",
+      "kind": "official",
+      "publisher": "勝本グループ",
+      "language": "ja",
+      "title": {
+        "zh": "官方菜单与店铺介绍"
+      },
+      "description": {
+        "zh": "了解不用调味底汁的汤底、浅草開化楼特制细面，以及当前菜单和营业安排。"
+      },
+      "image": {
+        "url": "/images/reading/ginza-hachigou-official.jpg",
+        "source_url": "https://katsumoto-japan.com/ginza_hachigou.html",
+        "width": 1600,
+        "height": 1630
+      },
+      "capture_ids": ["830119e3f8ba096bdb85e81e7609d0065bac08660b837fed829f1cd6a16eacd2"]
+    },
+    {
+      "source_id": "S2",
+      "url": "https://www.tablecheck.com/ja/shops/ginza-hachigou/reserve",
+      "kind": "booking",
+      "publisher": "TableCheck",
+      "language": "ja",
+      "title": {
+        "zh": "官方预约与到店须知"
+      },
+      "description": {
+        "zh": "查看放号时间、现场排队与预约时段、每人 500 日元预约手续费及取消规则。"
+      },
+      "image": {
+        "url": "/images/reading/ginza-hachigou-booking.jpg",
+        "source_url": "https://www.tablecheck.com/ja/shops/ginza-hachigou/reserve",
+        "width": 400,
+        "height": 400
+      },
+      "capture_ids": [
+        "320f4d7d8b340138ac3b41e08aab2284262f77ba3762784406cc670ba4aec808",
+        "815f36b4bbd8a0932e7f9c4b03b9e595d74fca9c7efe56446116e0bf44f297ec"
+      ]
+    },
+    {
+      "source_id": "S3",
+      "url": "https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurant/chukasoba-ginza-hachigo",
+      "kind": "guide",
+      "publisher": "MICHELIN Guide",
+      "language": "ja",
+      "title": {
+        "zh": "米其林如何介绍银座八五"
+      },
+      "description": {
+        "zh": "从法餐背景和清汤技法，了解这家店的烹饪思路。"
+      },
+      "image": {
+        "url": "/images/reading/ginza-hachigou-michelin.jpg",
+        "source_url": "https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurant/chukasoba-ginza-hachigo",
+        "width": 1000,
+        "height": 1000
+      },
+      "capture_ids": ["48ec27fdade0f88d09f0fb8e3f48ff4c3264c1af9fb8749983010711a3babe8f"]
+    },
+    {
+      "source_id": "S4",
+      "url": "https://je-ramen-gourmet-blog.com/%E3%80%902026%E5%B9%B4%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E6%97%A5%E8%A8%98-%E3%81%9D%E3%81%AE21%E3%80%91%E9%8A%80%E5%BA%A7-%E5%85%AB%E4%BA%94%E6%96%B0%E5%AF%8C%E7%94%BA",
+      "kind": "review",
+      "publisher": "じぇしーさんのラーメン・グルメブログ",
+      "language": "ja",
+      "title": {
+        "zh": "2026 年探店：限量意式饺子拉面"
+      },
+      "description": {
+        "zh": "作者记录预约到店与限量款体验，也说明自己更偏好浓重口味，可作为选店参考。"
+      },
+      "image": {
+        "url": "/images/reading/ginza-hachigou-review.jpg",
+        "source_url": "https://je-ramen-gourmet-blog.com/%E3%80%902026%E5%B9%B4%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E6%97%A5%E8%A8%98-%E3%81%9D%E3%81%AE21%E3%80%91%E9%8A%80%E5%BA%A7-%E5%85%AB%E4%BA%94%E6%96%B0%E5%AF%8C%E7%94%BA",
+        "width": 900,
+        "height": 675
+      },
+      "capture_ids": [
+        "350e4bb4a11c8db7afdd24b02c02748b191543de060b36c7bb58310447d33157",
+        "0db95b1a9e1f3edc293d85ff00a0f118f38d73f30b8bb86cac1c52808e37a68d"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim": "鸭、鸡、贝柱、香菇与生火腿；不用调味底汁；浅草開化楼特制细面；特製有味玉及叉烧。",
+      "source_ids": ["S1"],
+      "as_of": "2026-12-26"
+    },
+    {
+      "claim": "法餐清汤技法；鹅肝、松露馅。",
+      "source_ids": ["S3", "S4"],
+      "as_of": "2026-12-26"
+    },
+    {
+      "claim": "限量菜单；预约不保证可点到限量款；现场及预约时段；放号时间；预约手续费。",
+      "source_ids": ["S1", "S2"],
+      "as_of": "2026-12-26"
+    }
+  ],
+  "needs_review": []
+}

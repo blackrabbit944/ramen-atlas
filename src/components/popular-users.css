@@ -1,0 +1,126 @@
+.popular-users {
+  margin-top: 28px;
+  padding: 28px;
+}
+.popular-users-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+.popular-users-heading > svg {
+  flex-shrink: 0;
+  margin-top: 4px;
+  color: var(--blue);
+}
+.popular-users-heading h2 {
+  margin: 0;
+  font-size: 23px;
+}
+.popular-users-heading p,
+.popular-users-empty {
+  color: var(--text-muted);
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 8px 0 0;
+}
+.popular-users-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.popular-users-list li + li {
+  border-top: 1px solid var(--line);
+}
+.popular-user {
+  display: grid;
+  grid-template-columns: 28px 44px minmax(0, 1fr) auto 18px;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 12px;
+  border-radius: 0;
+  transition: background-color 150ms;
+}
+.popular-user:hover,
+.popular-user:focus-visible {
+  background: var(--secondary);
+}
+.popular-user:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+.popular-user-rank {
+  color: var(--text-muted);
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+}
+.popular-users-list li:first-child .popular-user-rank {
+  color: var(--blue);
+  font-weight: 700;
+}
+.account-avatar.popular-user-avatar {
+  width: 44px;
+  height: 44px;
+  display: block;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--surface);
+  color: var(--blue);
+  font-weight: 600;
+}
+.popular-user-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+.popular-user-info strong {
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+.popular-user-info > span,
+.popular-user-action {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.popular-user > svg {
+  color: var(--blue);
+}
+.popular-users-loading {
+  display: grid;
+  gap: 8px;
+}
+.popular-user-skeleton {
+  height: 76px;
+  border-radius: 0;
+}
+@media (max-width: 600px) {
+  .popular-users {
+    padding: 20px 16px;
+  }
+  .popular-users-heading h2 {
+    font-size: 21px;
+  }
+  .popular-user {
+    grid-template-columns: 22px 36px minmax(0, 1fr) 16px;
+    column-gap: 10px;
+    row-gap: 7px;
+    padding: 16px 0;
+  }
+  .account-avatar.popular-user-avatar {
+    width: 36px;
+    height: 36px;
+  }
+  .popular-user-info strong {
+    font-size: 13px;
+  }
+  .popular-user-action {
+    grid-column: 3;
+    grid-row: 2;
+  }
+  .popular-user > svg {
+    grid-column: 4;
+    grid-row: 1 / 3;
+  }
+}

@@ -1,0 +1,155 @@
+.ramen-journal {
+  margin: 0 0 40px;
+}
+.visited-map .map-shell {
+  border: 1px solid var(--line);
+}
+.visited-map .map,
+.visited-map .map-loading {
+  height: clamp(300px, 42vw, 420px);
+}
+.visited-map .map-legend {
+  margin-top: 12px;
+}
+.visited-list-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin: 32px 0 20px;
+}
+.visited-list-heading h2 {
+  font-size: 21px;
+}
+.visited-list-heading h2 span {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--text-muted);
+  margin-left: 12px;
+}
+.visited-sort {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.visited-sort button {
+  font-size: 13px;
+}
+.visited-shop-list {
+  display: grid;
+  gap: 20px;
+}
+.visited-shop {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 24px;
+  padding: 24px;
+  border: 1px solid var(--line);
+  scroll-margin-top: 24px;
+}
+.visited-cover {
+  display: block;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+.visited-shop-content {
+  min-width: 0;
+}
+.visited-shop h3 {
+  font-size: 21px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  margin: 0 0 12px;
+}
+.visited-shop h3 a:hover {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.visited-shop-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 18px;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+.visited-shop-meta > * {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.visited-shop-meta svg {
+  flex-shrink: 0;
+}
+.visited-shop .journal-rating {
+  color: var(--primary);
+}
+.visited-shop .journal-note {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 18px 0 0;
+}
+.visited-shop .checkin-photos {
+  margin-top: 18px;
+  max-width: 640px;
+}
+.visited-shop .checkin-photos img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.visited-shop .checkin-photos.single-photo {
+  max-width: 320px;
+}
+.visited-shop .checkin-photos.single-photo img {
+  max-height: 300px;
+  object-fit: contain;
+  object-position: left;
+}
+.journal-order {
+  color: var(--text-muted);
+  font-size: 12px;
+  text-align: right;
+}
+.journal-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+  padding: 36px 20px;
+  border: 1px solid var(--line);
+}
+.journal-empty p {
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+@media (max-width: 600px) {
+  .visited-shop {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+    padding: 18px;
+  }
+  .visited-cover {
+    aspect-ratio: 16 / 10;
+  }
+  .visited-sort {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+  }
+  .visited-sort button {
+    white-space: normal;
+    height: auto;
+    min-height: 44px;
+    padding: 8px;
+  }
+  .visited-shop h3 {
+    font-size: 19px;
+  }
+}

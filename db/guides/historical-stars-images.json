@@ -1,0 +1,205 @@
+{
+  "checked_at": "2026-12-26",
+  "images": [
+    {
+      "id": "ginza-hachigou",
+      "key": "official",
+      "page_url": "https://katsumoto-japan.com/ginza_hachigou.html",
+      "selected_image_url": "https://katsumoto-japan.com/wp-content/themes/done/images/ginza-hed.jpg",
+      "image": {
+        "url": "/images/reading/ginza-hachigou-official.jpg",
+        "source_url": "https://katsumoto-japan.com/ginza_hachigou.html",
+        "width": 1600,
+        "height": 1630
+      }
+    },
+    {
+      "id": "ginza-hachigou",
+      "key": "booking",
+      "page_url": "https://www.tablecheck.com/ja/shops/ginza-hachigou/reserve",
+      "selected_image_url": "https://cdn3.tablecheck.com/menu_items/6569b725eadbe5010b409082/images/xl/a3b4024c.jpg?1701427182",
+      "image": {
+        "url": "/images/reading/ginza-hachigou-booking.jpg",
+        "source_url": "https://www.tablecheck.com/ja/shops/ginza-hachigou/reserve",
+        "width": 400,
+        "height": 400
+      }
+    },
+    {
+      "id": "ginza-hachigou",
+      "key": "michelin",
+      "page_url": "https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurant/chukasoba-ginza-hachigo",
+      "selected_image_url": "https://prod-pics.guide.michelin.com/api/public/content/e94dc2d44b0445d689c9b7b5dc95e306.jpeg",
+      "image": {
+        "url": "/images/reading/ginza-hachigou-michelin.jpg",
+        "source_url": "https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurant/chukasoba-ginza-hachigo",
+        "width": 1000,
+        "height": 1000
+      }
+    },
+    {
+      "id": "ginza-hachigou",
+      "key": "review",
+      "page_url": "https://je-ramen-gourmet-blog.com/%E3%80%902026%E5%B9%B4%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E6%97%A5%E8%A8%98-%E3%81%9D%E3%81%AE21%E3%80%91%E9%8A%80%E5%BA%A7-%E5%85%AB%E4%BA%94%E6%96%B0%E5%AF%8C%E7%94%BA",
+      "selected_image_url": "https://je-ramen-gourmet-blog.com/wp-content/uploads/2026/03/821ac78fdb80249cb9dcc13471e2589c.jpg",
+      "image": {
+        "url": "/images/reading/ginza-hachigou-review.jpg",
+        "source_url": "https://je-ramen-gourmet-blog.com/%E3%80%902026%E5%B9%B4%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E6%97%A5%E8%A8%98-%E3%81%9D%E3%81%AE21%E3%80%91%E9%8A%80%E5%BA%A7-%E5%85%AB%E4%BA%94%E6%96%B0%E5%AF%8C%E7%94%BA",
+        "width": 900,
+        "height": 675
+      }
+    },
+    {
+      "id": "soba-house-konjiki-hototogisu",
+      "key": "menu",
+      "page_url": "https://sobahousekonjikihototogisu.com/menu/",
+      "selected_image_url": "https://sobahousekonjikihototogisu.com/wp-content/uploads/2026/03/DSC06639-scaled.jpg",
+      "image": {
+        "url": "/images/reading/soba-house-konjiki-hototogisu-menu.jpg",
+        "source_url": "https://sobahousekonjikihototogisu.com/menu/",
+        "width": 2560,
+        "height": 1952
+      }
+    },
+    {
+      "id": "soba-house-konjiki-hototogisu",
+      "key": "access",
+      "page_url": "https://sobahousekonjikihototogisu.com/access/",
+      "selected_image_url": "https://sobahousekonjikihototogisu.com/wp-content/uploads/2021/01/access01-e1615526064458.jpg",
+      "image": {
+        "url": "/images/reading/soba-house-konjiki-hototogisu-access.jpg",
+        "source_url": "https://sobahousekonjikihototogisu.com/access/",
+        "width": 341,
+        "height": 600
+      }
+    },
+    {
+      "id": "soba-house-konjiki-hototogisu",
+      "key": "review",
+      "page_url": "https://www.taremerakuda.com/entry/2024/01/11/000000",
+      "selected_image_url": "https://cdn-ak.f.st-hatena.com/images/fotolife/t/taremerakuda/20231209/20231209225111.jpg",
+      "image": {
+        "url": "/images/reading/soba-house-konjiki-hototogisu-review.jpg",
+        "source_url": "https://www.taremerakuda.com/entry/2024/01/11/000000",
+        "width": 1448,
+        "height": 1086
+      }
+    },
+    {
+      "id": "soba-house-konjiki-hototogisu",
+      "key": "magazine",
+      "page_url": "https://otonano-shumatsu.com/articles/233682",
+      "selected_image_url": "https://otonano-shumatsu.com/wp-content/uploads/2021/12/df6b162fa3ea6a0ad3a7f2c59888eca8.jpeg",
+      "image": {
+        "url": "/images/reading/soba-house-konjiki-hototogisu-magazine.jpg",
+        "source_url": "https://otonano-shumatsu.com/articles/233682",
+        "width": 680,
+        "height": 1022
+      }
+    },
+    {
+      "id": "nakiryu",
+      "key": "michelin",
+      "page_url": "https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurant/sosakumenkobo-nakiryu",
+      "selected_image_url": "https://prod-pics.guide.michelin.com/api/public/content/17d922103c50449fa11f5fe90959e623.jpeg?w=64&format=webp&org_if_sml=1",
+      "image": null,
+      "note": "Returned asset was a 64px icon, rejected as article cover."
+    },
+    {
+      "id": "nakiryu",
+      "key": "try",
+      "page_url": "https://tokyoramenoftheyear.com/ja/shop/shop-00048",
+      "selected_image_url": "https://tokyoramenoftheyear.com/app/uploads/2026/07/shop-00048-eyecatch.png",
+      "image": {
+        "url": "/images/reading/nakiryu-try.jpg",
+        "source_url": "https://tokyoramenoftheyear.com/ja/shop/shop-00048",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "id": "nakiryu",
+      "key": "review",
+      "page_url": "https://webdesign-gourmet.com/tokyo-13",
+      "selected_image_url": "https://webdesign-gourmet.com/wp-content/uploads/ramen-228-jpg.webp",
+      "image": {
+        "url": "/images/reading/nakiryu-review.jpg",
+        "source_url": "https://webdesign-gourmet.com/tokyo-13",
+        "width": 1200,
+        "height": 900
+      }
+    },
+    {
+      "id": "nakiryu",
+      "key": "instagram",
+      "page_url": "https://www.instagram.com/nakiryu__official/",
+      "selected_image_url": "https://scontent-nrt1-2.cdninstagram.com/v/t51.2885-19/325265258_575784280617815_2288840298350655145_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GGonYxNXc4M5rAsCAKk2yuIfmMMfbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=i5n_TGIBVGkQ7kNvwFZ2KRy&_nc_oc=AdqCcy9pbxpAmP0gVmT0wDEfFuHQt3cxh3sZhOExoxo7fLNwQJCEFRlh0rGhopQB6Jpd3JgaZc5qXnHVlQVrw75g&_nc_zt=24&_nc_ht=scontent-nrt1-2.cdninstagram.com&_nc_ss=7970f&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWBfit3tG9lmO2vO2ayNSN9tjXk4dLupaOdlYYaFZ57Lw&oe=6B3590AF",
+      "image": {
+        "url": "/images/reading/nakiryu-instagram.jpg",
+        "source_url": "https://www.instagram.com/nakiryu__official/",
+        "width": 150,
+        "height": 150
+      }
+    },
+    {
+      "id": "japanese-soba-noodles-tsuta",
+      "key": "official",
+      "page_url": "https://www.tsuta79.tokyo/",
+      "selected_image_url": "https://static.wixstatic.com/media/5a0d09_5a00dc99c3cc4a9ba1151fbeeef5335c~mv2.jpg",
+      "image": {
+        "url": "/images/reading/japanese-soba-noodles-tsuta-official.jpg",
+        "source_url": "https://www.tsuta79.tokyo/",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "id": "japanese-soba-noodles-tsuta",
+      "key": "menu",
+      "page_url": "https://www.tsuta79.tokyo/menu",
+      "selected_image_url": "https://static.wixstatic.com/media/5a0d09_494e7521bbda462baa58a537945f3886~mv2.jpg",
+      "image": {
+        "url": "/images/reading/japanese-soba-noodles-tsuta-menu.jpg",
+        "source_url": "https://www.tsuta79.tokyo/menu",
+        "width": 1080,
+        "height": 1260
+      }
+    },
+    {
+      "id": "japanese-soba-noodles-tsuta",
+      "key": "booking",
+      "page_url": "https://www.tablecheck.com/ja/shops/tsuta79-tokyo/reserve",
+      "selected_image_url": "https://cdn2.tablecheck.com/menu_items/6541f46302570d0157677e0b/images/xl/a6bea340.jpg?1700010748",
+      "image": {
+        "url": "/images/reading/japanese-soba-noodles-tsuta-booking.jpg",
+        "source_url": "https://www.tablecheck.com/ja/shops/tsuta79-tokyo/reserve",
+        "width": 1280,
+        "height": 960
+      }
+    },
+    {
+      "id": "japanese-soba-noodles-tsuta",
+      "key": "tabelog",
+      "page_url": "https://tabelog.com/tokyo/A1318/A131811/13241560/dtlmenu/",
+      "selected_image_url": "https://tblg.k-img.com/restaurant/images/Rvw/350384/640x640_rect_2af5ff7053a2fc95f3696ad1d021777a.jpg",
+      "image": {
+        "url": "/images/reading/japanese-soba-noodles-tsuta-tabelog.jpg",
+        "source_url": "https://tabelog.com/tokyo/A1318/A131811/13241560/dtlmenu/",
+        "width": 640,
+        "height": 446
+      }
+    },
+    {
+      "id": "japanese-soba-noodles-tsuta",
+      "key": "review",
+      "page_url": "https://uehara-gourmet.jp/shop/tsuta",
+      "selected_image_url": "https://uehara-gourmet.jp/wp-content/themes/uehara_gourmet/images/shop/tsuta/eye-catch.jpg",
+      "image": {
+        "url": "/images/reading/japanese-soba-noodles-tsuta-review.jpg",
+        "source_url": "https://uehara-gourmet.jp/shop/tsuta",
+        "width": 3719,
+        "height": 2790
+      }
+    }
+  ]
+}

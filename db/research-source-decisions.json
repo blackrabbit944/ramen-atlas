@@ -1,0 +1,84 @@
+{
+  "checked_at": "2026-12-26",
+  "added": [
+    {
+      "shop_id": "bum-bun-blau-cafe",
+      "url": "https://osmicfoods.com/interviews/23_bumbunblaucafe/",
+      "title": "BumBunBlauCafe | OSMIC FOODS",
+      "note": "取材先紹介に旗の台2-7-3と2025年4月25日閉店の注記がある。現在の営業案内として扱わず、移転・後継店を別途確認する。",
+      "retrieved_at": "2026-12-26T14:24:40.457Z"
+    },
+    {
+      "shop_id": "bum-bun-blau-cafe",
+      "url": "https://samura-men.com/michelin/bumbun_blau_cafe01/",
+      "title": "ブンブン ブラウ カフェの訪問記録（閉店注記あり）",
+      "note": "過去のラーメンとかき氷の訪問記事。現在の価格や予約条件には使用しない。",
+      "retrieved_at": "2026-12-26T14:24:40.459Z"
+    },
+    {
+      "shop_id": "bum-bun-blau-cafe",
+      "url": "https://www.tv-tokyo.co.jp/adomachi/backnumber/20221126/143359.html",
+      "title": "テレビ東京 アド街ック天国 — ブンブンブラウカフェ",
+      "note": "2022年11月26日放送時点の店紹介。白トリュフ風味の塩スープ、スピルリナ入り麺、かき氷を紹介。",
+      "retrieved_at": "2026-12-26T14:24:40.459Z"
+    },
+    {
+      "shop_id": "ginza-kagari-otemachi",
+      "url": "https://www.otemachi-financialcity.jp/shop/kagari/",
+      "title": "銀座 篝 大手町店 | 中華・アジア・エスニック | ショップガイド | 大手町フィナンシャルシティ ショップ&レストラン",
+      "note": "商業施設の公式店舗ページ。鶏白湯スープと季節の野菜を紹介。",
+      "retrieved_at": "2026-12-26T14:20:11.770Z"
+    },
+    {
+      "shop_id": "iekei-ramen-seiya-harajuku",
+      "url": "https://harao.tokyo/sites/hro/shoppage/94/119",
+      "title": "せい家　原宿店-原宿・表参道・青山 はらお",
+      "note": "神宮前1-21-15の店を紹介する地域情報ページ。",
+      "retrieved_at": "2026-12-26T14:20:11.772Z"
+    },
+    {
+      "shop_id": "iekei-ramen-seiya-harajuku",
+      "url": "https://r.gnavi.co.jp/4wrtjzwa0000/",
+      "title": "せい家 原宿店 | 楽天ぐるなび",
+      "note": "神宮前1-21-15の店舗と訪問者メニュー写真を掲載。",
+      "retrieved_at": "2026-12-26T14:20:11.773Z"
+    }
+  ],
+  "rejected": [
+    {
+      "shop_id": "ginza-kagari-otemachi",
+      "url": "https://www.ootemori.jp/about",
+      "review_status": "rejected_unrelated"
+    },
+    {
+      "shop_id": "ginza-kagari-otemachi",
+      "url": "https://www.ootemori.jp/lp",
+      "review_status": "rejected_unrelated"
+    },
+    {
+      "shop_id": "ginza-kagari-otemachi",
+      "url": "https://prtimes.jp/main/html/rd/p/000000001.000008197.html",
+      "review_status": "rejected_unrelated"
+    },
+    {
+      "shop_id": "ginza-kagari-otemachi",
+      "url": "https://visit-chiyoda.tokyo/app/spot/detail/880",
+      "review_status": "rejected_unrelated"
+    },
+    {
+      "shop_id": "ginza-kagari-otemachi",
+      "url": "https://www.ootemori.jp/shop/b2_27.html",
+      "review_status": "rejected_unrelated"
+    },
+    {
+      "shop_id": "ginza-kagari-otemachi",
+      "url": "https://news.mynavi.jp/article/20130726-a025",
+      "review_status": "rejected_unrelated"
+    },
+    {
+      "shop_id": "ginza-kagari-otemachi",
+      "url": "https://www.ootemori.jp/access",
+      "review_status": "rejected_unrelated"
+    }
+  ]
+}

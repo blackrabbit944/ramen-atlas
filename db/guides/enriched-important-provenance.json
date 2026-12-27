@@ -1,0 +1,1255 @@
+{
+  "soba-house-konjiki-hototogisu": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "145cb100ad469c4e631709a290d05c7f8ef7b3d8d3c7df621c6174cc74036727",
+      "4acb6820609af95feb5aa4dbba6f0937dad862cf36993068fcec89d96f1179a1",
+      "d1ed49041579992aded88edbfd8b0531aa60e1759457e18db79f0307f40a987e",
+      "9876dd347a56eaf47d235f7ed28a6dd1d37ffabada04ed06cb8aa44d5cfd5909"
+    ],
+    "audit": {
+      "shop_id": "soba-house-konjiki-hototogisu",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "nakiryu": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "0636a3dd3cd6355b5904e70724639b9691eee92518081cb669b48a2a38e290b0",
+      "87cc9883857018dd272028a9cebfa06605189d1bd273ef8d6d798e80157b660c",
+      "92da9546a93dc77c0a458904ebccf167c8bd332f85f496bb43a892885351c5f7"
+    ],
+    "audit": {
+      "shop_id": "nakiryu",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-yamaguchi": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "95019ba3242e49b566304743719d7a609aa10ba07b8475e5f5612a7a5a131bff",
+      "b5cbbeb58cae12624ff4338292d89e21584989186d0839cab417e109d002bb6f",
+      "e9f24be0b4a95c49d7507dee077846e64f74fa790d7d744842ec27ded80a67dc",
+      "8a9eaea7ba20408a31dbac16471a353cccd3a0454f3e6c2e7080917aad8ec0a6"
+    ],
+    "audit": {
+      "shop_id": "ramen-yamaguchi",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-yamaguchi-ratshiki": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "b0c3623eac42e015b7ba47cd0d9e21a2045933d0cb0e78721a734afb131945f7",
+      "cf007cba6c7c4780c394601edbb09b90d8b533d19ce86bbe4fbf9a4059edd1c4",
+      "8b7485bfc73e5758121b6243436876fd8e1a9850e904ea73288e3c82546e6590"
+    ],
+    "audit": {
+      "shop_id": "ramen-yamaguchi-ratshiki",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menson-rage": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "7d9be479ab27123f7095014d4d825698703f07de8e8180c86d2f3e9396726b8f",
+      "53c88a8bd75797ac8dc505a68a54b84df7860182ed4cde595582b70efe05b875",
+      "18b55974a3943913d9d42cb15c5ec0b9218cbb072e0775c484a800c594281202"
+    ],
+    "audit": {
+      "shop_id": "menson-rage",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "motenashi-kuroki": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "86f17c752b543213d8ad3e62c834c972a5d3b445b22618132125f20d7a2424d7",
+      "37d8cfeddb9f1d51a407f4e36e7926b509e45b244a59b2cb8a282c18e9ec1b60",
+      "6f8731cc88da210807de56273f6259f7d8505a902a48a7268cc66eefeb17230e"
+    ],
+    "audit": {
+      "shop_id": "motenashi-kuroki",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "homemade-ramen-muginae": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "c85808dbe793293a29297483e10cbff8cfc6d8cf66ec390371186cdfd46b1ff5",
+      "27a23223bcb9190010868d9737fa846d32f34e7c574b25cd030776232753af64"
+    ],
+    "audit": {
+      "shop_id": "homemade-ramen-muginae",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "shinjiko-shijimi-chukasoba-kohaku": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "cf343025513b52f561a8d8cb89c2c3679df4feafd63ee18e129fcec338a07824",
+      "709cee1c03019b12322d896aca438d0b2a5cf0b095326f8ce0aa600dc28da160"
+    ],
+    "audit": {
+      "shop_id": "shinjiko-shijimi-chukasoba-kohaku",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "iruca-tokyo-roppongi": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "1248c8be4d1545a17b99a56d7f7f34578777d22a6d77247da33c38b228295865",
+      "b6419ee27991d96b6a2598f968808aeec8a06f4557b3ef2792dd68d47bab9d5a",
+      "fada7e863be61a2723caa3be2fec053d8b9d6f7e8f69ba0656ab0490e07b1d71"
+    ],
+    "audit": {
+      "shop_id": "iruca-tokyo-roppongi",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-shichisai": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "fec7d2defd0f6d6380adae53aa821e447f5d5297772ec89421d45f4296ec0396",
+      "9eaba20acbafd15b9b39a6f5cef5e3d6c408a31096c2183a812310103f35bc39",
+      "46bd89915b5d6a9bca911277363ad1ba319d3a1a4d42326efa4bd0ab221bff7b"
+    ],
+    "audit": {
+      "shop_id": "menya-shichisai",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "mugi-to-olive-ginza-honten": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "e4e7a3588b2379bf2ad0b4054fa68be6c516f93205a5c86cd41fee635612ba8b",
+      "552aedd6324eadc0283ad2b200a34dbe0883b12528c9f074991ee5ee19b8ee16",
+      "5faaea8f704de6c9c8be8a4a64ec00c8abc883ed310b11c8c70a19c596e97815"
+    ],
+    "audit": {
+      "shop_id": "mugi-to-olive-ginza-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ginza-kagari-honten": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "1b668a06aa71f9981bc1c43539fa6d92d7d73ce61b266231c656b4aa88213982",
+      "533948be0360cc67007e5ccba37c5665eb44749e4803dd41bead9d40368e1edf"
+    ],
+    "audit": {
+      "shop_id": "ginza-kagari-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "jikaseimen-ito-ginza": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "9e8d543f3ed4147f8670165164df54eb0f1967e259c6bd24ad1897c45dc829b8",
+      "319781b7682a933735d380e34a43427e129af4985ccc5fbbda59e37660c3ce8d",
+      "4a9b9f754c01fd6a928a18c161a3f72b26b04d90daec9ab629cf32e0bb0de0f3"
+    ],
+    "audit": {
+      "shop_id": "jikaseimen-ito-ginza",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "mendokoro-bigiya": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "ed29b46c28015a24df04b1f16680c93eefd7763191ef8a43f7df2ef8d1d657b1",
+      "da7a51fe3ae685a87d9b7b2f1502f66c2bd534d60657b9136a6be888b1b9c72e"
+    ],
+    "audit": {
+      "shop_id": "mendokoro-bigiya",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-ishin": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "16d7c86f3889f7c37e4e81edfe65e733f20327969f77444afa4882e3e078bccd",
+      "70f69088d8048db7c0bf0a12c3a69c00dfb88c0679cf8793397437136c609ab8",
+      "9757c6063ed0237b2221bdc7da98613f0092cbd755b92f0b42feb56b9a5196fd"
+    ],
+    "audit": {
+      "shop_id": "menya-ishin",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "closed"
+  },
+  "ramenya-toy-box": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "63fa0dfa91cceadfd3797660b6c4dbf01de9083bd1c89e92f491bf268074313b",
+      "f5864f8071431aa319023cb199e7637933af16b90b5174d19d8a53f18cbd7ef5"
+    ],
+    "audit": {
+      "shop_id": "ramenya-toy-box",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "king-seimen": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "b0770cfee0f4585b9de8bc34851066c37548c2deb07472ad7edca4015e9f0cad",
+      "80364b15b255d21e69c28cda9690fe439d82aa8f9ef441b7e44f18787d908e5d",
+      "b1e3e9af9928ed7b8feb583326fb894d4b7f8f5fbc7391c3916885700cc888f6"
+    ],
+    "audit": {
+      "shop_id": "king-seimen",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "chukasoba-nishino": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "1c4ae546981ddbdd6b5ea52fa466253fb0076331e9dc31c0e25b528183950947",
+      "29145a043bb1551a0f61894d9972879d002ede36f4048101ad20b97bc0bdcfd9"
+    ],
+    "audit": {
+      "shop_id": "chukasoba-nishino",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-koike": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "58efa43c0981258893ca1138497c2ee514798a20965874099493082304801d8f",
+      "9c5d6d3a13d8c50852817b1b24c31bc2ec3e0fc4f8d417ce5d5315456de2aae1",
+      "30144f99c1dc8d4204a98b71927140a6ca42523648f9ac0ef6c7abce7f734b61"
+    ],
+    "audit": {
+      "shop_id": "ramen-koike",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "shinasoba-yakumo": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "51f3d2c65adb3587ff652fd6417d7c232f9b4873bc0e3fa62331f41756d6ccc5",
+      "fb299d9f45148dc1cc252fb9f691f3701895d5087af912ee3bbb5f7bf0cbcbe1"
+    ],
+    "audit": {
+      "shop_id": "shinasoba-yakumo",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "chukasoba-tagano": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "9875941c4d858b555cbb6ba2d4ec7b09ef34eb1be2a9940bd8ffd9b5ba666634",
+      "011f4abbd009b95c416347775a0ce1fbe12f3323f152b19fde15009e885cce83",
+      "f75ae0879e891b7c07ee5b444734d4700a4d40265e0afad3fe33b0b01935db6e"
+    ],
+    "audit": {
+      "shop_id": "chukasoba-tagano",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "soranoiro-artisan-noodles": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "d08728c3554b3a24a250e29b627fe5aa747ca8be1667b0580bc7821ada76346d",
+      "472bd2e6061b67c6db8021e58e38ef43dfa3a1a646de0880eaa6dcadaee4c727",
+      "6c1edd17ebb41b51a2c2df8f8717388c100140e82d7462092ac40eba13492288"
+    ],
+    "audit": {
+      "shop_id": "soranoiro-artisan-noodles",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "hakodate-shio-ramen-goryokaku": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "3b5b72e76559a1420b1e0279ca3754950d836e723c5d7c906df66e8eaf151546",
+      "cb86c2f542b3a7090fa6794130adaa498a1a6e045798b33050af7b2e72dfc168",
+      "06124517c2cd452052cf237ea489dd0d0f0a2f1dd5a8609f92fbdfe96fe74f58",
+      "2dad8257b5483df184f38ff7280ee04ac488264a565b7a1111b4ed9f65e108f3"
+    ],
+    "audit": {
+      "shop_id": "hakodate-shio-ramen-goryokaku",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "relocated"
+  },
+  "junteuchi-men-to-mirai": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "d3bb55eb1c5d41746ad0e5e6b27c8c775601b2a7ce1c082eaf51d26d3cf8be74",
+      "86c62f0511404580a5bd364032c28ebec6094bcb18efb14ea5085cc3b90e1550"
+    ],
+    "audit": {
+      "shop_id": "junteuchi-men-to-mirai",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-break-beats": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "00efe7c5a3e348ba263c0780f77acc66fc50bef1dd8d8aa2d5ee83c887684c14",
+      "0641c2ecc84badbad15dae496f2af8fcbddac4014aa03fce3eca550145b7783c"
+    ],
+    "audit": {
+      "shop_id": "ramen-break-beats",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "haruchan-ramen": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "2c0d40a29a52fc5a750a91c3524b462802944881689288e63048a32013b1cbad",
+      "1ad45a3d509cfa1b0573569b02abf6c02bd0027d0fd29ae9e2d8f40c5fc16148",
+      "6c90004813458e4bcfd05a7e9c6e1ea7b8c3e994441053d742c75fe58606c156"
+    ],
+    "audit": {
+      "shop_id": "haruchan-ramen",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-matsui": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "e5048b8273ad0eb8a72002227db29812ce04e19593ce8703f5d8654e31c56fdd",
+      "a8b186bb45deb57ad6900eb79a533d552d4856d902038361d95d06050a4270c9",
+      "23dfa9b419438182fad55f63b3e0ee66a2fc4dbb30d74ec608cda78c9aed7cc7"
+    ],
+    "audit": {
+      "shop_id": "ramen-matsui",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "there-is-ramen": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "c8d7067c5bcac03433cf7c01c53f1a8cdb9cdcd079043630ce6620d3c792f9f7",
+      "28d2de02d762ab13431708241e2e96a563d933b7c9a2eccce88efb2c30290da4",
+      "3f4783ebe140ea42713b4b8aac14d00fea68093f92a62904bcca08b2869b6412"
+    ],
+    "audit": {
+      "shop_id": "there-is-ramen",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-sign": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "7b8a7c618fd0ea43a1c33c37493b31ef07d4e5829c80da2fd2b61862b7a6d746",
+      "c408e0fb4f36582b7c756d83e8b8c255f837af4ac5398e90a27247860bbdc041",
+      "6dc5c5c7d0fb8aed649f74452b0bbb957219c7a32fe439143c514f6c9abbe0f0"
+    ],
+    "audit": {
+      "shop_id": "menya-sign",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "menya-kintoki": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "bc52c7df5ecd7fd6f442dd9bcd5c610a006ad501249e43808e5fbd611e00203b",
+      "cc8079ca2b8a1fb3ee324a8112b53ac773382cb3956da4404b93e81a80249c7b",
+      "49932aaaaafa98a9a787d84e51c199b170521efdd0c75fd5b0b3dec5d5ccdabf"
+    ],
+    "audit": {
+      "shop_id": "menya-kintoki",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "kanekitchen-noodle": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S4",
+    "capture_ids": [
+      "3744c92eb95eb90b21c50ea52b21774dd367bd77ef33f2ef5cb8f4b79be42930",
+      "3a4867f19a135090c84aa1873cd6b66ebc703be1fbd97a64ce21ce06c467247f",
+      "c5769286f5f60648f9a13917be41757076b4321366a1977630e792892fdee40b"
+    ],
+    "audit": {
+      "shop_id": "kanekitchen-noodle",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "ramen-gottsu": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "3cc3d640a8129e7c3ef155e8bc96adaec9a00a7fd93528ae640ca684494e2aa6",
+      "55f04509eded671d55400c8b1239f5d0e0c4eac2bb467c6f5e1a39b7097994d4",
+      "4cedf7b7c3ff9cf17d0d42c7e45800b8794a4a42244c893b5d334300a6129ff1"
+    ],
+    "audit": {
+      "shop_id": "ramen-gottsu",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "men-sakedokoro-burari": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "789e232c381553b39d341e20ca8121f3435a7592c8f6d67bf57c2cd259a49a48",
+      "6894bd98b54f6fdb4fb5bf5f1c4966a1015984ba1b886e2603efee0603bd0cd8"
+    ],
+    "audit": {
+      "shop_id": "men-sakedokoro-burari",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "chukasoba-kotetsu": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "c901713ec8f4b5eb4a7c20f06dc821c272ee2c71c3db236d26beeb6b686e6334",
+      "d6da1570c0f760ca6e7c4545afba8efbba7e0e66d7a44db2f81ca0f31a2daa8d"
+    ],
+    "audit": {
+      "shop_id": "chukasoba-kotetsu",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "due-italian-ichigaya-honten": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "0c0be3e3021cb7258ae3f7fb7bd01c032ff00d1cd075fe1f7873c4c47583e77f",
+      "75d0f72298ee27fe2771ad9a34110f85633b79b73768e136eeefaaf6ec523e4c"
+    ],
+    "audit": {
+      "shop_id": "due-italian-ichigaya-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "chukasoba-horikawa": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "3adb739b7663aea029858cfd42068a1e118e13df243a19d42f2c5380ef1582e1",
+      "2afa35dda72282fe117787ff6fc61981cbe24942f08e1fb1590d52b0320584e3"
+    ],
+    "audit": {
+      "shop_id": "chukasoba-horikawa",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "closed"
+  },
+  "menya-sakamoto-01": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S4",
+    "capture_ids": [
+      "bef25a7d9cd719ac4ccd00dd3073cbdd0ef947903259fc813eb9890c225b97ce",
+      "cd729eaac5b1d515996d57de0787a835d3d9ae9450c9fb021b09bb3104e83827",
+      "9cd1475be1e2f9ac00c59a82d25dbd31013c13d0d5039695382767290aaf73ed"
+    ],
+    "audit": {
+      "shop_id": "menya-sakamoto-01",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "closed"
+  },
+  "japanese-soba-noodles-tsuta": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S5",
+    "capture_ids": [
+      "df04c4472d5d798b7d182c3c3a62a67093793cda6a9527ed112e2c351aff25ae",
+      "1f9622c7e9e64f8e5471b159176dec550bf4e221b7e5b5f7ab5ab2a41b52c33a",
+      "d586971884567aeaeb0719e06a5cf9ed5ccf13a766729ec1a97937c2aad0d072",
+      "872839e506952cff3553653886acf63f9f094dfc604e148738c6166840dcd087"
+    ],
+    "audit": {
+      "shop_id": "japanese-soba-noodles-tsuta",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "miso-mendokoro-hanamichian-nogata-honten": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "ea838b34dbe019eb4a66b0a5911ec539bb34c9bdb7927210f2ed96d505783a71",
+      "02a9cb3010adafbb11c004535ae570eddabe5adba2ff057f06d77f73e97a2977"
+    ],
+    "audit": {
+      "shop_id": "miso-mendokoro-hanamichian-nogata-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "chukasoba-aoba-nakano-honten": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S4",
+    "capture_ids": [
+      "89e970620e1b282cf502c8506d1031b769f5d12829b7fb6cb5c2d606c8d67803",
+      "b12b91729915d5fccf2a8d4724a4464231ddccb38c88fdeba59121fda3e6a92c",
+      "c437f16dcaeb3bf218fb7f4ff45e8f01401312866d2f6188572adb292ae6cbe4"
+    ],
+    "audit": {
+      "shop_id": "chukasoba-aoba-nakano-honten",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "jiku": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "c5a560d7dd92bf504429c34275530df033910f7de088bd510d2b5a8cabed8423",
+      "04b6431e6d52804e79bc98aa23756bb0a2a74b393cd2a12298059333dfe112d1"
+    ],
+    "audit": {
+      "shop_id": "jiku",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "sasaki": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "20e9773135199c403eeb97786bba911c23c7e7e685c3e64e3bbaeb6d585e8cbb",
+      "f474a5eed4c4a371e7af515cd8e9891c8f443a773879de6fa652fcece2c75c69",
+      "06f3b1ab860733d2cc95bb50f5cb6ef7818e0f42090370290f7becc3b4d480f1"
+    ],
+    "audit": {
+      "shop_id": "sasaki",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "asama": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "c762d28419dd42eab1bbcbd0c3240bdd68d0c9dd26a22d53d0dccf2f2cd4298c",
+      "19a9e5d0fb4b107e05806960cd31814a1115ff3dde16658bc3df51089bc7f989"
+    ],
+    "audit": {
+      "shop_id": "asama",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "haruchan": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "cf2c560a8a56728c1dfdfa32365a3314b709a0b2915654c658c18f249206cc3b",
+      "5fd8cb44a32fc62bdbc5bec1029a9ce144a752902c61dac7b7b6fe4b47df9a5c"
+    ],
+    "audit": {
+      "shop_id": "haruchan",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "seijo-seika": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "3aac2a52b2c39f5fb88802aac61f7e0359fd228e5aafb72158d016a70bb88d89",
+      "2252695006a468f03c145da1ea82f7fa2d80c17c27942414674a6fabf6205bcd"
+    ],
+    "audit": {
+      "shop_id": "seijo-seika",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "soshigaya-nanachome-shokudo": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "060227775292483d1d802580acd1d7373784e3264e20ba7e99bb53c6d2faa5a3",
+      "aa78bf9f9fa76a632f23df543638a0ce8bc4123e2577fca79fe839889e6a3c8e",
+      "4c872978c81d2b1b03204c34a9a3968b8fb3e9c97eea9b37b6dff7b2cea1733c"
+    ],
+    "audit": {
+      "shop_id": "soshigaya-nanachome-shokudo",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "closed"
+  },
+  "ramen-nijubunnoichi": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "c3e98245144e3993c26facd445ec62a604e0a2df6e994aacdcad34e60915cef0",
+      "e35c713753c393a77896ae03f33ef53912e042cb0a27ac69a6cb6bbfbcce788e"
+    ],
+    "audit": {
+      "shop_id": "ramen-nijubunnoichi",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "jinbocho-kurosu": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "f9cbe08daa248391583dfd7ffd7a5381045d37d0bff2c7b29f75d72255b3bc38",
+      "32ef8d1793760821c63c2e584bc974a19c902c701a5ab3dffb49ac2efda5ade1"
+    ],
+    "audit": {
+      "shop_id": "jinbocho-kurosu",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "closed"
+  },
+  "kissui-hananoren": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S4",
+    "capture_ids": [
+      "1fa9d5b961050e4b9e35ab0ff0a008ec6ebd1c4793caf81a43568fc0b2ec61d1",
+      "53cef4c565451a972bc2087ac6fd0e7d1e2eb44f4d09b38882bee88605f458a6",
+      "43208455d7d42ed3a23e33167558274d699ef924b27b686bfa3a6ab2c55358ff"
+    ],
+    "audit": {
+      "shop_id": "kissui-hananoren",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "nonokura": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "b2e810b6c7b5ce16fde940cf4ec07486f70ddddd5cae7500514b94411665236d",
+      "933b3246c4e018ab3cc8c4ba1b7f8779072bf8998f3c662668aef45eaca1f0b2"
+    ],
+    "audit": {
+      "shop_id": "nonokura",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "closed"
+  },
+  "chukasoba-sawa": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S6",
+    "capture_ids": [
+      "b553319990864321ccf8af4ca57c41e966a15ae0cd919468801a4f12a05cdecd",
+      "df4ea625def3e58689304fd63c2383e80d6b2a9e0cf744d351d5230c01feb248",
+      "0624ec6e80034f9fa6fca10ed56b3c9c4c0e2a689886d2ccee9f5b859af65c19"
+    ],
+    "audit": {
+      "shop_id": "chukasoba-sawa",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "closed"
+  },
+  "neiroya": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S4",
+    "capture_ids": [
+      "6dc2057931d8d1d992a7495f05e097b5d546f0fd185fd70d16ee691a79c8070c",
+      "0ab91892fbfeabc989738befd4924c1bdb445c2e474ac81e517d296f5292d914",
+      "945954ab9dd4fdc98b52872da5f6e537aa84605c0f53479222805810dd68a872",
+      "74323dc8fc315da2dba4f6047dab1c58c27a58abf9cdf3925c61e4731527ae2d"
+    ],
+    "audit": {
+      "shop_id": "neiroya",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "relocated"
+  },
+  "chukasoba-mitsufuji": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "9a8f2049cd92f73318b97cf7c3a01917d3959aa560188c618ed61654b02ceff9",
+      "0dccd01fac1380177c8644434c5d5a71a9041c27cdee4ee661bdf0800537661e"
+    ],
+    "audit": {
+      "shop_id": "chukasoba-mitsufuji",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "nishiogito": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "16afb74ba7c651022fab842dec74eedda67d473316af3054588a00aab1cf62b8",
+      "86a1627f004c3a9a833ae8bf36a3fd6ef5a12d807e13dcb8d3c1caf256fca372",
+      "7aca9ee011aaf5cd4380c3a1eb2051e12ce6f6623f56867948229b367b32bc87"
+    ],
+    "audit": {
+      "shop_id": "nishiogito",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "closed"
+  },
+  "ranchu": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "72d4471e8ee433bd4b0509e633f91c72d221f5cbbb1b2e8b43aa378f7db3d38b",
+      "9187d529d920f07bb7efec2aa73feac89d836b76940297c86fc3ac98c0523cfc",
+      "49283e4718acc7de26d603fe24994170013cfdc5c3dd2fe72294fedeec20f622"
+    ],
+    "audit": {
+      "shop_id": "ranchu",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "closed"
+  },
+  "ramen-sugimoto": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "6c60e6c88539869d3ccc3adb8f9dee7c756ea7fbb38000a1589814359c96193b",
+      "3cf3d912e513e0c408dae49654bb7e7d39f6ce52f597effa43608ca16ffc3668",
+      "f41458d485a66988c5cc91614d7e5dd073902817e144c551a582df671971dd41",
+      "10339f9ae36b2cf0c6168bc6e1f66704de4e69b3a2c1c113509339c4eeda08ef"
+    ],
+    "audit": {
+      "shop_id": "ramen-sugimoto",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "relocated"
+  },
+  "ramen-ichifuku": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "8b803ea4ecdc060111e8074ec96736060be1feca9a30f9dd193442b75340e788",
+      "941b16c8c9da4fe9a05ce63a6dd534a3b868cfcfe2125f035e0e70583b703ad9",
+      "9abfc32c55b79c546e0ff46545d153258396fbaab6270c52d9116ec37eb6ff66"
+    ],
+    "audit": {
+      "shop_id": "ramen-ichifuku",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "men-mitsui": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "b594c05c74d313a0d2749b26e49bf077e8e4070d7b03a51d50e56a0b65271188",
+      "83266cb94f3195e3428acaad315ee13f99434d646b2a72bc595efbc380661dc7",
+      "ffcfd451cc42be4886c296cf349eeca88027d1a1c21f736e5037b19243a8fd9b"
+    ],
+    "audit": {
+      "shop_id": "men-mitsui",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "mendokoro-kinari": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "16f4c2400383fd23725dabcfef1b1c8c0416b418b3282f2c369e238612e84575",
+      "036ca43530f580788cf984973ad689118fbc609e335a0672bb0a7357785192cd"
+    ],
+    "audit": {
+      "shop_id": "mendokoro-kinari",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "mendokoro-shinohara": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "821827e301c1ba106ac4c3b0390145c47e71ad01ba6adda5e27c3cdbdecd37db",
+      "10339f9ae36b2cf0c6168bc6e1f66704de4e69b3a2c1c113509339c4eeda08ef",
+      "a5329cb3f10c42e07c77b157c89a8da5d0d0dd3d8e117465305f92b3ff0bd92f"
+    ],
+    "audit": {
+      "shop_id": "mendokoro-shinohara",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "closed"
+  },
+  "chukasoba-shinagawa": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S2",
+    "capture_ids": [
+      "45ce7c432a2c8b53e8835bc1f4acea1e5d6847ceda5552df21e4010f9d8db93a",
+      "9c5e9c136cbbd601546e246be701ea331ad6271b18a95b70d68d49968ff6e73b",
+      "1b4fb5f5889d383bcacba5c1969ebdec7a352207482a1dadfd3f3325cd380828"
+    ],
+    "audit": {
+      "shop_id": "chukasoba-shinagawa",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "men-edoya": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "d7d70d5faf9c6c0c149df2b4f9f0a2028216010cf96c380745098011e3f62e48",
+      "8348c364000d66311a055e5bb0c95d5413f20dc52a32040fd26e99db4e35e822"
+    ],
+    "audit": {
+      "shop_id": "men-edoya",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "kojitsu": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S4",
+    "capture_ids": [
+      "abbc8de20e4db47a9e72305fe488ce9e3142fc624ee3bb56b55c20af0e0efef8",
+      "d861747857b8b85ba52f58a40cbc62427a004bb97d44f34518fb1dc0cfc5694d",
+      "036ca43530f580788cf984973ad689118fbc609e335a0672bb0a7357785192cd"
+    ],
+    "audit": {
+      "shop_id": "kojitsu",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  },
+  "bum-bun-blau-cafe": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S1",
+    "capture_ids": [
+      "8ab4ff85ef382ddf57b612a25b511d077cbf4e81ed58aa774b5fba6113782892",
+      "d25b26f52ac8129320b14ada0921c3c9df4eea747d19306df9a7324c19c260d2",
+      "ec04069b22a83d195362747d462d321bdaf7633ee1615c67cfcf891e25a934b8"
+    ],
+    "audit": {
+      "shop_id": "bum-bun-blau-cafe",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "closed"
+  },
+  "tsutanoha": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "839e4e9141069fcc442089f9946ee9a28ab2356cc2a13a17aba42e9e6e0f1b81",
+      "d8c09c40042e20ae1b42f88535868d8fba2b30bae7a01c3ec5ff722d33334f74"
+    ],
+    "audit": {
+      "shop_id": "tsutanoha",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "closed"
+  },
+  "harimazaka-morizumi": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "51b8319bf280f739550b33214774d7a1eb06e2b64472d7a592a594cf4807988b",
+      "37749d3e690ebae1086a055a8916200fac367f350fa4becfe50602d8551e4de4"
+    ],
+    "audit": {
+      "shop_id": "harimazaka-morizumi",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": "closed"
+  },
+  "chukasobaya-ito": {
+    "author": "ChatGPT",
+    "checked_at": "2026-12-26",
+    "address_source_id": "S3",
+    "capture_ids": [
+      "c07c72dd1080bbe285d66fe0101ad62b2b4b7740b59e90c3858570868c2829d8",
+      "6f0426172a10cc70e8f1431d8c59d6a23edb529d77d6b46c982b873d1bee45f3",
+      "4db7c1fa3449419e1756a59986f830c0029ee9662bf926aff2fbac7d9a7fc518"
+    ],
+    "audit": {
+      "shop_id": "chukasobaya-ito",
+      "verdict": "pass",
+      "problems": [],
+      "source_ids_to_remove": [],
+      "address_ok": true
+    },
+    "translation_model": "Gemini 3.8 Flash",
+    "history_status": ""
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "checked_at": "2026-12-26",
+  "sources": [
+    {
+      "url": "https://www.tablecheck.com/ja/shops/ramen-gokan/reserve",
+      "title": "Japanese Ramen 五感 — 店からのお知らせ",
+      "text": "2026-12-26核对：明确说目前不提供沾面；周日10:00放出随后周三至周日预约；要求提前10分钟到场；现金付款，准备千元纸币。地址東京都豊島区東池袋2-57-2 コスモ東池袋101。此处为人工核对事实摘记，不是全文。",
+      "content_kind": "verified_fact_notes",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "url": "https://guide.michelin.com/jp/en/tokyo-region/tokyo/restaurant/japanese-ramen-gokan",
+      "title": "MICHELIN Guide: Japanese Ramen Gokan",
+      "text": "官方名录：盐味使用shijimi/hamaguri贝类，酱油使用地鸡与昆布等。地址东池袋2-57-2。人工核对摘记。",
+      "content_kind": "verified_fact_notes",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "url": "https://tokyoramenoftheyear.com/ja/article/aoki-blog-005",
+      "title": "青木誠 — Japanese Ramen 五感",
+      "published_at": "2026-07-11",
+      "text": "正文介绍常规酱油、盐味与季节限定沾面、味噌；大成食品特制面条；部分菜单不是当前供应。原文交通：池袋30号出口徒歩9分。文末列官方Instagram、X和TableCheck。人工核对摘记。",
+      "content_kind": "verified_fact_notes",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "url": "https://note.com/meoto_ramen/n/n8cbb26031faf",
+      "title": "毎週夫婦ラーメン生活",
+      "published_at": "2026-05-16",
+      "text": "食客记录：肯定盐味汤与面条，但对价格和预约难度下的再次到访价值持保留意见。属于个人体验，不能当作客观排名或当前价格。",
+      "content_kind": "verified_fact_notes",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "url": "https://tabelog.com/tokyo/A1305/A130501/13284009/",
+      "title": "食べログ — Japanese Ramen 五感",
+      "text": "用于交叉查看访客记录与菜单照片，地址与官方一致。页面包含旧信息，动态规则以TableCheck店家公告优先。",
+      "content_kind": "verified_fact_notes",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "url": "https://www.instagram.com/japanese_ramen_gokan/",
+      "title": "Official Instagram",
+      "text": "由官方预约页链接确认店铺官方账号；未读取受登录限制的最新帖子。",
+      "content_kind": "verified_link",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "url": "https://x.com/RamenGokan",
+      "title": "Official X",
+      "text": "由TRY文末链接确认官方账号；未读取最新帖子。",
+      "content_kind": "verified_link",
+      "retrieved_at": "2026-12-26"
+    }
+  ]
+}

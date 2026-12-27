@@ -3,7 +3,8 @@ import { drizzleAdapter } from 'better-auth/adapters/drizzle';
 import { username } from 'better-auth/plugins';
 import { drizzle } from 'drizzle-orm/d1';
 import * as schema from './schema';
-export interface Env {
+import { emailVerificationEnabled, sendVerification, type EmailEnv } from './email';
+export interface Env extends EmailEnv {
   DB: D1Database;
   PHOTOS: R2Bucket;
   ASSETS: Fetcher;
@@ -21,9 +22,28 @@ export function createAuth(env: Env) {
     advanced: { ipAddress: { ipAddressHeaders: ['cf-connecting-ip'] } },
     trustedOrigins: [env.BETTER_AUTH_URL],
     emailAndPassword: { enabled: true, minPasswordLength: 8, maxPasswordLength: 128 },
+    // Existing password accounts must prove ownership before linking Google.
+    // Keep local email verification and provider verification checks enabled.
+    account: {
+      accountLinking: { enabled: true, allowDifferentEmails: false, updateUserInfoOnLink: false },
+    },
+    ...(emailVerificationEnabled(env)
+      ? {
+          emailVerification: {
+            sendOnSignUp: false,
+            sendOnSignIn: false,
+            autoSignInAfterVerification: false,
+            expiresIn: 3600,
+            sendVerificationEmail: async (
+              { user, url }: { user: { email: string }; url: string },
+              request?: Request,
+            ) => sendVerification(env, user, url, request),
+          },
+        }
+      : {}),
     plugins: [
       username({
-        immutableUsername: true,
+        immutableUsername: false,
         minUsernameLength: 3,
         maxUsernameLength: 30,
         usernameValidator: (value) => /^[a-zA-Z0-9_]+$/.test(value),
@@ -43,7 +63,13 @@ export function createAuth(env: Env) {
         },
       },
     },
-    rateLimit: { enabled: true, storage: 'database', window: 60, max: 100 },
+    rateLimit: {
+      enabled: true,
+      storage: 'database',
+      window: 60,
+      max: 100,
+      customRules: { '/send-verification-email': { window: 60, max: 3 } },
+    },
     socialProviders:
       env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET
         ? { google: { clientId: env.GOOGLE_CLIENT_ID, clientSecret: env.GOOGLE_CLIENT_SECRET } }

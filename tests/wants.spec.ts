@@ -185,7 +185,8 @@ test('five-language buttons, anonymous login, mobile stars and want → photo ch
       setTimeout(resolve, (Number(response.headers()['retry-after']) || 10) * 1000 + 100),
     );
   }
-  await expect(page).toHaveURL('/en/shops/afuri-ebisu#checkin');
+  await expect(page).toHaveURL('/en/verify-email');
+  await page.goto('/en/shops/afuri-ebisu#checkin');
   await expect(page.getByRole('dialog')).toBeVisible();
   await page.getByRole('button', { name: 'Close', exact: true }).click();
   await expect(page.getByRole('dialog')).toHaveCount(0);
@@ -193,6 +194,7 @@ test('five-language buttons, anonymous login, mobile stars and want → photo ch
   await want.click();
   await expect(want).toHaveAttribute('aria-pressed', 'true');
   await page.goto('/en/me');
+  await page.getByRole('tab', { name: /Want to visit/ }).click();
   const list = page.locator('.want-list');
   await expect(list.locator('.want-item')).toHaveCount(1);
   await list.getByRole('button', { name: 'Remove from list' }).click();
@@ -203,11 +205,22 @@ test('five-language buttons, anonymous login, mobile stars and want → photo ch
   await page.reload();
   await expect(want).toHaveAttribute('aria-pressed', 'true');
   await page.goto('/en/me');
+  await page.getByRole('tab', { name: /Want to visit/ }).click();
   await list.getByRole('button', { name: 'Eaten', exact: true }).click();
   await expect(page).toHaveURL('/en/shops/afuri-ebisu#checkin');
   await expect(page.getByRole('dialog')).toBeVisible();
-  await expect(page.locator('input[name=rating]:checked')).toHaveCount(0);
+  await expect(page.getByRole('radio', { checked: true })).toHaveCount(0);
+  await expect(page.getByRole('button', { name: 'Save check-in', exact: true })).toBeDisabled();
+  await page.getByRole('radio', { name: '1 / 5', exact: true }).focus();
+  await page.keyboard.down('ArrowRight');
+  await expect(page.getByRole('radio', { name: '2 / 5', exact: true })).toBeChecked();
+  await page.keyboard.up('ArrowRight');
   await page.getByRole('radio', { name: '4 / 5', exact: true }).check();
+  await page.getByRole('button', { name: 'Close', exact: true }).focus();
+  await page.keyboard.press('Shift+Tab');
+  await expect(page.getByRole('button', { name: 'Save check-in', exact: true })).toBeFocused();
+  await page.keyboard.press('Tab');
+  await expect(page.getByRole('button', { name: 'Close', exact: true })).toBeFocused();
   await page
     .getByLabel('Your notes', { exact: true })
     .fill('Wants flow verification — rich broth.');
@@ -266,23 +279,28 @@ test('five-language buttons, anonymous login, mobile stars and want → photo ch
     expect(
       await page.evaluate(
         () =>
-          document.querySelector('dialog')!.scrollWidth <=
-          document.querySelector('dialog')!.clientWidth,
+          document.querySelector('[role=dialog]')!.scrollWidth <=
+          document.querySelector('[role=dialog]')!.clientWidth,
       ),
     ).toBe(true);
     await page.keyboard.press('Escape');
   }
   await page.goto('/en/me');
+  await page.getByRole('tab', { name: /Want to visit/ }).click();
   await expect(list.locator('.want-item')).toHaveCount(0);
-  await expect(page.locator('.shop-card .eaten-action')).toContainText('5');
-  await expect(page.locator('.shop-card .rating')).toContainText('ratings');
+  await page.getByRole('tab', { name: /^Visited/ }).click();
+  await expect(page.locator('.visited-map')).toBeVisible();
+  await expect(page.locator('.journal-rating')).toContainText('5 / 5');
+  await expect(page.locator('.journal-note')).toHaveText('Wants flow verification — rich broth.');
+  await expect(page.locator('.visited-shop .checkin-photos img')).toHaveAttribute('src', photo_url);
   for (const width of [320, 390, 1440]) {
     await page.setViewportSize({ width, height: 900 });
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(
       true,
     );
   }
-  await page.getByRole('button', { name: 'Log out', exact: true }).click();
+  await page.locator('.account-trigger').click();
+  await page.getByRole('menuitem', { name: 'Log out', exact: true }).click();
   await expect(
     page.getByRole('banner').getByRole('link', { name: 'Log in', exact: true }),
   ).toBeVisible();

@@ -1,0 +1,2974 @@
+{
+  "checked_at": "2026-12-26",
+  "status": "partial; automatic metadata, creator declarations, reviewed series and per-video editorial classifications; unresolved videos remain unpublished",
+  "review_method": "Original ASR metadata, explicit publisher spoken-language declaration, reviewed series plus matching caption metadata, or separately documented per-video editorial language inference. Editorial inference is not listening/ASR verification. Exact title/branch review. No video, audio or subtitle text downloaded.",
+  "languages": ["ja", "zh", "ko", "en"],
+  "chinese_variants": "zh and zh-tw share Chinese-language videos, including Cantonese.",
+  "shops_total": 327,
+  "shops_with_verified_videos": 284,
+  "verified_video_entries": 573,
+  "by_language": {
+    "ja": 366,
+    "en": 77,
+    "zh": 127,
+    "ko": 3
+  },
+  "shops_by_language": {
+    "ja": 251,
+    "zh": 101,
+    "ko": 3,
+    "en": 49
+  },
+  "shops": {
+    "ginza-hachigou": {
+      "status": "partial",
+      "counts": {
+        "ja": 7,
+        "zh": 2,
+        "ko": 1,
+        "en": 3
+      }
+    },
+    "soba-house-konjiki-hototogisu": {
+      "status": "partial",
+      "counts": {
+        "ja": 7,
+        "zh": 4,
+        "ko": 0,
+        "en": 2
+      }
+    },
+    "nakiryu": {
+      "status": "partial",
+      "counts": {
+        "ja": 8,
+        "zh": 2,
+        "ko": 0,
+        "en": 8
+      }
+    },
+    "ramen-yamaguchi": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-yamaguchi-ratshiki": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menson-rage": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "chukasoba-shibata": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "motenashi-kuroki": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 3,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "homemade-ramen-muginae": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 1,
+        "ko": 1,
+        "en": 0
+      }
+    },
+    "shinjiko-shijimi-chukasoba-kohaku": {
+      "status": "partial",
+      "counts": {
+        "ja": 4,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "iruca-tokyo-roppongi": {
+      "status": "partial",
+      "counts": {
+        "ja": 3,
+        "zh": 2,
+        "ko": 0,
+        "en": 3
+      }
+    },
+    "menya-shichisai": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "mugi-to-olive-ginza-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ginza-kagari-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "jikaseimen-ito-ginza": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "mendokoro-bigiya": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menya-ishin": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramenya-toy-box": {
+      "status": "partial",
+      "counts": {
+        "ja": 5,
+        "zh": 2,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "king-seimen": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 2,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "chukasoba-nishino": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "tsukemen-kinryu": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-koike": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "shinasoba-yakumo": {
+      "status": "partial",
+      "counts": {
+        "ja": 3,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "kazuya": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "chukasoba-tagano": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "soranoiro-artisan-noodles": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "mendokoro-honda-akihabara-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 3,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "shio-shoga-ramen-mannish-awajicho-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-sukoyaka": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "harukiya-ogikubo-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "chukasoba-mitaka": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "aoshima-shokudo-akihabara": {
+      "status": "partial",
+      "counts": {
+        "ja": 5,
+        "zh": 2,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "santora": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-oshima": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "hakodate-shio-ramen-goryokaku": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "junteuchi-men-to-mirai": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "junteuchi-daruma": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-break-beats": {
+      "status": "partial",
+      "counts": {
+        "ja": 7,
+        "zh": 1,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "haruchan-ramen": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "japanese-ramen-gokan": {
+      "status": "partial",
+      "counts": {
+        "ja": 5,
+        "zh": 2,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "ramen-feel": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 4,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "ramen-matsui": {
+      "status": "partial",
+      "counts": {
+        "ja": 8,
+        "zh": 1,
+        "ko": 0,
+        "en": 3
+      }
+    },
+    "there-is-ramen": {
+      "status": "partial",
+      "counts": {
+        "ja": 7,
+        "zh": 0,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "e-chan-shokudo": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-kajiwara": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menya-sign": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "chukasoba-waka-tokyo": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "mendokoro-haru": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-kai": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "chukasoba-katsumoto": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "kashiwagi": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menya-kintoki": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "kanekitchen-noodle": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-gottsu": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "men-sakedokoro-burari": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "chukasoba-kotetsu": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "chukasoba-chigonoki": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 1,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "chukasoba-nishikawa": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "do-miso-kyobashi-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "due-italian-ichigaya-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-tenjinshita-daiki": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menya-haruka": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "chukasoba-horikawa": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menya-sakamoto-01": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "homemade-ramen-aomugi": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramenya-shima": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "japanese-soba-noodles-tsuta": {
+      "status": "partial",
+      "counts": {
+        "ja": 8,
+        "zh": 0,
+        "ko": 0,
+        "en": 5
+      }
+    },
+    "ramen-hayashida-shinjuku-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-kamo-to-negi-ueno-okachimachi-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 3,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "madai-ramen-mengyo-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-mankeiken": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "chukasoba-hi-wa-mata-noboru": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menya-sakurai": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menya-sho-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "ramen-nagi-shinjuku-golden-gai-honkan": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "afuri-ebisu": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 1,
+        "ko": 1,
+        "en": 1
+      }
+    },
+    "shiosoba-senmonten-kuwabara": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "jikaseimen-ito-akabane": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "eifukucho-taishoken": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "chukasoba-benten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "ramen-horiuchi-shinjuku-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-manrai": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "chukasoba-mutahiro-1st-shop": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-hosenka": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 2,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "menya-kisso": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "niboshi-tsukemen-miyamoto": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "shinasoba-tanaka": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "tanaka-soba-ten-akihabara": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ecchan-ramen": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "chiechan-ramen": {
+      "status": "partial",
+      "counts": {
+        "ja": 3,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "nagichan-ramen-kabukicho": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "setagaya-komazawa-honten": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "hirugao-komazawa-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "chukasoba-izuru": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "kanda-katsumoto": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "niboshi-iwashi-ramen-en": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "minmin-ramen-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "goemon": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ichiban-ichiban": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "machida-jiruba-shio-ramen-shinka-machida-ekimae": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menya-itto": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "tsukemen-michi": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 0,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "fuunji-shinjuku-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 2,
+        "ko": 0,
+        "en": 2
+      }
+    },
+    "rokurinsha-tokyo-ramen-street": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 1,
+        "ko": 0,
+        "en": 6
+      }
+    },
+    "higashi-ikebukuro-taishoken-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "tsukemen-ya-yasubee-shibuya": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "mentoku-nidaime-tsujita-iidabashi": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "tsukemen-enji-kichijoji-sohonten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "jikasei-chukasoba-toshioka": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menya-musashi-takatora": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menya-musashi-niten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ginza-oborozuki": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "chukasoba-tsukemen-gyoku-tokyo-station": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menkoidokoro-isoji": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 1,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "menya-suzuharu": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "tsukemen-kazu-takenotsuka-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "mendokoro-inosho-shakujiikoen-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "tsukemen-gonokami-seisakusho": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "sharin-osaki": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menya-musashi-kosho": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menya-shono": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "watanabe": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "mita-seimenjo-mita-honten": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menya-mugiwemon": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "karashibi-miso-ramen-kikanbo-kanda-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 1,
+        "ko": 0,
+        "en": 2
+      }
+    },
+    "miso-mendokoro-hanamichian-nogata-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "misokko-fukku": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 2
+      }
+    },
+    "mouko-tanmen-nakamoto-kami-itabashi-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "mouko-tanmen-nakamoto-shinjuku": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "mendokoro-hanada-ikebukuro": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 2,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "sapporo-miso-ramen-asahi-chonaikai": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "hokkaido-ramen-himuro-ueno": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "miso-ramen-manbaken-shinjuku-south-exit": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "misoya-hachiro-shoten-shinjuku": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "sichuan-tantanmen-aun-yushima-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "yunlinbo-akihabara": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "shinamen-hashigo-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "tantanmen-hozuki": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "seito-shoso-tantanmen-tsujita": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "soryu-togyokudo-roppongi": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "kingken-tokyo": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "chugoku-ramen-yoshu-shonin-meguro-honten": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "t-s-tantan-tokyo-station-keiyo-street": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "t-s-tantan-ikebukuro": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "t-s-tantan-ecute-ueno": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "t-s-restaurant": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "vegan-bistro-jangara": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "vegan-ramen-uzu-tokyo": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "soranoiro-nippon": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "shinjuku-gyoen-ramen-ouka": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "ramen-jiro-mita-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-jiro-meguro": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-jiro-kanda-jimbocho": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-jiro-hibarigaoka-ekimae": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-jiro-kabukicho": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-jiro-shinjuku-otakibashi-dori": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-jiro-ikebukuro-higashiguchi": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-jiro-kameido": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-jiro-ogikubo": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-jiro-shinagawa": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-jiro-sakuradai-ekimae": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-jiro-nishidai-ekimae": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-jiro-sengawa": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-jiro-koiwa": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-jiro-hachioji-yaenkaido-2": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-jiro-tachikawa": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-jiro-fuchu": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-jiro-senju-ohashi-ekimae": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "senrigan": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 0,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "ramen-fujimaru-kamiya-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-riku-kamimachi-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-butayama-shibuya": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-hasumi-shinmachi-1-chome": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "kaminari-tokyo-honmaru": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-dai-horikiri": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "yokohama-iekei-ramen-musashiya-nakano-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "yokohama-iekei-ramen-musashiya-shin-nakano-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "yokohama-iekei-ramen-budoka-honten": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "nidaime-budoka": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "iekei-ramen-katsuraya": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "yokohama-ramen-samurai-shibuya": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "yokohama-iekei-ramen-machidaya-shinjuku-south-exit": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "yokohama-iekei-ramen-taniseya": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "odoya-chokkei-iekei-tokyo": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "yokohama-iekei-ramen-kidoya": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-hiki": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "yokohama-iekei-ramen-rasta-yoyogi": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "yokohama-iekei-ramen-kizunaya-ikebukuro": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "yokohama-iekei-ramen-kichijoji-musashiya": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "yokohama-iekei-ramen-dokutsuya": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "yokohama-iekei-ramen-makotoya": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "yokohama-iekei-ramen-miuraya": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "yokohama-iekei-ramen-daikiya": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "yokohama-iekei-ramen-ryu": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "yokohama-iekei-ramen-toraibu-sohonten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "iekei-ramen-seiya-harajuku": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "yokohama-iekei-ramen-gochome-house": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "yokohama-iekei-ramen-bushoya": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "kanda-ramen-waizu": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "menya-taisei": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "hakata-nagahama-ramen-tanaka-shoten-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "kyushu-jangara-akihabara-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "kyushu-jangara-harajuku": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ippudo-ebisu": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ichiran-shibuya": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "muteppo-tokyo-nakano": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "keika-ramen-shinjuku-suehiro": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "hakata-ramen-shibaraku-nihonbashi": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "hakata-tenjin-shinjuku-east-exit": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "hakata-furyu-akihabara-sohonten": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "hakata-ramen-debuchan-takadanobaba-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "hakata-ramen-barikote-higashi-koenji-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "hakata-nagahama-ramen-botan-otsuka-honten": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "kumamoto-ramen-higomonz-nishi-ogikubo": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "mensho-taketora-roppongi": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "hope-ken-sendagaya-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-benkei-asakusa-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "kotteri-ramen-naritake-ikebukuro": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "kannana-tosakko-ramen": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "nogata-hope-nogata-honten": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "hakata-ramen-kokumaro-futako-tamagawa": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "hakata-ramen-yoshimaru-shinagawa-konan": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "tsukumo-ramen-ebisu-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "tokyo-tonkotsu-ramen-bankara-ikebukuro-honten": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "mensoken-kurenai-fuchu-honten": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "chinchintei": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "abura-soba-bubuka-kichijoji-north-exit": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "tokyo-aburagumi-sohonten-ginza": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "abura-soba-kasugatei-ikebukuro-honten": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menya-hanabi-shinjuku": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menya-kokoro-ookayama-honten": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "gyukotsu-ramen-matador-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "taiyo-no-tomato-men-kinshicho-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ginza-kagari-otemachi": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "tori-paitan-men-kageyama-takadanobaba": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "noko-tori-soba-menya-takeichi-shinbashi-honten": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "tori-pota-ramen-thank-ochanomizu": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menya-garyu": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 2,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-taiyo": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menya-sou-takadanobaba-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "niboshisoba-ru": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "tori-soba-soruto": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-mogi": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menya-warito": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "tsukemen-tetsu-sendagi-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "takesue-tokyo-premium": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "mensho": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "mensho-tokyo": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "taishio-soba-toka-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "tokyo-miso-ramen-uzura": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menya-kaijin-shinjuku": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-kurouzu": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menya-musashi-shinjuku-sohonten": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "yakiago-shio-ramen-takahashi-shinjuku-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ebisoba-ichigen-shinjuku": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "onisoba-fujiya": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "kiraku": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 2,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "men-no-bo-toride": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "chukasoba-suzuran": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ozeki-chukasobaten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-tsunagi": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menya-hyottoko-kotsu-kaikan": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "chukasoba-kyoraku": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "chukasoba-manpuku": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ginza-kamosoba-kudaime-keisuke": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "dotonbori-kamukura-shinjuku": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "tokyo-station-ikaruga": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menya-honolu-ebisu": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menya-musashi-kanzan": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "sengyo-ramen-gonokami-suisan": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "jinbocho-kai": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "fukumen-tomo": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ichijoryu-ganko-sohonke-bunke-yotsuya-arakicho": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menya-suiren": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-ninja": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "mendokoro-hanada-ueno": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "asakusa-nadai-ramen-yoroiya": {
+      "status": "partial",
+      "counts": {
+        "ja": 7,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "kitakata-ramen-bannai-asakusa": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "chukasoba-tsushima": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "kotteri-ramen-naritake-kinshicho": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menya-oto-kitasenju-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "menya-oto-bettei": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-jun-kamata": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "yokohama-iekei-ramen-shidaya": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "edomae-niboshi-chukasoba-kimihan-gotanda": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "koshu-ichiba-gotanda": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "afuri-nakameguro": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "mitsuyado-seimen-nakameguro": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-riku-oyamadai": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-kuwajima": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "bassanova": {
+      "status": "partial",
+      "counts": {
+        "ja": 3,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "chukasoba-aoba-nakano-honten": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "chukasoba-futaba-kamiogi": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "hope-ken-honpo-kichijoji": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-ya-tombo": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "mensobo-mutekiya": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 1,
+        "ko": 0,
+        "en": 3
+      }
+    },
+    "karashibi-miso-ramen-kikanbo-ikebukuro": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "menya-hulu-lu": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 3,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "kita-otsuka-ramen": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "papapapapine": {
+      "status": "partial",
+      "counts": {
+        "ja": 1,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "jiku": {
+      "status": "partial",
+      "counts": {
+        "ja": 8,
+        "zh": 1,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "sasaki": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "asama": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 0,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "haruchan": {
+      "status": "partial",
+      "counts": {
+        "ja": 4,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "seijo-seika": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "soshigaya-nanachome-shokudo": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "ramen-nijubunnoichi": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "jinbocho-kurosu": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "kissui-hananoren": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "nonokura": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "chukasoba-sawa": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "neiroya": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "chukasoba-mitsufuji": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "nishiogito": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ranchu": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "ramen-sugimoto": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "ramen-ichifuku": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "men-mitsui": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "mendokoro-kinari": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 1,
+        "ko": 0,
+        "en": 1
+      }
+    },
+    "mendokoro-shinohara": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "chukasoba-shinagawa": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "men-edoya": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "kojitsu": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 1,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "bum-bun-blau-cafe": {
+      "status": "partial",
+      "counts": {
+        "ja": 2,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "tsutanoha": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "harimazaka-morizumi": {
+      "status": "pending_language_verification",
+      "counts": {
+        "ja": 0,
+        "zh": 0,
+        "ko": 0,
+        "en": 0
+      }
+    },
+    "chukasobaya-ito": {
+      "status": "partial",
+      "counts": {
+        "ja": 0,
+        "zh": 1,
+        "ko": 0,
+        "en": 1
+      }
+    }
+  },
+  "unique_videos_by_language": {
+    "ja": 365,
+    "zh": 105,
+    "ko": 3,
+    "en": 73
+  },
+  "editorial_language_entries": 29
+}

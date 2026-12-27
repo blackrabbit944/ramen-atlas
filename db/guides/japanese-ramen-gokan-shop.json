@@ -1,0 +1,28 @@
+[
+  {
+    "name_ja": "Japanese Ramen 五感",
+    "name_zh": "Japanese Ramen 五感",
+    "name_zh_tw": "Japanese Ramen 五感",
+    "name_ko": "재패니즈 라멘 고칸",
+    "name_en": "Japanese Ramen Gokan",
+    "lat": 35.733029,
+    "lng": 139.717903,
+    "area": "豊島区",
+    "station": "池袋",
+    "soup_type": "shoyu",
+    "price_band": 2,
+    "michelin": "bib_gourmand",
+    "intro_ja": "東池袋で醤油と塩を提供。地鶏、昆布、貝の旨みを軸にした一杯。訪問前に予約を。",
+    "intro_zh": "东池袋的酱油与盐味拉面店：地鸡、昆布与贝类鲜味是认识五感的线索，出发前请先预约。",
+    "intro_zh_tw": "東池袋的醬油與鹽味拉麵店：地雞、昆布與貝類鮮味是認識五感的線索，出發前請先預約。",
+    "intro_ko": "히가시이케부쿠로의 쇼유·시오 라멘. 토종닭, 다시마, 조개의 감칠맛이 특징이며 방문 전 예약이 필요합니다.",
+    "intro_en": "Shoyu and shio ramen in Higashiikebukuro, featuring chicken, kombu and shellfish. Reserve before visiting.",
+    "id": "japanese-ramen-gokan",
+    "tier": "bib_gourmand",
+    "michelin_years": {
+      "star": [],
+      "bib_gourmand": [2024, 2025, 2026]
+    },
+    "history_status": ""
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "yokohama-iekei-ramen-ryu": {
+    "history_status": "uncertain",
+    "intro_zh": "店铺身份待核实：原目录中的店名与东中野位置尚未找到一致来源，营业状态及拉面特色暂未确认。",
+    "intro_zh_tw": "店鋪身分待核實：原目錄中的店名與東中野位置尚未找到一致來源，營業狀態及拉麵特色暫未確認。",
+    "intro_ja": "店舗情報を確認中です。元の掲載名と東中野の所在地に一致する資料が見つからず、営業状況やラーメンの特徴は未確認です。",
+    "intro_ko": "매장 정보를 확인 중입니다. 기존 목록의 이름과 히가시나카노 위치가 일치하는 자료를 찾지 못해 영업 여부와 라멘 특징은 아직 확인되지 않았습니다.",
+    "intro_en": "Shop identity under review. We have not found a source matching both the listed name and Higashi-Nakano location; operating status and ramen details remain unverified.",
+    "long_zh": "原目录将这家店记为“横浜家系ラーメン 龍”，位置在东中野。本轮检索尚未找到能够同时确认店名与位置的独立资料。检索结果中的其他同名或近似名称店铺，不能直接视为这家店。\n\n本页暂保留目录记录，并标明资料待核实。原有关于师承、汤底和配料的描述尚无匹配证据，因此暂不作推荐依据；这里的地图位置也未获验证。待确认具体店铺后再补充介绍与阅读链接。此状态不代表已闭店。",
+    "long_zh_tw": "原目錄將這家店記為「横浜家系ラーメン 龍」，位置在東中野。本輪檢索尚未找到能夠同時確認店名與位置的獨立資料。檢索結果中的其他同名或近似名稱店鋪，不能直接視為這家店。\n\n本頁暫保留目錄記錄，並標明資料待核實。原有關於師承、湯底和配料的描述尚無匹配證據，因此暫不作推薦依據；這裡的地圖位置也未獲驗證。待確認具體店鋪後再補充介紹與閱讀連結。此狀態不代表已閉店。",
+    "long_ja": "元の一覧では「横浜家系ラーメン 龍」、所在地は東中野と記載されています。今回の調査では、店名と所在地の両方に一致する独立した資料を確認できませんでした。同名・類似名の別店舗の情報を、この店のものとして扱うことはできません。\n\n掲載記録を残したうえで、確認待ちとしています。修業先・スープ・具材に関する従来の説明や地図上の位置にも、裏付けが見つかっていません。店舗を特定できた段階で紹介と参考リンクを追加します。閉店を意味する表示ではありません。",
+    "long_ko": "기존 목록에는 ‘横浜家系ラーメン 龍’, 위치는 히가시나카노로 등록되어 있습니다. 이번 조사에서는 이름과 위치를 모두 확인할 수 있는 독립적인 자료를 찾지 못했습니다. 이름이 같거나 비슷한 다른 매장의 정보를 이곳의 정보로 사용할 수는 없습니다.\n\n목록 기록은 보존하되 확인 대기 상태로 표시합니다. 기존의 수련 경력, 국물, 토핑 설명과 지도 위치도 근거가 확인되지 않았습니다. 매장을 특정한 뒤 소개와 참고 링크를 보완하겠습니다. 이 표시는 폐점을 의미하지 않습니다.",
+    "long_en": "The original directory lists this shop as “横浜家系ラーメン 龍” in Higashi-Nakano. This research round found no independent source confirming both the name and location. Other shops with similar names cannot be treated as the same business.\n\nWe are retaining the directory entry with an unverified status. Earlier claims about the chef’s training, broth and toppings, and the map position, lack matching evidence. We will add a sourced introduction and reading links once the shop is identified. This status does not mean the shop has closed."
+  }
+}

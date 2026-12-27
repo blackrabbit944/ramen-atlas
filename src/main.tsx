@@ -1,3 +1,6 @@
+import { AccountAvatar } from './components/AccountAvatar';
+import { AccountMenu } from './components/AccountMenu';
+import { CheckinPhotos } from './components/CheckinPhotos';
 import {
   StrictMode,
   useEffect,
@@ -5,7 +8,6 @@ import {
   useContext,
   useMemo,
   useState,
-  useId,
   useRef,
   lazy,
   Suspense,
@@ -27,7 +29,7 @@ import {
   ArrowLeft,
   ArrowRight,
   Award,
-  Camera,
+  CalendarDays,
   Check,
   ChevronRight,
   CircleUserRound,
@@ -64,14 +66,54 @@ import {
   soupTypes,
   soupName,
   areaName,
+  tokyoWards,
   errorText,
   type Lang,
 } from './i18n';
-import { api, ApiError, auth, preparePhoto } from './api';
-import { localized, type Shop, type Checkin, type Atlas, type ShopDetail } from './types';
-import { hasAwards, hasBibHistory, hasMichelinHistory } from './awards';
+import { api, ApiError, auth } from './api';
+import {
+  localized,
+  type Shop,
+  type Checkin,
+  type Atlas,
+  type ShopDetail,
+  type PopularUser,
+} from './types';
+import {
+  hasAwards,
+  hasBibHistory,
+  hasMichelinHistory,
+  bibInYear,
+  michelinEditions,
+} from './awards';
 import { OnlineIntroduction, RelatedVideos } from './ShopResources';
+import { ShopPhoto } from './components/ShopPhoto';
+import { LineDot, ShopAccessPanel, TransitSummary } from './components/ShopAccess';
+import { ShopGoogleMap, ShopReadingLinks, googleEmbedUrl } from './components/ShopGuide';
+import { railLines, railLineName, servesLine } from './transit';
+import { languageForTag } from './language-detection';
+import { branding } from './branding';
+import { mapMarkerIcons } from './map-markers';
+import { AtlasSelect } from './components/AtlasSelect';
+import { CheckinDialog } from './components/CheckinDialog';
+import { RamenJournal } from './components/RamenJournal';
+import { Tabs } from 'radix-ui';
+import { matchesShopName } from './shop-search';
+import { journalText } from './components/journal-copy';
+import { Button } from './components/ui/button';
+import { Input } from './components/ui/input';
+import { Label } from './components/ui/label';
+import { Badge as UiBadge } from './components/ui/badge';
+import { Progress } from './components/ui/progress';
+import { Skeleton } from './components/ui/skeleton';
+import { Collapsible, CollapsibleTrigger, CollapsibleContent } from './components/ui/collapsible';
+import './theme.css';
 import './styles.css';
+import './chrome.css';
+import './components/popular-users.css';
+import './ink.css';
+import { googleAuthText, googleAuthError } from './components/google-auth-copy';
+import { verificationText } from './components/email-verification-copy';
 const SessionContext = createContext<ReturnType<typeof auth.useSession> | null>(null);
 function SessionProvider({ children }: { children: ReactNode }) {
   const session = auth.useSession();
@@ -82,7 +124,6 @@ function useSession() {
   if (!session) throw new Error('SessionProvider is required');
   return session;
 }
-const today = () => new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Tokyo' }).format(new Date());
 function useLang(): Lang {
   const first = useLocation().pathname.split('/')[1];
   return languages.includes(first as Lang) ? (first as Lang) : 'ja';
@@ -141,24 +182,61 @@ function Message({
           <Soup size={32} />
           <p>{error?.status === 404 ? t(lang, 'notFound') : t(lang, 'error')}</p>
           {retry && (
-            <button className="button secondary" onClick={retry}>
+            <Button variant="outline" className="button secondary" onClick={retry}>
               {t(lang, 'retry')}
-            </button>
+            </Button>
           )}
         </>
       )}
     </div>
   );
 }
+function HistoryStatus({ shop }: { shop: Shop }) {
+  const lang = useLang();
+  if (!shop.history_status) return null;
+  const key =
+    shop.history_status === 'closed'
+      ? 'historyClosed'
+      : shop.history_status === 'relocated'
+        ? 'historyRelocated'
+        : 'historyUncertain';
+  return (
+    <UiBadge
+      variant="outline"
+      className={`badge history-status status-${shop.history_status} whitespace-normal`}
+    >
+      {t(lang, key)}
+    </UiBadge>
+  );
+}
+function BibYearFilter({ value, onChange }: { value: string; onChange: (year: string) => void }) {
+  const lang = useLang();
+  return (
+    <div className="bib-year-filter">
+      <AtlasSelect
+        label={t(lang, 'guideYear')}
+        className="w-full"
+        value={value}
+        onValueChange={onChange}
+        icon={<CalendarDays size={16} aria-hidden="true" />}
+        options={[
+          { value: '', label: t(lang, 'allGuideYears') },
+          ...michelinEditions.map((year) => ({ value: String(year), label: String(year) })),
+        ]}
+      />
+    </div>
+  );
+}
 function Badge({ shop }: { shop: Shop }) {
   const lang = useLang();
   return !hasAwards(shop) && shop.michelin !== 'bib_gourmand' ? null : (
-    <span
+    <UiBadge
+      variant="ghost"
       className={`badge ${shop.michelin === 'bib_gourmand' ? 'bib_gourmand' : 'award-history-badge'}`}
     >
       <Trophy size={13} aria-hidden="true" />
       {t(lang, shop.michelin === 'bib_gourmand' ? 'currentBib' : 'awardsBadge')}
-    </span>
+    </UiBadge>
   );
 }
 function Rating({ shop }: { shop: Shop }) {
@@ -182,7 +260,7 @@ function ShopCard({ shop, index }: { shop: Shop; index?: number }) {
     <article className="shop-card" data-shop-id={shop.id}>
       <Link className="shop-card-link" to={`/${lang}/shops/${shop.id}`}>
         <div className={`bowl-tile soup-${shop.soup_type}`}>
-          <ShopPhoto shop={shop} small />
+          <ShopPhoto shop={shop} lang={lang} small />
           <span className="tile-number">{String((index || 0) + 1).padStart(2, '0')}</span>
           <Badge shop={shop} />
         </div>
@@ -193,6 +271,7 @@ function ShopCard({ shop, index }: { shop: Shop; index?: number }) {
           </div>
           <h3 lang="ja">{shop.name_ja}</h3>
           {lang !== 'ja' && <p className="translated-name">{localized(shop, 'name', lang)}</p>}
+          <HistoryStatus shop={shop} />
           <div className="card-bottom">
             <Rating shop={shop} />
             <ArrowRight size={17} />
@@ -231,7 +310,9 @@ function ShopActions({ shop, removable = false }: { shop: Shop; removable?: bool
   }
   return (
     <div className="shop-actions">
-      <button
+      <Button
+        variant="ghost"
+        size="auto"
         className={`shop-action want-action ${session && shop.want ? 'selected' : ''}`}
         type="button"
         aria-pressed={Boolean(session && shop.want)}
@@ -240,8 +321,10 @@ function ShopActions({ shop, removable = false }: { shop: Shop; removable?: bool
       >
         <Heart size={17} fill={session && shop.want ? 'currentColor' : 'none'} aria-hidden="true" />
         {t(lang, removable && shop.want ? 'removeWant' : 'want')}
-      </button>
-      <button
+      </Button>
+      <Button
+        variant="ghost"
+        size="auto"
         className={`shop-action eaten-action ${session && shop.eaten ? 'selected' : ''}`}
         type="button"
         disabled={isPending}
@@ -261,7 +344,7 @@ function ShopActions({ shop, removable = false }: { shop: Shop; removable?: bool
             ★ {shop.my_rating}
           </span>
         )}
-      </button>
+      </Button>
       {error && (
         <p className="error" role="alert">
           {error}
@@ -270,22 +353,22 @@ function ShopActions({ shop, removable = false }: { shop: Shop; removable?: bool
     </div>
   );
 }
-function WantList() {
+function WantList({ shops }: { shops: Shop[] }) {
   const lang = useLang();
-  const result = useData<{ shops: Shop[] }>('/api/me/wants');
   return (
     <section className="want-list" aria-labelledby="want-list-title">
       <h2 className="notes-heading" id="want-list-title">
         {t(lang, 'wantList')}
-        <span>{result.data?.shops.length ?? 0}</span>
+        <span>{shops.length}</span>
       </h2>
-      {!result.data ? (
-        <Message loading={result.loading} error={result.error} retry={result.reload} />
-      ) : result.data.shops.length ? (
+      {shops.length ? (
         <div className="want-grid">
-          {result.data.shops.map((shop) => (
-            <article className="want-item panel" key={shop.id}>
+          {shops.map((shop) => (
+            <article className="want-item panel" data-shop-id={shop.id} key={shop.id}>
               <Link to={`/${lang}/shops/${shop.id}`}>
+                <div className="want-cover">
+                  <ShopPhoto shop={shop} lang={lang} small />
+                </div>
                 <h3>{localized(shop, 'name', lang)}</h3>
               </Link>
               <p>
@@ -302,90 +385,12 @@ function WantList() {
     </section>
   );
 }
-function ShopPhoto({ shop, small = false }: { shop: Shop; small?: boolean }) {
-  const lang = useLang();
-  const [failed, setFailed] = useState<string[]>([]);
-  const src = [shop.checkin_photo_url, shop.photo_url].find(
-    (url): url is string => Boolean(url) && !failed.includes(url!),
-  );
-  if (!src) return <BowlArt small={small} />;
-  const isDefault = src !== shop.checkin_photo_url;
-  return (
-    <>
-      <img
-        className="shop-photo"
-        src={src}
-        alt={`${localized(shop, 'name', lang)} · ${t(lang, isDefault ? 'stockPhoto' : 'photoAlt')}`}
-        loading={small ? 'lazy' : 'eager'}
-        decoding="async"
-        onError={() => setFailed((urls) => [...urls, src])}
-      />
-      {isDefault && <span className="stock-photo-label">{t(lang, 'stockPhoto')}</span>}
-    </>
-  );
-}
-function BowlArt({ small = false }: { small?: boolean }) {
-  const gradientId = useId();
-  return (
-    <svg
-      className={small ? 'bowl-art small' : 'bowl-art'}
-      viewBox="0 0 440 360"
-      fill="none"
-      aria-hidden="true"
-    >
-      <defs>
-        <linearGradient
-          id={gradientId}
-          x1="80"
-          y1="40"
-          x2="340"
-          y2="310"
-          gradientUnits="userSpaceOnUse"
-        >
-          <stop stopColor="#ad713e" />
-          <stop offset="1" stopColor="#452e20" />
-        </linearGradient>
-      </defs>
-      <ellipse cx="220" cy="294" rx="150" ry="25" fill="#0b0e0a" opacity=".4" />
-      <path d="M65 151c9 113 69 154 155 154s145-41 155-154" fill="#c6bba3" />
-      <path d="M82 182c21 67 65 102 138 102s117-35 138-102" stroke="#817860" strokeWidth="3" />
-      <ellipse cx="220" cy="148" rx="158" ry="102" fill="#ede1c4" />
-      <ellipse cx="220" cy="149" rx="140" ry="85" fill={`url(#${gradientId})`} />
-      <g stroke="#d6b477" strokeWidth="5" opacity=".8">
-        <path d="M127 145c30-55 158-23 139 10s-135-6-126 32 121 21 140-14M127 167c-14 20 57 65 100 43s-68-32-58-53 101-10 133 18M137 122c26-30 131-32 146-3s-98 37-83 61 99 5 112-12" />
-      </g>
-      <path d="m104 96 46-24 25 54-47 23Z" fill="#263e2d" />
-      <path d="m108 99 38-19m-31 31 36-20m-29 31 33-19" stroke="#486045" strokeWidth="3" />
-      <ellipse cx="291" cy="117" rx="37" ry="29" transform="rotate(28 291 117)" fill="#f5e5b9" />
-      <ellipse cx="294" cy="119" rx="19" ry="16" transform="rotate(28 294 119)" fill="#e5a13d" />
-      <ellipse cx="294" cy="119" rx="11" ry="9" fill="#d98829" />
-      <path d="M252 180c14-31 52-29 65-7s-10 45-37 39-37-13-28-32Z" fill="#bb7860" />
-      <path d="M266 182c-2-18 39-13 34 4s-33 11-34-4Z" stroke="#dfb79b" strokeWidth="6" />
-      <g fill="#789361">
-        <rect x="197" y="102" width="20" height="7" rx="2" transform="rotate(22 197 102)" />
-        <rect x="211" y="117" width="23" height="7" rx="2" transform="rotate(-20 211 117)" />
-        <rect x="185" y="119" width="18" height="6" rx="2" />
-        <rect x="228" y="100" width="16" height="6" rx="2" transform="rotate(50 228 100)" />
-      </g>
-      <path
-        d="m283 70 99-53m-91 65 101-50"
-        stroke="#c29965"
-        strokeWidth="7"
-        strokeLinecap="round"
-      />
-      {!small && (
-        <g stroke="#d3c2a0" opacity=".35" strokeWidth="2" strokeLinecap="round">
-          <path d="M185 47c-19-23 19-24 2-46M215 39c-20-20 18-27 5-38M247 46c-16-15 6-23 3-33" />
-        </g>
-      )}
-    </svg>
-  );
-}
 function Layout({ children }: { children: ReactNode }) {
   const lang = useLang();
+  const brand = branding[lang];
   const location = useLocation();
   const navigate = useNavigate();
-  const { data: session } = useSession();
+  const { data: session, refetch } = useSession();
   const [error, setError] = useState('');
   const navigationRef = useRef<HTMLElement>(null);
   useEffect(() => {
@@ -398,8 +403,9 @@ function Layout({ children }: { children: ReactNode }) {
   }, [location.pathname]);
   useEffect(() => {
     document.documentElement.lang = lang === 'zh-tw' ? 'zh-Hant' : lang === 'zh' ? 'zh-Hans' : lang;
-    document.title = `Ramen Atlas · ${t(lang, 'mapTitle')}`;
+    document.title = brand.name;
     setError('');
+    if (['#checkin', '#new-checkin'].includes(location.hash)) return;
     if (location.hash)
       requestAnimationFrame(() =>
         document.getElementById(location.hash.slice(1))?.scrollIntoView(),
@@ -420,72 +426,85 @@ function Layout({ children }: { children: ReactNode }) {
         {t(lang, 'skip')}
       </a>
       <header className="header">
-        <Link className="brand" to={`/${lang}/`} aria-label="Ramen Atlas">
-          <span className="brand-icon">
-            <Soup size={25} />
-          </span>
-          <span>
-            RAMEN <b>ATLAS</b>
-            <small>東京ラーメン地図</small>
-          </span>
-        </Link>
-        <nav className="header-nav" ref={navigationRef} aria-label={t(lang, 'explore')}>
-          {(
-            [
-              { path: '', label: 'explore', icon: Compass },
-              { path: 'michelin', label: 'michelinTab', icon: Trophy },
-              { path: 'bib', label: 'bibTab', icon: Award },
-              { path: 'me', label: 'myMap', icon: Map },
-            ] as const
-          ).map(({ path, label, icon: Icon }) => {
-            const target = `/${lang}/${path}`;
-            const active = location.pathname.replace(/\/$/, '') === target.replace(/\/$/, '');
-            return (
-              <Link
-                key={path}
-                className={`header-tab${active ? ' active' : ''}`}
-                aria-current={active ? 'page' : undefined}
-                to={target}
-              >
-                <Icon size={17} aria-hidden="true" />
-                <span>{t(lang, label)}</span>
-              </Link>
-            );
-          })}
-        </nav>
-        <div className="header-actions">
-          <label className="language-picker">
-            <Globe2 size={15} />
-            <select
-              aria-label={t(lang, 'language')}
-              value={lang}
-              onChange={(e) => switchLanguage(e.target.value)}
-            >
-              {languages.map((l) => (
-                <option key={l} value={l}>
-                  {languageNames[l]}
-                </option>
-              ))}
-            </select>
-          </label>
-          {session ? (
-            <button
-              className="login-button"
-              onClick={async () => {
-                const result = await auth.signOut();
-                if (result.error) setError(errorText(lang, result.error.code || ''));
-                else navigate(`/${lang}/`);
-              }}
-            >
-              <CircleUserRound size={17} />
-              <span>{t(lang, 'logout')}</span>
-            </button>
-          ) : (
-            <Link className="login-button" to={`/${lang}/login`}>
-              <CircleUserRound size={17} />
-              <span>{t(lang, 'login')}</span>
-            </Link>
-          )}
+        <div className="header-inner">
+          <Link className="brand" data-lang={lang} to={`/${lang}/`} aria-label={brand.name}>
+            <span className="brand-icon" aria-hidden="true">
+              <Soup size={25} />
+            </span>
+            <span className="brand-name">{brand.name}</span>
+          </Link>
+          <div className="header-nav-band">
+            <nav className="header-nav" ref={navigationRef} aria-label={t(lang, 'explore')}>
+              {(
+                [
+                  { path: '', label: 'homeTab', icon: Compass },
+                  { path: 'michelin', label: 'starTab', icon: Trophy },
+                  { path: 'bib', label: 'bibNav', icon: Award },
+                  { path: 'me', label: 'myRamenMap', icon: Map },
+                ] as const
+              ).map(({ path, label, icon: Icon }) => {
+                const target = `/${lang}/${path}`;
+                const active = location.pathname.replace(/\/$/, '') === target.replace(/\/$/, '');
+                return (
+                  <Button key={path} asChild variant="ghost" size="auto">
+                    <Link
+                      className={`header-tab${active ? ' active' : ''}`}
+                      aria-current={active ? 'page' : undefined}
+                      to={target}
+                    >
+                      <Icon size={17} aria-hidden="true" />
+                      <span className="header-tab-label">{t(lang, label)}</span>
+                    </Link>
+                  </Button>
+                );
+              })}
+            </nav>
+          </div>
+          <div className="header-actions">
+            {session ? (
+              <AccountMenu
+                user={session.user}
+                lang={lang}
+                refresh={refetch}
+                onLanguageChange={switchLanguage}
+                onLogout={async () => {
+                  try {
+                    const result = await auth.signOut();
+                    if (result.error) setError(errorText(lang, result.error.code || ''));
+                    else navigate(`/${lang}/`);
+                  } catch {
+                    setError(t(lang, 'error'));
+                  }
+                }}
+              />
+            ) : (
+              <>
+                <div className="language-picker">
+                  <AtlasSelect
+                    label={t(lang, 'language')}
+                    className="language-trigger"
+                    value={lang}
+                    onValueChange={switchLanguage}
+                    icon={<Globe2 size={15} aria-hidden="true" className="hidden sm:block" />}
+                    options={languages.map((locale) => ({
+                      value: locale,
+                      label: languageNames[locale],
+                    }))}
+                  />
+                </div>
+                <Button asChild variant="ghost" size="auto">
+                  <Link
+                    className="login-button"
+                    to={`/${lang}/login`}
+                    aria-label={t(lang, 'login')}
+                  >
+                    <CircleUserRound size={17} />
+                    <span>{t(lang, 'login')}</span>
+                  </Link>
+                </Button>
+              </>
+            )}
+          </div>
         </div>
       </header>
       {error && (
@@ -496,14 +515,21 @@ function Layout({ children }: { children: ReactNode }) {
       <main id="main">{children}</main>
       <footer>
         <Link className="footer-brand" to={`/${lang}/`}>
-          <Soup size={20} /> RAMEN ATLAS
+          <Soup size={20} aria-hidden="true" /> {brand.name}
         </Link>
-        <span>{t(lang, 'footer')}</span>
-        <details>
-          <summary>{t(lang, 'privacy')}</summary>
-          <p>{t(lang, 'privacyBody')}</p>
-        </details>
-        <small>© {new Date().getFullYear()} Ramen Atlas</small>
+        <Collapsible className="footer-privacy">
+          <CollapsibleTrigger asChild>
+            <Button variant="ghost" size="sm">
+              {t(lang, 'privacy')}
+            </Button>
+          </CollapsibleTrigger>
+          <CollapsibleContent>
+            <p>{t(lang, 'privacyBody')}</p>
+          </CollapsibleContent>
+        </Collapsible>
+        <small>
+          © {new Date().getFullYear()} {brand.name}
+        </small>
       </footer>
     </>
   );
@@ -516,98 +542,194 @@ function DatasetNotice({ className }: { className?: string }) {
 function Home() {
   const lang = useLang();
   const [soup, setSoup] = useState('');
+  const [query, setQuery] = useState('');
   const [area, setArea] = useState('');
+  const [line, setLine] = useState('');
   const [tier, setTier] = useState<'history' | 'bib' | 'all'>('history');
+  const [year, setYear] = useState('');
   const all = useData<{ shops: Shop[]; areas: string[] }>('/api/shops');
   const allShops = all.data?.shops || [];
   const history = allShops.filter(hasMichelinHistory);
-  const awards = allShops.filter((s) => s.michelin === 'bib_gourmand');
-  const cohort = tier === 'history' ? history : tier === 'bib' ? awards : allShops;
-  const shops = cohort.filter((s) => (!soup || s.soup_type === soup) && (!area || s.area === area));
+  const awards = allShops.filter(hasBibHistory);
+  const cohort =
+    tier === 'history'
+      ? history
+      : tier === 'bib'
+        ? awards.filter((s) => bibInYear(s, year))
+        : allShops;
+  const shops = (
+    tier === 'history'
+      ? cohort
+      : cohort.filter(
+          (s) =>
+            (!soup || s.soup_type === soup) && (!area || s.area === area) && servesLine(s, line),
+        )
+  ).filter((shop) => matchesShopName(shop, query));
   const pending = !all.data && all.loading;
   return (
     <>
       <section id="explore" className="explore-section home-explore" aria-labelledby="home-title">
-        <div className="section-heading">
-          <h1 id="home-title">{t(lang, 'mapTitle')}</h1>
-          <span className="result-count" role="status" aria-live="polite">
-            {pending ? (
-              <span className="count-skeleton" aria-label={t(lang, 'loading')} />
-            ) : all.error ? (
-              t(lang, 'error')
-            ) : (
-              `${shops.length} ${t(lang, 'found')}`
-            )}
-          </span>
+        <div className="section-heading home-heading">
+          <div className="home-heading-copy">
+            <span className="atlas-edition">TOKYO / RAMEN ATLAS</span>
+            <h1 id="home-title">{t(lang, 'mapTitle')}</h1>
+            <p>{t(lang, 'mapSub')}</p>
+          </div>
+          <div className="home-heading-aside">
+            <img
+              className="editorial-art"
+              src="/illustrations/ramen-diner.png"
+              width="1280"
+              height="1280"
+              alt=""
+              aria-hidden="true"
+            />
+          </div>
         </div>
-        <div className="map-tiers" role="group" aria-label={t(lang, 'mapCollections')}>
-          {(
-            [
-              { value: 'history', label: 'historyFilter', icon: Trophy, count: history.length },
-              { value: 'bib', label: 'bibFilter', icon: Award, count: awards.length },
-              { value: 'all', label: 'allFilter', icon: Map, count: allShops.length },
-            ] as const
-          ).map(({ value, label, icon: Icon, count }) => (
-            <button
-              key={value}
-              className={`header-tab${tier === value ? ' active' : ''}`}
-              aria-pressed={tier === value}
-              onClick={() => setTier(value)}
-            >
-              <Icon size={17} aria-hidden="true" />
-              <span>{t(lang, label)}</span>
-              {pending ? (
-                <span className="count-skeleton" aria-label={t(lang, 'loading')} />
-              ) : (
-                all.data && <span className="tier-count">{count}</span>
-              )}
-            </button>
-          ))}
-        </div>
-        <div className="filters">
-          <label>
-            <Soup size={16} />
-            <select
-              aria-label={t(lang, 'soup')}
-              value={soup}
-              onChange={(e) => setSoup(e.target.value)}
-            >
-              <option value="">{t(lang, 'allSoups')}</option>
-              {soupTypes.map((s) => (
-                <option key={s} value={s}>
-                  {soupName(lang, s)}
-                </option>
-              ))}
-            </select>
+        <div className="home-search" role="search">
+          <label className="sr-only" htmlFor="shop-search">
+            {journalText(lang, 'search')}
           </label>
-          <label>
-            <MapPin size={16} />
-            <select
-              aria-label={t(lang, 'area')}
-              value={area}
-              onChange={(e) => setArea(e.target.value)}
-            >
-              <option value="">{t(lang, 'allAreas')}</option>
-              {(all.data?.areas || []).map((a) => (
-                <option key={a} value={a}>
-                  {areaName(lang, a)}
-                </option>
-              ))}
-            </select>
-          </label>
-          {(soup || area) && (
-            <button
-              className="text-button"
-              onClick={() => {
+          <Input
+            id="shop-search"
+            type="search"
+            value={query}
+            placeholder={journalText(lang, 'search')}
+            onChange={(event) => {
+              const value = event.target.value;
+              if (!query.trim() && value.trim()) {
+                setTier('all');
                 setSoup('');
                 setArea('');
-              }}
+                setLine('');
+                setYear('');
+              }
+              setQuery(value);
+            }}
+          />
+          {query && (
+            <Button
+              variant="ghost"
+              aria-label={journalText(lang, 'clearSearch')}
+              onClick={() => setQuery('')}
             >
-              <X size={14} />
-              {t(lang, 'reset')}
-            </button>
+              <X size={18} />
+            </Button>
           )}
         </div>
+        <div className="filter-panel category-panel">
+          <div className="map-tiers" role="group" aria-label={t(lang, 'mapCollections')}>
+            {(
+              [
+                {
+                  value: 'history',
+                  label: 'historyFilter',
+                  shortLabel: 'starCategory',
+                  icon: Trophy,
+                  count: history.length,
+                },
+                {
+                  value: 'bib',
+                  label: 'bibNav',
+                  shortLabel: 'bibNav',
+                  icon: Award,
+                  count: awards.length,
+                },
+                {
+                  value: 'all',
+                  label: 'allFilter',
+                  shortLabel: 'allFilter',
+                  icon: Map,
+                  count: allShops.length,
+                },
+              ] as const
+            ).map(({ value, label, shortLabel, icon: Icon, count }) => (
+              <Button
+                variant="ghost"
+                size="auto"
+                key={value}
+                className={`collection-tab header-tab${tier === value ? ' active' : ''}`}
+                aria-label={t(lang, label)}
+                aria-pressed={tier === value}
+                onClick={() => setTier(value)}
+              >
+                <span className="collection-meta">
+                  <Icon size={17} aria-hidden="true" />
+                  {pending ? (
+                    <Skeleton className="count-skeleton" aria-label={t(lang, 'loading')} />
+                  ) : (
+                    all.data && <span className="tier-count">{count}</span>
+                  )}
+                </span>
+                <span className="collection-label">{t(lang, shortLabel)}</span>
+              </Button>
+            ))}
+          </div>
+        </div>
+        {tier !== 'history' && (
+          <div
+            className="filter-panel refinement-panel"
+            role="group"
+            aria-label={t(lang, 'filterBy')}
+          >
+            <div className="filters">
+              {tier === 'bib' && <BibYearFilter value={year} onChange={setYear} />}
+              <AtlasSelect
+                label={t(lang, 'soup')}
+                className="filter-trigger"
+                value={soup}
+                onValueChange={setSoup}
+                icon={<Soup size={16} aria-hidden="true" />}
+                options={[
+                  { value: '', label: t(lang, 'allSoups') },
+                  ...soupTypes.map((value) => ({ value, label: soupName(lang, value) })),
+                ]}
+              />
+              <AtlasSelect
+                label={t(lang, 'area')}
+                className="filter-trigger"
+                value={area}
+                onValueChange={setArea}
+                icon={<MapPin size={16} aria-hidden="true" />}
+                options={[
+                  { value: '', label: t(lang, 'allAreas') },
+                  ...tokyoWards.map((value) => ({ value, label: areaName(lang, value) })),
+                ]}
+              />
+              <AtlasSelect
+                label={t(lang, 'railwayLine')}
+                className="filter-trigger line-filter"
+                value={line}
+                onValueChange={setLine}
+                icon={!line ? <TrainFront size={16} aria-hidden="true" /> : undefined}
+                options={[
+                  { value: '', label: t(lang, 'allRailwayLines') },
+                  ...railLines.map((route) => ({
+                    value: route.id,
+                    label: railLineName(route, lang),
+                    icon: <LineDot line={route} />,
+                  })),
+                ]}
+              />
+              {(soup || area || line || (tier === 'bib' && year)) && (
+                <Button
+                  variant="ghost"
+                  size="auto"
+                  className="text-button"
+                  onClick={() => {
+                    setSoup('');
+                    setArea('');
+                    setLine('');
+                    setYear('');
+                  }}
+                >
+                  <X size={14} />
+                  {t(lang, 'reset')}
+                </Button>
+              )}
+            </div>
+          </div>
+        )}
         <div className="map-layout">
           <RamenMap shops={shops} lang={lang} />
           {pending && (
@@ -616,10 +738,11 @@ function Home() {
             </div>
           )}
         </div>
+        <HomeMapLegend />
         <p className="map-tier-note">
           {t(
             lang,
-            tier === 'history' ? 'historyFilterNote' : tier === 'bib' ? 'currentBib' : 'mapSub',
+            tier === 'history' ? 'historyFilterNote' : tier === 'bib' ? 'bibFilterNote' : 'mapSub',
           )}
         </p>
         <div className="map-list" aria-busy={pending}>
@@ -643,8 +766,10 @@ function Home() {
                     </div>
                     <h3 lang="ja">{s.name_ja}</h3>
                     {lang !== 'ja' && <p>{localized(s, 'name', lang)}</p>}
+                    <TransitSummary shop={s} lang={lang} line={tier === 'history' ? '' : line} />
                     <Rating shop={s} />
                     <Badge shop={s} />
+                    <HistoryStatus shop={s} />
                   </div>
                   <ChevronRight size={18} />
                 </Link>
@@ -654,35 +779,17 @@ function Home() {
           )}
         </div>
       </section>
-      <section className="home-intro">
-        <div>
-          <h2>
-            {t(lang, 'hero1')} <em>{t(lang, 'hero2')}</em>
-          </h2>
-          <p>{t(lang, 'heroBody')}</p>
-          {all.data && (
-            <p className="hero-stats">
-              {t(lang, 'heroStats')
-                .replace('{bib}', String(awards.length))
-                .replace('{total}', String(allShops.length))}
-            </p>
-          )}
-          <DatasetNotice />
-        </div>
-        <Link className="button" to={`/${lang}/register`}>
-          {t(lang, 'joinMap')}
-          <ArrowRight size={17} />
-        </Link>
-      </section>
+      <PopularUsers />
       <HomeAtlas />
     </>
   );
 }
 function AwardPage({ kind }: { kind: 'michelin' | 'bib' }) {
   const lang = useLang();
+  const [year, setYear] = useState('');
   const result = useData<{ shops: Shop[] }>('/api/shops');
   const shops = (result.data?.shops || [])
-    .filter(kind === 'michelin' ? hasMichelinHistory : hasBibHistory)
+    .filter(kind === 'michelin' ? hasMichelinHistory : (shop) => bibInYear(shop, year))
     .sort((a, b) => Number(b.michelin === 'bib_gourmand') - Number(a.michelin === 'bib_gourmand'));
   return (
     <div className="page award-page">
@@ -694,6 +801,11 @@ function AwardPage({ kind }: { kind: 'michelin' | 'bib' }) {
         <h1 id="award-page-title">{t(lang, kind === 'michelin' ? 'michelinTab' : 'bibTab')}</h1>
         <p>{t(lang, kind === 'michelin' ? 'michelinHistoryIntro' : 'bibHistoryIntro')}</p>
       </section>
+      {kind === 'bib' && (
+        <div className="filters">
+          <BibYearFilter value={year} onChange={setYear} />
+        </div>
+      )}
       {result.loading || result.error ? (
         <Message loading={result.loading} error={result.error} retry={result.reload} />
       ) : (
@@ -715,6 +827,82 @@ function AwardPage({ kind }: { kind: 'michelin' | 'bib' }) {
     </div>
   );
 }
+function HomeMapLegend() {
+  const lang = useLang();
+  return (
+    <section className="home-map-legend" aria-labelledby="home-map-legend-title">
+      <h2 id="home-map-legend-title">{t(lang, 'mapLegend')}</h2>
+      <ul>
+        {(['bib_gourmand', 'none'] as const).map((kind) => (
+          <li key={kind}>
+            <span
+              className={`map-marker-symbol ${kind}`}
+              aria-hidden="true"
+              dangerouslySetInnerHTML={{ __html: mapMarkerIcons[kind] }}
+            />
+            <span>{t(lang, kind === 'bib_gourmand' ? 'mapMarkerBib' : 'mapMarkerOther')}</span>
+          </li>
+        ))}
+      </ul>
+      <p>{t(lang, 'mapLegendNote')}</p>
+    </section>
+  );
+}
+function PopularUsers() {
+  const lang = useLang();
+  const result = useData<{ users: PopularUser[] }>('/api/users/popular');
+  return (
+    <section
+      className="popular-users panel"
+      aria-labelledby="popular-users-title"
+      aria-busy={result.loading}
+    >
+      <div className="popular-users-heading">
+        <Trophy size={24} aria-hidden="true" />
+        <div>
+          <h2 id="popular-users-title">{t(lang, 'popularUsers')}</h2>
+          <p>{t(lang, 'popularUsersIntro')}</p>
+        </div>
+      </div>
+      {result.error ? (
+        <Message error={result.error} retry={result.reload} />
+      ) : !result.data ? (
+        <div className="popular-users-loading" role="status" aria-label={t(lang, 'loading')}>
+          {Array.from({ length: 5 }, (_, index) => (
+            <Skeleton key={index} className="popular-user-skeleton" />
+          ))}
+        </div>
+      ) : result.data.users.length ? (
+        <ol className="popular-users-list">
+          {result.data.users.map((user) => (
+            <li key={user.username}>
+              <Link className="popular-user" to={`/${lang}/u/${encodeURIComponent(user.username)}`}>
+                <span className="popular-user-rank" aria-hidden="true">
+                  {String(user.rank).padStart(2, '0')}
+                </span>
+                <AccountAvatar
+                  seed={user.username}
+                  image={user.image}
+                  className="popular-user-avatar"
+                />
+                <span className="popular-user-info">
+                  <strong>@{user.username}</strong>
+                  <span>
+                    {t(lang, 'visitedShopCount').replace('{count}', String(user.visited))}
+                  </span>
+                </span>
+                <span className="popular-user-action">{t(lang, 'viewUserMap')}</span>
+                <ArrowRight size={18} aria-hidden="true" />
+              </Link>
+            </li>
+          ))}
+        </ol>
+      ) : (
+        <p className="popular-users-empty">{t(lang, 'popularUsersEmpty')}</p>
+      )}
+    </section>
+  );
+}
 function HomeAtlas() {
   const lang = useLang();
   const { data: session, isPending } = useSession();
@@ -722,9 +910,8 @@ function HomeAtlas() {
     <section className="home-atlas panel" aria-labelledby="home-atlas-title">
       <div className="section-heading">
         <div>
-          <span className="section-kicker">04 / {t(lang, 'myMap')}</span>
-          <h2 id="home-atlas-title">{t(lang, 'myMap')}</h2>
-          <p>{t(lang, session ? 'atlasBody' : 'joinMapBody')}</p>
+          <h2 id="home-atlas-title">{t(lang, session ? 'myRamenMap' : 'ownMapTitle')}</h2>
+          <p>{t(lang, session ? 'atlasBody' : 'ownMapBody')}</p>
         </div>
         <Map size={28} />
       </div>
@@ -734,12 +921,11 @@ function HomeAtlas() {
         <HomeAtlasProgress key={session.user.id} />
       ) : (
         <div className="home-atlas-actions">
-          <Link className="button" to={`/${lang}/register`}>
-            {t(lang, 'joinMap')} <ArrowRight size={17} />
-          </Link>
-          <Link className="text-button" to={`/${lang}/login?next=/${lang}/me`}>
-            {t(lang, 'login')}
-          </Link>
+          <Button asChild>
+            <Link className="button" to={`/${lang}/login?next=/${lang}/me`}>
+              {t(lang, 'loginToRecord')} <ArrowRight size={17} />
+            </Link>
+          </Button>
         </div>
       )}
     </section>
@@ -764,9 +950,11 @@ function HomeAtlasProgress() {
         <AtlasProgress visited={data.visited} target={data.target} />
       </div>
       <div className="home-atlas-actions">
-        <Link className="button" to={`/${lang}/me`}>
-          {t(lang, 'myMap')} <ArrowRight size={17} />
-        </Link>
+        <Button asChild>
+          <Link className="button" to={`/${lang}/me`}>
+            {t(lang, 'myMap')} <ArrowRight size={17} />
+          </Link>
+        </Button>
         <ShareAtlas username={data.user.username} />
       </div>
     </>
@@ -777,16 +965,13 @@ function AtlasProgress({ visited, target }: { visited: number; target: number })
   const percentage = target > 0 ? Math.min(100, (visited / target) * 100) : 0;
   return (
     <div className="progress-block">
-      <div
+      <Progress
         className="progress"
-        role="progressbar"
+        value={Math.min(target, visited)}
+        max={target || 1}
         aria-label={t(lang, 'visited')}
-        aria-valuemin={0}
-        aria-valuemax={target}
-        aria-valuenow={Math.min(target, visited)}
-      >
-        <span style={{ width: `${percentage}%` }} />
-      </div>
+        getValueLabel={() => `${visited} / ${target}`}
+      />
       <span>{percentage.toFixed(1)}%</span>
     </div>
   );
@@ -803,7 +988,8 @@ function ShareAtlas({ username }: { username: string }) {
   }, [copied]);
   return (
     <div className="share-atlas">
-      <button
+      <Button
+        variant="outline"
         className="button secondary"
         onClick={async () => {
           try {
@@ -817,188 +1003,25 @@ function ShareAtlas({ username }: { username: string }) {
       >
         {copied ? <Check size={17} /> : <Share2 size={17} />}
         {t(lang, copied ? 'copied' : 'share')}
-      </button>
+      </Button>
       {fallback && (
-        <label className="share-fallback">
+        <Label className="share-fallback block leading-normal">
           {t(lang, 'copyFallback')}
-          <input readOnly value={shareUrl} onFocus={(e) => e.currentTarget.select()} />
-        </label>
+          <Input readOnly value={shareUrl} onFocus={(e) => e.currentTarget.select()} />
+        </Label>
       )}
     </div>
   );
 }
-function CheckinForm({
-  shop,
-  review,
-  onSaved,
-  onClose,
-}: {
-  shop: Shop;
-  review: Checkin | null;
-  onSaved: () => void;
-  onClose: () => void;
-}) {
-  const lang = useLang();
-  const dialog = useRef<HTMLDialogElement>(null);
-  const [rating, setRating] = useState(review?.rating ?? 0);
-  useEffect(() => {
-    const previousFocus = document.activeElement as HTMLElement | null;
-    const previousOverflow = document.body.style.overflow;
-    const modal = dialog.current;
-    modal?.showModal();
-    document.body.style.overflow = 'hidden';
-    return () => {
-      modal?.close();
-      document.body.style.overflow = previousOverflow;
-      previousFocus?.focus();
-    };
-  }, []);
-  const [busy, setBusy] = useState(false);
-  const [error, setError] = useState('');
-  const [preview, setPreview] = useState('');
-  useEffect(
-    () => () => {
-      if (preview) URL.revokeObjectURL(preview);
-    },
-    [preview],
-  );
-  async function submit(e: FormEvent<HTMLFormElement>) {
-    e.preventDefault();
-    const form = e.currentTarget;
-    setBusy(true);
-    setError('');
-    try {
-      const data = new FormData(form);
-      data.set('shop_id', shop.id);
-      data.set('rating', String(rating));
-      if (review) data.set('preserve_photo', 'true');
-      const photo = data.get('photo');
-      if (photo instanceof File && photo.size) data.set('photo', await preparePhoto(photo));
-      else data.delete('photo');
-      await api('/api/checkins', { method: 'POST', body: data });
-      onSaved();
-    } catch (err) {
-      setError(errorText(lang, err instanceof ApiError ? err.code : 'SERVER_ERROR'));
-    } finally {
-      setBusy(false);
-    }
-  }
-  return (
-    <dialog
-      ref={dialog}
-      className="rating-dialog checkin-form panel"
-      id="checkin"
-      aria-labelledby="rating-dialog-title"
-      onCancel={(event) => {
-        event.preventDefault();
-        if (!busy) onClose();
-      }}
-      onClick={(event) => {
-        if (event.target === event.currentTarget && !busy) onClose();
-      }}
-    >
-      <div className="panel-heading">
-        <h2 id="rating-dialog-title">{t(lang, review ? 'myRating' : 'checkin')}</h2>
-        <button
-          type="button"
-          className="dialog-close"
-          aria-label={t(lang, 'close')}
-          disabled={busy}
-          onClick={onClose}
-        >
-          <X size={22} />
-        </button>
-      </div>
-      <p className="rating-shop-name">{shop.name_ja}</p>
-      <form onSubmit={submit}>
-        <fieldset disabled={busy}>
-          <legend>{t(lang, 'rating')} · 1–5</legend>
-          <p className="rating-hint">{t(lang, 'chooseRating')}</p>
-          <div className="star-picker" role="radiogroup" aria-label={t(lang, 'rating')}>
-            {[1, 2, 3, 4, 5].map((n) => (
-              <label key={n}>
-                <input
-                  type="radio"
-                  required
-                  name="rating"
-                  value={n}
-                  checked={rating === n}
-                  onChange={() => setRating(n)}
-                  aria-label={`${n} / 5`}
-                />
-                <Star fill={n <= rating ? 'currentColor' : 'none'} size={32} />
-              </label>
-            ))}
-            <span>{rating || '—'} / 5</span>
-          </div>
-          <label>
-            {t(lang, 'comment')}
-            <textarea
-              name="comment"
-              aria-label={t(lang, 'comment')}
-              defaultValue={review?.comment ?? ''}
-              maxLength={1000}
-              rows={4}
-              placeholder={t(lang, 'commentPlaceholder')}
-            />
-          </label>
-          <label>
-            {t(lang, 'date')}
-            <input
-              required
-              type="date"
-              name="visited_at"
-              max={today()}
-              defaultValue={review?.visited_at ?? today()}
-            />
-          </label>
-          <label className="photo-input">
-            <Camera size={19} />
-            {t(lang, 'photo')}
-            <input
-              type="file"
-              name="photo"
-              accept="image/jpeg,image/png,image/webp"
-              onChange={(e) => {
-                setError('');
-                const file = e.target.files?.[0];
-                if (file && file.size > 5 * 1024 * 1024) {
-                  setError(t(lang, 'tooLarge'));
-                  e.target.value = '';
-                  setPreview('');
-                } else setPreview(file ? URL.createObjectURL(file) : '');
-              }}
-            />
-          </label>
-          <p className="hint">{t(lang, 'photoHint')}</p>
-          {(preview || review?.photo_url) && (
-            <img
-              className="photo-preview"
-              src={preview || review!.photo_url!}
-              alt={t(lang, 'photoAlt')}
-            />
-          )}
-          <p className="public-notice">{t(lang, 'publicNotice')}</p>
-          <button className="button wide" type="submit" disabled={busy}>
-            {busy ? t(lang, 'saving') : t(lang, 'save')}
-            <Check size={17} />
-          </button>
-        </fieldset>
-        {error && (
-          <p className="error" role="alert">
-            {error}
-          </p>
-        )}
-      </form>
-    </dialog>
-  );
-}
-function RatingSummary({ detail }: { detail: ShopDetail }) {
+function RatingSummary({ detail, actions }: { detail: ShopDetail; actions?: ReactNode }) {
   const lang = useLang();
   const count = detail.count ?? detail.shop.rating_count ?? 0;
   const avg = detail.avg ?? detail.shop.average_rating;
   return (
-    <section className="rating-summary panel" aria-label={t(lang, 'ratingSummary')}>
+    <section
+      className={`rating-summary panel${actions ? ' rating-summary-main' : ''}`}
+      aria-label={t(lang, 'ratingSummary')}
+    >
       <h2>{t(lang, 'ratingSummary')}</h2>
       <div className="rating-summary-body">
         <div className="rating-score">
@@ -1035,6 +1058,7 @@ function RatingSummary({ detail }: { detail: ShopDetail }) {
             );
           })}
         </div>
+        {actions}
       </div>
     </section>
   );
@@ -1064,11 +1088,7 @@ function CheckinList({ checkins }: { checkins: Checkin[] }) {
             </span>
           </div>
           {c.comment && <p className="entry-comment">{c.comment}</p>}
-          {c.photo_url && (
-            <a href={c.photo_url} target="_blank" rel="noopener noreferrer">
-              <img src={c.photo_url} loading="lazy" alt={t(lang, 'photoAlt')} />
-            </a>
-          )}
+          <CheckinPhotos checkin={c} alt={t(lang, 'photoAlt')} />
         </article>
       ))}
     </div>
@@ -1100,7 +1120,7 @@ function ShopPage() {
         <ArrowLeft size={16} />
         {t(lang, 'back')}
       </Link>
-      <div className="shop-hero">
+      <div className="shop-hero shop-overview">
         <div>
           <div className="eyebrow">
             {areaName(lang, shop.area)} <span /> {soupName(lang, shop.soup_type)}
@@ -1108,7 +1128,20 @@ function ShopPage() {
           <h1 lang="ja">{shop.name_ja}</h1>
           {lang !== 'ja' && <p className="shop-translation">{localized(shop, 'name', lang)}</p>}
           <Badge shop={shop} />
-          <p className="shop-intro">{localized(shop, 'intro', lang)}</p>
+          <HistoryStatus shop={shop} />
+          <div className="shop-people" aria-live="polite">
+            <span>{t(lang, 'wantPeople').replace('{count}', String(shop.want_count ?? 0))}</span>
+            <span>
+              {t(lang, 'eatenPeople').replace(
+                '{count}',
+                String(shop.eaten_count ?? shop.rating_count ?? 0),
+              )}
+            </span>
+          </div>
+        </div>
+      </div>
+      <div className="detail-layout shop-detail-overview">
+        <div className="shop-editorial">
           {hasAwards(shop) && (
             <section className="shop-awards" aria-labelledby="shop-awards-title">
               <Trophy size={24} aria-hidden="true" />
@@ -1118,24 +1151,14 @@ function ShopPage() {
               </div>
             </section>
           )}
-          <Rating shop={shop} />
-          <ShopActions shop={shop} />
-        </div>
-        <div className="detail-art">
-          <ShopPhoto shop={shop} />
-        </div>
-      </div>
-      <div className="detail-layout">
-        <div>
-          <OnlineIntroduction shop={shop} resources={result.data.resources} lang={lang} />
+          <OnlineIntroduction
+            resources={result.data.resources}
+            lang={lang}
+            summary={localized(shop, 'intro', lang)}
+          >
+            <ShopPhoto shop={shop} lang={lang} />
+          </OnlineIntroduction>
           <div className="shop-facts panel">
-            <div>
-              <TrainFront size={20} />
-              <span>
-                {t(lang, 'station')}
-                <b>{shop.station}</b>
-              </span>
-            </div>
             <div>
               <Soup size={20} />
               <span>
@@ -1151,20 +1174,9 @@ function ShopPage() {
               </span>
             </div>
           </div>
-          <RamenMap shops={[shop]} lang={lang} />
-          <a
-            className="directions"
-            href={`https://www.openstreetmap.org/directions?to=${shop.lat}%2C${shop.lng}`}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <MapPin size={16} />
-            {t(lang, 'directions')}
-            <ArrowRight size={16} />
-          </a>
         </div>
-        <div className="shop-reviews">
-          <RatingSummary detail={result.data} />
+        <aside className="shop-reviews">
+          <RatingSummary detail={result.data} actions={<ShopActions shop={shop} />} />
           {saved && (
             <p className="success" role="status">
               {t(lang, 'saved')}
@@ -1183,7 +1195,8 @@ function ShopPage() {
             </div>
           )}
           {offset !== null && (
-            <button
+            <Button
+              variant="outline"
               className="button secondary"
               disabled={moreBusy}
               onClick={async () => {
@@ -1203,22 +1216,38 @@ function ShopPage() {
               }}
             >
               {moreBusy ? t(lang, 'loading') : t(lang, 'more')}
-            </button>
+            </Button>
           )}
           {moreError && (
             <p className="error" role="alert">
               {t(lang, 'error')}
             </p>
           )}
+        </aside>
+        <div className="shop-continuation">
+          <RelatedVideos
+            shop={shop}
+            key={`${shop.id}-${lang}`}
+            videos={result.data.resources?.videos}
+            lang={lang}
+          />
+          <div className="shop-location-sections">
+            {!googleEmbedUrl(result.data.resources?.guide) && (
+              <RamenMap shops={[shop]} lang={lang} />
+            )}
+            <ShopGoogleMap shop={shop} guide={result.data.resources?.guide} lang={lang} />
+            <ShopAccessPanel key={shop.id} shop={shop} lang={lang} />
+            <ShopReadingLinks guide={result.data.resources?.guide} lang={lang} />
+            <DatasetNotice className="sample-note" />
+          </div>
         </div>
-        <DatasetNotice className="sample-note" />
       </div>
-      <RelatedVideos key={shop.id} videos={result.data.resources?.videos} lang={lang} />
-      {session && location.hash === '#checkin' && !result.loading && (
-        <CheckinForm
-          key={shop.id}
+      {session && ['#checkin', '#new-checkin'].includes(location.hash) && !result.loading && (
+        <CheckinDialog
+          lang={lang}
+          key={`${shop.id}-${location.hash}`}
           shop={shop}
-          review={result.data.my_review}
+          review={location.hash === '#new-checkin' ? null : result.data.my_review}
           onClose={closeRating}
           onSaved={() => {
             closeRating();
@@ -1231,7 +1260,9 @@ function ShopPage() {
   );
 }
 function authDestination(value: string | null, lang: Lang) {
-  const match = value?.match(/^\/(?:ja|zh|zh-tw|ko|en)\/(me|shops\/[a-z0-9-]+(?:#checkin)?)$/);
+  const match = value?.match(
+    /^\/(?:ja|zh|zh-tw|ko|en)\/(me|link-google|verify-email|shops\/[a-z0-9-]+(?:#(?:new-)?checkin)?)$/,
+  );
   return `/${lang}/${match ? match[1] : 'me'}`;
 }
 function AuthPage() {
@@ -1240,9 +1271,20 @@ function AuthPage() {
   const register = location.pathname.endsWith('/register');
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
-  const config = useData<{ google: boolean }>('/api/config');
+  const config = useData<{ google: boolean; emailVerification?: boolean }>('/api/config');
+  const { data: session } = useSession();
+  const authError = new URLSearchParams(location.search).get('error');
   const next = authDestination(new URLSearchParams(location.search).get('next'), lang);
-  useEffect(() => setError(''), [register]);
+  const needsLink =
+    !register && (authError === 'account_not_linked' || next === `/${lang}/link-google`);
+  const linkDestination = `/${lang}/verify-email`;
+  useEffect(
+    () =>
+      setError(
+        authError && authError !== 'account_not_linked' ? googleAuthError(lang, authError) : '',
+      ),
+    [register, authError, lang],
+  );
   async function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setError('');
@@ -1260,20 +1302,36 @@ function AuthPage() {
           })
         : await auth.signIn.email({ email, password });
       if (result.error) setError(errorText(lang, result.error.code || ''));
-      else window.location.assign(next);
+      else
+        window.location.assign(
+          needsLink
+            ? linkDestination
+            : register && config.data?.emailVerification
+              ? `/${lang}/verify-email`
+              : next,
+        );
     } catch {
       setError(t(lang, 'error'));
     } finally {
       setBusy(false);
     }
   }
+  if (needsLink && session && authError !== 'reauthenticate')
+    return <Navigate replace to={linkDestination} />;
   return (
     <div className="auth-page">
       <div className="auth-story">
         <span className="eyebrow">{t(lang, 'myMap')}</span>
         <h1>{t(lang, register ? 'joinTitle' : 'welcome')}</h1>
         <p>{t(lang, 'authBody')}</p>
-        <BowlArt />
+        <img
+          className="editorial-art"
+          src="/illustrations/ramen-diner.png"
+          width="1254"
+          height="1254"
+          alt=""
+          aria-hidden="true"
+        />
         <span className="auth-coordinate">TOKYO / 35°40′ N 139°45′ E</span>
       </div>
       <section className="auth-form panel">
@@ -1281,12 +1339,17 @@ function AuthPage() {
           <Soup size={25} />
         </span>
         <h2>{t(lang, register ? 'register' : 'login')}</h2>
+        {needsLink && (
+          <p className="google-link-notice" role="status">
+            {googleAuthText(lang, 'needsLink')}
+          </p>
+        )}
         <form onSubmit={submit}>
           <fieldset disabled={busy}>
             {register && (
-              <label>
+              <Label className="block leading-normal">
                 {t(lang, 'username')}
-                <input
+                <Input
                   aria-label={t(lang, 'username')}
                   aria-describedby="username-hint"
                   name="username"
@@ -1300,11 +1363,11 @@ function AuthPage() {
                 <small id="username-hint" className="hint">
                   {t(lang, 'usernameHint')}
                 </small>
-              </label>
+              </Label>
             )}
-            <label>
+            <Label className="block leading-normal">
               {t(lang, 'email')}
-              <input
+              <Input
                 type="email"
                 name="email"
                 autoComplete="email"
@@ -1312,10 +1375,10 @@ function AuthPage() {
                 required
                 placeholder="you@example.com"
               />
-            </label>
-            <label>
+            </Label>
+            <Label className="block leading-normal">
               {t(lang, 'password')}
-              <input
+              <Input
                 type="password"
                 name="password"
                 autoComplete={register ? 'new-password' : 'current-password'}
@@ -1324,21 +1387,27 @@ function AuthPage() {
                 required
                 placeholder={t(lang, 'passwordHint')}
               />
-            </label>
-            <button className="button wide" type="submit">
+            </Label>
+            <Button className="button w-full" type="submit">
               {busy ? t(lang, 'working') : t(lang, register ? 'register' : 'login')}
               <ArrowRight size={17} />
-            </button>
+            </Button>
           </fieldset>
         </form>
-        {config.data?.google && (
-          <button
-            className="button secondary wide"
+        {config.data?.google && !needsLink && (
+          <Button
+            variant="outline"
+            className="button secondary w-full"
             disabled={busy}
             onClick={async () => {
               setBusy(true);
               try {
-                const result = await auth.signIn.social({ provider: 'google', callbackURL: next });
+                setError('');
+                const result = await auth.signIn.social({
+                  provider: 'google',
+                  callbackURL: next,
+                  errorCallbackURL: `/${lang}/login?next=${encodeURIComponent(next)}`,
+                });
                 if (result.error) setError(errorText(lang, result.error.code || ''));
               } catch {
                 setError(t(lang, 'error'));
@@ -1348,7 +1417,7 @@ function AuthPage() {
             }}
           >
             {t(lang, 'google')}
-          </button>
+          </Button>
         )}
         {error && (
           <p className="error" role="alert">
@@ -1366,6 +1435,113 @@ function AuthPage() {
     </div>
   );
 }
+function GoogleLinkGate() {
+  const lang = useLang();
+  return <Navigate replace to={`/${lang}/verify-email`} />;
+}
+function VerifyEmailPage() {
+  const lang = useLang();
+  const location = useLocation();
+  const { data: session, isPending, refetch } = useSession();
+  const config = useData<{ emailVerification?: boolean }>('/api/config');
+  const [busy, setBusy] = useState(false);
+  const [sent, setSent] = useState(false);
+  const [error, setError] = useState('');
+  const [cooldown, setCooldown] = useState(0);
+  const text = (key: Parameters<typeof verificationText>[1]) => verificationText(lang, key);
+  const invalid = new URLSearchParams(location.search).has('error');
+  useEffect(() => {
+    if (cooldown <= 0) return;
+    const timer = window.setTimeout(() => setCooldown((value) => value - 1), 1000);
+    return () => window.clearTimeout(timer);
+  }, [cooldown]);
+  useEffect(() => {
+    const refresh = () => {
+      void refetch();
+    };
+    window.addEventListener('focus', refresh);
+    return () => window.removeEventListener('focus', refresh);
+  }, [refetch]);
+  if (isPending) return <Message loading />;
+  return (
+    <section className="page google-link-page">
+      <div className="panel google-link-panel">
+        <h1>{text('title')}</h1>
+        {invalid && !session?.user.emailVerified && (
+          <p className="error" role="alert">
+            {text('invalid')}
+          </p>
+        )}
+        {session ? (
+          <>
+            <p className="google-link-email">{session.user.email}</p>
+            {session.user.emailVerified ? (
+              <p role="status">{text('verified')}</p>
+            ) : (
+              <>
+                <p>{text('body')}</p>
+                {sent && <p role="status">{text('sent')}</p>}
+                {error && (
+                  <p className="error" role="alert">
+                    {error}
+                  </p>
+                )}
+                {config.loading ? (
+                  <Message loading />
+                ) : config.error ? (
+                  <Message error={config.error} retry={config.reload} />
+                ) : config.data?.emailVerification ? (
+                  <Button
+                    disabled={busy || cooldown > 0}
+                    onClick={async () => {
+                      setBusy(true);
+                      setError('');
+                      setSent(false);
+                      try {
+                        const result = await auth.sendVerificationEmail({
+                          email: session.user.email,
+                          callbackURL: `/${lang}/verify-email`,
+                        });
+                        if (result.error) {
+                          if (result.error.code === 'EMAIL_ALREADY_VERIFIED') await refetch();
+                          else setError(text('failed'));
+                          if (result.error.status === 429) setCooldown(60);
+                        } else {
+                          setSent(true);
+                          setCooldown(60);
+                        }
+                      } catch {
+                        setError(text('failed'));
+                      } finally {
+                        setBusy(false);
+                      }
+                    }}
+                  >
+                    {busy
+                      ? t(lang, 'working')
+                      : `${text('send')}${cooldown > 0 ? ` (${cooldown}s)` : ''}`}
+                  </Button>
+                ) : (
+                  <p>{text('unavailable')}</p>
+                )}
+              </>
+            )}
+            <Button asChild variant="outline">
+              <Link to={`/${lang}/me`}>{t(lang, 'myMap')}</Link>
+            </Button>
+          </>
+        ) : (
+          <>
+            <p>{text('signedOut')}</p>
+            <Button asChild>
+              <Link to={`/${lang}/login?next=/${lang}/verify-email`}>{t(lang, 'login')}</Link>
+            </Button>
+          </>
+        )}
+      </div>
+    </section>
+  );
+}
 function MyMapGate() {
   const lang = useLang();
   const { data: session, isPending } = useSession();
@@ -1373,26 +1549,117 @@ function MyMapGate() {
   if (!session) return <Navigate replace to={`/${lang}/login?next=/${lang}/me`} />;
   return <AtlasPage own />;
 }
+function PersonalJournal({
+  data,
+  map,
+}: {
+  data: Atlas;
+  map: (onShopSelect?: (id: string) => void) => ReactNode;
+}) {
+  const lang = useLang();
+  const wants = useData<{ shops: Shop[] }>('/api/me/wants');
+  const [tab, setTab] = useState('visited');
+  const [sort, setSort] = useState<'time' | 'rating'>('time');
+  const text = (key: Parameters<typeof journalText>[1]) => journalText(lang, key);
+  const wantedCount = wants.data ? String(wants.data.shops.length) : wants.error ? '—' : '…';
+  return (
+    <div className="page atlas-page personal-journal">
+      <div className="atlas-heading">
+        <div>
+          <span className="eyebrow">{t(lang, 'myMap')}</span>
+          <h1>{text('title')}</h1>
+          <p className="journal-summary" role="status">
+            {text('summary')
+              .replace('{visited}', String(data.visited))
+              .replace('{wanted}', wantedCount)}
+          </p>
+        </div>
+        <ShareAtlas username={data.user.username} />
+      </div>
+      <Tabs.Root value={tab} onValueChange={setTab}>
+        <Tabs.List className="map-tiers journal-tabs" aria-label={text('title')}>
+          <Tabs.Trigger
+            value="visited"
+            className={`header-tab${tab === 'visited' ? ' active' : ''}`}
+            aria-label={`${text('visitedTab')} ${data.visited}`}
+          >
+            <span className="collection-meta">
+              <Check size={17} aria-hidden="true" />
+              <span className="tier-count">{data.visited}</span>
+            </span>
+            <span className="collection-label">{text('visitedTab')}</span>
+          </Tabs.Trigger>
+          <Tabs.Trigger
+            value="wanted"
+            className={`header-tab${tab === 'wanted' ? ' active' : ''}`}
+            aria-label={`${text('wantedTab')} ${wantedCount}`}
+          >
+            <span className="collection-meta">
+              <Heart size={17} aria-hidden="true" />
+              <span className="tier-count">{wantedCount}</span>
+            </span>
+            <span className="collection-label">{text('wantedTab')}</span>
+          </Tabs.Trigger>
+        </Tabs.List>
+        <Tabs.Content value="visited" forceMount hidden={tab !== 'visited'}>
+          <RamenJournal
+            lang={lang}
+            checkins={data.checkins || []}
+            shops={data.shops}
+            map={map}
+            sort={sort}
+            onSortChange={setSort}
+          />
+        </Tabs.Content>
+        <Tabs.Content value="wanted" forceMount hidden={tab !== 'wanted'}>
+          <p className="journal-order wanted-order">{text('wantedOrder')}</p>
+          {wants.data ? (
+            <WantList shops={wants.data.shops} />
+          ) : (
+            <Message loading={wants.loading} error={wants.error} retry={wants.reload} />
+          )}
+        </Tabs.Content>
+      </Tabs.Root>
+      <DatasetNotice className="sample-note" />
+    </div>
+  );
+}
 function AtlasPage({ own = false }: { own?: boolean }) {
   const lang = useLang();
   const { username } = useParams();
   const result = useData<Atlas>(
     own ? '/api/me/checkins' : `/api/users/${encodeURIComponent(username || '')}/map`,
   );
-  const all = useData<{ shops: Shop[] }>('/api/shops');
   const visited = useMemo(() => new Set(result.data?.shops.map((s) => s.id) || []), [result.data]);
   if (!result.data)
     return <Message loading={result.loading} error={result.error} retry={result.reload} />;
   const data = result.data;
+  const atlasMap = (onShopSelect?: (shopId: string) => void) => (
+    <>
+      <RamenMap
+        shops={data.shops}
+        lang={lang}
+        visited={visited}
+        personal
+        onShopSelect={onShopSelect}
+      />
+      <div className="map-legend">
+        <span>
+          <i className="legend-dot lit" />
+          {t(lang, 'lit')}
+        </span>
+      </div>
+    </>
+  );
+  if (own) return <PersonalJournal data={data} map={atlasMap} />;
   return (
     <div className="page atlas-page">
       <div className="atlas-heading">
         <div>
-          <span className="eyebrow">{t(lang, own ? 'myMap' : 'publicMap')}</span>
-          <h1>{own ? t(lang, 'atlasTitle') : `@${data.user.username}`}</h1>
+          <span className="eyebrow">{t(lang, 'publicMap')}</span>
+          <h1>{`@${data.user.username}`} </h1>
           <p>{t(lang, 'atlasBody')}</p>
         </div>
-        {own && <ShareAtlas username={data.user.username} />}
       </div>
       <div className="atlas-stats">
         <div>
@@ -1402,58 +1669,42 @@ function AtlasPage({ own = false }: { own?: boolean }) {
           </strong>
           <p>{t(lang, 'visited')}</p>
         </div>
-        {own && (
-          <div>
-            <strong>{data.checkins?.length || 0}</strong>
-            <p>{t(lang, 'totalCheckins')}</p>
-          </div>
-        )}
         <AtlasProgress visited={data.visited} target={data.target} />
       </div>
-      <RamenMap
-        shops={own ? all.data?.shops || data.shops : data.shops}
-        lang={lang}
-        visited={visited}
-        personal
-      />
-      <div className="map-legend">
-        <span>
-          <i className="legend-dot lit" />
-          {t(lang, 'lit')}
-        </span>
-        {own && (
-          <span>
-            <i className="legend-dot muted" />
-            {t(lang, 'unvisited')}
-          </span>
-        )}
-      </div>
-      {own && <WantList />}
-      {data.shops.length ? (
-        <>
-          <h2 className="notes-heading">
-            {t(lang, 'visited')}
-            <span>{data.visited}</span>
-          </h2>
-          <div className="card-grid">
-            {data.shops.map((s, i) => (
-              <ShopCard key={s.id} shop={s} index={i} />
-            ))}
+      {atlasMap()}
+      {!own &&
+        (data.shops.length ? (
+          <>
+            <h2 className="notes-heading">
+              {t(lang, 'visited')}
+              <span>{data.visited}</span>
+            </h2>
+            <div className="card-grid">
+              {data.shops.map((s, i) => (
+                <ShopCard key={s.id} shop={s} index={i} />
+              ))}
+            </div>
+          </>
+        ) : (
+          <div className="empty-atlas">
+            <Soup size={40} />
+            <p>{t(lang, 'emptyMap')}</p>
+            <Button asChild>
+              <Link className="button" to={`/${lang}/`}>
+                {t(lang, 'start')}
+                <ArrowRight size={16} />
+              </Link>
+            </Button>
           </div>
-        </>
-      ) : (
-        <div className="empty-atlas">
-          <Soup size={40} />
-          <p>{t(lang, 'emptyMap')}</p>
-          <Link className="button" to={`/${lang}/`}>
-            {t(lang, 'start')}
-            <ArrowRight size={16} />
-          </Link>
-        </div>
-      )}
+        ))}
       <DatasetNotice className="sample-note" />
     </div>
   );
+}
+function BrowserLanguageRedirect() {
+  const location = useLocation();
+  const lang = languageForTag(navigator.languages?.[0] || navigator.language);
+  return <Navigate replace to={`/${lang}${location.pathname}${location.search}${location.hash}`} />;
 }
 function App() {
   return (
@@ -1461,7 +1712,7 @@ function App() {
       <SessionProvider>
         <Layout>
           <Routes>
-            <Route path="/" element={<Navigate to="/ja/" replace />} />
+            <Route path="/" element={<BrowserLanguageRedirect />} />
             {languages.map((l) => (
               <Route key={l} path={`/${l}`}>
                 <Route index element={<Home />} />
@@ -1470,11 +1721,13 @@ function App() {
                 <Route path="shops/:id" element={<ShopPage />} />
                 <Route path="login" element={<AuthPage />} />
                 <Route path="register" element={<AuthPage />} />
+                <Route path="link-google" element={<GoogleLinkGate />} />
+                <Route path="verify-email" element={<VerifyEmailPage />} />
                 <Route path="me" element={<MyMapGate />} />
                 <Route path="u/:username" element={<AtlasPage />} />
               </Route>
             ))}
-            <Route path="/u/:username" element={<AtlasPage />} />
+            <Route path="/u/:username" element={<BrowserLanguageRedirect />} />
             <Route path="*" element={<Message error={new ApiError('NOT_FOUND', 404)} />} />
           </Routes>
         </Layout>

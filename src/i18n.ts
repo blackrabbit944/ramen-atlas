@@ -8,48 +8,209 @@ export const languageNames: Record<Lang, string> = {
   en: 'English',
 };
 const rows = {
-  mapCollections: ['店舗のカテゴリー', '店铺分类', '店舖分類', '가게 분류', 'Shop collections'],
-  historyFilter: [
-    'ミシュラン（歴代）',
-    '米其林拉面店（历史）',
-    '米其林拉麵店（歷史）',
-    '미쉐린 라멘집 (역대)',
-    'Michelin ramen (historical)',
+  viewShopDetails: [
+    'お店の詳細を見る',
+    '查看详情',
+    '查看詳情',
+    '가게 자세히 보기',
+    'View shop details',
   ],
+  homeTab: ['ホーム', '首页', '首頁', '홈', 'Home'],
+  starTab: ['ミシュラン一つ星', '米其林一星', '米其林一星', '미쉐린 1스타', 'Michelin one star'],
+  bibNav: ['ミシュラン推薦', '米其林推荐', '米其林推薦', '미쉐린 추천', 'Michelin recommended'],
+  myRamenMap: [
+    '私のラーメン地図',
+    '我的拉面地图',
+    '我的拉麵地圖',
+    '나의 라멘 지도',
+    'My ramen map',
+  ],
+  filterBy: [
+    '味・東京23区・路線で絞り込む',
+    '按汤底、东京 23 区与线路筛选',
+    '按湯底、東京 23 區與路線篩選',
+    '국물, 도쿄 23구, 철도 노선으로 찾기',
+    'Filter by broth, Tokyo ward and railway line',
+  ],
+  popularUsers: ['人気ユーザー', '热门用户', '熱門使用者', '인기 사용자', 'Popular users'],
+  mapLegend: ['地図の凡例', '地图图例', '地圖圖例', '지도 범례', 'Map legend'],
+  mapMarkerBib: [
+    '2026年版ビブグルマン',
+    '2026 年必比登',
+    '2026 年必比登',
+    '2026 빕 구르망',
+    '2026 Bib Gourmand',
+  ],
+  mapMarkerOther: [
+    'その他の店舗（過去の受賞店を含む）',
+    '其他店铺（含历史获奖店）',
+    '其他店鋪（含歷史獲獎店）',
+    '그 외 가게 (과거 수상점 포함)',
+    'Other shops (including past award winners)',
+  ],
+  mapLegendNote: [
+    'アイコンは2026年版のビブグルマン掲載状況を示します。過去の星の数ではありません。タップするとお店の紹介を表示します。',
+    '图标按 2026 年必比登入选情况区分，不代表历史星级。点击图标先查看店铺简介。',
+    '圖標按 2026 年必比登入選情況區分，不代表歷史星級。點擊圖標先查看店鋪簡介。',
+    '아이콘은 2026 빕 구르망 선정 여부를 나타내며, 과거 스타 등급과는 다릅니다. 탭하면 가게 소개 카드를 볼 수 있습니다.',
+    'Icons show 2026 Bib Gourmand status, not historical stars. Select a pin to preview the shop.',
+  ],
+  popularUsersIntro: [
+    '訪問した店舗数の上位5人。同数の場合は最近のチェックイン順。',
+    '按累计打卡店铺数展示前 5 名，同店重复打卡不累加；同数时按最近打卡排序。',
+    '按累計打卡店鋪數展示前 5 名，同店重複打卡不累加；同數時按最近打卡排序。',
+    '방문한 가게 수 기준 상위 5명. 같은 가게는 한 번만 집계하며, 동점이면 최근 체크인 순입니다.',
+    'Top 5 by distinct shops visited. Repeat visits count once; ties favor the latest check-in.',
+  ],
+  popularUsersEmpty: [
+    'まだチェックインがありません。最初の一杯から地図を作りましょう。',
+    '还没有用户留下打卡，榜单会随着大家的拉面足迹逐渐更新。',
+    '還沒有使用者留下打卡，榜單會隨著大家的拉麵足跡逐漸更新。',
+    '아직 체크인이 없습니다. 첫 방문 기록부터 순위가 채워집니다.',
+    'No check-ins yet. The rankings will grow as people start their ramen maps.',
+  ],
+  visitedShopCount: [
+    '{count}軒を訪問',
+    '已打卡 {count} 家店',
+    '已打卡 {count} 家店',
+    '{count}곳 방문',
+    'Shops visited: {count}',
+  ],
+  viewUserMap: [
+    'ラーメン地図を見る',
+    '查看拉面地图',
+    '查看拉麵地圖',
+    '라멘 지도 보기',
+    'View ramen map',
+  ],
+  ownMapTitle: [
+    '自分だけのラーメン地図を作ろう。',
+    '拥有属于自己的拉面地图',
+    '擁有屬於自己的拉麵地圖',
+    '나만의 라멘 지도를 만들어 보세요.',
+    'Make your ramen map your own.',
+  ],
+  ownMapBody: [
+    'ログインして、自分だけのラーメン手帳を。最初のページは訪れたお店の地図。一杯ごとの写真・感想・評価をページに残し、目次からいつでも読み返せます。',
+    '登录后，拥有一本自己的拉面手账。第一页是打卡地图，每次到访的照片、感受和评分都会成为新的一页；可以慢慢翻阅，也可以从目录找回那一碗。',
+    '登入後，擁有一本自己的拉麵手帳。第一頁是打卡地圖，每次到訪的照片、感受和評分都會成為新的一頁；可以慢慢翻閱，也可以從目錄找回那一碗。',
+    '로그인하고 나만의 라멘 다이어리를 만들어 보세요. 첫 페이지는 방문 지도, 그다음은 사진과 감상, 별점을 담은 기록입니다. 한 장씩 넘기거나 목차에서 추억을 찾아보세요.',
+    'Log in to start your ramen journal. A map opens the book; every visit adds a page of photos, notes and ratings. Turn the pages or find a favorite bowl in the contents.',
+  ],
+  loginToRecord: [
+    'ログインして記録を始める',
+    '登录，开始记录',
+    '登入，開始記錄',
+    '로그인하고 기록하기',
+    'Log in to start recording',
+  ],
+  starCategory: ['歴代ミシュラン', '历史米其林', '歷史米其林', '역대 미쉐린', 'Past Michelin'],
+  bibCategory: ['ビブグルマン', '必比登', '必比登', '빕 구르망', 'Bib Gourmand'],
+  historyUncertain: [
+    '営業状況未確認',
+    '营业状态待确认',
+    '營業狀態待確認',
+    '영업 여부 미확인',
+    'Operating status unconfirmed',
+  ],
+  historyRelocated: [
+    '移転・旧所在地',
+    '已迁址 · 历史位置',
+    '已遷址 · 歷史位置',
+    '이전 · 옛 위치',
+    'Relocated · former location',
+  ],
+  historyClosed: ['閉店', '已闭店', '已閉店', '폐점', 'Closed'],
+  allGuideYears: [
+    '全年度（2015–2026）',
+    '全部年份（2015–2026）',
+    '全部年份（2015–2026）',
+    '전체 연도 (2015–2026)',
+    'All years (2015–2026)',
+  ],
+  guideYear: ['ガイドの年版', '指南年份', '指南年份', '가이드 연도', 'Guide edition'],
+  bibFilterNote: [
+    '2015〜2026年版のビブグルマン。全年度は重複を除いた一覧。閉店・移転した店舗も含みます。',
+    '按 2015–2026 年版收录必比登；全部年份为去重并集，包含闭店或迁址的历史店。',
+    '按 2015–2026 年版收錄必比登；全部年份為去重聯集，包含閉店或遷址的歷史店。',
+    '2015–2026년판 빕 구르망입니다. 전체 연도는 중복을 제외하며 폐점·이전한 가게도 포함합니다.',
+    'Bib Gourmand by guide edition, 2015–2026. All years combines unique shops, including closed or relocated locations.',
+  ],
+  mapCollections: ['店舗のカテゴリー', '店铺分类', '店舖分類', '가게 분류', 'Shop collections'],
+  historyFilter: ['歴代ミシュラン', '历史米其林', '歷史米其林', '역대 미쉐린', 'Past Michelin'],
   bibFilter: [
-    'ビブグルマン',
-    '必比登拉面店',
-    '必比登拉麵店',
-    '빕 구르망 라멘집',
-    'Bib Gourmand ramen',
+    'ミシュラン推奨（ビブグルマン）',
+    '米其林推荐（必比登）',
+    '米其林推薦（必比登）',
+    '미쉐린 추천 (빕 구르망)',
+    'Michelin recommended (Bib Gourmand)',
   ],
   allFilter: ['すべての店舗', '全部店铺', '全部店舖', '전체 가게', 'All shops'],
   historyFilterNote: [
-    'かつての星付き店と歴代ビブグルマン店を掲載。現在の星付き評価を示すものではありません。',
-    '收录曾获星级与历届必比登的拉面店；历史荣誉不代表当前星级。',
-    '收錄曾獲星級與歷屆必比登的拉麵店；歷史榮譽不代表目前星級。',
-    '과거 스타 및 역대 빕 구르망 라멘집입니다. 과거 수상이 현재 스타 등급을 뜻하지는 않습니다.',
-    'Former starred shops and past and present Bib Gourmand recipients. Historical awards do not indicate current stars.',
+    '一つ星を獲得した4店：蔦・鳴龍・金色不如帰・銀座 八五。歴代の評価です。',
+    '仅收录曾获一星的蔦、鳴龍、金色不如帰、銀座八五；历史荣誉不代表当前星级。',
+    '僅收錄曾獲一星的蔦、鳴龍、金色不如帰、銀座八五；歷史榮譽不代表目前星級。',
+    '과거 1스타를 받은 츠타, 나키류, 콘지키 호토토기스, 긴자 하치고 4곳입니다.',
+    'The four former one-star shops: Tsuta, Nakiryu, Konjiki Hototogisu and Ginza Hachigo. Historical awards.',
   ],
   onlineIntroduction: ['ウェブでの紹介', '网上介绍', '網上介紹', '온라인 소개', 'Around the web'],
   officialWebsite: ['公式サイト', '官网', '官網', '공식 사이트', 'Official website'],
   michelinWebsite: ['ミシュランガイド', '米其林', '米其林', '미쉐린 가이드', 'Michelin Guide'],
-  xiaohongshuSearch: [
-    '小紅書で検索',
-    '小红书搜索',
-    '小紅書搜尋',
-    '샤오홍슈 검색',
-    'Search Xiaohongshu',
-  ],
-  tabelogSearch: [
-    '食べログで検索',
-    'Tabelog 搜索',
-    'Tabelog 搜尋',
-    '타베로그 검색',
-    'Search Tabelog',
-  ],
   relatedVideos: ['関連動画', '相关视频', '相關影片', '관련 동영상', 'Related videos'],
+  railwayLine: ['路線', '线路', '路線', '철도 노선', 'Railway line'],
+  allRailwayLines: ['すべての路線', '全部线路', '全部路線', '모든 노선', 'All railway lines'],
+  stationAccess: [
+    '駅からのアクセス',
+    '车站与交通',
+    '車站與交通',
+    '역에서 찾아가기',
+    'Stations & access',
+  ],
+  walkMinutes: [
+    '徒歩約{minutes}分',
+    '步行约 {minutes} 分钟',
+    '步行約 {minutes} 分鐘',
+    '도보 약 {minutes}분',
+    'About {minutes} min walk',
+  ],
+  walkEstimateNote: [
+    '徒歩時間は駅と店舗の位置からの目安です。出口や道路状況により異なるため、徒歩ルートもご確認ください。',
+    '步行时间按站点与店铺位置估算，实际耗时以车站出口及步行导航为准。',
+    '步行時間按站點與店鋪位置估算，實際耗時以車站出口及步行導航為準。',
+    '도보 시간은 역과 가게 위치를 기준으로 한 추정치입니다. 출구와 실제 도보 경로를 확인하세요.',
+    'Walking times are estimates based on station and shop locations. Check the exit and walking directions for your actual route.',
+  ],
+  walkingDirections: ['徒歩ルート', '步行路线', '步行路線', '도보 길찾기', 'Walking directions'],
+  moreStations: [
+    'ほかの駅を表示（{count}）',
+    '查看其他 {count} 个车站',
+    '查看其他 {count} 個車站',
+    '다른 역 {count}개 보기',
+    'Show {count} more stations',
+  ],
+  fewerStations: ['折りたたむ', '收起车站', '收起車站', '접기', 'Show fewer stations'],
+  accessPending: [
+    '徒歩時間は確認中です',
+    '步行时间待确认',
+    '步行時間待確認',
+    '도보 시간 확인 중',
+    'Walking time not yet confirmed',
+  ],
+  noLanguageVideos: [
+    'このお店の日本語動画はまだ掲載されていません。',
+    '暂未收录这家店的中文视频。',
+    '暫未收錄這家店的中文影片。',
+    '이 가게의 한국어 영상은 아직 등록되지 않았습니다.',
+    'No English-language videos have been added for this shop yet.',
+  ],
   playVideo: ['動画を再生', '播放视频', '播放影片', '동영상 재생', 'Play video'],
+  searchShopVideos: [
+    'YouTubeでこのお店を検索',
+    '在 YouTube 搜索这家店',
+    '在 YouTube 搜尋這家店',
+    'YouTube에서 이 가게 검색',
+    'Find this shop on YouTube',
+  ],
   watchOnYoutube: [
     'YouTube で見る',
     '在 YouTube 观看',
@@ -65,18 +226,18 @@ const rows = {
     'Broth illustration photo',
   ],
   michelinTab: [
-    'ミシュランのラーメン店',
-    '米其林拉面店',
-    '米其林拉麵店',
-    '미쉐린 라멘집',
-    'Michelin ramen shops',
+    'ミシュラン一つ星（歴代）',
+    '米其林一星（历史）',
+    '米其林一星（歷史）',
+    '미쉐린 1스타 (역대)',
+    'Michelin one star',
   ],
   bibTab: [
-    'ビブグルマンのラーメン店',
-    '必比登拉面店',
-    '必比登拉麵店',
-    '빕 구르망 라멘집',
-    'Bib Gourmand ramen shops',
+    'ビブグルマン',
+    '米其林推荐（必比登）',
+    '米其林推薦（必比登）',
+    '빕 구르망',
+    'Bib Gourmand',
   ],
   awardsTitle: ['受賞歴', '获奖历史', '獲獎歷史', '수상 이력', 'Award history'],
   awardsBadge: ['受賞歴あり', '曾获奖', '曾獲獎', '수상 경력', 'Award winner'],
@@ -95,18 +256,18 @@ const rows = {
     'Award winners through the years',
   ],
   michelinHistoryIntro: [
-    '東京のラーメンで一つ星を獲得したのは、蔦・鳴龍・金色不如帰・銀座 八五の4店。2024年版以降、東京のラーメンに星付き店はありません。ここでは、かつての一つ星店と歴代ビブグルマン店を、受賞歴に基づいて紹介します。',
-    '东京拉面史上曾有四家一星店：蔦、鳴龍、金色不如帰、銀座八五。自 2024 版起，东京拉面已无星级店。本页依据获奖历史，收录曾经的一星店与历届必比登店。',
-    '東京拉麵史上曾有四家一星店：蔦、鳴龍、金色不如帰、銀座八五。自 2024 版起，東京拉麵已無星級店。本頁依據獲獎歷史，收錄曾經的一星店與歷屆必比登店。',
-    '도쿄 라멘 역사에서 별 하나를 받은 가게는 츠타(蔦), 나키류(鳴龍), 콘지키 호토토기스(金色不如帰), 긴자 하치고(銀座 八五) 네 곳입니다. 2024년판부터 도쿄에는 별을 받은 라멘집이 없습니다. 수상 이력을 바탕으로 과거 1스타 가게와 역대 빕 구르망 가게를 소개합니다.',
-    'Four Tokyo ramen shops have held one Michelin star: Tsuta, Nakiryu, Konjiki Hototogisu and Ginza Hachigo. Tokyo ramen has had no starred shops since the 2024 edition. This collection brings together former one-star shops and past and present Bib Gourmand recipients, based on their award histories.',
+    '東京のラーメンで一つ星を獲得した4店を紹介します。蔦・鳴龍・金色不如帰・銀座 八五。2024年版以降は星付き店がなく、ここでの分類は歴代の最高評価です。',
+    '东京拉面曾获一星的只有四家：蔦、鳴龍、金色不如帰、銀座八五。2024 年版起无星级店；此处按历史最高荣誉分类。',
+    '東京拉麵曾獲一星的只有四家：蔦、鳴龍、金色不如帰、銀座八五。2024 年版起無星級店；此處按歷史最高榮譽分類。',
+    '도쿄의 역대 1스타 라멘집은 츠타, 나키류, 콘지키 호토토기스, 긴자 하치고 4곳입니다. 2024년판부터 스타 가게는 없으며 과거 최고 등급으로 분류합니다.',
+    'Four Tokyo ramen shops held one star: Tsuta, Nakiryu, Konjiki Hototogisu and Ginza Hachigo. There have been no starred Tokyo ramen shops since the 2024 edition; this collection records their highest historical distinction.',
   ],
   bibHistoryIntro: [
-    'ビブグルマンは、良質な料理を手頃な価格で楽しめる店に贈られるミシュランの評価。名前はミシュランマンのビバンダムに由来します。2024年版以降、東京のラーメンに星付き店はなく、ビブグルマンが現在の最高の評価です。2026年版の現役店は15軒。歴代受賞店も掲載し、現役店にはバッジを付けています。',
-    '必比登是米其林表彰「物有所值」美食的奖项，名字源于轮胎人 Bibendum。自 2024 版起，东京拉面已无星级店，必比登是米其林目前对东京拉面的最高认可。当前 2026 版有 15 家现役店；本页同时收录历届获奖店，并为现役店标注徽章。',
-    '必比登是米其林表彰「物有所值」美食的獎項，名字源於輪胎人 Bibendum。自 2024 版起，東京拉麵已無星級店，必比登是米其林目前對東京拉麵的最高認可。目前 2026 版有 15 家現役店；本頁同時收錄歷屆獲獎店，並為現役店標註徽章。',
-    '빕 구르망은 합리적인 가격에 훌륭한 음식을 제공하는 가게에 주는 미쉐린의 평가로, 이름은 미쉐린 타이어 캐릭터 비벤덤(Bibendum)에서 유래했습니다. 2024년판부터 도쿄 라멘에는 스타 가게가 없어, 빕 구르망이 현재 도쿄 라멘의 가장 높은 미쉐린 평가입니다. 2026년판 현역 가게는 15곳이며, 역대 수상 가게 중 현역에는 배지를 표시합니다.',
-    'Bib Gourmand is Michelin’s distinction for good food at good value, named after Bibendum, the Michelin Man. With no starred Tokyo ramen shops since the 2024 edition, Bib Gourmand is currently Michelin’s highest recognition for Tokyo ramen. The 2026 edition currently has 15 active recipients. This list includes past winners, with a badge identifying current recipients.',
+    '手頃な価格で良質な料理を楽しめるビブグルマンの歴代掲載店。2015〜2026年版で絞り込めます。星の受賞年とビブグルマンの掲載年は区別し、閉店・移転店も歴史として残しています。',
+    '必比登表彰物有所值的美食。本页收录历届名单，可按 2015–2026 年筛选；一星年份与必比登年份分别记录，保留已闭店或迁址的历史店。',
+    '必比登表彰物有所值的美食。本頁收錄歷屆名單，可按 2015–2026 年篩選；一星年份與必比登年份分別記錄，保留已閉店或遷址的歷史店。',
+    '빕 구르망은 합리적인 가격의 좋은 음식을 인정합니다. 2015–2026년판으로 필터링할 수 있습니다. 스타 수상 연도와 빕 구르망 연도를 구분하며 폐점·이전 가게의 역사도 보존합니다.',
+    'Bib Gourmand recognizes good food at good value. Browse every edition from 2015 to 2026. Star years and Bib Gourmand years are recorded separately; closed and relocated shops remain in the historical collection.',
   ],
   verifyInfo: [
     '営業時間・場所・価格は来店前に公式情報をご確認ください。',
@@ -161,9 +322,9 @@ const rows = {
     'A neighborhood. A broth. A new favorite.',
   ],
   allSoups: ['すべての味', '全部汤底', '全部湯底', '모든 국물', 'All broths'],
-  allAreas: ['すべてのエリア', '全部区域', '全部區域', '모든 지역', 'All neighborhoods'],
+  allAreas: ['すべての区', '全部地区', '全部地區', '모든 구', 'All wards'],
   soup: ['スープ', '汤底', '湯底', '국물', 'Broth'],
-  area: ['エリア', '区域', '區域', '지역', 'Neighborhood'],
+  area: ['東京23区', '东京 23 区', '東京 23 區', '도쿄 23구', 'Tokyo ward'],
   found: ['店舗', '家店铺', '家店舖', '곳', 'shops'],
   reset: ['絞り込みを解除', '清除筛选', '清除篩選', '필터 초기화', 'Clear filters'],
   popular: ['注目の一杯', '人气好面', '人氣好麵', '주목할 한 그릇', 'Worth a detour'],
@@ -182,11 +343,11 @@ const rows = {
     'Michelin Bib Gourmand',
   ],
   heroStats: [
-    'ミシュラン ビブグルマン{bib}軒 · 東京の厳選ラーメン{total}軒',
-    '探索 {bib} 家米其林必比登 · {total} 家精选东京拉面店',
-    '探索 {bib} 家米其林必比登 · {total} 家精選東京拉麵店',
-    '미쉐린 빕 구르망 {bib}곳 · 엄선한 도쿄 라멘 가게 {total}곳',
-    'Explore {bib} Michelin Bib Gourmand spots · {total} curated Tokyo ramen shops',
+    '歴代ビブグルマン{bib}軒 · 掲載店舗{total}軒',
+    '历届必比登 {bib} 家 · 收录店铺 {total} 家',
+    '歷屆必比登 {bib} 家 · 收錄店舖 {total} 家',
+    '역대 빕 구르망 {bib}곳 · 전체 {total}곳',
+    '{bib} historical Bib Gourmand recipients · {total} shops in the atlas',
   ],
   joinMapBody: [
     '無料登録で訪れたお店を記録。自分だけのラーメン地図を作り、友だちにシェアしよう。',
@@ -288,11 +449,33 @@ const rows = {
   date: ['訪問日', '到访日期', '到訪日期', '방문 날짜', 'Visit date'],
   photo: ['写真（任意）', '照片（可选）', '照片（選填）', '사진 (선택)', 'Photo (optional)'],
   photoHint: [
-    'JPEG・PNG・WebP、5 MBまで。位置情報はアップロード前に削除されます。',
-    'JPEG、PNG、WebP，最大 5 MB。上传前会移除位置元数据。',
-    'JPEG、PNG、WebP，最大 5 MB。上傳前會移除位置中繼資料。',
-    'JPEG, PNG, WebP, 최대 5 MB. 업로드 전 위치 메타데이터를 제거합니다.',
-    'JPEG, PNG or WebP, up to 5 MB. Location metadata is removed before upload.',
+    '写真は最大6枚、1枚5 MBまで。JPEG・PNG・WebP。位置情報はアップロード前に削除されます。',
+    '最多 6 张，每张最大 5 MB，支持 JPEG、PNG、WebP。上传前会移除位置元数据。',
+    '最多 6 張，每張最大 5 MB，支援 JPEG、PNG、WebP。上傳前會移除位置中繼資料。',
+    '최대 6장, 장당 5 MB. JPEG, PNG, WebP. 업로드 전 위치 메타데이터를 제거합니다.',
+    'Up to 6 photos, 5 MB each. JPEG, PNG or WebP. Location metadata is removed before upload.',
+  ],
+  photoLimit: [
+    '写真は6枚まで選択できます。',
+    '最多只能添加 6 张照片。',
+    '最多只能新增 6 張照片。',
+    '사진은 최대 6장까지 추가할 수 있어요.',
+    'You can add up to 6 photos.',
+  ],
+  removePhoto: ['写真を削除', '移除照片', '移除照片', '사진 삭제', 'Remove photo'],
+  wantPeople: [
+    '{count}人が食べたい',
+    '{count} 人想吃',
+    '{count} 人想吃',
+    '{count}명이 먹고 싶어요',
+    '{count} people want to eat here',
+  ],
+  eatenPeople: [
+    '{count}人が食べた',
+    '{count} 人吃过',
+    '{count} 人吃過',
+    '{count}명이 먹었어요',
+    '{count} people have eaten here',
   ],
   publicNotice: [
     '評価・感想・写真は店舗ページに公開されます。マップには訪問店舗とユーザー名が表示されます。',
@@ -520,6 +703,96 @@ export const soupTypes = Object.keys(soupRows);
 export const soupName = (lang: Lang, key: string) =>
   soupRows[key]?.[languages.indexOf(lang)] || key;
 const areaRows: Record<string, string[]> = {
+  千代田区: ['千代田区', '千代田区', '千代田區', '지요다구', 'Chiyoda'],
+  中央区: ['中央区', '中央区', '中央區', '주오구', 'Chuo'],
+  港区: ['港区', '港区', '港區', '미나토구', 'Minato'],
+  新宿区: ['新宿区', '新宿区', '新宿區', '신주쿠구', 'Shinjuku'],
+  文京区: ['文京区', '文京区', '文京區', '분쿄구', 'Bunkyo'],
+  台東区: ['台東区', '台东区', '台東區', '다이토구', 'Taito'],
+  墨田区: ['墨田区', '墨田区', '墨田區', '스미다구', 'Sumida'],
+  江東区: ['江東区', '江东区', '江東區', '고토구', 'Koto'],
+  品川区: ['品川区', '品川区', '品川區', '시나가와구', 'Shinagawa'],
+  目黒区: ['目黒区', '目黑区', '目黑區', '메구로구', 'Meguro'],
+  大田区: ['大田区', '大田区', '大田區', '오타구', 'Ota'],
+  世田谷区: ['世田谷区', '世田谷区', '世田谷區', '세타가야구', 'Setagaya'],
+  渋谷区: ['渋谷区', '涩谷区', '澀谷區', '시부야구', 'Shibuya'],
+  中野区: ['中野区', '中野区', '中野區', '나카노구', 'Nakano'],
+  杉並区: ['杉並区', '杉并区', '杉並區', '스기나미구', 'Suginami'],
+  豊島区: ['豊島区', '丰岛区', '豐島區', '도시마구', 'Toshima'],
+  北区: ['北区', '北区', '北區', '기타구', 'Kita'],
+  荒川区: ['荒川区', '荒川区', '荒川區', '아라카와구', 'Arakawa'],
+  板橋区: ['板橋区', '板桥区', '板橋區', '이타바시구', 'Itabashi'],
+  練馬区: ['練馬区', '练马区', '練馬區', '네리마구', 'Nerima'],
+  足立区: ['足立区', '足立区', '足立區', '아다치구', 'Adachi'],
+  葛飾区: ['葛飾区', '葛饰区', '葛飾區', '가쓰시카구', 'Katsushika'],
+  江戸川区: ['江戸川区', '江户川区', '江戶川區', '에도가와구', 'Edogawa'],
+  'outside-23': [
+    '東京23区外',
+    '东京 23 区外',
+    '東京 23 區外',
+    '도쿄 23구 외',
+    'Outside Tokyo’s 23 wards',
+  ],
+  '世田谷・狛江': [
+    '世田谷・狛江',
+    '世田谷／狛江',
+    '世田谷／狛江',
+    '세타가야·고마에',
+    'Setagaya / Komae',
+  ],
+  上野: ['上野', '上野', '上野', '우에노', 'Ueno'],
+  神田: ['神田', '神田', '神田', '간다', 'Kanda'],
+  '本郷・水道橋': [
+    '本郷・水道橋',
+    '本乡／水道桥',
+    '本鄉／水道橋',
+    '혼고·스이도바시',
+    'Hongo / Suidobashi',
+  ],
+  '北千住・亀有': [
+    '北千住・亀有',
+    '北千住／龟有',
+    '北千住／龜有',
+    '기타센주·가메아리',
+    'Kitasenju / Kameari',
+  ],
+  '板橋・成増': [
+    '板橋・成増',
+    '板桥／成增',
+    '板橋／成增',
+    '이타바시·나리마스',
+    'Itabashi / Narimasu',
+  ],
+  荻窪: ['荻窪', '荻洼', '荻窪', '오기쿠보', 'Ogikubo'],
+  '自由が丘・学芸大学': [
+    '自由が丘・学芸大学',
+    '自由之丘／学艺大学',
+    '自由之丘／學藝大學',
+    '지유가오카·가쿠게이다이가쿠',
+    'Jiyugaoka / Gakugei-daigaku',
+  ],
+  西荻窪: ['西荻窪', '西荻洼', '西荻窪', '니시오기쿠보', 'Nishi-Ogikubo'],
+  中野: ['中野', '中野', '中野', '나카노', 'Nakano'],
+  渋谷: ['渋谷', '涩谷', '澀谷', '시부야', 'Shibuya'],
+  '浅草・蔵前': [
+    '浅草・蔵前',
+    '浅草／藏前',
+    '淺草／藏前',
+    '아사쿠사·구라마에',
+    'Asakusa / Kuramae',
+  ],
+  池袋: ['池袋', '池袋', '池袋', '이케부쿠로', 'Ikebukuro'],
+  '江東・江戸川': [
+    '江東・江戸川',
+    '江东／江户川',
+    '江東／江戶川',
+    '고토·에도가와',
+    'Koto / Edogawa',
+  ],
+  '品川・大森': ['品川・大森', '品川／大森', '品川／大森', '시나가와·오모리', 'Shinagawa / Omori'],
+  大塚: ['大塚', '大塚', '大塚', '오쓰카', 'Otsuka'],
+  '王子・赤羽': ['王子・赤羽', '王子／赤羽', '王子／赤羽', '오지·아카바네', 'Oji / Akabane'],
+
   Shinjuku: ['新宿', '新宿', '新宿', '신주쿠', 'Shinjuku'],
   Shibuya: ['渋谷', '涩谷', '澀谷', '시부야', 'Shibuya'],
   Meguro: ['目黒', '目黑', '目黑', '메구로', 'Meguro'],
@@ -533,21 +806,50 @@ const areaRows: Record<string, string[]> = {
 };
 export const areaName = (lang: Lang, key: string) =>
   areaRows[key]?.[languages.indexOf(lang)] || key;
+// Municipality code order (13101–13123), independent of shop names or result counts.
+export const tokyoWards = [
+  '千代田区',
+  '中央区',
+  '港区',
+  '新宿区',
+  '文京区',
+  '台東区',
+  '墨田区',
+  '江東区',
+  '品川区',
+  '目黒区',
+  '大田区',
+  '世田谷区',
+  '渋谷区',
+  '中野区',
+  '杉並区',
+  '豊島区',
+  '北区',
+  '荒川区',
+  '板橋区',
+  '練馬区',
+  '足立区',
+  '葛飾区',
+  '江戸川区',
+];
 export function errorText(lang: Lang, code: string): string {
-  const key: TextKey = /EXIST|TAKEN|NOT_AVAILABLE/.test(code)
-    ? 'exists'
-    : code === 'UNAUTHORIZED'
-      ? 'sessionExpired'
-      : /RATE|TOO_MANY/.test(code)
-        ? 'rateLimited'
-        : code === 'PHOTO_TOO_LARGE'
-          ? 'tooLarge'
-          : code === 'INVALID_PHOTO'
-            ? 'invalidPhoto'
-            : /PASSWORD|CREDENTIAL|USER_NOT_FOUND/.test(code)
-              ? 'authError'
-              : /INVALID|USERNAME/.test(code)
-                ? 'invalid'
-                : 'error';
+  const key: TextKey =
+    code === 'PHOTO_LIMIT'
+      ? 'photoLimit'
+      : /EXIST|TAKEN|NOT_AVAILABLE/.test(code)
+        ? 'exists'
+        : code === 'UNAUTHORIZED'
+          ? 'sessionExpired'
+          : /RATE|TOO_MANY/.test(code)
+            ? 'rateLimited'
+            : code === 'PHOTO_TOO_LARGE'
+              ? 'tooLarge'
+              : code === 'INVALID_PHOTO'
+                ? 'invalidPhoto'
+                : /PASSWORD|CREDENTIAL|USER_NOT_FOUND/.test(code)
+                  ? 'authError'
+                  : /INVALID|USERNAME/.test(code)
+                    ? 'invalid'
+                    : 'error';
   return t(lang, key);
 }

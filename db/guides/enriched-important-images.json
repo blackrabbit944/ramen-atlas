@@ -1,0 +1,944 @@
+[
+  {
+    "shop_id": "soba-house-konjiki-hototogisu",
+    "source_id": "S3",
+    "publisher": "SOBAHOUSE 金色不如帰",
+    "source_url": "https://sobahousekonjikihototogisu.com/access/",
+    "asset": "/images/reading/soba-house-konjiki-hototogisu-access.jpg"
+  },
+  {
+    "shop_id": "soba-house-konjiki-hototogisu",
+    "source_id": "S4",
+    "publisher": "SOBAHOUSE 金色不如帰",
+    "source_url": "https://sobahousekonjikihototogisu.com/menu/",
+    "asset": "/images/reading/soba-house-konjiki-hototogisu-menu.jpg"
+  },
+  {
+    "shop_id": "soba-house-konjiki-hototogisu",
+    "source_id": "S2",
+    "publisher": "Taremerakudaの道楽",
+    "source_url": "https://www.taremerakuda.com/entry/2024/01/11/000000",
+    "asset": "/images/reading/soba-house-konjiki-hototogisu-review.jpg"
+  },
+  {
+    "shop_id": "soba-house-konjiki-hototogisu",
+    "source_id": "S1",
+    "publisher": "おとなの週末Web",
+    "source_url": "https://otonano-shumatsu.com/articles/233682",
+    "asset": "/images/reading/soba-house-konjiki-hototogisu-magazine.jpg"
+  },
+  {
+    "shop_id": "nakiryu",
+    "source_id": "S3",
+    "publisher": "Tokyo Ramen of the Year",
+    "source_url": "https://tokyoramenoftheyear.com/ja/shop/shop-00048",
+    "asset": "/images/reading/nakiryu-try.jpg"
+  },
+  {
+    "shop_id": "nakiryu",
+    "source_id": "S2",
+    "publisher": "いとログ",
+    "source_url": "https://webdesign-gourmet.com/tokyo-13",
+    "asset": "/images/reading/nakiryu-review.jpg"
+  },
+  {
+    "shop_id": "ramen-yamaguchi",
+    "source_id": "S4",
+    "publisher": "Gourmet and Travel Life",
+    "source_url": "https://gourmet-travel-life.com/yamaguchi-nishiwaseda-toriso",
+    "image_url": "https://gourmet-travel-life.com/wp-content/uploads/2026/08/IMG_6136.webp",
+    "asset": "/images/reading/research-770bb37cfd8d54b69766.webp"
+  },
+  {
+    "shop_id": "ramen-yamaguchi",
+    "source_id": "S1",
+    "publisher": "note（蒼風）",
+    "source_url": "https://note.com/soufu3414/n/n537c2fd16d7d",
+    "image_url": "https://assets.st-note.com/production/uploads/images/286046475/rectangle_large_type_2_85ced7928dab4849dc6f09db0e5bb3aa.jpeg?fit=bounds&quality=85&width=1280",
+    "asset": "/images/reading/research-4adc40bec06fd075f6a1.jpg"
+  },
+  {
+    "shop_id": "ramen-yamaguchi",
+    "source_id": "S3",
+    "publisher": "Tokyo Ramen of the Year",
+    "source_url": "https://tokyoramenoftheyear.com/ja/shop/shop-00332",
+    "image_url": "https://tokyoramenoftheyear.com/app/uploads/2025/12/shop-00332-eyecatch.png",
+    "asset": "/images/reading/research-6f8d8dc4b5368210fc0c.png"
+  },
+  {
+    "shop_id": "ramen-yamaguchi-ratshiki",
+    "source_id": "S3",
+    "publisher": "Tokyo Ramen of the Year (TRY)",
+    "source_url": "https://tokyoramenoftheyear.com/ja/shop/shop-00339",
+    "image_url": "https://tokyoramenoftheyear.com/app/uploads/2025/12/shop-00339-eyecatch.png",
+    "asset": "/images/reading/research-50972eaec3419b449628.png"
+  },
+  {
+    "shop_id": "menson-rage",
+    "source_id": "S3",
+    "publisher": "全記事2,000以上、全て管理人が実食、東京で最も信頼されているグルメブログ（しげP）",
+    "source_url": "https://tokyo-tabearuki.com/mensonrage-nishiogi",
+    "image_url": "https://tokyo-tabearuki.com/wp-content/uploads/Menson-Rage-37.png",
+    "asset": "/images/reading/research-f67603a959710b7fddcf.png"
+  },
+  {
+    "shop_id": "motenashi-kuroki",
+    "source_id": "S3",
+    "publisher": "Tokyo Ramen of the Year",
+    "source_url": "https://tokyoramenoftheyear.com/ja/shop/shop-00042",
+    "image_url": "https://tokyoramenoftheyear.com/app/uploads/2026/07/shop-00042-eyecatch.png",
+    "asset": "/images/reading/research-6b1e89db18604733198b.png"
+  },
+  {
+    "shop_id": "motenashi-kuroki",
+    "source_id": "S1",
+    "publisher": "note (蒼風)",
+    "source_url": "https://note.com/soufu3414/n/nc41813a5e5b0",
+    "image_url": "https://assets.st-note.com/production/uploads/images/273910419/rectangle_large_type_2_db249c1a0288a5b4b85adf299c3d2692.jpeg?fit=bounds&quality=85&width=1280",
+    "asset": "/images/reading/research-9743e47c0631a41f3e2e.jpg"
+  },
+  {
+    "shop_id": "motenashi-kuroki",
+    "source_id": "S2",
+    "publisher": "Ameba (としくんの「ぶらぶラーメン日記」)",
+    "source_url": "https://ameblo.jp/toshikun0316/entry-12833696114.html",
+    "image_url": "https://stat.ameba.jp/user_images/20231223/20/toshikun0316/d4/f8/j/o1080081015380562269.jpg?cax=1280-720",
+    "asset": "/images/reading/research-83a516197c61870ea289.jpg"
+  },
+  {
+    "shop_id": "homemade-ramen-muginae",
+    "source_id": "S2",
+    "publisher": "Homemade Ramen 麦苗",
+    "source_url": "https://www.muginae.com/zh",
+    "image_url": "https://www.muginae.com/wp-content/uploads/2026/02/SNS-300.jpg",
+    "asset": "/images/reading/research-609dfb567f82e1eaa492.jpg"
+  },
+  {
+    "shop_id": "shinjiko-shijimi-chukasoba-kohaku",
+    "source_id": "S2",
+    "publisher": "Yahoo!ニュース（かずまのラーメン探訪記）",
+    "source_url": "https://news.yahoo.co.jp/expert/articles/4d580f483c482fde66c32248a4d4d55604cba3bb",
+    "image_url": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/kazumanoramentamboki/01000649/title-1773097388797.jpeg?exp=10800",
+    "asset": "/images/reading/research-78b9f90138de0bf3b898.jpg"
+  },
+  {
+    "shop_id": "shinjiko-shijimi-chukasoba-kohaku",
+    "source_id": "S3",
+    "publisher": "Tokyo Ramen of the Year",
+    "source_url": "https://tokyoramenoftheyear.com/ja/shop/shop-00293",
+    "image_url": "https://tokyoramenoftheyear.com/app/uploads/2025/12/shop-00293-eyecatch.png",
+    "asset": "/images/reading/research-d47b0029f9a2b5399e26.png"
+  },
+  {
+    "shop_id": "iruca-tokyo-roppongi",
+    "source_id": "S2",
+    "publisher": "mgmglabo",
+    "source_url": "https://mgmglabo.com/iruca-tokyoroppongi-tokyo-gourmet",
+    "image_url": "https://mgmglabo.com/wp-content/uploads/2021/10/iruca-tokyoroppongi_0061-e1683334860984.jpg",
+    "asset": "/images/reading/research-42ffeece9f20014b8711.jpg"
+  },
+  {
+    "shop_id": "menya-shichisai",
+    "source_id": "S1",
+    "publisher": "夢中図書館（ふゆき）",
+    "source_url": "https://favoriteslibrary-ramen.com/archives/hacchobori-shichisai-kitakataniku.html",
+    "image_url": "https://i0.wp.com/favoriteslibrary-ramen.com/wp-content/uploads/2026/02/img_2715.jpg?fit=2000%2C1500&ssl=1",
+    "asset": "/images/reading/research-6bf6f366e099ad0ac482.jpg"
+  },
+  {
+    "shop_id": "menya-shichisai",
+    "source_id": "S2",
+    "publisher": "全記事2,000以上、全て管理人が実食、東京で最も信頼されているグルメブログ（しげP）",
+    "source_url": "https://tokyo-tabearuki.com/menya-shichisai",
+    "image_url": "https://tokyo-tabearuki.com/wp-content/uploads/Menya-Shichisai-261.jpg",
+    "asset": "/images/reading/research-b22af7d3f28f8e486b2f.jpg"
+  },
+  {
+    "shop_id": "menya-shichisai",
+    "source_id": "S3",
+    "publisher": "note（蒼風）",
+    "source_url": "https://note.com/soufu3414/n/ncbf1d038313f",
+    "image_url": "https://assets.st-note.com/production/uploads/images/169640405/rectangle_large_type_2_6bd005cf698d484ce43623ba0ffa4cbf.jpeg?fit=bounds&quality=85&width=1280",
+    "asset": "/images/reading/research-a5919eb538f40d1a2b4d.jpg"
+  },
+  {
+    "shop_id": "mugi-to-olive-ginza-honten",
+    "source_id": "S3",
+    "publisher": "IKKO'S FILMS 品川イッコー公式グルメブログ",
+    "source_url": "https://ikkos-films.com/%E3%80%90%E9%8A%80%E5%BA%A7%E3%80%91%E3%82%80%E3%81%8E%E3%81%A8%E3%82%AA%E3%83%AA%E3%83%BC%E3%83%96-%E9%8A%80%E5%BA%A7%E6%9C%AC%E5%BA%97%E3%80%8C%E8%9B%A4soba%E3%81%A7%E3%82%B3%E3%83%8F%E3%82%AF",
+    "image_url": "https://ikkos-films.com/wp-content/uploads/2022/08/img_1476-1-scaled.jpg",
+    "asset": "/images/reading/research-43d900874dec82ee2e31.jpg"
+  },
+  {
+    "shop_id": "mugi-to-olive-ginza-honten",
+    "source_id": "S2",
+    "publisher": "note (皇帝・Napoptosis)",
+    "source_url": "https://note.com/napoptosis_mo/n/n7931cf58556b",
+    "image_url": "https://assets.st-note.com/production/uploads/images/90959975/rectangle_large_type_2_11e773ae8cc07780f6447b3c2e2f6da4.jpeg?fit=bounds&quality=85&width=1280",
+    "asset": "/images/reading/research-b5185368fae0702ae3f9.jpg"
+  },
+  {
+    "shop_id": "ginza-kagari-honten",
+    "source_id": "S1",
+    "publisher": "TERIYAKI",
+    "source_url": "https://teriyaki.me/shops/1209",
+    "image_url": "https://img.teriyaki.me/article_images/1344/article/f15ae82058af655e677020fb9e41baf92ae176b6.jpg?v=card4x5&cv=2",
+    "asset": "/images/reading/research-3c8948dac13b524d202b.jpg"
+  },
+  {
+    "shop_id": "ginza-kagari-honten",
+    "source_id": "S2",
+    "publisher": "GOOD LUCK TRIP",
+    "source_url": "https://www.gltjp.com/zh-hant/article/item/12026",
+    "image_url": "https://static.gltjp.com/glt/data/article/13000/12026/20190319_104637_3909efb3_w1920.webp",
+    "asset": "/images/reading/research-f74113ab4e9917cac1b0.webp"
+  },
+  {
+    "shop_id": "jikaseimen-ito-ginza",
+    "source_id": "S1",
+    "publisher": "Ameba (Ramen Story Of L.I)",
+    "source_url": "https://ameblo.jp/tatsuya-zero-one/entry-12981268403.html",
+    "image_url": "https://stat.ameba.jp/user_images/20261021/22/tatsuya-zero-one/25/a3/j/o1024102415833981408.jpg",
+    "asset": "/images/reading/research-7f3a7f096e7e9b47c6c8.jpg"
+  },
+  {
+    "shop_id": "jikaseimen-ito-ginza",
+    "source_id": "S2",
+    "publisher": "ひとり旅と食の記録",
+    "source_url": "https://namalog.jeez.jp/namalog/itou-ginza",
+    "image_url": "https://namalog.jeez.jp/namalog/wp-content/uploads/2019/06/20170319_伊藤-銀座店＠銀座_アイキャッチ.jpg",
+    "asset": "/images/reading/research-66b64605b3bd97e945c9.jpg"
+  },
+  {
+    "shop_id": "jikaseimen-ito-ginza",
+    "source_id": "S4",
+    "publisher": "HAMONI",
+    "source_url": "https://hamoni.jp/shop/JBFcokbXQEsolPh4BC9m",
+    "image_url": "https://hamoni.7f3da51c7e0d84bf5434ffeddd035756.r2.cloudflarestorage.com/gs/posts/ZLnQiIyyDNdSMKIO8GiL/0_0.jpeg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=9fc8e4e2b9bc935333b3f2a2fdf79b03%2F20261226%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261226T100512Z&X-Amz-Expires=86400&X-Amz-Signature=d4bbf31e07bd7663d5065c2e58a34ed97cf11e57e0b17e6af8177f475841920b&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+    "asset": "/images/reading/research-ef3c9271bb69e8bfdf72.jpg"
+  },
+  {
+    "shop_id": "mendokoro-bigiya",
+    "source_id": "S1",
+    "publisher": "おとなの週末Web",
+    "source_url": "https://otonano-shumatsu.com/?p=456507",
+    "image_url": "https://otonano-shumatsu.com/wp-content/uploads/2025/03/2502_main-3917-e1741844635970.jpg",
+    "asset": "/images/reading/research-123e8e78d85eeb32ee0c.jpg"
+  },
+  {
+    "shop_id": "mendokoro-bigiya",
+    "source_id": "S2",
+    "publisher": "common",
+    "source_url": "https://note.com/common_news/n/nd68bced3118e",
+    "image_url": "https://assets.st-note.com/img/1791597721-JafAFII41A.jpg?fit=bounds&quality=85&width=1280",
+    "asset": "/images/reading/research-85df0e7f8079ce9b61c6.jpg"
+  },
+  {
+    "shop_id": "menya-ishin",
+    "source_id": "S3",
+    "publisher": "おとなの週末Web",
+    "source_url": "https://otonano-shumatsu.com/articles/259113",
+    "image_url": "https://otonano-shumatsu.com/wp-content/uploads/2022/02/DSC_8890H-2-1250x832.jpg",
+    "asset": "/images/reading/research-a2e6266cc78c3b977867.jpg"
+  },
+  {
+    "shop_id": "ramenya-toy-box",
+    "source_id": "S1",
+    "publisher": "Gourmet and Travel Life",
+    "source_url": "https://gourmet-travel-life.com/toybox-minowa-tokusei-shoyu",
+    "image_url": "https://gourmet-travel-life.com/wp-content/uploads/2026/08/IMG_4973.webp",
+    "asset": "/images/reading/research-760aea253221a244f6d8.webp"
+  },
+  {
+    "shop_id": "ramenya-toy-box",
+    "source_id": "S2",
+    "publisher": "ゆうさんぽ",
+    "source_url": "https://yusanpo-blog.com/ramen-toybox",
+    "image_url": "https://yusanpo-blog.com/wp-content/uploads/2023/12/トイ・ボックス.jpg",
+    "asset": "/images/reading/research-38eab5064fddc372ed76.jpg"
+  },
+  {
+    "shop_id": "king-seimen",
+    "source_id": "S3",
+    "publisher": "HAMONI",
+    "source_url": "https://hamoni.jp/shop/2u9VnQSfUtYZgsRNRukP",
+    "image_url": "https://hamoni.7f3da51c7e0d84bf5434ffeddd035756.r2.cloudflarestorage.com/gs/posts/GcWbVK5mYU35DRHhOcb2/0_0.jpeg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=9fc8e4e2b9bc935333b3f2a2fdf79b03%2F20261225%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261225T195810Z&X-Amz-Expires=86400&X-Amz-Signature=f7e26c357598638670ac340fc33e5c9fe36456d59eab6ec949ba6e70bf930e00&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+    "asset": "/images/reading/research-02cced2ed3990c03efa2.jpg"
+  },
+  {
+    "shop_id": "chukasoba-nishino",
+    "source_id": "S2",
+    "publisher": "文京ソコヂカラ",
+    "source_url": "https://bunkyosokojikara.com/shops/k19eby0a2qs",
+    "image_url": "https://images.microcms-assets.io/assets/6df7b36fbc8144b482169c5bf706ccfd/0ba73b8e959d43b393ffa87bd143f52d/%E4%B8%AD%E8%8F%AF%E8%95%8E%E9%BA%A6%E3%81%AB%E3%81%97%E4%B9%83.jpg",
+    "asset": "/images/reading/research-d1c6eabae6d419b5fc5c.jpg"
+  },
+  {
+    "shop_id": "ramen-koike",
+    "source_id": "S1",
+    "publisher": "ramen8.com",
+    "source_url": "https://ramen8.com/?p=19476",
+    "image_url": "https://ramen8.com/wp-content/uploads/2020/08/a6dfe2a4e897d877cbbf86602d00e878.jpg",
+    "asset": "/images/reading/research-a2bc3ab05e04387c321a.jpg"
+  },
+  {
+    "shop_id": "ramen-koike",
+    "source_id": "S2",
+    "publisher": "Ameba (Ramen Story Of L.I)",
+    "source_url": "https://ameblo.jp/tatsuya-zero-one/entry-12825033537.html",
+    "image_url": "https://stat.ameba.jp/user_images/20231019/23/tatsuya-zero-one/24/6d/j/o1024102315353160102.jpg",
+    "asset": "/images/reading/research-297b95c0dcf68a47df9b.jpg"
+  },
+  {
+    "shop_id": "shinasoba-yakumo",
+    "source_id": "S1",
+    "publisher": "ラーメンWalker",
+    "source_url": "https://ramen.walkerplus.com/tv/1",
+    "image_url": "https://d104sjfdcfjpw3.cloudfront.net/08c2c60c-4b16-473e-bbe6-d403444726a2/ba73c5d7-e303-43a8-b830-7f72f3c6d936/2-1-0.jpg",
+    "asset": "/images/reading/research-7d68a36780790435487b.jpg"
+  },
+  {
+    "shop_id": "shinasoba-yakumo",
+    "source_id": "S2",
+    "publisher": "Ameba Blog (Ramen Story Of L.I)",
+    "source_url": "https://ameblo.jp/tatsuya-zero-one/entry-12646953689.html",
+    "image_url": "https://stat.ameba.jp/user_images/20201228/21/tatsuya-zero-one/30/d4/j/o3264244814873354618.jpg",
+    "asset": "/images/reading/research-d22c97e0a60f169e98b6.jpg"
+  },
+  {
+    "shop_id": "chukasoba-tagano",
+    "source_id": "S1",
+    "publisher": "nikobang.com",
+    "source_url": "https://www.nikobang.com/takano-ebaranakanobu",
+    "image_url": "https://www.nikobang.com/wp-content/uploads/2026/07/takano20260703_00-scaled.jpeg",
+    "asset": "/images/reading/research-9e5f7fb7a7b50e915a85.jpg"
+  },
+  {
+    "shop_id": "chukasoba-tagano",
+    "source_id": "S3",
+    "publisher": "おとなの週末Web",
+    "source_url": "https://otonano-shumatsu.com/articles/456506",
+    "image_url": "https://otonano-shumatsu.com/wp-content/uploads/2025/03/2502__UZ88567-e1741843689988.jpg",
+    "asset": "/images/reading/research-c8f29e80115e911aa589.jpg"
+  },
+  {
+    "shop_id": "soranoiro-artisan-noodles",
+    "source_id": "S1",
+    "publisher": "東京たべある記",
+    "source_url": "https://tokyo-tabearuki.com/soranoiro-kojimachi",
+    "image_url": "https://tokyo-tabearuki.com/wp-content/uploads/sora09.jpg",
+    "asset": "/images/reading/research-95af9aa848bb9e04a4dc.jpg"
+  },
+  {
+    "shop_id": "soranoiro-artisan-noodles",
+    "source_id": "S3",
+    "publisher": "HAMONI",
+    "source_url": "https://hamoni.jp/shop/cW5sufikamaLeLkarxcj",
+    "image_url": "https://hamoni.7f3da51c7e0d84bf5434ffeddd035756.r2.cloudflarestorage.com/gs/posts/pMA89qEmeHIjoNguWtEb/0_0.jpeg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=9fc8e4e2b9bc935333b3f2a2fdf79b03%2F20261226%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261226T002503Z&X-Amz-Expires=86400&X-Amz-Signature=852dfc07f96ff78f021a14139076cc355949907294880931cac6020ce7012980&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+    "asset": "/images/reading/research-0b36e35318768a1eb6a3.jpg"
+  },
+  {
+    "shop_id": "hakodate-shio-ramen-goryokaku",
+    "source_id": "S3",
+    "publisher": "Ameba Blog (L.I)",
+    "source_url": "https://ameblo.jp/tatsuya-zero-one/entry-12821834432.html",
+    "image_url": "https://stat.ameba.jp/user_images/20230924/23/tatsuya-zero-one/73/cb/j/o1024102315342427446.jpg",
+    "asset": "/images/reading/research-b29f6880c15c67fe98da.jpg"
+  },
+  {
+    "shop_id": "junteuchi-men-to-mirai",
+    "source_id": "S1",
+    "publisher": "スガラの今日の一杯",
+    "source_url": "https://ramendiet.net/tokyo-setagaya/post-36643",
+    "image_url": "https://ramendiet.net/wp-content/uploads/2022/11/9A5B63FB-CF74-4FD4-8B58-8FB9B76E4382-scaled.jpeg",
+    "asset": "/images/reading/research-e8b7772c11f07ce2d31e.jpg"
+  },
+  {
+    "shop_id": "ramen-break-beats",
+    "source_id": "S2",
+    "publisher": "Tokyo Ramen of the Year",
+    "source_url": "https://tokyoramenoftheyear.com/ja/shop/shop-00165",
+    "image_url": "https://tokyoramenoftheyear.com/app/uploads/2025/12/shop-00165-eyecatch.png",
+    "asset": "/images/reading/research-efd9334e436a4c793db4.png"
+  },
+  {
+    "shop_id": "haruchan-ramen",
+    "source_id": "S1",
+    "publisher": "夢中図書館 ラーメン館",
+    "source_url": "https://favoriteslibrary-ramen.com/archives/shimbashi-haruchan-tokusei.html",
+    "image_url": "https://i0.wp.com/favoriteslibrary-ramen.com/wp-content/uploads/2024/05/img_9967.jpg?fit=2000%2C1500&ssl=1",
+    "asset": "/images/reading/research-6d4e80445ee69ab83a00.jpg"
+  },
+  {
+    "shop_id": "haruchan-ramen",
+    "source_id": "S2",
+    "publisher": "HAMONI",
+    "source_url": "https://hamoni.jp/shop/H4Ghkb5JlEhEyqoJc435",
+    "image_url": "https://hamoni.7f3da51c7e0d84bf5434ffeddd035756.r2.cloudflarestorage.com/gs/posts/i4z3V2uUOAAUVFGSaQ96/0_0.jpeg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=9fc8e4e2b9bc935333b3f2a2fdf79b03%2F20261226%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261226T033357Z&X-Amz-Expires=86400&X-Amz-Signature=dc0158b80d24f378a1e1547152aec05734187b89816a1710a76b71a6100cda78&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+    "asset": "/images/reading/research-7b9229cdbe8c67ff6e18.jpg"
+  },
+  {
+    "shop_id": "ramen-matsui",
+    "source_id": "S4",
+    "publisher": "TableCheck",
+    "source_url": "https://www.tablecheck.com/ja/ramen-matsui",
+    "image_url": "https://3.image.cdn.tablecheck.com/unsafe/full-fit-in/1200x630/smart/https%3A%2F%2Fcdn3.tablecheck.com%2Fimages%2F678a181bc2bac1c7ff931bff%2Fimages%2Fmd%2F257da92f.jpg%3F1737103388",
+    "asset": "/images/reading/research-0c111ab2cdc481c7e2c3.jpg"
+  },
+  {
+    "shop_id": "ramen-matsui",
+    "source_id": "S3",
+    "publisher": "MICHELIN Guide",
+    "source_url": "https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurant/ramen-matsui",
+    "image_url": "https://prod-pics.guide.michelin.com/api/public/content/88c8f250f55a442aaa38f66e447c5c8b.jpeg?format=jpeg&w=1000&h=1000",
+    "asset": "/images/reading/research-5f8dae195f6dee94e81d.jpg"
+  },
+  {
+    "shop_id": "ramen-matsui",
+    "source_id": "S2",
+    "publisher": "Gourmet and Travel Life",
+    "source_url": "https://gourmet-travel-life.com/ramen-matsui-shinjukugyoen",
+    "image_url": "https://gourmet-travel-life.com/wp-content/uploads/2026/07/IMG_1625.webp",
+    "asset": "/images/reading/research-d249767ceca1343d85fb.webp"
+  },
+  {
+    "shop_id": "there-is-ramen",
+    "source_id": "S2",
+    "publisher": "東京埼玉ラーメンガイド",
+    "source_url": "https://tokyosaitama-ramen.hatenablog.com/entry/there-is-ramen",
+    "image_url": "https://cdn.image.st-hatena.com/image/scale/ee49dd356574a6066febd58b1fd07846165aef0b/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fsaitamanoramen%2F20261026%2F20261026235341.jpg",
+    "asset": "/images/reading/research-2f2ce66e0056d959b983.jpg"
+  },
+  {
+    "shop_id": "menya-sign",
+    "source_id": "S2",
+    "publisher": "株式会社エンドレスジャーニー",
+    "source_url": "https://endlessjourney0514.blog.fc2.com/blog-entry-1.html",
+    "image_url": "https://blog-imgs-171.fc2.com/e/n/d/endlessjourney0514/unnamed.jpg",
+    "asset": "/images/reading/research-58db53cda83da03faa19.jpg"
+  },
+  {
+    "shop_id": "menya-sign",
+    "source_id": "S3",
+    "publisher": "Yahoo!ニュース（にゃいパパ）",
+    "source_url": "https://news.yahoo.co.jp/expert/articles/b0785e3402d1d87c4d5c61495f19e131b9e20d1a",
+    "image_url": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/nyaipapa/02085936/title-1773108660389.jpeg?exp=10800",
+    "asset": "/images/reading/research-f87f03f656542ed94ba8.jpg"
+  },
+  {
+    "shop_id": "menya-kintoki",
+    "source_id": "S3",
+    "publisher": "Tokyo Ramen of the Year",
+    "source_url": "https://tokyoramenoftheyear.com/ja/shop/shop-00054",
+    "image_url": "https://tokyoramenoftheyear.com/app/uploads/2026/07/shop-00054-eyecatch.png",
+    "asset": "/images/reading/research-d723fdbf01afbdcfcd20.png"
+  },
+  {
+    "shop_id": "menya-kintoki",
+    "source_id": "S4",
+    "publisher": "Tokyo Ramen of the Year",
+    "source_url": "https://tokyoramenoftheyear.com/ramen/ramen-00142",
+    "image_url": "https://tokyoramenoftheyear.com/app/uploads/2026/07/ramen-00142-eyecatch.png",
+    "asset": "/images/reading/research-b37c54d02ba13d926cd1.png"
+  },
+  {
+    "shop_id": "menya-kintoki",
+    "source_id": "S2",
+    "publisher": "Yahoo!ニュース（エキスパート）",
+    "source_url": "https://news.yahoo.co.jp/expert/articles/9f2f039756a52b0f4dbc6587856255f73fe04825",
+    "image_url": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/nonarudanshinotokyor/02241384/title-1773110729102.jpeg?exp=10800",
+    "asset": "/images/reading/research-2406530d71bcf5178954.jpg"
+  },
+  {
+    "shop_id": "kanekitchen-noodle",
+    "source_id": "S2",
+    "publisher": "東京食べ歩きブログ",
+    "source_url": "https://tokyo-tabearuki.com/KaneKitchen-Noodles",
+    "image_url": "https://tokyo-tabearuki.com/wp-content/uploads/Kane-Kitchen-141.jpg",
+    "asset": "/images/reading/research-c8cdcc18b57246810a5f.jpg"
+  },
+  {
+    "shop_id": "ramen-gottsu",
+    "source_id": "S3",
+    "publisher": "Tokyo Ramen of the Year",
+    "source_url": "https://tokyoramenoftheyear.com/ja/shop/shop-00085",
+    "image_url": "https://tokyoramenoftheyear.com/app/uploads/2026/07/shop-00085-eyecatch.png",
+    "asset": "/images/reading/research-94609fb6d9a1454f5c1d.png"
+  },
+  {
+    "shop_id": "ramen-gottsu",
+    "source_id": "S2",
+    "publisher": "note (蒼風)",
+    "source_url": "https://note.com/soufu3414/n/n435a5ff7bb6f",
+    "image_url": "https://assets.st-note.com/production/uploads/images/253772134/rectangle_large_type_2_e3e6912a3bfc3c81a9fa76ba8e2dc10e.jpeg?fit=bounds&quality=85&width=1280",
+    "asset": "/images/reading/research-0404931690fe34b30b77.jpg"
+  },
+  {
+    "shop_id": "men-sakedokoro-burari",
+    "source_id": "S1",
+    "publisher": "株式会社 大善",
+    "source_url": "https://bb-station.com/post-2157",
+    "image_url": "https://bb-station.com/recruit_cms/wp-content/uploads/2021/06/S__3653637.jpg",
+    "asset": "/images/reading/research-1b0e917627e40911c4c2.jpg"
+  },
+  {
+    "shop_id": "men-sakedokoro-burari",
+    "source_id": "S2",
+    "publisher": "HAMONI",
+    "source_url": "https://hamoni.jp/shop/RZbcmUt4hrtLruBOGKam",
+    "image_url": "https://hamoni.7f3da51c7e0d84bf5434ffeddd035756.r2.cloudflarestorage.com/gs/posts/pNwwQxSwRS9omtVx1Dlx/0_0.jpeg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=9fc8e4e2b9bc935333b3f2a2fdf79b03%2F20261225%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261225T193333Z&X-Amz-Expires=86400&X-Amz-Signature=05e6e0bc24142d65a8ebd781506717585c967980ddc1abf33cd7623404075234&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+    "asset": "/images/reading/research-2444f9841a25a71b7550.jpg"
+  },
+  {
+    "shop_id": "chukasoba-kotetsu",
+    "source_id": "S1",
+    "publisher": "シブきち",
+    "source_url": "https://shibukichi.net/2025/11/16/kotetsu_repo",
+    "image_url": "https://shibukichi.net/wp-content/uploads/2025/11/kotetsu2.jpg",
+    "asset": "/images/reading/research-e37863992951733065c4.jpg"
+  },
+  {
+    "shop_id": "due-italian-ichigaya-honten",
+    "source_id": "S2",
+    "publisher": "Ameba (Ramen Story Of L.I)",
+    "source_url": "https://ameblo.jp/tatsuya-zero-one/entry-12865125293.html",
+    "image_url": "https://stat.ameba.jp/user_images/20240831/21/tatsuya-zero-one/70/99/j/o1024102315481134066.jpg",
+    "asset": "/images/reading/research-8f5a3440169c6012158a.jpg"
+  },
+  {
+    "shop_id": "due-italian-ichigaya-honten",
+    "source_id": "S1",
+    "publisher": "Yahoo! Japan エキスパート",
+    "source_url": "https://news.yahoo.co.jp/expert/articles/b10afedeaeb3fe444a398a55baabff4274e4a216",
+    "image_url": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/nyaipapa/01196492/title-1773099117553.jpeg?exp=10800",
+    "asset": "/images/reading/research-325744ce4bd593714ece.jpg"
+  },
+  {
+    "shop_id": "chukasoba-horikawa",
+    "source_id": "S1",
+    "publisher": "食べログ",
+    "source_url": "https://tabelog.com/tokyo/A1317/A131703/13243173/peripheral_map",
+    "image_url": "https://tblg.k-img.com/resize/640x640c/restaurant/images/Rvw/158419/158419030.jpg?token=d0f8ab4&api=v2",
+    "asset": "/images/reading/research-e0c5f3d63c4931152e9c.jpg"
+  },
+  {
+    "shop_id": "chukasoba-horikawa",
+    "source_id": "S2",
+    "publisher": "Time Out Tokyo",
+    "source_url": "https://www.timeout.jp/tokyo/ja/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3/chukasoba-horikawa",
+    "image_url": "https://media.timeout.com/images/105612334/image.jpg",
+    "asset": "/images/reading/research-a8eea506e2e52870cd9f.jpg"
+  },
+  {
+    "shop_id": "menya-sakamoto-01",
+    "source_id": "S5",
+    "publisher": "ラーメンWalker",
+    "source_url": "https://ramen.walkerplus.com/tv/174/",
+    "image_url": "https://d104sjfdcfjpw3.cloudfront.net/08c2c60c-4b16-473e-bbe6-d403444726a2/d6124c8d-a299-4f4a-9e1c-d21a1d5a573c/2-174-0.jpg",
+    "asset": "/images/reading/research-9d787aa4de0141bf99d8.jpg"
+  },
+  {
+    "shop_id": "menya-sakamoto-01",
+    "source_id": "S4",
+    "publisher": "工藤ハジメのラーメンブログ",
+    "source_url": "https://shobutayasai.seesaa.net/article/201707article_14.html",
+    "image_url": "https://shobutayasai.up.seesaa.net/01235366N000000021/150103974365204046178_20170726122903.jpg",
+    "asset": "/images/reading/research-d3754cf34f36145952f6.jpg"
+  },
+  {
+    "shop_id": "menya-sakamoto-01",
+    "source_id": "S1",
+    "publisher": "テーブルマーク",
+    "source_url": "https://www.tablemark.co.jp/udon/tkubiyori/70.html",
+    "image_url": "https://www.tablemark.co.jp/udon/tkubiyori/images/70/01_img.jpg",
+    "asset": "/images/reading/research-fd4bf482ad6e90098f79.jpg"
+  },
+  {
+    "shop_id": "japanese-soba-noodles-tsuta",
+    "source_id": "S4",
+    "publisher": "Japanese Soba Noodles 蔦",
+    "source_url": "https://www.tsuta79.tokyo/",
+    "asset": "/images/reading/japanese-soba-noodles-tsuta-official.jpg"
+  },
+  {
+    "shop_id": "japanese-soba-noodles-tsuta",
+    "source_id": "S3",
+    "publisher": "TableCheck",
+    "source_url": "https://www.tablecheck.com/ja/shops/tsuta79-tokyo/reserve",
+    "asset": "/images/reading/japanese-soba-noodles-tsuta-booking.jpg"
+  },
+  {
+    "shop_id": "japanese-soba-noodles-tsuta",
+    "source_id": "S2",
+    "publisher": "食べログ (Tabelog)",
+    "source_url": "https://tabelog.com/tokyo/A1318/A131811/13241560/dtlmenu/",
+    "asset": "/images/reading/japanese-soba-noodles-tsuta-tabelog.jpg"
+  },
+  {
+    "shop_id": "japanese-soba-noodles-tsuta",
+    "source_id": "S1",
+    "publisher": "代々木上原グルメ",
+    "source_url": "https://uehara-gourmet.jp/shop/tsuta",
+    "asset": "/images/reading/japanese-soba-noodles-tsuta-review.jpg"
+  },
+  {
+    "shop_id": "chukasoba-aoba-nakano-honten",
+    "source_id": "S4",
+    "publisher": "mgmglabo",
+    "source_url": "https://mgmglabo.com/nakano-aoba-tokyo-gourmet",
+    "image_url": "https://mgmglabo.com/wp-content/uploads/2021/05/nakano-aoba_0016-e1621207198547.jpg",
+    "asset": "/images/reading/research-4b9eeba47b86057ceb18.jpg"
+  },
+  {
+    "shop_id": "chukasoba-aoba-nakano-honten",
+    "source_id": "S1",
+    "publisher": "夢中図書館 ラーメン館",
+    "source_url": "https://favoriteslibrary-ramen.com/archives/aoba-nakano-honten.html",
+    "image_url": "https://i0.wp.com/favoriteslibrary-ramen.com/wp-content/uploads/2023/01/img_9357.jpg?fit=2049%2C1536&ssl=1",
+    "asset": "/images/reading/research-6e3115e83fcf31e869d1.jpg"
+  },
+  {
+    "shop_id": "chukasoba-aoba-nakano-honten",
+    "source_id": "S3",
+    "publisher": "あけみのラーメン日記",
+    "source_url": "https://ameblo.jp/ramenakemi/entry-12802023457.html",
+    "image_url": "https://stat.ameba.jp/user_images/20230508/09/ramenakemi/93/7b/j/o1080103815281378183.jpg",
+    "asset": "/images/reading/research-dcf94dc02186cab0be6a.jpg"
+  },
+  {
+    "shop_id": "jiku",
+    "source_id": "S2",
+    "publisher": "Gourmet and Travel Life",
+    "source_url": "https://gourmet-travel-life.com/shiosoba-jiku-takaido",
+    "image_url": "https://gourmet-travel-life.com/wp-content/uploads/2026/08/IMG_5202.webp",
+    "asset": "/images/reading/research-d9bf8c3b3899df0c628c.webp"
+  },
+  {
+    "shop_id": "jiku",
+    "source_id": "S1",
+    "publisher": "高井戸ランチブログ",
+    "source_url": "https://takaido-lunch.com/shiosobajiku-reopen-report",
+    "image_url": "https://takaido-lunch.com/wp-content/uploads/2024/04/03.塩そば時空の特製塩そば-1.jpg",
+    "asset": "/images/reading/research-352bc3e2b6d6dd2a8923.jpg"
+  },
+  {
+    "shop_id": "sasaki",
+    "source_id": "S1",
+    "publisher": "佐々木製麺所",
+    "source_url": "https://sasakiseimenjo.shopinfo.jp/",
+    "image_url": "https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/333633/2cff7e412ed1e8e3e398f2445219515e_6004569577b10daef32f95279fc8c521.jpg",
+    "asset": "/images/reading/research-30dd2477d0b41a72ee22.jpg"
+  },
+  {
+    "shop_id": "asama",
+    "source_id": "S1",
+    "publisher": "おとなの週末Web",
+    "source_url": "https://otonano-shumatsu.com/?p=454843",
+    "image_url": "https://otonano-shumatsu.com/wp-content/uploads/2025/02/2502_DSC_8515H.jpg",
+    "asset": "/images/reading/research-abe3ab184c7694d9f387.jpg"
+  },
+  {
+    "shop_id": "asama",
+    "source_id": "S2",
+    "publisher": "note (蒼風)",
+    "source_url": "https://note.com/soufu3414/n/n05305021842f",
+    "image_url": "https://assets.st-note.com/production/uploads/images/196840388/rectangle_large_type_2_fab69b01476e5df51753f268d256c673.jpeg?fit=bounds&quality=85&width=1280",
+    "asset": "/images/reading/research-dc570ee2957b53de2a76.jpg"
+  },
+  {
+    "shop_id": "haruchan",
+    "source_id": "S2",
+    "publisher": "俺たちのラーメン（俺ラー）",
+    "source_url": "https://ore-ramen.com/ginza-haruchan",
+    "image_url": "https://ore-ramen.com/wp/wp-content/uploads/2024/07/07ecc3aa31a0b91ba6c425866033408f-scaled.jpg",
+    "asset": "/images/reading/research-f7159a70e9b501bd4a9a.jpg"
+  },
+  {
+    "shop_id": "seijo-seika",
+    "source_id": "S2",
+    "publisher": "Tokyo Ramen of the Year",
+    "source_url": "https://tokyoramenoftheyear.com/ja/shop/shop-00258",
+    "image_url": "https://tokyoramenoftheyear.com/app/uploads/2025/12/shop-00258-eyecatch.png",
+    "asset": "/images/reading/research-ef72983f57fd1c8cc5fa.png"
+  },
+  {
+    "shop_id": "soshigaya-nanachome-shokudo",
+    "source_id": "S3",
+    "publisher": "男の隠れ家デジタル",
+    "source_url": "https://otokonokakurega.com/articles/42102",
+    "image_url": "https://otokonokakurega.com/wp-content/uploads/2021/03/afabf7846b92f9ef178fa00b46ec7f32.jpg",
+    "asset": "/images/reading/research-0c5780ed119189e9a64d.jpg"
+  },
+  {
+    "shop_id": "soshigaya-nanachome-shokudo",
+    "source_id": "S1",
+    "publisher": "ライザーのラーメンブログ",
+    "source_url": "https://ramen.delici.jp/archives/21812",
+    "image_url": "https://ramen.delici.jp/wp-content/uploads/2026/03/IMG_3624.jpg",
+    "asset": "/images/reading/research-2445174a3ea686656930.jpg"
+  },
+  {
+    "shop_id": "ramen-nijubunnoichi",
+    "source_id": "S2",
+    "publisher": "東京ラーメンツアーズ (norman.jp)",
+    "source_url": "https://norman.jp/ramen/nijyubunnoichi",
+    "image_url": "https://norman.jp/ramen/wp-content/uploads/2019/12/IMG_0144-1024x768.jpg",
+    "asset": "/images/reading/research-e5ad31289032602f0a8b.jpg"
+  },
+  {
+    "shop_id": "jinbocho-kurosu",
+    "source_id": "S1",
+    "publisher": "Taremerakudaの道楽",
+    "source_url": "https://www.taremerakuda.com/entry/2022/04/20/000000",
+    "image_url": "https://cdn.image.st-hatena.com/image/scale/c0315974ee61ad596bd9b9ab4c4f8b337383e325/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftaremerakuda%2F20220323%2F20220323200848.jpg",
+    "asset": "/images/reading/research-3fe04e23b71c229f0d3c.jpg"
+  },
+  {
+    "shop_id": "kissui-hananoren",
+    "source_id": "S2",
+    "publisher": "AppBank",
+    "source_url": "https://www.appbank.net/2023/07/14/casual-food/2511135.php",
+    "image_url": "https://media.appbank.net/wp-content/uploads/2023/07/F0eao1kagAA3wu2-1-1.png",
+    "asset": "/images/reading/research-0fdd0d8681341712cdd4.png"
+  },
+  {
+    "shop_id": "kissui-hananoren",
+    "source_id": "S1",
+    "publisher": "COOKPIT",
+    "source_url": "https://cookpit.jp/station-ramen/station-ramen-108414",
+    "image_url": "https://cookpit.jp/wp-content/uploads/2026/01/16990c7f42e47bdd04f33e8e83703c20-1.png",
+    "asset": "/images/reading/research-380d3fda20e079889f92.png"
+  },
+  {
+    "shop_id": "nonokura",
+    "source_id": "S2",
+    "publisher": "おとなの週末Web",
+    "source_url": "https://otonano-shumatsu.com/articles/232537",
+    "image_url": "https://otonano-shumatsu.com/wp-content/uploads/2024/05/1804_DSC0561.jpg",
+    "asset": "/images/reading/research-d4bf2a711a4c40676dc5.jpg"
+  },
+  {
+    "shop_id": "chukasoba-sawa",
+    "source_id": "S5",
+    "publisher": "いたばしTIMES",
+    "source_url": "https://itabashi-times.com/archives/after-sawa-nakaita.html",
+    "image_url": "https://i0.wp.com/itabashi-times.com/wp-content/uploads/2023/10/IMG_1019.jpg?fit=800%2C600&ssl=1",
+    "asset": "/images/reading/research-9be0622ab6a12a5481cb.jpg"
+  },
+  {
+    "shop_id": "chukasoba-sawa",
+    "source_id": "S6",
+    "publisher": "さんたつ by 散歩の達人",
+    "source_url": "https://san-tatsu.jp/spots/423/",
+    "image_url": "https://san-tatsu.jp/assets/uploads/2019/10/21083216/sawa02.jpg",
+    "asset": "/images/reading/research-d47388b633a76a60b838.jpg"
+  },
+  {
+    "shop_id": "chukasoba-sawa",
+    "source_id": "S4",
+    "publisher": "mgmglabo",
+    "source_url": "https://mgmglabo.com/chukasoba-sawa-tokyo-gourmet/",
+    "image_url": "https://mgmglabo.com/wp-content/uploads/2023/09/chukasoba-sawa_0024-e1695796594962.jpg",
+    "asset": "/images/reading/research-c1031c2ed22c63f10bc5.jpg"
+  },
+  {
+    "shop_id": "neiroya",
+    "source_id": "S3",
+    "publisher": "食べログ",
+    "source_url": "https://tabelog.com/rvwr/peakhunter/rvwdtl/B442232165",
+    "image_url": "https://tabelog.com/restaurant/images/Rvw/160960/160960432.jpg",
+    "asset": "/images/reading/research-e2c6b5bee1ae351d549f.jpg"
+  },
+  {
+    "shop_id": "chukasoba-mitsufuji",
+    "source_id": "S1",
+    "publisher": "クックピット (Cookpit)",
+    "source_url": "https://cookpit.jp/station-ramen/station-ramen-110864",
+    "image_url": "https://cookpit.jp/wp-content/uploads/2026/01/19c9f52701a06880c95a140dd3f96dae.png",
+    "asset": "/images/reading/research-ea83c12ac5ae97763017.png"
+  },
+  {
+    "shop_id": "chukasoba-mitsufuji",
+    "source_id": "S2",
+    "publisher": "自由が丘スタイル",
+    "source_url": "https://jiyugaoka-style.jp/t0113-santou",
+    "image_url": "https://jiyugaoka-style.jp/wp-content/uploads/2026/03/自由が丘スタイル_記事TOP画像その２-2.jpg",
+    "asset": "/images/reading/research-da931d47fa5fb6143928.jpg"
+  },
+  {
+    "shop_id": "nishiogito",
+    "source_id": "S6",
+    "publisher": "キチナビ",
+    "source_url": "https://kichinavi.net/nishiogitoh/",
+    "image_url": "https://kichinavi.net/wp-content/uploads/2020/12/nishiogitoh3.jpg",
+    "asset": "/images/reading/research-f6f9818dd7d9687b771b.jpg"
+  },
+  {
+    "shop_id": "nishiogito",
+    "source_id": "S5",
+    "publisher": "さんたつ by 散歩の達人",
+    "source_url": "https://san-tatsu.jp/articles/46937/",
+    "image_url": "https://san-tatsu.jp/assets/uploads/2020/09/14191245/nishiogi_nishiogitou_15.jpg",
+    "asset": "/images/reading/research-d84d4a4a85903e5951de.jpg"
+  },
+  {
+    "shop_id": "nishiogito",
+    "source_id": "S4",
+    "publisher": "喜酔人は今日も直行直帰！",
+    "source_url": "https://kiyotonr.blogspot.com/2020/02/blog-post_25.html",
+    "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-0nco_XZ71ezfcBHo2Ai0IKlllECT3h-8uLjuH9wQ1kYXdzqXclLqqrZHsZG-AuD5KcGvD_YRftOVwMz9uIBKriN1eHgQlmz6jd_V_Ko3kS_TVzisOjr9XUPaxvf5b5AgP2W1_a7-gmg/w1200/R0000916+%25282%2529.JPG",
+    "asset": "/images/reading/research-559bbb8373d46470a6a9.jpg"
+  },
+  {
+    "shop_id": "ranchu",
+    "source_id": "S3",
+    "publisher": "mgmglabo",
+    "source_url": "https://mgmglabo.com/ranchu0712-tokyo-gourmet",
+    "image_url": "https://mgmglabo.com/wp-content/uploads/2023/01/@ranchu0712_0058-e1674542679647.jpg",
+    "asset": "/images/reading/research-043a58a0e499e8681a04.jpg"
+  },
+  {
+    "shop_id": "ramen-sugimoto",
+    "source_id": "S2",
+    "publisher": "Ameba (Ramen Story Of L.I)",
+    "source_url": "https://ameblo.jp/tatsuya-zero-one/entry-11848082126.html",
+    "image_url": "https://stat.ameba.jp/user_images/20140512/10/tatsuya-zero-one/82/1b/j/o0800060012938585049.jpg?cax=1280-720",
+    "asset": "/images/reading/research-d578a5211848819bee8d.jpg"
+  },
+  {
+    "shop_id": "ramen-sugimoto",
+    "source_id": "S4",
+    "publisher": "窩日本 Wow-Japan",
+    "source_url": "https://wow-japan.com/food-tokyo-shoyu-ramen-pick-ups",
+    "image_url": "https://wow-japan.com/wp-content/uploads/2019/02/IMG_9975-2.jpg",
+    "asset": "/images/reading/research-10f37b301158444b0d03.jpg"
+  },
+  {
+    "shop_id": "ramen-ichifuku",
+    "source_id": "S2",
+    "publisher": "おとなの週末Web",
+    "source_url": "https://otonano-shumatsu.com/?p=322425",
+    "image_url": "https://otonano-shumatsu.com/wp-content/uploads/2023/07/2302_0K4A9713.jpg",
+    "asset": "/images/reading/research-2a7be262911f9b30bf47.jpg"
+  },
+  {
+    "shop_id": "ramen-ichifuku",
+    "source_id": "S1",
+    "publisher": "クックピット (Cookpit)",
+    "source_url": "https://cookpit.jp/station-ramen/station-ramen-110382",
+    "image_url": "https://cookpit.jp/wp-content/uploads/2026/01/b20c40b421f698e0b0655df87c9e2d2e.png",
+    "asset": "/images/reading/research-b9b9401bbb8772902fde.png"
+  },
+  {
+    "shop_id": "men-mitsui",
+    "source_id": "S2",
+    "publisher": "Gourmet and Travel Life",
+    "source_url": "https://gourmet-travel-life.com/men-mitsui-tawaramachi-shoyu-ramen",
+    "image_url": "https://gourmet-travel-life.com/wp-content/uploads/2026/09/men-mitsui-tawaramachi-06.webp",
+    "asset": "/images/reading/research-024d6b4ef53b5113eb1d.webp"
+  },
+  {
+    "shop_id": "men-mitsui",
+    "source_id": "S3",
+    "publisher": "Ameba (Ramen Story Of L.I)",
+    "source_url": "https://ameblo.jp/tatsuya-zero-one/entry-12663966803.html",
+    "image_url": "https://stat.ameba.jp/user_images/20210322/12/tatsuya-zero-one/c7/c2/j/o1024136514914120950.jpg",
+    "asset": "/images/reading/research-1e6f5f9a533ced1aa903.jpg"
+  },
+  {
+    "shop_id": "mendokoro-kinari",
+    "source_id": "S2",
+    "publisher": "COOKPIT",
+    "source_url": "https://cookpit.jp/station-ramen/station-ramen-88014",
+    "image_url": "https://cookpit.jp/wp-content/uploads/2025/09/dec45fb787e221d0f7763405de422036.png",
+    "asset": "/images/reading/research-4b735d83874d2c02d6a5.png"
+  },
+  {
+    "shop_id": "mendokoro-shinohara",
+    "source_id": "S2",
+    "publisher": "note (こーへー)",
+    "source_url": "https://note.com/crystal_code/n/n20e5297615c9",
+    "image_url": "https://assets.st-note.com/production/uploads/images/95122955/rectangle_large_type_2_f4209519d75c062fda20d9675e8dd116.jpeg?fit=bounds&quality=85&width=1280",
+    "asset": "/images/reading/research-6babe92f6f1a41302e82.jpg"
+  },
+  {
+    "shop_id": "mendokoro-shinohara",
+    "source_id": "S1",
+    "publisher": "窩日本 Wow-Japan",
+    "source_url": "https://wow-japan.com/food-tokyo-shoyu-ramen-pick-ups",
+    "image_url": "https://wow-japan.com/wp-content/uploads/2019/02/IMG_9975-2.jpg",
+    "asset": "/images/reading/research-10f37b301158444b0d03.jpg"
+  },
+  {
+    "shop_id": "chukasoba-shinagawa",
+    "source_id": "S1",
+    "publisher": "note (蒼風)",
+    "source_url": "https://note.com/soufu3414/n/nf33ec776ea4c",
+    "image_url": "https://assets.st-note.com/production/uploads/images/222492135/rectangle_large_type_2_799acab0c47739185f900509548d0e1f.jpeg?fit=bounds&quality=85&width=1280",
+    "asset": "/images/reading/research-a66664026396d763966d.jpg"
+  },
+  {
+    "shop_id": "chukasoba-shinagawa",
+    "source_id": "S2",
+    "publisher": "岩下雄一郎のラーメンブログ",
+    "source_url": "https://ramenblog.info/sinagawa-toshima-20220601",
+    "image_url": "https://ramenblog.info/wp-content/uploads/2022/06/7a78aa786392041d2122b3ac2b8598ca.jpg",
+    "asset": "/images/reading/research-1e674edadeb51d6f3f16.jpg"
+  },
+  {
+    "shop_id": "men-edoya",
+    "source_id": "S2",
+    "publisher": "散歩の達人 (さんたつ)",
+    "source_url": "https://san-tatsu.jp/spots/500957",
+    "image_url": "https://san-tatsu.jp/assets/uploads/2026/01/23103022/1769131794-bea8673757125df8c9d35ad269f028ef.jpg",
+    "asset": "/images/reading/research-bcb4629abd413c93c509.jpg"
+  },
+  {
+    "shop_id": "kojitsu",
+    "source_id": "S1",
+    "publisher": "note (蒼風)",
+    "source_url": "https://note.com/soufu3414/n/ne2e1d1d786fb",
+    "image_url": "https://assets.st-note.com/production/uploads/images/276107557/rectangle_large_type_2_891fe4bda66a5ff4d36b205c247ac1c9.jpeg?fit=bounds&quality=85&width=1280",
+    "asset": "/images/reading/research-b797d376d34377370e16.jpg"
+  },
+  {
+    "shop_id": "kojitsu",
+    "source_id": "S2",
+    "publisher": "COOKPIT",
+    "source_url": "https://cookpit.jp/station-ramen/station-ramen-88014",
+    "image_url": "https://cookpit.jp/wp-content/uploads/2025/09/dec45fb787e221d0f7763405de422036.png",
+    "asset": "/images/reading/research-4b735d83874d2c02d6a5.png"
+  },
+  {
+    "shop_id": "bum-bun-blau-cafe",
+    "source_id": "S3",
+    "publisher": "さむらい流ミシュラン道",
+    "source_url": "https://samura-men.com/michelin/bumbun_blau_cafe01/",
+    "image_url": "https://samura-men.com/wp-content/uploads/2020/09/bunbunblaucafe01-768x768.jpg",
+    "asset": "/images/reading/research-5db045f84b6f2d84bc3e.jpg"
+  },
+  {
+    "shop_id": "tsutanoha",
+    "source_id": "S4",
+    "publisher": "Retty",
+    "source_url": "https://retty.me/area/PRE13/ARE5/SUB503/100001154876/",
+    "image_url": "https://og-image.retty.me/restaurant/100001154876/",
+    "asset": "/images/reading/research-6cf9469200fd968652a3.jpg"
+  },
+  {
+    "shop_id": "chukasobaya-ito",
+    "source_id": "S3",
+    "publisher": "Tokyo Ramen of the Year",
+    "source_url": "https://tokyoramenoftheyear.com/ja/shop/shop-00091",
+    "image_url": "https://tokyoramenoftheyear.com/app/uploads/2026/07/shop-00091-eyecatch.png",
+    "asset": "/images/reading/research-b8f3cef33cac7afc121d.png"
+  },
+  {
+    "shop_id": "chukasobaya-ito",
+    "source_id": "S2",
+    "publisher": "Ameba (Ramen Story Of L.I)",
+    "source_url": "https://ameblo.jp/tatsuya-zero-one/entry-12592586788.html",
+    "image_url": "https://stat.ameba.jp/user_images/20200426/19/tatsuya-zero-one/7d/34/j/o3264244814749436797.jpg",
+    "asset": "/images/reading/research-5410eac13c8da67bb581.jpg"
+  }
+]

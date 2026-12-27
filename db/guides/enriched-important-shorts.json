@@ -1,0 +1,538 @@
+{
+  "soba-house-konjiki-hototogisu": {
+    "intro_zh": "金色不如归以蛤蜊与复合出汁见长；盐味搭配真鲷、牛肝菌，酱油款则结合鸭汤与黑松露开心果酱。",
+    "intro_ja": "金色不如帰はハマグリと複合出汁を特徴とし、塩味には真鯛やポルチーニ茸、醤油味には鴨出汁と黒トリュフピスタチオソースを合わせています。",
+    "intro_zh_tw": "金色不如歸以蛤蜊與複合出汁見長；鹽味搭配真鯛、牛肝菌，醬油款則結合鴨湯與黑松露開心果醬。",
+    "intro_ko": "콘지키 호토토기스는 대합과 복합 다시를 특징으로 하며, 시오 라멘에는 참돔과 포르치니 버섯, 쇼유 라멘에는 오리 육수와 블랙 트러플 피스타치오 소스를 조합합니다.",
+    "intro_en": "Konjiki Hototogisu is known for its clam and composite dashi broth, pairing shio ramen with sea bream and porcini, and shoyu ramen with duck broth and black truffle pistachio sauce.",
+    "history_status": ""
+  },
+  "nakiryu": {
+    "intro_zh": "鸣龙以担担面和酱油拉面呈现中餐技法：芝麻、辣油与肉味噌形成招牌风味，酱油款则强调鸡与牡蛎的鲜味。",
+    "intro_ja": "鳴龍は担担麺と醤油らぁめんに中国料理の技法を反映させています。胡麻、ラー油、肉味噌が織りなす看板の味わいに対し、醤油仕立ては鶏と牡蠣の旨味を前面に出しています。",
+    "intro_zh_tw": "鳴龍以擔擔麵和醬油拉麵呈現中餐技法：芝麻、辣油與肉味噌構成招牌風味，醬油款則強調雞與牡蠣的鮮味。",
+    "intro_ko": "나키류는 탄탄면과 소유라멘을 통해 중식 기법을 선보입니다. 참깨, 고추기름, 고기된장이 대표 풍미를 이루며, 소유 메뉴는 닭과 굴의 감칠맛을 강조합니다.",
+    "intro_en": "Nakiryu applies Chinese culinary techniques to dandan noodles and soy sauce ramen: sesame, chili oil, and minced meat miso shape its signature flavor, while the soy sauce version highlights the umami of chicken and oysters.",
+    "history_status": ""
+  },
+  "ramen-yamaguchi": {
+    "intro_zh": "西早稻田的やまぐち以鸡鲜与酱油香气见长，鸡そば、盐味款和鸡肉馄饨等配料可通过不同实访记录比较。",
+    "intro_ja": "西早稲田のやまぐちは鶏の旨味と醤油の香りで知られ、「鶏そば」や塩味、鶏ワンタンなどのトッピングは各実訪記録を通じて比較できます。",
+    "intro_zh_tw": "西早稻田的やまぐち以雞鮮與醬油香氣見長，雞そば、鹽味款和雞肉餛飩等配料可透過不同實訪記錄比較。",
+    "intro_ko": "니시와세다의 야마구치(やまぐち)는 닭의 감칠맛과 간장의 풍미가 돋보이며, 토리소바(鶏そば), 시오 라멘, 닭고기 완탕 등의 토핑은 다양한 방문기를 통해 비교해 볼 수 있습니다.",
+    "intro_en": "Nishi-Waseda's Yamaguchi is known for its chicken umami and soy sauce aroma; its Tori Soba, salt-flavored version, and toppings like chicken wontons can be compared through various visit records.",
+    "history_status": ""
+  },
+  "ramen-yamaguchi-ratshiki": {
+    "intro_zh": "东阳町的やまぐち辣式以麻婆拌面突出花椒与肉酱，另有鸡与海鲜出汁的盐味拉面，两种方向差异鲜明。",
+    "intro_ja": "東陽町のやまぐち辣式は、花椒と肉味噌が際立つ麻婆まぜそばと、鶏と魚介出汁による塩らぁ麺という、明確に方向性の異なる2本柱を揃えています。",
+    "intro_zh_tw": "東陽町的やまぐち辣式以麻婆拌麵突顯花椒與肉醬，另有雞湯與海鮮高湯搭配的鹽味拉麵，兩種方向截然不同。",
+    "intro_ko": "도요초의 야마구치 랏시키(やまぐち辣式)는 화자오와 고기 된장을 강조한 마보 마제소바와 닭 및 해산물 육수의 시오라멘이라는 확연히 다른 두 가지 방향성을 선보입니다.",
+    "intro_en": "Yamaguchi Ratshiki in Toyocho features two distinctly different directions: Mapo Mazesoba highlighting Sichuan pepper and minced meat sauce, and Shio Ramen made with chicken and seafood broth.",
+    "history_status": ""
+  },
+  "menson-rage": {
+    "intro_zh": "西荻洼的麺尊RAGE以军鸡拉面和细直面为主要特色，调味替玉提供另一种吃法，店内也有鲜明的音乐与视觉元素。",
+    "intro_ja": "西荻窪の麺尊RAGEは軍鶏ラーメンとストレート細麺を主な特色とし、味付け替え玉による別の楽しみ方も提供しており、店内には鮮明な音楽やビジュアル要素も見られます。",
+    "intro_zh_tw": "西荻窪的麵尊RAGE以軍雞拉麵和細直麵為主要特色，調味替玉提供另一種吃法，店內也有鮮明的音樂與視覺元素。",
+    "intro_ko": "니시오기쿠보의 멘손 RAGE(麺尊RAGE)는 샤모(군계) 라멘과 얇은 스트레이트 면을 주요 특징으로 하며, 양념 카에다마를 통한 또 다른 방식을 제공하고 매장 내 음악과 시각적 요소도 뚜렷합니다.",
+    "intro_en": "Menson RAGE in Nishi-Ogikubo features shamo chicken ramen and straight thin noodles as its main highlights, offering seasoned kaedama for an alternative way to enjoy the meal, alongside distinct musical and visual elements in the shop.",
+    "history_status": ""
+  },
+  "motenashi-kuroki": {
+    "intro_zh": "饗くろ㐂已迁至浅草桥现址，盐味清汤与细面、手揉面的搭配是重点，特制配料也展现其料理背景。",
+    "intro_ja": "「饗 くろ㐂」は浅草橋の現在地へ移転しました。塩味の清湯と細麺・手もみ麺の組み合わせが主軸であり、特製トッピングにも店主の料理背景が表れています。",
+    "intro_zh_tw": "饗くろ㐂已遷至淺草橋現址，鹽味清湯與細麵、手揉麵的搭配是重點，特製配料也展現其料理背景。",
+    "intro_ko": "모테나시 쿠로키(饗くろ㐂)는 아사쿠사바시의 현재 위치로 이전했으며, 시오 칭탕과 가는 면·수타면(데모미멘)의 조합이 핵심이며 특제 토핑에서도 주방장의 요리 이력이 드러납니다.",
+    "intro_en": "Motenashi Kuroki has relocated to its current address in Asakusabashi. Its clear salt broth (shio chintan) paired with thin or hand-massaged (temomi) noodles is the centerpiece, with special toppings that reflect the chef's culinary background.",
+    "history_status": ""
+  },
+  "homemade-ramen-muginae": {
+    "intro_zh": "大森一带的麦苗强调自家制面、天然食材高汤与肉类配料，官方还介绍鱼饭；到访前应核对预约和当天登记安排。",
+    "intro_ja": "大森エリアの麦苗は自家製麺、天然素材による出汁、肉類トッピングにこだわり、公式では「魚飯」も紹介されています。訪問前には予約や当日記帳の案内をご確認ください。",
+    "intro_zh_tw": "大森一帶的麥苗強調自家製麵、天然食材高湯與肉類配料，官方亦介紹了魚飯；到訪前應核對預約和當天登記安排。",
+    "intro_ko": "오모리 일대의 무기나에는 자가제면, 천연 식재료 육수, 육류 토핑을 내세우며 공식 사이트에서는 사카나메시(생선 덮밥)도 소개합니다. 방문 전 예약과 당일 현장 등록 규정을 확인해야 합니다.",
+    "intro_en": "Located around Omori, Muginae emphasizes house-made noodles, natural ingredient-based broth, and meat toppings, with an official mention of its fish rice; check reservations and same-day registration rules before visiting.",
+    "history_status": ""
+  },
+  "shinjiko-shijimi-chukasoba-kohaku": {
+    "intro_zh": "西六乡的琥珀以宍道湖蚬贝盐味拉面见长，细直面承接贝类出汁，另有鸡酱油方向的历史菜单记录。",
+    "intro_ja": "西六郷の琥珀は宍道湖産しじみを使った塩中華蕎麦で知られ、ストレート細麺が貝出汁を受け止めます。また、鶏と醤油を合わせた過去のメニュー記録もあります。",
+    "intro_zh_tw": "西六鄉的琥珀以宍道湖蜆貝鹽味拉麵見長，細直麵承接貝類出汁，另有雞醬油方向的歷史菜單記錄。",
+    "intro_ko": "니시로쿠고의 코하쿠는 신지코산 재첩 소금 라멘이 대표적이며, 얇은 스트레이트 면이 조개 육수를 받아냅니다. 닭 육수를 더한 간장 라멘의 과거 메뉴 기록도 있습니다.",
+    "intro_en": "Kohaku in Nishi-Rokugo is known for its shio ramen made with Shinjiko shijimi clams, paired with thin straight noodles that carry the shellfish dashi, along with past menu records featuring chicken and shoyu.",
+    "history_status": ""
+  },
+  "iruca-tokyo-roppongi": {
+    "intro_zh": "入鹿TOKYO六本木以复合汤底和菌菇香味呈现层次，盐味与牛肝菌酱油款的面条及配料也有不同搭配。",
+    "intro_ja": "入鹿TOKYO 六本木は、重層的なスープとキノコの香りで奥行きを表現し、塩味とポルチーニ醤油とで麺やトッピングの組み合わせも変えています。",
+    "intro_zh_tw": "入鹿TOKYO六本木以複合湯底與菌菇香氣展現層次，鹽味與牛肝菌醬油款的麵條及配料也有不同搭配。",
+    "intro_ko": "이루카 TOKYO 롯폰기는 복합 육수와 버섯 향으로 풍미의 층을 이루어내며, 시오와 포르치니 소유 라멘의 면과 토핑 조합에도 차이를 두고 있습니다.",
+    "intro_en": "Iruca TOKYO Roppongi presents layered depth with a multi-component broth and mushroom aroma, featuring distinct combinations of noodles and toppings between the shio and porcini shoyu variations.",
+    "history_status": ""
+  },
+  "menya-shichisai": {
+    "intro_zh": "八丁堀的麺や七彩以点单后现场打制、切揉的面条见长，粗细不一的卷面与煮干风味汤底是食记中的重点。",
+    "intro_ja": "八丁堀の「麺や七彩」は、注文を受けてからその場で打ち、切り、手揉みする麺が特徴で、太さにばらつきのある縮れ麺と煮干し風味のスープが食レポの中心となっています。",
+    "intro_zh_tw": "八丁堀的「麵や七彩」以點單後現場打製、切揉的麵條見長，粗細不一的捲麵與煮干風味湯底是食記中的重點。",
+    "intro_ko": "핫초보리의 ‘멘야 시치사이(麺や七彩)’는 주문 후 현장에서 직접 면을 뽑고 썰고 주무르는 면발이 특징으로, 굵기가 일정하지 않은 꼬불꼬불한 면과 니보시 풍미의 육수가 후기의 핵심입니다.",
+    "intro_en": "Hatchobori's Menya Shichisai is renowned for noodles freshly made, cut, and hand-kneaded on the spot after ordering; its uneven curly noodles and niboshi-flavored broth are the highlights of diner reviews.",
+    "history_status": ""
+  },
+  "mugi-to-olive-ginza-honten": {
+    "intro_zh": "银座的むぎとオリーブ可从蛤蜊SOBA认识，橄榄油调味、鸡与贝类组合及拌面记录，展现了不同于单一汤面的方向。",
+    "intro_ja": "銀座の「むぎとオリーブ」は「蛤SOBA」を通じて知ることができ、オリーブオイルによる調味、鶏と貝類の組み合わせ、まぜSOBAの記録など、単一の汁そばにとどまらない方向性を示しています。",
+    "intro_zh_tw": "銀座的「むぎとオリーブ」可從「蛤SOBA」認識，橄欖油調味、雞與貝類組合以及乾拌麵（まぜSOBA）的紀錄，展現了不同於單一湯麵的走向。",
+    "intro_ko": "긴자의 무기토 올리브(むぎとオリーブ)는 '하마구리(대합) SOBA'를 통해 엿볼 수 있으며, 올리브 오일을 활용한 양념, 닭과 조개류의 조합, 마제소바 기록 등 단일한 탕면과는 다른 방향성을 보여줍니다.",
+    "intro_en": "Ginza's Mugi to Olive can be explored through its Clam SOBA, with olive oil seasoning, combinations of chicken and shellfish, and records of mazesoba showcasing directions beyond a single soup noodle style.",
+    "history_status": ""
+  },
+  "ginza-kagari-honten": {
+    "intro_zh": "银座篝本店以鸡白汤风格受到关注；下方收录本店探访与菜单评价，便于比较鸡汤、松露和不同配料组合。",
+    "intro_ja": "銀座 篝 本店は鶏白湯スタイルで注目を集めています。以下には本店の訪問記やメニュー評価をまとめ、鶏スープ、トリュフ、各種トッピングの組み合わせを比較しやすいようにしています。",
+    "intro_zh_tw": "銀座篝本店以雞白湯風格受到關注；下方收錄本店探訪與菜單評價，便於比較雞湯、松露和不同配料組合。",
+    "intro_ko": "긴자 카가리 본점(銀座 篝 本店)은 토리파이탄 스타일로 주목받고 있습니다. 아래에 본점 방문기와 메뉴 평가를 수록하여 닭 육수, 트러플, 다양한 고명 조합을 비교하기 편리하도록 구성했습니다.",
+    "intro_en": "Ginza Kagari Honten is known for its tori paitan style; below are visit reports and menu evaluations to facilitate comparing its chicken broth, truffle variations, and different topping combinations.",
+    "history_status": ""
+  },
+  "jikaseimen-ito-ginza": {
+    "intro_zh": "自家制面伊藤银座店位于地下，特色是细直面与煮干风味；比内鸡款、肉量和季节冷面可通过食记比较。",
+    "intro_ja": "地下に位置する自家製麺 伊藤 銀座店は、細ストレート麺と煮干しの風味が特徴です。比内地鶏の一杯や肉の量、季節限定の冷やし麺については、実食レビューを通じて比較・確認できます。",
+    "intro_zh_tw": "自家製麵伊藤銀座店位於地下，特色是細直麵與煮干風味；比內雞款、肉量和季節冷麵可透過食記比較。",
+    "intro_ko": "지하에 위치한 지카세이멘 이토 긴자점은 얇은 스트레이트 면과 니보시 풍미가 특징이며, 히나이지도리 메뉴, 고기 양, 계절 한정 냉라멘은 방문 후기를 통해 비교해 볼 수 있습니다.",
+    "intro_en": "Located underground, Jikaseimen Ito Ginza Branch features thin straight noodles and niboshi flavors; reviews offer comparisons of the Hinai-jidori options, meat portions, and seasonal cold ramen.",
+    "history_status": ""
+  },
+  "mendokoro-bigiya": {
+    "intro_zh": "学艺大学的びぎ屋以复合酱油与动物、鱼介高汤配搭，细面和柚香白酱油款之外，吻仔鱼饭也是报道中的特色。",
+    "intro_ja": "学芸大学の「びぎ屋」は、複合醤油に動物系・魚介系の出汁を合わせ、細麺や柚子香る白醤油系のほか、しらすご飯も報道で特色として挙げられています。",
+    "intro_zh_tw": "學藝大學的びぎ屋以複合醬油與動物、魚介高湯配搭，細麵和柚香白醬油款之外，吻仔魚飯也是報導中的特色。",
+    "intro_ko": "가쿠게이다이가쿠의 비기야(びぎ屋)는 복합 간장과 동물계·어개류 육수를 조합하며, 얇은 면과 유자 향 백간장 라멘 외에 잔멸치 덮밥(시라스동)도 기사에서 특색으로 꼽힙니다.",
+    "intro_en": "Bigiya in Gakugei-daigaku pairs a composite soy sauce tare with animal and seafood broth; in addition to thin noodles and a yuzu-scented white soy sauce option, its whitebait rice is also highlighted in coverage.",
+    "history_status": ""
+  },
+  "menya-ishin": {
+    "intro_zh": "目黑的麺や维新已在店铺目录中标为闭店；历史特色包括地鸡与鱼介酱油清汤、细直面，以及馄饨和双肉叉烧。",
+    "intro_ja": "目黒の「麺や 維新」は店舗目録上で閉店と表示されています。過去の特徴としては、地鶏と魚介の清湯醤油スープ、中細ストレート麺、ワンタンや2種のチャーシューが挙げられます。",
+    "intro_zh_tw": "目黑的麺や維新已在店家目錄中標記為閉閉店；歷史特色包含地雞與魚介醬油清湯、細直麵，以及餛飩和雙肉叉燒。",
+    "intro_ko": "메구로의 '멘야 이신(麺や維新)'은 매장 디렉터리에서 폐업으로 표시되어 있습니다. 과거의 특징으로는 토종닭과 어패류를 활용한 쇼유 맑은 탕(청탕), 얇은 스트레이트 면, 완탕 및 두 종류의 차슈 등이 있습니다.",
+    "intro_en": "Menya Ishin in Meguro is marked as closed in store directories; its historical features include a chintan soy sauce broth made with jidori chicken and seafood, thin straight noodles, wontons, and two types of chashu.",
+    "history_status": "closed"
+  },
+  "ramenya-toy-box": {
+    "intro_zh": "三之轮的 Toy Box 以鸡与水熬汤为核心，酱油拉面配中细直面，特制款还区分里脊与五花叉烧加量。",
+    "intro_ja": "三ノ輪の「トイ・ボックス」は鶏と水によるスープを軸とし、醤油ラーメンには中細ストレート麺を合わせ、特製仕様ではロースとバラのチャーシュー増量を分けて提供しています。",
+    "intro_zh_tw": "三之輪的 Toy Box 以雞與水熬高湯為核心，醬油拉麵搭配中細直麵，特製款還區分里肌與五花叉燒加量。",
+    "intro_ko": "미노와의 토이 박스(Toy Box)는 닭과 물로 우려낸 육수를 중심으로 하며, 소유 라멘에는 중세면(중간 굵기의 얇은 스트레이트 면)을 조합하고, 특제 메뉴는 로스(등심)와 삼겹살 차슈 증량을 구분해 제공합니다.",
+    "intro_en": "Located in Minowa, Toy Box centers its broth on chicken and water, pairs its shoyu ramen with medium-thin straight noodles, and offers special (\"tokusei\") variations differentiated by extra loin or pork belly chashu.",
+    "history_status": ""
+  },
+  "king-seimen": {
+    "intro_zh": "王子的キング製麺以自家制中粗面、白出汁与馄饨组合受到关注，另有山椒风味，可从汤味与加料差异选择。",
+    "intro_ja": "王子のキング製麺は、自家製の中太麺、白だしとワンタンの組み合わせで注目されており、山椒風味も提供され、スープの味わいやトッピングの違いから選ぶことができます。",
+    "intro_zh_tw": "王子的キング製麺以自家製中粗麵、白出汁與餛飩的搭配受到關注，另有山椒風味，可依湯頭風味與配料差異進行選擇。",
+    "intro_ko": "오지의 キング製麺은 자가제 중태면, 시로다시(백다시)와 완탕의 조합으로 주목받고 있으며, 산초 풍미도 마련되어 있어 수프 맛과 토핑 구성에 따라 선택할 수 있습니다.",
+    "intro_en": "King Seimen (キング製麺) in Oji has drawn attention for its combination of house-made medium-thick noodles, shirodashi broth, and wontons, with sansho-flavored options also available depending on soup profile and topping preferences.",
+    "history_status": ""
+  },
+  "chukasoba-nishino": {
+    "intro_zh": "本乡的にし乃可从中华拉面、山椒款和肉虾馄饨认识；下方整理实际菜单评价，方便比较配料与追加面选择。",
+    "intro_ja": "本郷のにし乃は中華そば、山椒そば、肉・海老ワンタンから知ることができます。トッピングや追加麺の選択肢を比較しやすいよう、実際のメニューレビューを以下にまとめました。",
+    "intro_zh_tw": "本鄉的「にし乃」可從中華拉麵、山椒款與肉蝦餛飩認識；下方整理了實際菜單評價，方便比較配料與加麵選擇。",
+    "intro_ko": "혼고의 니시노는 중화소바, 산초 라멘, 고기·새우 완탕으로 알아볼 수 있습니다. 아래에 실제 메뉴 평가를 정리하여 토핑과 추가 면 선택을 비교하기 쉽게 구성했습니다.",
+    "intro_en": "Nishino in Hongo can be explored through its Chuka Soba, sansho variation, and pork and shrimp wontons; practical menu reviews are compiled below to help compare toppings and extra noodle options.",
+    "history_status": ""
+  },
+  "ramen-koike": {
+    "intro_zh": "上北泽的小池以煮干风味展开清汤、浓厚及山椒等方向，配料和调味变化丰富，季节冷面需与常规菜单区分。",
+    "intro_ja": "上北沢の「らぁめん小池」は、煮干しの風味をベースに清湯、濃厚、山椒などのバリエーションを展開しており、トッピングや味付けの変化も多彩です。季節限定の冷やし麺はレギュラーメニューと区別して捉える必要があります。",
+    "intro_zh_tw": "上北澤的小池以煮干風味展開清湯、濃厚及山椒等方向，配料和調味變化豐富，季節冷麵需與常規菜單區分。",
+    "intro_ko": "가미키타자와의 '고이케'는 니보시(멸치) 풍미를 바탕으로 청탕, 농후, 산초 등의 방향으로 전개되며, 토핑과 양념 변화가 풍부합니다. 계절 한정 냉면은 일반 정규 메뉴와 구분해야 합니다.",
+    "intro_en": "Located in Kamikitazawa, Koike builds on a niboshi (dried sardine) base to offer light, rich, and sansho pepper profiles, featuring diverse toppings and seasoning variations; seasonal cold noodles should be distinguished from the regular menu.",
+    "history_status": ""
+  },
+  "shinasoba-yakumo": {
+    "intro_zh": "池尻大桥的八云以白出汁、黑出汁和肉虾馄饨为特色，现店位于目黑区东山，阅读旧文时需注意迁址年代。",
+    "intro_ja": "池尻大橋の八雲は白だし・黒だし、そして肉・エビワンタンを特徴とし、現在の店舗は目黒区東山にあります。過去の記事を読む際は移転時期にご注意ください。",
+    "intro_zh_tw": "池尻大橋的八雲以白出汁、黑出汁與肉餛飩、蝦餛飩為特色，現址位於目黑區東山，閱讀舊文時需注意遷址年代。",
+    "intro_ko": "이케지리오오하시의 야쿠모는 시로다시, 구로다시와 고기·새우 완탕이 특징이며, 현재 매장은 메구로구 히가시야마에 있습니다. 과거 글을 읽을 때는 이전 시기에 주의해야 합니다.",
+    "intro_en": "Yakumo in Ikejiri-Ohashi is characterized by its shiro-dashi, kuro-dashi, and meat and shrimp wontons; its current shop is located in Higashiyama, Meguro Ward. Pay attention to the relocation dates when reading older articles.",
+    "history_status": ""
+  },
+  "chukasoba-tagano": {
+    "intro_zh": "多贺野以动物系和鱼介出汁结合的中华拉面见长，资料还记录了加入布海苔的自家制面与整理券入店体验。",
+    "intro_ja": "多賀野は動物系と魚介の出汁を合わせた中華そばで知られ、資料には布海苔を練り込んだ自家製麺や整理券による入店体験も記録されています。",
+    "intro_zh_tw": "多賀野以動物系與魚介出汁結合的中華拉麵見長，資料亦記錄了加入布海苔的自家製麵與整理券入店體驗。",
+    "intro_ko": "타가노(多賀野)는 동물계와 어패류 육수를 조합한 중화소바로 잘 알려져 있으며, 자료에는 후노리(布海苔)를 넣은 자가제면과 정리권 입장 방식도 기록되어 있습니다.",
+    "intro_en": "Tagano is known for its chuka soba combining animal-based and seafood dashi; records also document its house-made noodles incorporating funori seaweed and the numbered ticket entry system.",
+    "history_status": ""
+  },
+  "soranoiro-artisan-noodles": {
+    "intro_zh": "麹町的空之色本店在传统汤面之外持续变化，实访记录涉及自家制面、鸡与煮干出汁，以及多种叉烧搭配。",
+    "intro_ja": "麹町のソラノイロ本店は、伝統的なスープ麺にとどまらず変化を続けており、実訪記録では自家製麺、鶏と煮干しの出汁、多彩なチャーシューの組み合わせなどが取り上げられています。",
+    "intro_zh_tw": "麴町的空之色本店在傳統湯麵之外持續變化，實訪紀錄涉及自家製麵、雞與煮干出汁，以及多種叉燒搭配。",
+    "intro_ko": "고지마치의 소라노이로 본점은 전통적인 국물 라멘 외에도 지속적인 변화를 보여주고 있으며, 실제 방문 기록에는 자가제면, 닭과 니보시 육수, 다양한 차슈 조합 등이 다루어집니다.",
+    "intro_en": "Soranoiro's main branch in Kojimachi continues to evolve beyond traditional ramen, with visit records highlighting house-made noodles, chicken and niboshi dashi, and varied chashu pairings.",
+    "history_status": ""
+  },
+  "hakodate-shio-ramen-goryokaku": {
+    "intro_zh": "五棱郭已于 2026 年迁往函馆；本页保留荻洼时期的昆布、干贝盐味汤，以及面筋、昆布和鱿鱼饭等历史特色。",
+    "intro_ja": "五稜郭は2026年に函館へ移転しました。本ページでは荻窪時代の昆布や干し貝柱による塩味スープ、お麩、昆布、いかめしなどの歴史的特徴を掲載しています。",
+    "intro_zh_tw": "五稜郭已於 2026 年遷往函館；本頁保留荻窪時期的昆布、干貝鹽味湯，以及麵筋、昆布與魷魚飯等歷史特色。",
+    "intro_ko": "고료카쿠는 2026년에 하코다테로 이전했습니다. 본 페이지에는 오기쿠보 시절의 다시마와 말린 관자 소금 베이스 수프, 후(밀기울), 다시마, 이카메시(오징어밥) 등의 과거 특징을 보존하고 있습니다.",
+    "intro_en": "Goryokaku relocated to Hakodate in 2026; this page preserves historical features from its Ogikubo period, including kelp and dried scallop salt broth, wheat gluten (fu), kelp, and squid rice (ikameshi).",
+    "history_status": "relocated"
+  },
+  "junteuchi-men-to-mirai": {
+    "intro_zh": "麺と未来以极粗手打面见长，酱油与盐味汤搭配厚实、软糯的面条，适合特别关注面条口感的食客。",
+    "intro_ja": "麺と未来は極太の手打ち麺が特徴で、醤油や塩味のスープに、厚みがありモチモチとした麺を合わせており、麺の食感を特に重視する食べ手に適しています。",
+    "intro_zh_tw": "麵と未來以極粗手打麵見長，醬油與鹽味湯搭配厚實、軟糯的麵條，適合特別關注麵條口感的食客。",
+    "intro_ko": "멘토미라이(麺と未来)는 극태 수타면으로 유명하며, 쇼유 및 시오 수프에 두툼하고 쫄깃한 면이 어우러져 면의 식감을 특별히 중시하는 손님에게 적합합니다.",
+    "intro_en": "Men to Mirai is known for its extra-thick hand-made noodles, pairing soy sauce and salt broths with thick, chewy noodles, making it well-suited for diners who pay special attention to noodle texture.",
+    "history_status": ""
+  },
+  "ramen-break-beats": {
+    "intro_zh": "目黑的 Ramen Break Beats 以鸡鲜与酱油香气为核心，店主有多种料理及 DJ 经历，实访资料关注汤与细面的搭配。",
+    "intro_ja": "目黒の「Ramen Break Beats」は鶏の旨味と醤油の香りを軸とし、店主は多彩な料理経験やDJの経歴を持ちます。実訪記録ではスープと細麺の調和が注目されています。",
+    "intro_zh_tw": "目黑的 Ramen Break Beats 以雞鮮與醬油香氣為核心，店主擁有豐富料理及 DJ 經歷，實訪紀錄關注湯頭與細麵的搭配。",
+    "intro_ko": "메구로의 Ramen Break Beats는 닭의 감칠맛과 간장 향을 중심에 두고 있으며, 점주는 다양한 요리 및 DJ 경력을 지녔습니다. 실제 방문 자료에서는 수프와 얇은 면의 조화에 주목합니다.",
+    "intro_en": "Meguro's Ramen Break Beats centers on chicken savoriness and shoyu aroma; the owner brings varied culinary and DJ experience, with dining reports highlighting the pairing of soup and thin noodles.",
+    "history_status": ""
+  },
+  "haruchan-ramen": {
+    "intro_zh": "新桥はるちゃん位于站前大楼，以清汤、平打面和叉烧构成ちゃん系风格，菜单记录还包括盛中华沾面。",
+    "intro_ja": "新橋の「はるちゃん」は駅前ビル内に位置し、澄んだスープ、平打ち麺、チャーシューで構成される「ちゃん系」スタイルが特徴です。メニュー記録には「もり中華」も含まれます。",
+    "intro_zh_tw": "新橋はるちゃん位於站前大樓，以清湯、平打麵和叉燒構成ちゃん系風格，菜單紀錄還包含盛中華沾麵。",
+    "intro_ko": "신바시 하루짱은 역전 빌딩에 위치하며, 맑은 수프와 평타면, 차슈로 이루어진 찬계(ちゃん系) 스타일을 선보입니다. 메뉴 기록에는 모리츄카(もり中華)도 포함되어 있습니다.",
+    "intro_en": "Located in the station-front building, Shinbashi's Haruchan features a Chan-kei style built on clear broth, flat noodles, and chashu, with records also listing Mori Chuka tsukemen on the menu.",
+    "history_status": ""
+  },
+  "ramen-matsui": {
+    "intro_zh": "RAMEN MATSUI 以酱油、盐味和煮干三种方向呈现拉面，鸡与海鲜出汁结合酒香，预约和到店要求可查 TableCheck。",
+    "intro_ja": "RAMEN MATSUI は醤油、塩、煮干しの3つのアプローチでラーメンを提供しており、鶏や魚介の出汁に酒の香りを合わせています。予約や来店時の規定は TableCheck で確認できます。",
+    "intro_zh_tw": "RAMEN MATSUI 以醬油、鹽味與煮干三種方向呈現拉麵，結合雞與海鮮高湯及酒香，預約與到店規範可查閱 TableCheck。",
+    "intro_ko": "RAMEN MATSUI는 쇼유, 시오, 니보시 세 가지 방향의 라멘을 선보이며, 닭과 해산물 다시에 술의 향을 조화시킵니다. 예약 및 매장 이용 규정은 TableCheck에서 확인할 수 있습니다.",
+    "intro_en": "RAMEN MATSUI presents ramen in shoyu, shio, and niboshi styles, pairing chicken and seafood dashi with the aromas of sake. Reservation and visit guidelines can be checked on TableCheck.",
+    "history_status": ""
+  },
+  "there-is-ramen": {
+    "intro_zh": "荻洼的 There is ramen 以煮干、动物系清汤与猪油香气结合，细直面和叉烧构成食记关注的主要搭配。",
+    "intro_ja": "荻窪の There is ramen は、煮干しと動物系清湯、ラードの香りを組み合わせ、細ストレート麺とチャーシューがレビューで注目される主な構成となっています。",
+    "intro_zh_tw": "荻窪的 There is ramen 以煮干、動物系清湯與豬油香氣結合，細直麵和叉燒構成食記關注的主要搭配。",
+    "intro_ko": "오기쿠보의 There is ramen은 멸치(니보시)와 동물계 맑은 육수(칭탕), 라드의 풍미가 어우러져 있으며, 얇은 스트레이트 면과 차슈의 조합이 방문 후기에서 주로 주목받고 있습니다.",
+    "intro_en": "Located in Ogikubo, There is ramen combines niboshi with clear animal-based broth and the aroma of lard, with thin straight noodles and chashu forming the primary pairing highlighted in reviews.",
+    "history_status": ""
+  },
+  "menya-sign": {
+    "intro_zh": "五反田的麺屋彩音将拉面与日本酒搭配作为特色，食记记录了酱油、盐味与不同叉烧、馄饨的组合。",
+    "intro_ja": "五反田の麺屋彩音はラーメンと日本酒のペアリングを特色としており、食記では醤油や塩、各種チャーシューやワンタンの組み合わせが記録されています。",
+    "intro_zh_tw": "五反田的麵屋彩音將拉麵與日本酒搭配作為特色，食記記錄了醬油、鹽味與不同叉燒、餛飩的組合。",
+    "intro_ko": "고탄다의 멘야 사이네(麺屋彩音)는 라멘과 일본식 청주(사케)의 페어링을 특색으로 내세우며, 식기록에는 소유, 시오와 다양한 차슈 및 완탕의 조합이 기록되어 있습니다.",
+    "intro_en": "Menya Sign in Gotanda features the pairing of ramen with sake, with diner reports recording combinations of shoyu and shio ramen with various types of chashu and wontons.",
+    "history_status": ""
+  },
+  "menya-kintoki": {
+    "intro_zh": "江古田的麺や金时可从无汤担担面认识，粗面搭配肉酱、辣油与花椒，黑醋和甜面酱带来不同层次。",
+    "intro_ja": "江古田の「麺や金時」を知るなら、まずは汁なし担担麺から。太麺に肉味噌、ラー油、花椒が絡み、黒酢と甜麺醤が重層的な味わいをもたらします。",
+    "intro_zh_tw": "江古田的麵や金時可從無湯擔擔麵認識，粗麵搭配肉醬、辣油與花椒，黑醋和甜麵醬帶來不同層次。",
+    "intro_ko": "에코다의 '멘야 킨토키(麺や金時)'를 처음 접한다면 국물 없는 탄탄멘부터 시작할 만합니다. 굵은 면에 고기 소스, 고추기름, 산초가 어우러지며, 흑식초와 톈몐장이 다채로운 풍미를 더합니다.",
+    "intro_en": "A great introduction to Menya Kintoki in Ekoda is its soupless tantanmen: thick noodles tossed with minced meat sauce, chili oil, and Sichuan pepper, accented with layers of black vinegar and sweet bean sauce (tianmianjiang).",
+    "history_status": ""
+  },
+  "kanekitchen-noodle": {
+    "intro_zh": "东长崎的 KaneKitchen Noodle 以鸡鲜与酱油风味受到食客关注；不同年份的特选拉面记录了多种叉烧搭配。",
+    "intro_ja": "東長崎の KaneKitchen Noodle は、鶏の旨味と醤油の風味で注目を集めており、年ごとの特選ラーメンの記録には多様なチャーシューの組み合わせが見られます。",
+    "intro_zh_tw": "東長崎的 KaneKitchen Noodle 以雞鮮與醬油風味受到食客關注；不同年份的特選拉麵記錄了多種叉燒搭配。",
+    "intro_ko": "히가시나카사키의 KaneKitchen Noodle은 닭 육수의 감칠맛과 간장 풍미로 주목받고 있으며, 연도별 특선 라멘 기록에는 다양한 차슈 조합이 나타납니다.",
+    "intro_en": "KaneKitchen Noodle in Higashi-Nagasaki has drawn diner attention for its rich chicken umami and soy sauce profile; special ramen reviews across different years document varying chashu pairings.",
+    "history_status": ""
+  },
+  "ramen-gottsu": {
+    "intro_zh": "练马的 RAMEN GOTTSU 将鸡、猪与鲣鱼风味结合为浓厚汤底，搭配偏细直面，肉类配料和姜泥也是食记中的看点。",
+    "intro_ja": "練馬の「RAMEN GOTTSU」は、鶏・豚・鰹の風味を合わせた濃厚スープにやや細めのストレート麺を合わせ、肉類のトッピングやおろし生姜も実食記で注目されています。",
+    "intro_zh_tw": "練馬的 RAMEN GOTTSU 將雞、豬與鰹魚風味結合為濃厚湯底，搭配偏細直麵，肉類配料與薑泥也是食記中的看點。",
+    "intro_ko": "네리마의 RAMEN GOTTSU는 닭, 돼지, 가쓰오부시 풍미를 결합한 진한 국물에 다소 얇은 스트레이트 면을 조합하며, 육류 토핑과 간 생강 역시 방문 후기에서 주목받는 요소입니다.",
+    "intro_en": "Located in Nerima, RAMEN GOTTSU pairs a rich broth combining chicken, pork, and katsuo (bonito) flavors with relatively thin straight noodles, with meat toppings and grated ginger highlighted in reviews.",
+    "history_status": ""
+  },
+  "men-sakedokoro-burari": {
+    "intro_zh": "日暮里的ぶらり以鸡白汤拉面受到关注，浓厚鸡汤配中粗面，历史食记还记录了鸡叉烧、葱丝与山蜇菜。",
+    "intro_ja": "日暮里の「ぶらり」は鶏白湯らーめんで注目を集める店で、濃厚な鶏スープに中太麺を合わせ、過去の食記には鶏チャーシュー、白髪ねぎ、山くらげが記録されています。",
+    "intro_zh_tw": "日暮里的ぶらり以雞白湯拉麵受到關注，濃厚雞湯配中粗麵，歷史食記還記錄了雞叉燒、蔥絲與山蜇菜。",
+    "intro_ko": "닛포리의 부라리(ぶらり)는 토리파이탄(닭백탕) 라멘으로 주목받는 곳으로, 진한 닭 육수에 중간 굵기 면을 곁들이며, 과거 방문기에는 닭 차슈, 대파채, 야마쿠라게(줄상추) 등이 기록되어 있습니다.",
+    "intro_en": "Burari in Nippori has drawn attention for its tori paitan (rich chicken broth) ramen, featuring a rich chicken soup paired with medium-thick noodles; historical reviews also note toppings of chicken chashu, shredded scallions, and yamakurage (tribute greens/stem lettuce).",
+    "history_status": ""
+  },
+  "chukasoba-kotetsu": {
+    "intro_zh": "下北泽的こてつ以鸡、鱼介和昆布构成清汤拉面，搭配低加水细直面；馄饨与特制版本也是食记关注的重点。",
+    "intro_ja": "下北沢のこてつは、鶏、魚介、昆布で構成された清湯ラーメンを提供し、低加水の細ストレート麺を合わせています。ワンタンや特製バージョンもレビューで注目を集めるポイントです。",
+    "intro_zh_tw": "下北澤的こてつ以雞、魚介和昆布構成清湯拉麵，搭配低加水細直麵；餛飩與特製版本也是食記關注的重點。",
+    "intro_ko": "시모키타자와의 코테츠(こてつ)는 닭, 어패류, 다시마로 우려낸 맑은 탕(청탕) 라멘에 저가수 얇은 직선형 면을 조합하며, 완탕과 특제 버전 역시 방문 후기에서 주목받는 핵심 요소입니다.",
+    "intro_en": "Shimokitazawa's Kotetsu (こてつ) serves clear-broth ramen made with chicken, seafood, and kombu, paired with low-hydration thin straight noodles; the wonton and tokusei (special) versions are also key points of focus in reviews.",
+    "history_status": ""
+  },
+  "due-italian-ichigaya-honten": {
+    "intro_zh": "Due Italian 市谷本店把意大利料理思路融入拉面，招牌芝士清汤面之外，历史食记还记录了番茄与柠檬等变化。",
+    "intro_ja": "Due Italian 市ヶ谷本店はイタリア料理の発想をラーメンに取り入れ、看板メニューのチーズ清湯ラーメンのほか、過去の食記にはトマトやレモンなどのバリエーションも記録されています。",
+    "intro_zh_tw": "Due Italian 市谷本店將義大利料理思維融入拉麵，除招牌起司清湯麵外，過往食記還記錄了番茄與檸檬等變化。",
+    "intro_ko": "Due Italian 이치가야 본점은 이탈리아 요리의 발상을 라멘에 접목하여, 간판 메뉴인 치즈 청탕 라멘 외에도 과거 후기에는 토마토와 레몬 등의 변주가 기록되어 있습니다.",
+    "intro_en": "Due Italian Ichigaya Honten incorporates Italian culinary concepts into ramen; alongside its signature cheese chintan ramen, historical food reviews have documented variations such as tomato and lemon.",
+    "history_status": ""
+  },
+  "chukasoba-horikawa": {
+    "intro_zh": "自由之丘的中华そば堀川已于 2022 年 2 月闭店；历史特色是煮干风味的いりこそば，以及鱼介与鸡汤结合的酱油款。",
+    "intro_ja": "自由が丘の「中華そば 堀川」は2022年2月に閉店しました。煮干しの風味が効いた「いりこそば」や、魚介と鶏出汁を合わせた醤油ラーメンがかつての特徴でした。",
+    "intro_zh_tw": "自由之丘的「中華そば 堀川」已於 2022 年 2 月閉局；歷史特色是煮干風味的「いりこそば」，以及結合魚介與雞湯的醬油款。",
+    "intro_ko": "지유가오카의 '中華そば 堀川(츄카소바 호리카와)'는 2022년 2월에 폐점했습니다. 과거에는 니보시 풍미의 'いりこそば(이리코소바)'와 어패류 및 닭 육수를 결합한 소유 라멘이 특징이었습니다.",
+    "intro_en": "Chukasoba Horikawa in Jiyugaoka closed in February 2022; its historical specialties included the niboshi-flavored iriko soba and a shoyu variety combining seafood and chicken broth.",
+    "history_status": "closed"
+  },
+  "menya-sakamoto-01": {
+    "intro_zh": "王子时期的麺屋坂本01已结束营业，后来曾改做乌冬；本页保留原拉面店的山椒香气、整齐面线和历史食记。",
+    "intro_ja": "王子時代の「麺屋坂本01」は既に営業を終了しており、その後うどん店へと業態転換しました。本ページでは、当時のラーメンに見られた山椒の香り、美しく整えられた麺線、そして歴史的な実食記録を保存しています。",
+    "intro_zh_tw": "王子時期的「麺屋坂本01」已結束營業，後來曾轉型為烏龍麵店；本頁面保留原拉麵店的山椒香氣、整齊麵線與歷史食記。",
+    "intro_ko": "오지 시절의 ‘멘야 사카모토 01(麺屋坂本01)’은 이미 영업을 종료하였으며, 이후 우동 전문점으로 업종을 변경했습니다. 본 페이지는 원래 라멘 매장의 산초 향, 정갈한 면발 정리 및 과거 시식 기록을 보존하고 있습니다.",
+    "intro_en": "Menya Sakamoto 01 during its Oji period has closed, and the business later transitioned into an udon shop; this page preserves the original ramen shop's sansho aroma, neatly arranged noodles, and historical dining records.",
+    "history_status": "closed"
+  },
+  "japanese-soba-noodles-tsuta": {
+    "intro_zh": "蔦现位于代代木上原，以自家制面与酱油、盐味 Soba 呈现细致搭配；初访应先核对官方预约与营业安排。",
+    "intro_ja": "代々木上原にある「蔦」は、自家製麺と醤油・塩Sobaの緻密な組み合わせが特徴です。初訪問時は公式の予約状況や営業案内を事前に確認してください。",
+    "intro_zh_tw": "蔦現位於代代木上原，以自家製麵與醬油、鹽味 Soba 呈現細緻搭配；初訪應先核對官方預約與營業安排。",
+    "intro_ko": "현재 요요기우에하라에 위치한 '츠타'는 자가제면과 소유·시오 Soba의 섬세한 조합을 선보입니다. 첫 방문 시 공식 예약과 영업 일정을 먼저 확인해야 합니다.",
+    "intro_en": "Now located in Yoyogi-Uehara, Tsuta showcases meticulous pairings with house-made noodles and Shoyu and Shio Soba; check official reservations and operating schedules before your first visit.",
+    "history_status": ""
+  },
+  "miso-mendokoro-hanamichian-nogata-honten": {
+    "intro_zh": "花道庵野方本店以浓厚味噌汤、粗面和大火炒制的豆芽见长，蒜香、厚切叉烧与白味噌形成代表性组合。",
+    "intro_ja": "花道庵 野方本店は、濃厚な味噌スープ、太麺、強火で炒めたもやしを特徴とし、ニンニクの風味、厚切りチャーシュー、白味噌が代表的な組み合わせを形作っています。",
+    "intro_zh_tw": "花道庵野方本店以濃厚味噌湯、粗麵與大火炒豆芽見長，蒜香、厚切叉燒與白味噌構成了其代表性組合。",
+    "intro_ko": "하나미치안 노가타 본점은 진한 미소 수프, 굵은 면, 센 불에 볶은 숙주가 특징이며 마늘 향, 두툼한 차슈, 백미소의 조화가 대표적입니다.",
+    "intro_en": "Hanamichian Nogata Honten is known for its rich miso broth, thick noodles, and wok-fried bean sprouts, forming a signature combination with garlic aroma, thick-sliced chashu, and white miso.",
+    "history_status": ""
+  },
+  "chukasoba-aoba-nakano-honten": {
+    "intro_zh": "青叶中野本店以动物系与鱼介系结合的双汤头著称，菜单围绕中华拉面与沾面展开，特制版增加配料。",
+    "intro_ja": "中華そば 青葉 中野本店は、動物系と魚介系を合わせたWスープで知られ、メニューは中華そばとつけめんを中心に、具材を増量した特製版も展開しています。",
+    "intro_zh_tw": "青葉中野本店以結合動物系與魚介系雙湯頭聞名，菜單以中華拉麵與沾麵為主，並提供增加配料的特製版本。",
+    "intro_ko": "아오바 나카노 본점은 동물계와 어패류계를 결합한 더블 스프(W스프)로 유명하며, 메뉴는 중화소바와 츠케멘을 중심으로 토핑을 더한 특제 버전을 선보입니다.",
+    "intro_en": "Chukasoba Aoba Nakano Honten is known for its \"double soup\" combining animal and seafood broths, with a menu focused on chukasoba and tsukemen, alongside deluxe versions with added toppings.",
+    "history_status": ""
+  },
+  "jiku": {
+    "intro_zh": "高井户的盐そば时空以自家制面和鱼介清汤为特点，食记中的特制款搭配鸡肉丸、鸡叉烧与猪肩肉叉烧。",
+    "intro_ja": "高井戸の「塩そば時空」は自家製麺と魚介清湯が特徴で、実食レビューでは特製仕様に鶏団子、鶏チャーシュー、豚肩ロースチャーシューが合わされています。",
+    "intro_zh_tw": "高井戶的「塩そば時空」以自家製麵和魚介清湯為特色，食記中的特製款搭配雞肉丸、雞叉燒與豬肩肉叉燒。",
+    "intro_ko": "다카이도의 '시오소바 지쿠(塩そば時空)'는 자가제면과 어패류 맑은 탕(청탕)이 특징으로, 리뷰에 따르면 특제 메뉴에는 닭고기 완자, 닭 차슈, 돼지 어깨로스 차슈가 곁들여집니다.",
+    "intro_en": "Located in Takaido, Shiosoba Jiku is known for its house-made noodles and clear seafood broth (chintan), with review records showing the special bowl served with chicken meatballs, chicken chashu, and pork shoulder chashu.",
+    "history_status": ""
+  },
+  "sasaki": {
+    "intro_zh": "佐佐木制面所位于西荻北，实访资料记录了清汤细面与全粒粉平打沾面的不同搭配，官网可查排队及拍照规则。",
+    "intro_ja": "佐々木製麺所は西荻北に位置し、実訪資料には清湯細麺と全粒粉平打ちつけ麺の異なる組み合わせが記録されており、公式ウェブサイトで並び方や撮影ルールを確認できます。",
+    "intro_zh_tw": "佐佐木製麵所位於西荻北，實訪資料記錄了清湯細麵與全粒粉平打沾麵的不同搭配，官網可查排隊及拍照規則。",
+    "intro_ko": "사사키 제면소는 니시오기키타에 위치해 있으며, 실제 방문 기록에는 청탕 세면과 전립분 평타 츠케멘의 각기 다른 조합이 기록되어 있고 공식 웹사이트에서 줄서기 및 사진 촬영 규칙을 확인할 수 있습니다.",
+    "intro_en": "Located in Nishi-Ogikita, Sasaki Seimensho has visit records documenting pairings with clear-soup thin noodles and whole-wheat flat tsukemen noodles; queue and photography rules can be checked on its official website.",
+    "history_status": ""
+  },
+  "asama": {
+    "intro_zh": "中目黑的手打あさま强调点单后现切、手揉的面条，以鸡和鱼介出汁搭配，适合从面条口感认识的一家店。",
+    "intro_ja": "中目黒の手打あさまは、注文後に切り出し手もみする麺が特徴で、鶏と魚介の出汁を合わせており、麺の食感から知るのに適した一軒です。",
+    "intro_zh_tw": "中目黑的手打あさま強調點單後現切、手揉的麵條，以雞和魚介出汁搭配，適合從麵條口感認識的一家店。",
+    "intro_ko": "나카메구로의 데우치 아사마(手打あさま)는 주문 후 바로 썰어 손으로 주무르는(테모미) 면을 강조하며, 닭과 어패류 다시를 조합해 면의 식감으로 알아가기 적합한 가게입니다.",
+    "intro_en": "Located in Nakameguro, Teuchi Asama emphasizes noodles that are cut and hand-kneaded after ordering, paired with a chicken and seafood dashi, making it a shop well worth discovering through the texture of its noodles.",
+    "history_status": ""
+  },
+  "haruchan": {
+    "intro_zh": "银座はるちゃん以豚与煮干清汤搭配平打面，叉烧和面筋是食记中的鲜明配料；本页对应银座三丁目的店。",
+    "intro_ja": "銀座はるちゃんは豚と煮干しの清湯スープに平打ち麺を合わせ、チャーシューとお麩が食レポでも際立つトッピングです。本ページは銀座三丁目の店舗に対応しています。",
+    "intro_zh_tw": "銀座はるちゃん以豚骨與煮干清湯搭配平打麵，叉燒與麵筋是食記中格外醒目的配料；本頁對應銀座三丁目的店鋪。",
+    "intro_ko": "긴자 하루짱은 돼지와 멸치 청탕에 납작면(히라우치멘)을 조합하며, 차슈와 글루텐(후)이 방문 후기에서 눈에 띄는 고명입니다. 이 페이지는 긴자 3초메 점포를 다룹니다.",
+    "intro_en": "Ginza Haruchan combines a clear pork and niboshi broth with flat noodles, with chashu and fu (wheat gluten) serving as prominent toppings in diner reviews; this page corresponds to the shop in Ginza 3-chome.",
+    "history_status": ""
+  },
+  "seijo-seika": {
+    "intro_zh": "成城青果实际位于芦花公园一带，以盐味与酱油清汤拉面受到关注，资料重点是出汁、细致调味和叉烧搭配。",
+    "intro_ja": "成城青果は実際には芦花公園エリアに位置し、塩と醤油の清湯ラーメンで注目を集めています。資料では出汁、繊細な調味、そしてチャーシューの組み合わせが重点的に取り上げられています。",
+    "intro_zh_tw": "成城青果實際位於蘆花公園一帶，以鹽味與醬油清湯拉麵受到關注，資料重點是出汁、細緻調味和叉燒搭配。",
+    "intro_ko": "세이조 세이카(成城青果)는 실제로는 로카코엔 일대에 위치하며, 시오 및 쇼유 청탕 라멘으로 주목받고 있습니다. 자료에서는 다시(육수), 섬세한 조미, 차슈 조합을 중점적으로 다루고 있습니다.",
+    "intro_en": "Seijo Seika is actually located in the Roka-koen area and has gained attention for its shio and shoyu chintan ramen. Documented sources focus on its dashi, delicate seasoning, and chashu pairings.",
+    "history_status": ""
+  },
+  "soshigaya-nanachome-shokudo": {
+    "intro_zh": "祖师谷七丁目食堂原店已结束营业，旧址后来有新店入驻；本页保留其煮干酱油、鸡生姜盐味和馄饨的历史资料。",
+    "intro_ja": "祖師谷七丁目食堂の旧店舗はすでに営業を終了しており、旧跡にはその後新しい店舗が入居しています。本ページでは、同店の煮干醤油、鶏生姜塩、ワンタンに関する歴史的資料を保管しています。",
+    "intro_zh_tw": "祖師谷七丁目食堂原店已結束營業，舊址後來有新店進駐；本頁保留其煮干醬油、雞生薑鹽味和餛飩的歷史資料。",
+    "intro_ko": "소시가야 7초메 식당의 원래 매장은 영업을 종료하였으며, 이전 매장 위치에는 이후 새로운 가게가 입점했습니다. 본 페이지는 멸치 간장(니보시 쇼유), 닭 생강 소금(토리 쇼가 시오), 완탕에 대한 역사적 자료를 보존하고 있습니다.",
+    "intro_en": "The original Soshigaya Nanachome Shokudo has closed, and a new shop has since opened at the former location; this page preserves historical records regarding its niboshi shoyu, chicken ginger shio, and wontons.",
+    "history_status": "closed"
+  },
+  "ramen-nijubunnoichi": {
+    "intro_zh": "东尾久的にじゅうぶんのいち以细直面和温和汤感受到关注，盐味、酱油及味噌款在不同食客记录中各有呈现。",
+    "intro_ja": "東尾久の「にじゅうぶんのいち」は、細ストレート麺と優しい味わいのスープで注目を集めており、塩、醤油、味噌の各メニューが様々なレビューで紹介されています。",
+    "intro_zh_tw": "東尾久的「にじゅうぶんのいち」以細直麵與溫和的湯頭風味受到關注，鹽味、醬油及味噌款式在不同食客記錄中各有呈現。",
+    "intro_ko": "히가시오구의 니쥬분노이치는 얇은 스트레이트 면과 부드러운 수프로 주목을 받고 있으며, 소금(시오), 간장(쇼유), 된장(미소) 라멘이 방문객들의 기록에 다양하게 소개되어 있습니다.",
+    "intro_en": "Located in Higashi-Ogu, Nijubunnoichi has drawn attention for its thin straight noodles and gentle soup profile, with salt, soy sauce, and miso variations appearing across different diner reviews.",
+    "history_status": ""
+  },
+  "jinbocho-kurosu": {
+    "intro_zh": "神保町黑须旧店已有闭店记录；本页保留其鸡汤酱油、煮干及限定拉面的历史资料，不作为旧址营业推荐。",
+    "intro_ja": "神保町 黒須の旧店舗はすでに閉店が記録されています。本ページでは鶏清湯醤油、煮干、限定ラーメンに関する歴史的資料を保管しており、旧住所での営業案内を目的としたものではありません。",
+    "intro_zh_tw": "神保町黑須舊店已有閉店記錄；本頁保留其雞湯醬油、煮干及限定拉麵的歷史資料，不作為舊址營業推薦。",
+    "intro_ko": "진보초 구로스(神保町 黒須)의 구 매장은 이미 폐점 기록이 있습니다. 본 페이지는 치킨 브로스 쇼유, 니보시 및 한정 라멘에 대한 과거 자료를 보존하며, 구 주소지 영업 추천을 목적으로 하지 않습니다.",
+    "intro_en": "A permanent closure is on record for the former Jimbocho Kurosu location; this page preserves historical materials on its chicken broth shoyu, niboshi, and limited ramen, and is not a recommendation to visit the former address.",
+    "history_status": "closed"
+  },
+  "kissui-hananoren": {
+    "intro_zh": "茗荷谷的生粹花之帘以鸡与和风出汁的清汤见长，酱油、盐味两条路线之外，特制配料也有细致变化。",
+    "intro_ja": "茗荷谷の生粋 花のれんは、鶏と和風出汁を合わせた清湯が特徴で、醤油と塩の2大系統に加え、特製トッピングにも繊細なこだわりが見られます。",
+    "intro_zh_tw": "茗荷谷的生粹花之簾以雞與和風出汁的清湯見長，醬油、鹽味兩條路線之外，特製配料也有細緻變化。",
+    "intro_ko": "묘가다니의 깃스이 하나노렌(生粋 花のれん)은 닭과 와풍 다시(일본식 육수)를 조합한 맑은 청탕이 특징으로, 소유(간장)와 시오(소금) 두 가지 노선 외에도 특제 토핑에 섬세한 변화를 두고 있습니다.",
+    "intro_en": "Located in Myogadani, Kissui Hananoren is known for its clear broth combining chicken and Japanese dashi, featuring two main styles—shoyu and shio—along with meticulously crafted special toppings.",
+    "history_status": ""
+  },
+  "nonokura": {
+    "intro_zh": "龟有的ののくら已闭店；这里保留其超高加水手揉粗面、鸡与鱼介清汤，以及馄饨拉面的历史资料。",
+    "intro_ja": "亀有の「ののくら」は閉店しました。ここでは超多加水手揉み太麺、丸鶏と魚介の清湯、およびワンタン麺の歴史的資料を記録しています。",
+    "intro_zh_tw": "龜有的ののくら已閉店；此處保留其超高加水手揉粗麵、雞與魚介清湯，以及餛飩拉麵的歷史資料。",
+    "intro_ko": "가메아리의 '노노쿠라(ののくら)'는 폐점했습니다. 이곳에는 초다고가수 손반죽 굵은 면, 닭과 어패류 청탕, 그리고 완탕면의 역사 자료를 보존하고 있습니다.",
+    "intro_en": "Nonokura in Kameari has permanently closed; historical materials regarding its ultra-high-hydration hand-kneaded thick noodles, chicken and seafood clear broth, and wonton ramen are preserved here.",
+    "history_status": "closed"
+  },
+  "chukasoba-sawa": {
+    "intro_zh": "中板桥的中华そばさわ已于 2023 年 9 月闭店；历史特色是清汤、细直面，以及姜香馄饨和叉烧的组合。",
+    "intro_ja": "中板橋の「中華そば さわ」は2023年9月に閉店しました。清湯スープ、ストレート細麺、そして生姜風味のワンタンとチャーシューの組み合わせが歴史的な特徴でした。",
+    "intro_zh_tw": "中板橋的「中華そば さわ」已於 2023 年 9 月閉店；歷史特色為清湯、細直麵，以及薑香餛飩與叉燒的組合。",
+    "intro_ko": "나카이타바시의 '중화소바 사와(中華そば さわ)'는 2023년 9월에 폐점했습니다. 맑은 탕(청탕), 얇은 스트레이트 면, 생강 향이 나는 완탕과 차슈의 조합이 과거의 대표적 특징이었습니다.",
+    "intro_en": "Chukasoba Sawa in Naka-Itabashi closed in September 2023; its historical hallmarks were clear chintan broth, thin straight noodles, and a combination of ginger-scented wontons and chashu.",
+    "history_status": "closed"
+  },
+  "neiroya": {
+    "intro_zh": "ねいろ屋以拉面与刨冰并置的风格受到关注，现店资料指向天沼3-6-24；旧址食记需按年代区分。",
+    "intro_ja": "ねいろ屋はラーメンとかき氷を並載するスタイルで注目を集め、現店舗の資料は天沼3-6-24を示しています。旧店舗の記録は年代ごとに区別する必要があります。",
+    "intro_zh_tw": "ねいろ屋以拉麵與刨冰並置的風格受到關注，現店資料指向天沼3-6-24；舊址食記需按年代區分。",
+    "intro_ko": "네이로야(ねいろ屋)는 라멘과 빙수를 함께 선보이는 스타일로 주목을 받았으며, 현재 매장 자료는 아마누마 3-6-24를 가리키고 있습니다. 이전 위치의 방문기는 연대별로 구분해야 합니다.",
+    "intro_en": "Neiroya (ねいろ屋) drew attention for pairing ramen alongside shaved ice; current shop records point to 3-6-24 Amanuma, while dining reports from the former location should be distinguished by era.",
+    "history_status": "relocated"
+  },
+  "chukasoba-mitsufuji": {
+    "intro_zh": "绿丘的三藤将鸡汤与贝类出汁结合，另有突出文蛤、帆立贝风味的盐味款，可从两种汤底的差异认识这家店。",
+    "intro_ja": "緑が丘の三藤は鶏スープに貝出汁を合わせるほか、蛤や帆立の風味を引き立てた塩味も用意しており、2種類のスープの違いからこの店の個性を知ることができます。",
+    "intro_zh_tw": "綠之丘的三藤將雞湯與貝類出汁結合，另有突顯文蛤、帆立貝風味的鹽味款，可從兩種湯底的差異認識這家店。",
+    "intro_ko": "미도리가오카의 미츠후지는 닭 육수와 조개 다시를 결합하며, 대합과 가리비의 풍미를 살린 시오 라멘도 선보이고 있어 두 가지 수프의 차이점을 통해 이 매장을 이해할 수 있습니다.",
+    "intro_en": "Mitsufuji in Midorigaoka combines chicken broth with shellfish dashi, alongside a shio option highlighting hamaguri clams and scallops, allowing diners to understand the shop through the differences between these two soup bases.",
+    "history_status": ""
+  },
+  "nishiogito": {
+    "intro_zh": "西荻灯已于 2023 年 8 月闭店；这里保留高含水手打卷面、鸡与猪骨清汤及烟熏叉烧的历史介绍。",
+    "intro_ja": "西荻灯は2023年8月に閉店しました。ここでは高加水の手打ち縮れ麺、鶏ガラと豚骨の清湯、燻製チャーシューに関する当時の紹介を記録として残しています。",
+    "intro_zh_tw": "西荻燈已於 2023 年 8 月歇業；此處保留高加水手打捲麵、雞與豚骨清湯及煙燻叉燒的歷史介紹。",
+    "intro_ko": "니시오기토(西荻灯)는 2023년 8월에 폐업했습니다. 이곳에서는 고가수 수타 꼬불면, 닭과 돼지뼈 맑은 탕, 훈제 차슈에 대한 과거 소개를 보존합니다.",
+    "intro_en": "Nishiogito closed in August 2023; historical descriptions of its high-hydration hand-cut curly noodles, clear chicken and pork bone broth, and smoked chashu are preserved here.",
+    "history_status": "closed"
+  },
+  "ranchu": {
+    "intro_zh": "杉并的兰铸已于 2024 年 9 月闭店；页面保留其淡丽煮干汤、细面与简洁配料的历史风格和探访记录。",
+    "intro_ja": "杉並の「蘭鋳」は2024年9月に閉店しました。本ページでは、淡麗煮干しスープ、細麺、シンプルな具材という当時の歴史的スタイルと訪問記録を保存しています。",
+    "intro_zh_tw": "杉並的蘭鑄已於 2024 年 9 月閉店；頁面保留其淡麗煮干湯、細麵與簡潔配料的歷史風格和探訪記錄。",
+    "intro_ko": "스기나미의 란츄는 2024년 9월에 폐점했습니다. 본 페이지는 담려 니보시 수프, 얇은 면, 단순한 고명의 역사적 스타일과 방문 기록을 보존합니다.",
+    "intro_en": "Ranchu in Suginami closed in September 2024; this page preserves the historical style and visit records of its clear niboshi broth, thin noodles, and minimalist toppings.",
+    "history_status": "closed"
+  },
+  "ramen-sugimoto": {
+    "intro_zh": "すぎ本已从东京鹭宫迁往横滨青叶区；本页保留东京时期的鸡与鱼介清汤、自家制面演变和历史探访资料。",
+    "intro_ja": "「すぎ本」は東京・鷺ノ宮から横浜市青葉区へ移転しました。本ページでは東京時代の鶏と魚介の清湯、自家製麺への変遷、および当時の実訪資料を記録として残しています。",
+    "intro_zh_tw": "すぎ本已從東京鷺宮遷往橫濱青葉區；本頁保留東京時期的雞與魚介清湯、自家製麵演變和歷史探訪資料。",
+    "intro_ko": "스기모토(すぎ本)는 도쿄 사기노미야에서 요코하마 아오바구로 이전했습니다. 본 페이지는 도쿄 시절의 닭과 어패류 청탕, 자가제면의 변천 및 과거 방문 자료를 보존하고 있습니다.",
+    "intro_en": "Sugimoto has relocated from Saginomiya, Tokyo to Aoba Ward, Yokohama. This page preserves its chicken-and-seafood chintan broth, the transition to house-made noodles, and historical visit records from the Tokyo period.",
+    "history_status": "relocated"
+  },
+  "ramen-ichifuku": {
+    "intro_zh": "初台一带的一福以味噌拉面受到关注，报道介绍了动物系与和风高汤的组合，官网可查营业日和支付信息。",
+    "intro_ja": "初台エリアの一福は味噌ラーメンで注目を集めており、記事では動物系と和風出汁の組み合わせが紹介されています。公式サイトで営業日や支払い情報を確認できます。",
+    "intro_zh_tw": "初台一帶的一福以味噌拉麵受到關注，報導介紹了動物系與和風高湯的組合，官網可查營業日和支付資訊。",
+    "intro_ko": "하쓰다이 인근의 이치후쿠는 된장 라멘(미소 라멘)으로 주목받고 있으며, 기사에서는 동물계와 일식 육수의 조합을 소개하고 있습니다. 공식 웹사이트에서 영업일과 결제 정보를 확인할 수 있습니다.",
+    "intro_en": "Located in the Hatsudai area, Ramen Ichifuku has drawn attention for its miso ramen, with coverage highlighting a combination of animal-based and Japanese dashi broths; operating days and payment methods can be verified on its official website.",
+    "history_status": ""
+  },
+  "men-mitsui": {
+    "intro_zh": "麺みつヰ已从西浅草迁至寿二丁目，特色是自家制面、鸡与鱼介清汤，以及可比较细面与手揉中粗面的组合。",
+    "intro_ja": "「麺みつヰ」は西浅草から寿二丁目へ移転しており、自家製麺、鶏と魚介の清湯、そして細麺と手揉み中太麺を食べ比べられる組み合わせが特徴です。",
+    "intro_zh_tw": "麺みつヰ已從西淺草遷至壽二丁目，特色是自家製麵、雞與魚介清湯，以及可比較細麵與手揉中粗麵的組合。",
+    "intro_ko": "멘 미츠이(麺みつヰ)는 니시아사쿠사에서 고토부키 2초메로 이전했으며, 자가제면과 닭 및 어패류 칭탕, 그리고 얇은 면과 손으로 주무른 중간 굵기 면을 비교해 맛볼 수 있는 구성이 특징입니다.",
+    "intro_en": "Men Mitsui has relocated from Nishi-Asakusa to Kotobuki 2-chome, featuring house-made noodles, clear chicken and seafood broth, and the option to compare thin noodles with hand-massaged medium-thick noodles.",
+    "history_status": ""
+  },
+  "mendokoro-kinari": {
+    "intro_zh": "东中野的キナリ以复合出汁与克制油感构成清汤，浓口酱油、盐味和山椒白酱油提供不同香味方向。",
+    "intro_ja": "東中野のキナリは、複合出汁と控えめな油分で構成された清湯をベースに、濃口醤油、塩、山椒白醤油で異なる香りのアプローチを提供しています。",
+    "intro_zh_tw": "東中野的キナリ以複合高湯與克制的油感構成清湯，濃口醬油、鹽味與山椒白醬油提供不同的香氣走向。",
+    "intro_ko": "히가シナ카노의 키나리(キナリ)는 복합 육수와 절제된 기름기로 구성된 맑은 국물을 선보이며, 진간장(濃口醤油), 시오, 산초 백간장으로 각기 다른 풍미의 방향성을 제공합니다.",
+    "intro_en": "Located in Higashi-Nakano, Kinari builds its clear soup on a complex dashi with restrained oil, offering distinct aromatic profiles through koikuchi shoyu, salt, and sansho white shoyu.",
+    "history_status": ""
+  },
+  "mendokoro-shinohara": {
+    "intro_zh": "池袋的麺处篠原已于 2022 年 8 月闭店；这里保留其复合酱油汤、贝类鲜味与多种叉烧搭配的历史介绍。",
+    "intro_ja": "池袋の「麺処 篠はら」は2022年8月に閉店しました。ここでは重層的な醤油スープ、貝の旨味、多彩なチャーシューの組み合わせに関する当時の歴史的紹介を保存しています。",
+    "intro_zh_tw": "池袋的「麵處篠原」（麺処 篠はら）已於 2022 年 8 月閉店；此處保留其複合醬油湯頭、貝類鮮味與多種叉燒搭配的歷史介紹。",
+    "intro_ko": "이케부쿠로의 '멘도코로 시노하라(麺処 篠はら)'는 2022년 8월에 폐업했습니다. 이곳에는 복합 간장 육수, 조개류의 감칠맛, 다양한 차슈 조합에 관한 과거 소개를 보존하고 있습니다.",
+    "intro_en": "Mendokoro Shinohara in Ikebukuro closed in August 2022; this page preserves historical coverage of its complex shoyu broth, shellfish umami, and assorted chashu pairings.",
+    "history_status": "closed"
+  },
+  "chukasoba-shinagawa": {
+    "intro_zh": "西池袋的しながわ可从中华拉面与沾面认识；不同年份食记记录了鱼介清汤、弹性面条和浓酱油沾汁的搭配。",
+    "intro_ja": "西池袋の「しながわ」は中華そばとつけそばの双方から知ることができます。異なる年の実食記録には、魚介清湯、弾力のある麺、そして濃厚な醤油つけ汁の組み合わせが記されています。",
+    "intro_zh_tw": "西池袋的しながわ可從中華拉麵與沾麵認識；不同年份食記記錄了魚介清湯、彈性麵條和濃醬油沾汁的搭配。",
+    "intro_ko": "니시이케부쿠로의 시나가와(しながわ)는 중화소바와 츠케소바를 통해 살펴볼 수 있습니다. 서로 다른 연도의 방문 기록에는 어패류 청탕, 탄력 있는 면, 진한 간장 츠케지루의 조합이 기록되어 있습니다.",
+    "intro_en": "Shinagawa in Nishi-Ikebukuro can be understood through both its chuka soba and tsukesoba; reviews from different years document combinations of clear seafood broth, springy noodles, and rich soy sauce dipping broth.",
+    "history_status": ""
+  },
+  "men-edoya": {
+    "intro_zh": "小岩的麺えどや以鱼介酱油拉面见长，报道介绍了煮干、鲣节与动物系高汤的组合，风格偏向传统中华拉面。",
+    "intro_ja": "小岩の「麺 えどや」は魚介醤油ラーメンで知られ、煮干しや鰹節と動物系スープを合わせた、昔ながらの親しみやすい中華そば寄りのスタイルが報道で紹介されています。",
+    "intro_zh_tw": "小岩的麵えどや以魚介醬油拉麵見長，報導介紹了煮干、鰹節與動物系高湯的組合，風格偏向傳統中華拉麵。",
+    "intro_ko": "코이와의 '멘 에도야(麺 えどや)'는 어패류(교카이) 쇼유 라멘으로 잘 알려져 있으며, 보도에서는 니보시(멸치), 가쓰오부시와 동물계 육수를 조합한 전통적인 중화소바에 가까운 스타일로 소개되었습니다.",
+    "intro_en": "Men Edoya in Koiwa is known for its seafood shoyu ramen, featured in coverage for combining niboshi and katsuobushi with animal-based broth in a style leaning toward traditional chuka soba.",
+    "history_status": ""
+  },
+  "kojitsu": {
+    "intro_zh": "东中野的好日以鸡与和风出汁、自家制面构成家常风格，拉面之外，酸味与微辣的沾面也是食记中的重点。",
+    "intro_ja": "東中野の「好日」は、鶏と和風出汁、自家製麺による家庭的なスタイルが特徴で、ラーメンのほか、酸味とピリ辛感のあるつけめんも実食記録で注目されています。",
+    "intro_zh_tw": "東中野的好日以雞與和風出汁、自家製麵構成家常風格，拉麵之外，酸味與微辣的沾麵也是食記中的重點。",
+    "intro_ko": "히가시나카노의 코지츠(好日)는 닭과 일본식 육수(다시), 자가제면으로 가정적인 스타일을 이루며, 라멘 외에도 신맛과 은은한 매콤함을 지닌 츠케멘 역시 방문기에서 주목받는 메뉴입니다.",
+    "intro_en": "Located in Higashi-Nakano, Kojitsu features a home-style profile centered on chicken and Japanese-style dashi paired with in-house made noodles; alongside ramen, its sweet-sour, subtly spicy tsukemen is also a focal point in diner reviews.",
+    "history_status": ""
+  },
+  "bum-bun-blau-cafe": {
+    "intro_zh": "旗之台的 BumBunBlauCafe 已于 2025 年 4 月闭店；这里保留其白松露盐味拉面、螺旋藻面条与刨冰的历史资料。",
+    "intro_ja": "旗の台の BumBunBlauCafe は2025年4月に閉店しました。ここでは白トリュフ塩ラーメン、スピルリナ麺、かき氷の歴史的資料を保管しています。",
+    "intro_zh_tw": "旗之台的 BumBunBlauCafe 已於 2025 年 4 月閉店；這裡保留其白松露鹽味拉麵、螺旋藻麵條與刨冰的歷史資料。",
+    "intro_ko": "하타노다이의 BumBunBlauCafe는 2025년 4월에 폐점했습니다. 이곳에는 화이트 트러플 소금 라멘, 스피룰리나 면, 빙수에 대한 역사적 자료를 보존하고 있습니다.",
+    "intro_en": "BumBunBlauCafe in Hatanodai closed in April 2025; historical records regarding its white truffle salt ramen, spirulina noodles, and shaved ice are archived here.",
+    "history_status": "closed"
+  },
+  "tsutanoha": {
+    "intro_zh": "巢鸭的蔦之叶旧店已闭店，曾以鸭与煮干清汤、细面和鸭肉配料受到关注；本页保留其历史菜单与探访资料。",
+    "intro_ja": "巣鴨の蔦の葉旧店はすでに閉店しており、かつて鴨と煮干しの清湯、細麺、鴨肉のトッピングで注目を集めました。本ページでは当時の歴史的メニューと訪問記録を保存しています。",
+    "intro_zh_tw": "巢鴨的蔦之葉舊店已閉店，曾以鴨與煮干清湯、細麵和鴨肉配料受到關注；本頁保留其歷史菜單與探訪資料。",
+    "intro_ko": "스가모의 쓰타노하 구 매장은 이미 폐점했으며, 과거 오리와 니보시 칭탕, 얇은 면, 오리고기 토핑으로 주목을 받았습니다. 본 페이지에는 당시의 역사적 메뉴와 방문 기록을 보존하고 있습니다.",
+    "intro_en": "The former Tsutanoha shop in Sugamo is permanently closed; it once drew attention for its duck and niboshi clear broth, thin noodles, and duck meat toppings. This page preserves its historical menu and visit records.",
+    "history_status": "closed"
+  },
+  "harimazaka-morizumi": {
+    "intro_zh": "播磨坂もりずみ旧店已有 2017 年迁址闭店记录；这里保留其酱油、盐味清汤与店内风格的历史介绍。",
+    "intro_ja": "播磨坂もりずみ旧店舗には2017年の移転閉店記録があります。ここではその醤油、塩味の清湯スープおよび店内スタイルの歴史的紹介を掲載しています。",
+    "intro_zh_tw": "播磨坂もりずみ舊店已有 2017 年遷址閉店紀錄；此處保留其醬油、鹽味清湯與店內風格的歷史介紹。",
+    "intro_ko": "하리마자카 모리즈미(播磨坂もりずみ) 구 매장은 2017년 이전 폐점 기록이 있습니다. 이곳에는 간장(쇼유), 소금(시오) 맑은 탕(청탕)과 매장 내 분위기에 관한 역사적 소개가 보존되어 있습니다.",
+    "intro_en": "The former Harimazaka Morizumi shop has a record of relocation and closure in 2017; this page retains historical descriptions of its shoyu and shio clear broths as well as its interior style.",
+    "history_status": "closed"
+  },
+  "chukasobaya-ito": {
+    "intro_zh": "北区丰岛的中华そば屋伊藤以煮干汤和自家制细直面为核心，配料简洁，适合关注出汁与面条本身的食客。",
+    "intro_ja": "北区豊島の「中華そば屋 伊藤」は、煮干しスープと自家製の細ストレート麺を主軸に、シンプルな具材で出汁と麺そのものを楽しみたい食べ手に適した店です。",
+    "intro_zh_tw": "北區豐島的中華そば屋伊藤以煮干湯底與自家製細直麵為核心，配料簡潔，適合注重出汁與麵條本身的食客。",
+    "intro_ko": "기타구 도요시마의 '주카소바야 이토(中華そば屋 伊藤)'는 니보시 육수와 자가제 얇은 스트레이트 면을 핵심으로 하며, 토핑이 간결하여 육수와 면 자체에 주목하는 식객에게 잘 맞습니다.",
+    "intro_en": "Located in Toshima, Kita Ward, Chukasobaya Ito focuses on a niboshi broth and house-made thin straight noodles with minimal toppings, making it well-suited for diners who focus on the dashi and noodles themselves.",
+    "history_status": ""
+  }
+}
