@@ -74,6 +74,9 @@ test('shop order, ratings sidebar, blue header and source covers adapt to phone 
   for (const width of [320, 390, 768, 1024, 1440]) {
     await page.setViewportSize({ width, height: 1000 });
     await page.goto('/zh/shops/japanese-ramen-gokan');
+    // The header renders before the asynchronous shop detail. Wait for the
+    // complete detail before measuring its sections on slower CI machines.
+    await expect(page.locator('.shop-reading li')).toHaveCount(7);
     await expect(page.locator('.header')).toHaveCSS('background-color', 'rgb(18, 56, 160)');
     for (const selector of [
       '.brand',
