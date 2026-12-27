@@ -1,4 +1,4 @@
-import { betterAuth } from 'better-auth';
+import { betterAuth, type BetterAuthOptions } from 'better-auth';
 import { drizzleAdapter } from 'better-auth/adapters/drizzle';
 import { username } from 'better-auth/plugins';
 import { drizzle } from 'drizzle-orm/d1';
@@ -16,8 +16,8 @@ export interface Env extends EmailEnv, SubmissionEnv {
   GOOGLE_CLIENT_ID?: string;
   GOOGLE_CLIENT_SECRET?: string;
 }
-export function createAuth(env: Env) {
-  return betterAuth({
+export function authOptions(env: Env) {
+  return {
     database: drizzleAdapter(drizzle(env.DB, { schema }), { provider: 'sqlite', schema }),
     secret: env.BETTER_AUTH_SECRET,
     baseURL: env.BETTER_AUTH_URL,
@@ -76,5 +76,8 @@ export function createAuth(env: Env) {
       env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET
         ? { google: { clientId: env.GOOGLE_CLIENT_ID, clientSecret: env.GOOGLE_CLIENT_SECRET } }
         : {},
-  });
+  } satisfies BetterAuthOptions;
+}
+export function createAuth(env: Env) {
+  return betterAuth(authOptions(env));
 }

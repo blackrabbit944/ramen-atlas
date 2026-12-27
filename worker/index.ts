@@ -1,3 +1,4 @@
+import { iosGoogle } from './ios-google';
 import { createAuth, type Env } from './auth';
 import { emailVerificationEnabled } from './email';
 import { submissionEnabled } from './submission-types';
@@ -151,10 +152,12 @@ async function handle(request: Request, env: Env): Promise<Response> {
       headers: { Location: destination.href, 'Cache-Control': 'no-store' },
     });
   }
+  if (path.startsWith('/api/ios/google/')) return iosGoogle(request, env);
   if (path.startsWith('/api/auth/')) return createAuth(env).handler(request);
   if (path === '/api/config')
     return json({
       sample: env.DATASET_STAGE !== 'production',
+      iosGoogle: Boolean(env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET),
       google: Boolean(env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET),
       emailVerification: emailVerificationEnabled(env),
       submissions: submissionEnabled(env),
