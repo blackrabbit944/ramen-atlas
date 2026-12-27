@@ -202,7 +202,9 @@ test('submissions enforce verified ownership, idempotency, daily limits and priv
   expect(JSON.stringify(data)).not.toContain('user_id');
   expect(data.submissions[0]).not.toHaveProperty('photo_keys');
 });
-test('background jobs add a verified shop exactly once, preserve evidence and invalidate shared cache', async () => {
+test('background jobs add a verified shop exactly once, preserve evidence and invalidate shared cache', async ({
+  page,
+}) => {
   const owner = await account('publisher');
   await submit(owner.cookie);
   await submit(owner.cookie);
@@ -225,7 +227,48 @@ test('background jobs add a verified shop exactly once, preserve evidence and in
   expect(detail.shop.michelin).toBe('none');
   expect(detail.resources.guide.address).toBe(candidate.address);
   expect(detail.resources.guide.links).toHaveLength(2);
+  expect(detail.resources.guide.links[0].title.zh).toBe(sources[0].title);
+  expect(detail.resources.guide.links[0].language).toBe('');
   expect(detail.shop.editorial_photo.url).toBe(sources[0].image);
+  const errors: string[] = [];
+  page.on('pageerror', (error) => errors.push(error.message));
+  await page.route('https://images.example.com/**', (route) =>
+    route.fulfill({ contentType: 'image/png', body: png }),
+  );
+  await page.route('**/api/shops/' + states[0].shop_id, async (route) => {
+    const response = await worker.fetch(new Request(route.request().url()), env);
+    await route.fulfill({ status: response.status, json: await response.json() });
+  });
+  // Exercise the actual queue → database → API → browser path, including
+  // already-published records with plain titles and no language metadata.
+  for (const legacy of [false, true]) {
+    if (legacy) {
+      const guide = structuredClone(detail.resources.guide);
+      guide.links = guide.links.map((link: any, index: number) => {
+        const { language: _language, ...rest } = link;
+        return { ...rest, title: sources[index].title };
+      });
+      await env.DB.prepare('UPDATE shop_resources SET guide_json=? WHERE shop_id=?')
+        .bind(JSON.stringify(guide), states[0].shop_id)
+        .run();
+    }
+    for (const lang of ['ja', 'zh', 'zh-tw', 'en', 'ko']) {
+      await page.goto(`/${lang}/shops/${states[0].shop_id}`);
+      await expect(
+        page.getByRole('heading', { name: candidate.name_ja, exact: true }),
+      ).toBeVisible();
+      await expect(page.locator('.reading-title')).toHaveText(
+        sources.map((source) => source.title),
+      );
+      await expect(page.locator('.reading-meta').first()).not.toContainText(' · ');
+      await expect(page.locator('.shop-address')).toHaveText(candidate.address);
+      await expect(page.locator('.google-map-open')).toHaveAttribute(
+        'href',
+        /google.com\/maps\/search/,
+      );
+    }
+  }
+  expect(errors).toEqual([]);
   await processSubmissions(env, async () => {
     throw new Error('Completed jobs must not rerun');
   });
