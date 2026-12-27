@@ -1,3 +1,4 @@
+import { ShopSubmission, SubmissionLink } from './components/ShopSubmission';
 import { AccountAvatar } from './components/AccountAvatar';
 import { AccountMenu } from './components/AccountMenu';
 import { CheckinPhotos } from './components/CheckinPhotos';
@@ -616,6 +617,7 @@ function Home() {
               <X size={18} />
             </Button>
           )}
+          <SubmissionLink lang={lang} />
         </div>
         <div className="filter-panel category-panel">
           <div className="map-tiers" role="group" aria-label={t(lang, 'mapCollections')}>
@@ -1170,7 +1172,11 @@ function ShopPage() {
               <span className="yen">¥</span>
               <span>
                 {t(lang, 'price')}
-                <b>{['', '< ¥1,000', '¥1,000–1,999', '≥ ¥2,000'][shop.price_band]}</b>
+                <b>
+                  {shop.price_band
+                    ? ['', '< ¥1,000', '¥1,000–1,999', '≥ ¥2,000'][shop.price_band]
+                    : '—'}
+                </b>
               </span>
             </div>
           </div>
@@ -1261,7 +1267,7 @@ function ShopPage() {
 }
 function authDestination(value: string | null, lang: Lang) {
   const match = value?.match(
-    /^\/(?:ja|zh|zh-tw|ko|en)\/(me|link-google|verify-email|shops\/[a-z0-9-]+(?:#(?:new-)?checkin)?)$/,
+    /^\/(?:ja|zh|zh-tw|ko|en)\/(me|contribute|link-google|verify-email|shops\/[a-z0-9-]+(?:#(?:new-)?checkin)?)$/,
   );
   return `/${lang}/${match ? match[1] : 'me'}`;
 }
@@ -1278,6 +1284,7 @@ function AuthPage() {
   const needsLink =
     !register && (authError === 'account_not_linked' || next === `/${lang}/link-google`);
   const linkDestination = `/${lang}/verify-email`;
+  const registrationBlocked = register && (config.loading || !config.data);
   useEffect(
     () =>
       setError(
@@ -1287,6 +1294,7 @@ function AuthPage() {
   );
   async function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
+    if (registrationBlocked) return;
     setError('');
     setBusy(true);
     const data = new FormData(e.currentTarget);
@@ -1344,8 +1352,9 @@ function AuthPage() {
             {googleAuthText(lang, 'needsLink')}
           </p>
         )}
+        {register && config.error && <Message error={config.error} retry={config.reload} />}
         <form onSubmit={submit}>
-          <fieldset disabled={busy}>
+          <fieldset disabled={busy || registrationBlocked}>
             {register && (
               <Label className="block leading-normal">
                 {t(lang, 'username')}
@@ -1542,6 +1551,15 @@ function VerifyEmailPage() {
     </section>
   );
 }
+function SubmissionGate() {
+  const lang = useLang();
+  const { data: session, isPending } = useSession();
+  return isPending ? (
+    <Message loading />
+  ) : (
+    <ShopSubmission lang={lang} user={session?.user || null} />
+  );
+}
 function MyMapGate() {
   const lang = useLang();
   const { data: session, isPending } = useSession();
@@ -1724,6 +1742,7 @@ function App() {
                 <Route path="link-google" element={<GoogleLinkGate />} />
                 <Route path="verify-email" element={<VerifyEmailPage />} />
                 <Route path="me" element={<MyMapGate />} />
+                <Route path="contribute" element={<SubmissionGate />} />
                 <Route path="u/:username" element={<AtlasPage />} />
               </Route>
             ))}

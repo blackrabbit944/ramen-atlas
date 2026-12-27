@@ -1,11 +1,14 @@
 import { iosGoogle } from './ios-google';
 import { createAuth, type Env } from './auth';
 import { emailVerificationEnabled } from './email';
+import { submissionEnabled } from './submission-types';
+import { submissionRequest, processSubmissions, SubmissionError } from './submissions';
+import { cachedShops, invalidateShopCache, SHOP_CACHE_TTL } from './shop-cache';
 import { stationAccess } from './transit';
 import { leaderboardSql } from './leaderboard';
 import { languageFromAcceptLanguage } from '../src/language-detection';
 import { railLineById, servesLine } from '../src/transit';
-import editorialPhotos from '../db/shop-editorial-photos.json';
+import editorialPhotos from '../db/shop-editorial-photos.json' with { type: 'json' };
 const soups = [
   'shoyu',
   'miso',
@@ -46,12 +49,18 @@ const shopSelect = `SELECT s.*, ${checkinPhoto},
   (SELECT mine.rating FROM checkins mine WHERE mine.shop_id=s.id AND mine.user_id=? ORDER BY mine.created_at DESC,mine.id DESC LIMIT 1) AS my_rating
   FROM shops s LEFT JOIN checkins c ON c.shop_id=s.id AND ${latestRating}`;
 const viewerBindings = (userId: string | null) => [userId, userId, userId];
-const serializeShop = (shop: Record<string, unknown>) => ({
-  ...shop,
-  editorial_photo: editorialPhotos[String(shop.id) as keyof typeof editorialPhotos] ?? null,
-  access: stationAccess(shop),
-  michelin_years: JSON.parse(String(shop.michelin_years || '{"star":[],"bib_gourmand":[]}')),
-});
+const serializeShop = (shop: Record<string, unknown>) => {
+  const { editorial_photo_json, price_known, ...fields } = shop;
+  return {
+    ...fields,
+    price_band: price_known === 0 ? null : shop.price_band,
+    editorial_photo:
+      editorialPhotos[String(shop.id) as keyof typeof editorialPhotos] ??
+      JSON.parse(String(editorial_photo_json || 'null')),
+    access: stationAccess(shop),
+    michelin_years: JSON.parse(String(shop.michelin_years || '{"star":[],"bib_gourmand":[]}')),
+  };
+};
 function serializeCheckin(row: Record<string, unknown>) {
   const { photo_urls_json, ...checkin } = row;
   const photos = JSON.parse(String(photo_urls_json || '[]')) as string[];
@@ -80,7 +89,7 @@ async function publicMap(env: Env, username: string, viewer: string | null = nul
     target: total?.count ?? 0,
   };
 }
-async function cappedBody(request: Request, limit: number) {
+export async function cappedBody(request: Request, limit: number) {
   if (Number(request.headers.get('Content-Length')) > limit)
     throw new HttpError('PHOTO_TOO_LARGE', 413);
   const reader = request.body?.getReader();
@@ -105,7 +114,7 @@ async function cappedBody(request: Request, limit: number) {
   }
   return bytes;
 }
-async function readImage(photo: File) {
+export async function readImage(photo: File) {
   if (photo.size > 5 * 1024 * 1024) throw new HttpError('PHOTO_TOO_LARGE', 413);
   const image = new Uint8Array(await photo.arrayBuffer());
   const png =
@@ -132,6 +141,8 @@ async function readImage(photo: File) {
 async function handle(request: Request, env: Env): Promise<Response> {
   const url = new URL(request.url);
   const path = url.pathname;
+  const submissionResponse = await submissionRequest(request, env, { cappedBody, readImage });
+  if (submissionResponse) return submissionResponse;
   if (path === '/api/auth/error') {
     const lang = languageFromAcceptLanguage(request.headers.get('Accept-Language'));
     const destination = new URL(`/${lang}/login`, url.origin);
@@ -149,6 +160,7 @@ async function handle(request: Request, env: Env): Promise<Response> {
       iosGoogle: Boolean(env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET),
       google: Boolean(env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET),
       emailVerification: emailVerificationEnabled(env),
+      submissions: submissionEnabled(env),
     });
   if (path.startsWith('/api/') && !['GET', 'POST', 'DELETE'].includes(request.method))
     throw new HttpError('METHOD_NOT_ALLOWED', 405);
@@ -164,8 +176,7 @@ async function handle(request: Request, env: Env): Promise<Response> {
   }
   if (path === '/api/shops' && request.method === 'GET') {
     const session = await createAuth(env).api.getSession({ headers: request.headers });
-    const where: string[] = [];
-    const values: string[] = [];
+    const filters: [string, string][] = [];
     const line = url.searchParams.get('line') || '';
     if (line && !railLineById.has(line)) throw new HttpError('INVALID_INPUT');
     for (const key of ['soup_type', 'area', 'michelin']) {
@@ -176,20 +187,59 @@ async function handle(request: Request, env: Env): Promise<Response> {
           (key === 'michelin' && !['none', 'star', 'bib_gourmand'].includes(val))
         )
           throw new HttpError('INVALID_INPUT');
-        where.push(`s.${key}=?`);
-        values.push(val);
+        filters.push([key, val]);
       }
     }
-    const { results } = await env.DB.prepare(
-      `${shopSelect} ${where.length ? `WHERE ${where.join(' AND ')}` : ''} GROUP BY s.id ORDER BY checkin_count DESC, average_rating DESC, s.name_ja`,
-    )
-      .bind(...viewerBindings(session?.user.id ?? null), ...values)
-      .all();
-    const areas = await env.DB.prepare('SELECT DISTINCT area FROM shops ORDER BY area').all();
-    return json({
-      shops: results.map(serializeShop).filter((shop) => servesLine(shop, line)),
-      areas: areas.results.map((a) => a.area),
+    const cached = await cachedShops(env, async () => {
+      const { results } = await env.DB.prepare(
+        `${shopSelect} GROUP BY s.id ORDER BY checkin_count DESC, average_rating DESC, s.name_ja`,
+      )
+        .bind(...viewerBindings(null))
+        .all();
+      return results.map((row) => {
+        const { want: _want, eaten: _eaten, my_rating: _rating, ...publicRow } = row;
+        return serializeShop(publicRow);
+      });
     });
+    const states = new Map<string, { want: number; eaten: number; my_rating: number | null }>();
+    if (session) {
+      const { results } = await env.DB.prepare(
+        `SELECT shop_id,1 AS want,0 AS eaten,NULL AS my_rating FROM wants WHERE user_id=?
+        UNION ALL SELECT c.shop_id,0 AS want,1 AS eaten,c.rating AS my_rating FROM checkins c WHERE c.user_id=? AND ${latestRating}`,
+      )
+        .bind(session.user.id, session.user.id)
+        .all<{ shop_id: string; want: number; eaten: number; my_rating: number | null }>();
+      for (const state of results) {
+        const previous = states.get(state.shop_id) || { want: 0, eaten: 0, my_rating: null };
+        states.set(state.shop_id, {
+          want: previous.want || state.want,
+          eaten: previous.eaten || state.eaten,
+          my_rating: state.my_rating ?? previous.my_rating,
+        });
+      }
+    }
+    const response = json({
+      shops: cached.shops
+        .filter(
+          (shop) =>
+            filters.every(([key, value]) => shop[key as keyof typeof shop] === value) &&
+            servesLine(shop, line),
+        )
+        .map((shop) => ({
+          ...shop,
+          ...(states.get(String((shop as Record<string, unknown>).id)) || {
+            want: 0,
+            eaten: 0,
+            my_rating: null,
+          }),
+        })),
+      areas: [
+        ...new Set(cached.shops.map((shop) => (shop as Record<string, unknown>).area)),
+      ].sort(),
+    });
+    response.headers.set('X-Shop-Cache', cached.status);
+    response.headers.set('X-Shop-Cache-TTL', String(SHOP_CACHE_TTL));
+    return response;
   }
   const shopMatch = path.match(/^\/api\/shops\/([^/]+)$/);
   if (shopMatch && request.method === 'GET') {
@@ -329,6 +379,7 @@ async function handle(request: Request, env: Env): Promise<Response> {
         .bind(session.user.id, data.shop_id)
         .run();
     }
+    await invalidateShopCache(env);
     return json({ shop_id: data.shop_id, want: request.method === 'POST' });
   }
   if (path === '/api/me/checkins' && request.method === 'GET') {
@@ -470,6 +521,7 @@ async function handle(request: Request, env: Env): Promise<Response> {
       if (uploads.length) await env.PHOTOS.delete(uploads.map(({ key }) => key));
       throw err;
     }
+    await invalidateShopCache(env);
     return json({ id, photo_url, photo_urls }, 201);
   }
   if (path.startsWith('/api/')) throw new HttpError('NOT_FOUND', 404);
@@ -564,6 +616,9 @@ async function handle(request: Request, env: Env): Promise<Response> {
   return env.ASSETS.fetch(new Request(new URL('/', url), request));
 }
 export default {
+  async scheduled(_event: ScheduledController, env: Env) {
+    await processSubmissions(env);
+  },
   async fetch(request: Request, env: Env): Promise<Response> {
     try {
       const response = await handle(request, env);
@@ -573,7 +628,8 @@ export default {
       secured.headers.set('X-Frame-Options', 'DENY');
       return secured;
     } catch (err) {
-      if (err instanceof HttpError) return json({ error: err.code }, err.status);
+      if (err instanceof HttpError || err instanceof SubmissionError)
+        return json({ error: err.code }, err.status);
       console.error('Request failed', err);
       return json({ error: 'SERVER_ERROR' }, 500);
     }

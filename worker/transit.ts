@@ -1,4 +1,4 @@
-import snapshot from '../db/transit/access.json';
+import snapshot from '../db/transit/access.json' with { type: 'json' };
 import type { ShopAccess } from '../src/types';
 
 type Station = { id: string; name: string; lat: number; lng: number; line_ids: string[] };

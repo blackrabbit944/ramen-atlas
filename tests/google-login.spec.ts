@@ -1,5 +1,34 @@
 import { test, expect } from '@playwright/test';
 
+test('registration waits for verification configuration before choosing its destination', async ({
+  page,
+}) => {
+  let releaseConfig!: () => void;
+  const configurationReady = new Promise<void>((resolve) => (releaseConfig = resolve));
+  await page.route('**/api/config', async (route) => {
+    await configurationReady;
+    await route.fulfill({ json: { google: false, emailVerification: true, sample: false } });
+  });
+  await page.route('**/api/auth/sign-up/email', (route) =>
+    route.fulfill({
+      json: {
+        token: 'local-test-session',
+        user: { id: 'local-test', email: 'test@example.com', emailVerified: false },
+      },
+    }),
+  );
+  await page.goto('/en/register?next=%2Fen%2Fshops%2Fafuri-ebisu%23checkin');
+  const submit = page.getByRole('button', { name: 'Create account', exact: true });
+  await expect(submit).toBeDisabled();
+  releaseConfig();
+  await expect(submit).toBeEnabled();
+  await page.getByLabel('Username', { exact: true }).fill('configuration_test');
+  await page.getByLabel('Email', { exact: true }).fill('test@example.com');
+  await page.getByLabel('Password', { exact: true }).fill('local-test-password');
+  await submit.click();
+  await expect(page).toHaveURL('/en/verify-email');
+});
+
 test('configured Google login sends localized destinations and shows failures without exposing secrets', async ({
   page,
 }) => {
