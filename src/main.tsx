@@ -1284,6 +1284,7 @@ function AuthPage() {
   const needsLink =
     !register && (authError === 'account_not_linked' || next === `/${lang}/link-google`);
   const linkDestination = `/${lang}/verify-email`;
+  const registrationBlocked = register && (config.loading || !config.data);
   useEffect(
     () =>
       setError(
@@ -1293,6 +1294,7 @@ function AuthPage() {
   );
   async function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
+    if (registrationBlocked) return;
     setError('');
     setBusy(true);
     const data = new FormData(e.currentTarget);
@@ -1350,8 +1352,9 @@ function AuthPage() {
             {googleAuthText(lang, 'needsLink')}
           </p>
         )}
+        {register && config.error && <Message error={config.error} retry={config.reload} />}
         <form onSubmit={submit}>
-          <fieldset disabled={busy}>
+          <fieldset disabled={busy || registrationBlocked}>
             {register && (
               <Label className="block leading-normal">
                 {t(lang, 'username')}
