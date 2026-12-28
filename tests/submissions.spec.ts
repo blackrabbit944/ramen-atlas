@@ -413,3 +413,111 @@ test('two-hour cache skips shop database reads and never shares viewer-specific 
   await invalidateShopCache(env);
   expect(await env.SHOP_CACHE!.get(SHOP_CACHE_KEY)).toBeNull();
 });
+
+test('reports enqueue once, protect the reporter immediately and hide confirmed violations globally', async () => {
+  const { runOnce, decide } = await import('../scripts/review-moderation.mjs');
+  const owner = await account('visit_owner'),
+    reporter = await account('reporter'),
+    other = await account('observer');
+  await submit(owner.cookie);
+  await processSubmissions(env, async () => structuredClone(result));
+  const query = async (sql: string, params: (string | number)[] = []) =>
+    (
+      await env.DB.prepare(sql)
+        .bind(...params)
+        .all()
+    ).results;
+  const shop = (await query('SELECT id FROM shops LIMIT 1'))[0].id as string;
+  const req = (path: string, cookie = '', body?: FormData | string) =>
+    worker.fetch(
+      new Request(origin + path, {
+        method: body ? 'POST' : 'GET',
+        headers: {
+          Origin: origin,
+          Cookie: cookie,
+          ...(typeof body === 'string' ? { 'Content-Type': 'application/json' } : {}),
+        },
+        body,
+      }),
+      env,
+    );
+  async function add() {
+    const form = new FormData();
+    form.set('shop_id', shop);
+    form.set('rating', '2');
+    form.set('comment', 'test fixture');
+    form.set('photo', new File([png], 'fixture.png', { type: 'image/png' }));
+    const res = await req('/api/checkins', owner.cookie, form);
+    expect(res.status).toBe(201);
+    return res.json();
+  }
+  const detail = async (cookie = '') => (await req('/api/shops/' + shop, cookie)).json();
+  const report = (id: string, cookie: string) =>
+    req('/api/ios/moderate', cookie, JSON.stringify({ action: 'report', checkin: id }));
+  const first = await add();
+  expect((await report(first.id, '')).status).toBe(401);
+  expect((await report(first.id, owner.cookie)).status).toBe(400);
+  expect((await report(first.id, reporter.cookie)).status).toBe(200);
+  expect((await report(first.id, reporter.cookie)).status).toBe(200);
+  expect((await detail(reporter.cookie)).checkins).toHaveLength(0);
+  expect((await detail(other.cookie)).checkins).toHaveLength(1);
+  expect((await report(first.id, other.cookie)).status).toBe(200);
+  expect(await query('SELECT * FROM review_moderation')).toHaveLength(1);
+  expect((await req(first.photo_url)).status).toBe(200);
+  await req('/api/shops');
+  expect(
+    await runOnce(query, async (review: { comment: string }) => {
+      expect(Object.keys(review).sort()).toEqual(['comment', 'photo_urls_json']);
+      expect(await runOnce(query)).toBe('idle');
+      return decide(
+        review,
+        async () => ({ category: 'spam', clear: true }),
+        async () => 'local',
+      );
+    }),
+  ).toBe('hidden');
+  const hidden = await detail();
+  expect(hidden.checkins).toHaveLength(0);
+  expect(hidden.count).toBe(0);
+  expect(hidden.rating_distribution[2]).toBe(0);
+  expect(hidden.shop.checkin_photo_url).toBeNull();
+  expect((await detail(owner.cookie)).my_review.id).toBe(first.id);
+  expect((await req(first.photo_url)).status).toBe(404);
+  await worker.scheduled({} as ScheduledController, env);
+  expect(await env.SHOP_CACHE!.get(SHOP_CACHE_KEY)).toBeNull();
+  const next = await add();
+  expect((await detail()).checkins[0].id).toBe(next.id);
+  await report(next.id, other.cookie);
+  expect(await runOnce(query, async () => ({ status: 'kept', reason: 'normal' }))).toBe('kept');
+  expect((await detail()).checkins).toHaveLength(1);
+  const uncertain = await add();
+  await report(uncertain.id, reporter.cookie);
+  expect(
+    await runOnce(query, async (review: object) =>
+      decide(
+        review,
+        async () => ({ category: 'spam', clear: false }),
+        async () => 'local',
+      ),
+    ),
+  ).toBe('manual');
+  const broken = await add();
+  await report(broken.id, reporter.cookie);
+  for (const expected of ['pending', 'pending', 'manual']) {
+    expect(
+      await runOnce(
+        query,
+        async () => {
+          throw Error('offline');
+        },
+        Date.now() + 1000000,
+      ),
+    ).toBe(expected);
+  }
+  expect((await detail()).checkins).toHaveLength(1);
+  expect(
+    (await req('/api/ios/delete-account', owner.cookie, JSON.stringify({ confirm: owner.id })))
+      .status,
+  ).toBe(200);
+  expect(await query('SELECT * FROM review_moderation')).toHaveLength(0);
+});

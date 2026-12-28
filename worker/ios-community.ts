@@ -143,9 +143,17 @@ export async function community(
       .bind(uid, author)
       .run();
   } else if (body.action === 'report') {
-    await env.DB.prepare('INSERT OR IGNORE INTO community_reports VALUES(?,?,?)')
-      .bind(uid, body.checkin, Date.now())
-      .run();
+    const now = Date.now();
+    await env.DB.batch([
+      env.DB.prepare('INSERT OR IGNORE INTO community_reports VALUES(?,?,?)').bind(
+        uid,
+        body.checkin,
+        now,
+      ),
+      env.DB.prepare(
+        'INSERT OR IGNORE INTO review_moderation(checkin,updated_at) VALUES(?,?)',
+      ).bind(body.checkin, now),
+    ]);
   } else return fail('INVALID_INPUT');
   return reply({ ok: true });
 }

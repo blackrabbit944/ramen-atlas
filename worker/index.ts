@@ -5,7 +5,7 @@ import { createAuth, type Env } from './auth';
 import { emailVerificationEnabled } from './email';
 import { submissionEnabled } from './submission-types';
 import { submissionRequest, processSubmissions, SubmissionError } from './submissions';
-import { cachedShops, invalidateShopCache, SHOP_CACHE_TTL } from './shop-cache';
+import { cachedShops, invalidateShopCache, SHOP_CACHE_TTL, SHOP_CACHE_KEY } from './shop-cache';
 import { stationAccess } from './transit';
 import { leaderboardSql } from './leaderboard';
 import { languageFromAcceptLanguage } from '../src/language-detection';
@@ -35,7 +35,7 @@ class HttpError extends Error {
     super(code);
   }
 }
-const checkinPhoto = `(SELECT cp.photo_url FROM checkins cp WHERE cp.shop_id=s.id AND cp.photo_url IS NOT NULL ORDER BY cp.created_at DESC,cp.id DESC LIMIT 1) AS checkin_photo_url`;
+const checkinPhoto = `(SELECT cp.photo_url FROM published_checkins cp WHERE cp.shop_id=s.id AND cp.photo_url IS NOT NULL ORDER BY cp.created_at DESC,cp.id DESC LIMIT 1) AS checkin_photo_url`;
 const latestRating = `NOT EXISTS (
   SELECT 1 FROM checkins newer WHERE newer.shop_id=c.shop_id AND newer.user_id=c.user_id
   AND (newer.created_at>c.created_at OR (newer.created_at=c.created_at AND newer.id>c.id))
@@ -45,11 +45,11 @@ const shopSelect = `SELECT s.*, ${checkinPhoto},
   ROUND(AVG(c.rating),1) AS average_rating, COUNT(c.id) AS rating_count,
   COUNT(c.id) AS eaten_count,
   (SELECT COUNT(*) FROM wants interested WHERE interested.shop_id=s.id) AS want_count,
-  (SELECT COUNT(*) FROM checkins total WHERE total.shop_id=s.id) AS checkin_count,
+  (SELECT COUNT(*) FROM published_checkins total WHERE total.shop_id=s.id) AS checkin_count,
   EXISTS(SELECT 1 FROM wants w WHERE w.shop_id=s.id AND w.user_id=?) AS want,
   EXISTS(SELECT 1 FROM checkins mine WHERE mine.shop_id=s.id AND mine.user_id=?) AS eaten,
   (SELECT mine.rating FROM checkins mine WHERE mine.shop_id=s.id AND mine.user_id=? ORDER BY mine.created_at DESC,mine.id DESC LIMIT 1) AS my_rating
-  FROM shops s LEFT JOIN checkins c ON c.shop_id=s.id AND ${latestRating}`;
+  FROM shops s LEFT JOIN published_checkins c ON c.shop_id=s.id AND ${latestRating}`;
 const viewerBindings = (userId: string | null) => [userId, userId, userId];
 const serializeShop = (shop: Record<string, unknown>) => {
   const { editorial_photo_json, price_known, ...fields } = shop;
@@ -276,7 +276,7 @@ async function handle(request: Request, env: Env): Promise<Response> {
     const rawOffset = Number(url.searchParams.get('offset') || 0);
     const offset = Number.isSafeInteger(rawOffset) && rawOffset >= 0 ? rawOffset : 0;
     const { results } = await env.DB.prepare(
-      `SELECT c.id,c.rating,c.comment,c.photo_url,c.photo_urls_json,c.visited_at,c.created_at,u.username FROM checkins c JOIN users u ON u.id=c.user_id WHERE c.shop_id=? AND ${latestRating}
+      `SELECT c.id,c.rating,c.comment,c.photo_url,c.photo_urls_json,c.visited_at,c.created_at,u.username FROM published_checkins c JOIN users u ON u.id=c.user_id WHERE c.shop_id=? AND ${latestRating}
       AND NOT EXISTS(SELECT 1 FROM community_blocks WHERE viewer=? AND author=c.user_id)
       AND NOT EXISTS(SELECT 1 FROM community_reports WHERE reporter=? AND checkin=c.id)
       ORDER BY c.created_at DESC,c.id DESC LIMIT 30 OFFSET ?`,
@@ -284,7 +284,7 @@ async function handle(request: Request, env: Env): Promise<Response> {
       .bind(shop.id, session?.user.id ?? null, session?.user.id ?? null, offset)
       .all();
     const distribution = await env.DB.prepare(
-      `SELECT c.rating,COUNT(*) AS n FROM checkins c WHERE c.shop_id=? AND ${latestRating} GROUP BY c.rating`,
+      `SELECT c.rating,COUNT(*) AS n FROM published_checkins c WHERE c.shop_id=? AND ${latestRating} GROUP BY c.rating`,
     )
       .bind(shop.id)
       .all<{ rating: number; n: number }>();
@@ -511,6 +511,15 @@ async function handle(request: Request, env: Env): Promise<Response> {
     } else if (!photos.length && (data.preserve_photo === 'true' || data.preserve_photo === true)) {
       retained = existing;
     }
+    if (
+      retained.length &&
+      (await env.DB.prepare(
+        'SELECT 1 FROM withheld_photos WHERE path IN (SELECT value FROM json_each(?)) LIMIT 1',
+      )
+        .bind(JSON.stringify(retained))
+        .first())
+    )
+      throw new HttpError('INVALID_PHOTO');
     if (retained.length + photos.length > 6) throw new HttpError('PHOTO_LIMIT');
     if (
       previous &&
@@ -564,10 +573,18 @@ async function handle(request: Request, env: Env): Promise<Response> {
       )
     )
       throw new HttpError('NOT_FOUND', 404);
+    const userPhoto = !path.startsWith('/photos/shops/');
+    if (
+      userPhoto &&
+      (await env.DB.prepare('SELECT 1 FROM withheld_photos WHERE path=? LIMIT 1')
+        .bind(path)
+        .first())
+    )
+      throw new HttpError('NOT_FOUND', 404);
     const photo = await env.PHOTOS.get(path.slice(8));
     if (!photo) throw new HttpError('NOT_FOUND', 404);
     const headers = new Headers({
-      'Cache-Control': 'public, max-age=31536000, immutable',
+      'Cache-Control': userPhoto ? 'private, no-store' : 'public, max-age=31536000, immutable',
       'X-Content-Type-Options': 'nosniff',
       'Content-Security-Policy': "default-src 'none'; sandbox",
     });
@@ -649,6 +666,20 @@ async function handle(request: Request, env: Env): Promise<Response> {
   if (!langs.includes(first)) throw new HttpError('NOT_FOUND', 404);
   return env.ASSETS.fetch(new Request(new URL('/', url), request));
 }
+// Moderation is performed outside this Worker. Invalidate cached ratings after a decision.
+async function refreshModeratedShops(env: Env) {
+  if (!env.SHOP_CACHE) return;
+  const row = await env.DB.prepare(
+    'SELECT MAX(updated_at) AS cutoff FROM review_moderation WHERE refresh_cache=1',
+  ).first<{ cutoff: number | null }>();
+  if (!row?.cutoff) return;
+  await env.SHOP_CACHE.delete(SHOP_CACHE_KEY);
+  await env.DB.prepare(
+    'UPDATE review_moderation SET refresh_cache=0 WHERE refresh_cache=1 AND updated_at<=?',
+  )
+    .bind(row.cutoff)
+    .run();
+}
 export default {
   async scheduled(_event: ScheduledController, env: Env) {
     await Promise.allSettled([
@@ -656,6 +687,7 @@ export default {
         .bind(Date.now() - 3600000)
         .run(),
       cleanRemovedMedia(env),
+      refreshModeratedShops(env),
       env.DB.prepare('DELETE FROM apple_logins WHERE expires_at<=?').bind(Date.now()).run(),
     ]);
     await processSubmissions(env);

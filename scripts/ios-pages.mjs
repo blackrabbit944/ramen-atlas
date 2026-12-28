@@ -11,7 +11,7 @@ const translations = {
     '哪些内容会公开',
     '想吃清单和邮箱不公开。用户名、头像、去过的店、评分、文字、照片和公开地图可被其他人看到或转发。请勿发布他人的隐私或未经许可的照片。我们只读取你选择的照片，上传前会重新编码。我们不请求设备精确位置，店铺坐标来自店铺资料。',
     '推荐店铺',
-    '你确认提交后，Google Gemini 会分析提供的线索和照片，Exa 会用生成的查询搜索公开资料。请勿包含个人信息。通过核查的店铺资料可能公开，原始投稿照片不会作为店铺封面直接发布。举报和屏蔽信息用于处理滥用和隐藏内容。',
+    '你确认提交后，Google Gemini 会分析提供的线索和照片，Exa 会用生成的查询搜索公开资料。请勿包含个人信息。通过核查的店铺资料可能公开，原始投稿照片不会作为店铺封面直接发布。被举报的点评和照片由我们在本地运行的 AI 检查。明确违规的内容将从公开页面隐藏，无法判断的会留待人工复核。可通过下方邮箱申诉。',
     '使用统计和服务商',
     '我们使用 Google Firebase Analytics 了解使用情况，包括应用实例标识、设备和系统版本、由 IP 推断的大致地区、页面、店铺编号、点击、登录方式和照片数量。自定义事件不包含邮箱、账号标识、搜索词、评论或照片内容。我们不出售个人资料，不以跨应用广告追踪为目的使用这些数据。Cloudflare 提供托管、存储及验证邮件服务。Apple 地图、YouTube 缩略图及外部链接服务商会按各自政策处理网络请求。数据可能在你所在地区以外处理。',
     '保存与删除',
@@ -30,7 +30,7 @@ const translations = {
     '公開範圍',
     '電子郵件與想吃清單不公開。使用者名稱、頭像、去過的店、評分、心得、照片與公開地圖可供他人瀏覽和分享。請勿上傳他人隱私或未經授權的照片。我們僅讀取你選取的照片，上傳前會重新編碼。店家座標來自店家資料，不會要求裝置的精確位置。',
     '推薦店家',
-    '經你確認送出後，Google Gemini 會分析線索和照片，Exa 會依產生的查詢搜尋公開資訊。請勿提供個人資料。核實的店家資訊可能公開，原始照片不會直接作為店家封面。檢舉和封鎖紀錄用於處理濫用及隱藏內容。',
+    '經你確認送出後，Google Gemini 會分析線索和照片，Exa 會依產生的查詢搜尋公開資訊。請勿提供個人資料。核實的店家資訊可能公開，原始照片不會直接作為店家封面。我們使用本機執行的 AI 檢查遭檢舉的評論和照片。明確違規的內容將從公開頁面隱藏，無法判斷時交由人工複核。可透過下方信箱申訴。',
     '統計與服務商',
     '我們使用 Google Firebase Analytics 分析應用程式執行個體識別碼、裝置和系統版本、由 IP 推估的大致地區、頁面、店家編號、點擊、登入方式和照片數量。自訂事件不包含信箱、帳號識別碼、搜尋字詞、評論或照片內容。我們不販售個資，也不用於跨應用程式廣告追蹤。Cloudflare 提供主機、儲存與驗證郵件服務。Apple 地圖、YouTube 縮圖與外部網站依各自政策處理請求。資料可能在境外處理。',
     '保留與刪除',
@@ -49,7 +49,7 @@ const translations = {
     'What other people see',
     'Your email and wish list stay private. People can see and share your username, avatar, visited shops, ratings, notes, photos and public map. Please respect others’ privacy and photo rights. The app reads only photos you select and re-encodes them before upload. Shop locations come from our directory. We do not request your precise device location.',
     'Shop suggestions',
-    'With your confirmation, Google Gemini processes your clues and photos. Exa searches public sources using a derived query. Leave out personal details. Verified shop facts may be published. Your original suggestion photos are not posted directly as shop covers. We use reports and blocks to handle abuse and hide content.',
+    'With your confirmation, Google Gemini processes your clues and photos. Exa searches public sources using a derived query. Leave out personal details. Verified shop facts may be published. Your original suggestion photos are not posted directly as shop covers. We check reported reviews and photos with AI running on our own hardware. Clear violations are hidden from public pages. Uncertain cases go to human review. You can appeal by email below.',
     'Analytics and providers',
     'We use Google Firebase Analytics to understand app use. Data includes an app instance ID, device and OS details, approximate region derived from IP, screens, shop IDs, taps, login method and photo counts. Custom events exclude email, account IDs, searches, reviews and photo contents. We do not sell personal data or use it for cross-app ad tracking. Cloudflare provides hosting, storage and verification email. Apple Maps, YouTube thumbnail servers and external sites process requests under their own policies. Data may be processed outside your country.',
     'Retention and your choices',
@@ -68,7 +68,7 @@ const translations = {
     '公開される情報',
     'メールアドレスと行きたいお店のリストは非公開です。ユーザー名、画像、訪問店、評価、感想、写真、公開地図は他の方も閲覧・共有できます。第三者のプライバシーや写真の権利にご注意ください。選択した写真のみを読み取り、再エンコードして送信します。お店の座標は店舗情報に基づくもので、端末の正確な位置情報は求めません。',
     'お店の推薦',
-    '送信に同意すると、Google Gemini が手がかりと写真を解析し、Exa が生成された検索語で公開情報を調べます。個人情報は含めないでください。確認できた店舗情報は公開されることがあります。投稿写真をそのまま店舗のカバーには使いません。通報とブロックの記録は、不正対応と表示制限に利用します。',
+    '送信に同意すると、Google Gemini が手がかりと写真を解析し、Exa が生成された検索語で公開情報を調べます。個人情報は含めないでください。確認できた店舗情報は公開されることがあります。投稿写真をそのまま店舗のカバーには使いません。通報された口コミと写真は、当方の機器で動作する AI が確認します。明らかな違反は非公開とし、判断が難しい場合は担当者が確認します。異議の申立ては下記メールへお願いします。',
     '利用状況と委託先',
     'Google Firebase Analytics でアプリのインスタンス ID、端末と OS、IP に基づく概略地域、画面、店舗 ID、タップ、ログイン方法、写真枚数を分析します。独自イベントにメール、アカウント ID、検索語、感想、画像の中身は含めません。個人情報の販売やアプリをまたぐ広告追跡は行いません。Cloudflare はホスティング、保存、確認メールを担当します。Apple マップ、YouTube のサムネイル、外部サイトには各社の方針が適用されます。データが国外で処理される場合があります。',
     '保存と削除',
@@ -87,7 +87,7 @@ const translations = {
     '공개 범위',
     '이메일과 가고 싶은 가게 목록은 비공개입니다. 사용자 이름, 프로필 이미지, 방문한 가게, 평점, 후기, 사진과 공개 지도는 다른 사람이 보고 공유할 수 있습니다. 타인의 사생활과 사진에 대한 권리를 존중해 주세요. 직접 선택한 사진만 읽어 다시 인코딩한 뒤 전송합니다. 가게 좌표는 가게 정보에서 가져오며 기기의 정확한 위치를 요청하지 않습니다.',
     '가게 제보',
-    '전송에 동의하면 Google Gemini가 단서와 사진을 분석하고 Exa가 생성된 검색어로 공개 정보를 조회합니다. 개인정보를 포함하지 마세요. 확인된 가게 정보는 공개될 수 있으며 제보 원본 사진을 대표 사진으로 바로 게시하지 않습니다. 신고와 차단 내역은 악용 방지 및 콘텐츠 숨김에 사용합니다.',
+    '전송에 동의하면 Google Gemini가 단서와 사진을 분석하고 Exa가 생성된 검색어로 공개 정보를 조회합니다. 개인정보를 포함하지 마세요. 확인된 가게 정보는 공개될 수 있으며 제보 원본 사진을 대표 사진으로 바로 게시하지 않습니다. 신고된 후기와 사진은 자체 기기에서 실행하는 AI로 검토합니다. 명백한 위반은 공개 화면에서 숨기며 판단하기 어려운 경우 담당자가 검토합니다. 이의 신청은 아래 이메일로 보내 주세요.',
     '이용 통계 및 서비스 제공업체',
     'Google Firebase Analytics로 앱 인스턴스 ID, 기기 및 OS 정보, IP 기반 대략적인 지역, 화면, 가게 ID, 탭 동작, 로그인 방식과 사진 수를 분석합니다. 맞춤 이벤트에는 이메일, 계정 ID, 검색어, 후기 및 사진 내용이 포함되지 않습니다. 개인정보를 판매하거나 앱 간 광고 추적에 사용하지 않습니다. Cloudflare는 호스팅, 저장 및 인증 메일을 제공합니다. Apple 지도, YouTube 미리보기 이미지 및 외부 사이트에는 해당 업체의 정책이 적용됩니다. 정보는 국외에서 처리될 수 있습니다.',
     '보관 및 삭제',
@@ -111,6 +111,6 @@ for (const [lang, t] of Object.entries(translations))
     mkdirSync(dir, { recursive: true });
     writeFileSync(
       dir + '/index.html',
-      `<!doctype html><html lang="${lang}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title} · ${t[0]}</title><style>body{margin:auto;max-width:44rem;padding:24px;font:16px/1.75 system-ui,sans-serif;color:#171717;border-top:5px solid #1238a0}a{color:#1238a0;text-underline-offset:4px;overflow-wrap:anywhere}nav{display:flex;gap:14px;flex-wrap:wrap;font-size:14px}h1{line-height:1.2;letter-spacing:-.03em}h2{font-size:1.18rem;margin:32px 0 0}p{margin:8px 0 16px}footer{border-top:1px solid #ccc;margin-top:32px;padding-top:18px}small{color:#555}</style><header><strong><a href="/${lang}/">${t[0]}</a></strong> · iOS</header><main><h1>${title}</h1><nav>${links}</nav>${blocks}<p>${t[16]}</p><a href="mailto:${contact}?subject=Tokyo%20Ramen%20Map">${contact}</a></main><footer><a href="/ios/${lang}/${privacy ? 'support' : 'privacy'}/">${t[privacy ? 2 : 1]}</a><br><small>Xiuyuan Huang · 2026-12-27</small></footer></html>`,
+      `<!doctype html><html lang="${lang}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title} · ${t[0]}</title><style>body{margin:auto;max-width:44rem;padding:24px;font:16px/1.75 system-ui,sans-serif;color:#171717;border-top:5px solid #1238a0}a{color:#1238a0;text-underline-offset:4px;overflow-wrap:anywhere}nav{display:flex;gap:14px;flex-wrap:wrap;font-size:14px}h1{line-height:1.2;letter-spacing:-.03em}h2{font-size:1.18rem;margin:32px 0 0}p{margin:8px 0 16px}footer{border-top:1px solid #ccc;margin-top:32px;padding-top:18px}small{color:#555}</style><header><strong><a href="/${lang}/">${t[0]}</a></strong> · iOS</header><main><h1>${title}</h1><nav>${links}</nav>${blocks}<p>${t[16]}</p><a href="mailto:${contact}?subject=Tokyo%20Ramen%20Map">${contact}</a></main><footer><a href="/ios/${lang}/${privacy ? 'support' : 'privacy'}/">${t[privacy ? 2 : 1]}</a><br><small>Xiuyuan Huang · 2026-12-28</small></footer></html>`,
     );
   }
