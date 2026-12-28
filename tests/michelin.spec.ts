@@ -52,19 +52,19 @@ test('persisted history: exact four stars, 69 Bib recipients, 327 shops and comp
   expect(goryokaku.history_status).toBe('relocated');
 });
 
-test('all twelve Bib editions synchronize pins and list in five languages; year is scoped to Bib', async ({
-  page,
-  request,
-}) => {
-  test.setTimeout(180_000);
-  const { shops } = await (await request.get('/api/shops')).json();
-  await page.route('https://tile.openstreetmap.org/**', (r) =>
-    r.fulfill({ contentType: 'image/png', body: png }),
-  );
-  await page.route('https://fonts.googleapis.com/**', (r) =>
-    r.fulfill({ contentType: 'text/css', body: '' }),
-  );
-  for (const width of [320, 390, 1440]) {
+for (const width of [320, 390, 1440]) {
+  test(`all twelve Bib editions synchronize pins and list in five languages at ${width}px; year is scoped to Bib`, async ({
+    page,
+    request,
+  }) => {
+    test.setTimeout(180_000);
+    const { shops } = await (await request.get('/api/shops')).json();
+    await page.route('https://tile.openstreetmap.org/**', (r) =>
+      r.fulfill({ contentType: 'image/png', body: png }),
+    );
+    await page.route('https://fonts.googleapis.com/**', (r) =>
+      r.fulfill({ contentType: 'text/css', body: '' }),
+    );
     await page.setViewportSize({ width, height: 844 });
     for (const lang of ['ja', 'zh', 'zh-tw', 'ko', 'en']) {
       await page.goto(`/${lang}/`);
@@ -125,5 +125,5 @@ test('all twelve Bib editions synchronize pins and list in five languages; year 
       await expect(year).toContainText('2015–2026');
       await expect(page.locator('.map-list-row')).toHaveCount(69);
     }
-  }
-});
+  });
+}
